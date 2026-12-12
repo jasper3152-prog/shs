@@ -1,0 +1,1868 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>封閉範圍知識圖譜與名師精讀系統</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans TC"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+  <!-- Google Fonts: Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- React 18 CDN -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <!-- Babel Standalone CDN -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <!-- Lucide Icons UMD -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <style>
+    body {
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    /* 極簡捲軸 */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(120, 113, 108, 0.25); border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(120, 113, 108, 0.45); }
+    @keyframes highlightPulse {
+      0% { box-shadow: 0 0 0 0 rgba(120, 113, 108, 0.45); }
+      70% { box-shadow: 0 0 0 8px rgba(120, 113, 108, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(120, 113, 108, 0); }
+    }
+    .card-highlight {
+      animation: highlightPulse 1.4s ease-out 2;
+    }
+  </style>
+</head>
+<body class="bg-[#FBFBF9] text-[#2B2B28] dark:bg-[#191919] dark:text-[#E5E5E0] transition-colors duration-200">
+  <div id="root"></div>
+
+  <script type="text/babel">
+    const { useState, useEffect, useMemo, useRef, useCallback } = React;
+
+    // -------------------------------------------------------------------------
+    // Lucide Icon React 包裝元件
+    // -------------------------------------------------------------------------
+    const Icon = ({ name, className = "w-4 h-4", strokeWidth = 1.75 }) => {
+      const iconDef = window.lucide && window.lucide.icons && window.lucide.icons[name];
+      if (!iconDef) return null;
+      return React.createElement(
+        "svg",
+        {
+          xmlns: "http://www.w3.org/2000/svg",
+          viewBox: "0 0 24 24",
+          fill: "none",
+          stroke: "currentColor",
+          strokeWidth,
+          strokeLinecap: "round",
+          strokeLinejoin: "round",
+          className,
+        },
+        iconDef.map(([tag, attrs], idx) => React.createElement(tag, { ...attrs, key: idx }))
+      );
+    };
+
+    // -------------------------------------------------------------------------
+    // 內建範例科目資料（當尚未生成 data/catalog.json 時即時預覽使用）
+    // -------------------------------------------------------------------------
+    const DEMO_SUBJECT_ID = "__demo_biochem__";
+    const DEMO_DATA = {
+      catalog: {
+        generated_at: "內建預覽範例",
+        subjects: [
+          {
+            id: DEMO_SUBJECT_ID,
+            name: "生物化學（內建範例）",
+            meta_path: "",
+            chapter_count: 2,
+            exam_count: 1,
+            concept_count: 5,
+          },
+        ],
+      },
+      meta: {
+        subject: "生物化學（內建範例）",
+        updated_at: "內建即時預覽",
+        chapters: [
+          {
+            id: "ch01",
+            title: "第 1 章：糖解作用核心路徑與調控",
+            source_file: "01_糖解作用.pptx",
+            file: "ch01.json",
+            page_range: "1-14",
+            concept_count: 3,
+            summary_count: 1,
+          },
+          {
+            id: "ch02",
+            title: "第 2 章：檸檬酸循環與能量銜接",
+            source_file: "02_檸檬酸循環.pptx",
+            file: "ch02.json",
+            page_range: "1-10",
+            concept_count: 2,
+            summary_count: 1,
+          },
+        ],
+        exams: [
+          {
+            id: "exam01",
+            title: "期中模擬測驗與名師詳解",
+            source_file: "期中模擬考題與解答.pdf",
+            file: "exam01.json",
+            question_count: 3,
+          },
+        ],
+        graph: {
+          nodes: [
+            {
+              id: "ch01_c01",
+              chapter_id: "ch01",
+              chapter_title: "第 1 章：糖解作用核心路徑與調控",
+              title: "己糖激酶 (Hexokinase) 的鎖定磷酸化",
+              page_ref: "第 1-4 頁",
+              intuition: "葡萄糖一進細胞就立刻貼上磷酸標籤，讓它再也跑不出去。",
+            },
+            {
+              id: "ch01_c02",
+              chapter_id: "ch01",
+              chapter_title: "第 1 章：糖解作用核心路徑與調控",
+              title: "PFK-1：糖解作用的總開關（速率決定步驟）",
+              page_ref: "第 5-9 頁",
+              intuition: "細胞有錢（高 ATP）就關門休息，缺錢（高 AMP）就全力開工。",
+            },
+            {
+              id: "ch01_c03",
+              chapter_id: "ch01",
+              chapter_title: "第 1 章：糖解作用核心路徑與調控",
+              title: "丙酮酸激酶 (Pyruvate Kinase) 與產物收尾",
+              page_ref: "第 10-14 頁",
+              intuition: "把最後的高能磷酸基轉給 ADP，正式產出丙酮酸與淨賺 ATP。",
+            },
+            {
+              id: "ch02_c01",
+              chapter_id: "ch02",
+              chapter_title: "第 2 章：檸檬酸循環與能量銜接",
+              title: "丙酮酸脫氫酶複合體 (PDH) 的不可逆橋樑",
+              page_ref: "第 1-5 頁",
+              intuition: "把糖解產物丙酮酸剪掉一個碳，變成 Acetyl-CoA 才能進入粒線體圓環。",
+            },
+            {
+              id: "ch02_c02",
+              chapter_id: "ch02",
+              chapter_title: "第 2 章：檸檬酸循環與能量銜接",
+              title: "檸檬酸循環 (TCA Cycle) 的高能還原力產出",
+              page_ref: "第 6-10 頁",
+              intuition: "這圈不是直接印鈔票（ATP），而是瘋狂累積 NADH 與 FADH2 籌碼。",
+            },
+          ],
+          edges: [
+            {
+              from: "ch01_c01",
+              to: "ch01_c02",
+              relation: "前驅供給",
+              teacher_note: "Hexokinase 把葡萄糖鎖成 G6P 後異構化為 F6P，才會交棒給總開關 PFK-1。",
+            },
+            {
+              from: "ch01_c02",
+              to: "ch01_c03",
+              relation: "下游推進（前饋活化）",
+              teacher_note: "PFK-1 產生的 F1,6BP 會一路往下游衝，同時前饋活化 Pyruvate Kinase 避免塞車。",
+            },
+            {
+              from: "ch01_c03",
+              to: "ch02_c01",
+              relation: "跨路徑銜接",
+              teacher_note: "糖解最後產出的 Pyruvate 必須經過 PDH 不可逆轉換，才能進入第二章的粒線體循環。",
+            },
+            {
+              from: "ch02_c01",
+              to: "ch02_c02",
+              relation: "直接燃料輸入",
+              teacher_note: "PDH 製造的 Acetyl-CoA 與草醯乙酸結合，正式啟動檸檬酸循環。",
+            },
+          ],
+        },
+      },
+      chapters: {
+        ch01: {
+          id: "ch01",
+          chapter_title: "第 1 章：糖解作用核心路徑與調控",
+          page_range: "1-14",
+          source_file: "01_糖解作用.pptx",
+          items: [
+            {
+              id: "ch01_c01",
+              type: "concept",
+              title: "己糖激酶 (Hexokinase) 的鎖定磷酸化",
+              page_ref: "第 1-4 頁",
+              intuition: "葡萄糖一進細胞就立刻貼上磷酸標籤，讓它再也跑不出去。",
+              logic_chain: [
+                "葡萄糖透過 GLUT 進入細胞質，此時仍可自由進出。",
+                "Hexokinase 消耗 1 分子 ATP，將葡萄糖磷酸化為帶負電的 Glucose-6-phosphate (G6P)。",
+                "帶負電的 G6P 無法通過細胞膜轉運蛋白，被成功「鎖在」細胞內並啟動後續代謝。"
+              ],
+              exam_trap: "小心！這一步「消耗」ATP 而非產生 ATP；此外 Hexokinase 會被自己的產物 G6P 回饋抑制。",
+              key_terms: ["Hexokinase", "G6P", "不可逆反應", "ATP 消耗"]
+            },
+            {
+              id: "ch01_c02",
+              type: "concept",
+              title: "PFK-1：糖解作用的總開關（速率決定步驟）",
+              page_ref: "第 5-9 頁",
+              intuition: "細胞有錢（高 ATP）就關門休息，缺錢（高 AMP）就全力開工。",
+              logic_chain: [
+                "Fructose-6-phosphate (F6P) 由 PFK-1 催化，再消耗 1 個 ATP 變成 F1,6BP。",
+                "此步驟一旦通過，分子就註定只能走完糖解作用（Committed step）。",
+                "受異位調控嚴格把關：ATP 與檸檬酸抑制它；AMP 與 F2,6BP 強力活化它。"
+              ],
+              exam_trap: "考題常把 F1,6BP 與 F2,6BP 搞混！F1,6BP 是反應「產物」，F2,6BP 才是最強「異位活化劑」。",
+              key_terms: ["PFK-1", "速率決定步驟", "F2,6BP", "異位調控"]
+            },
+            {
+              id: "ch01_c03",
+              type: "concept",
+              title: "丙酮酸激酶 (Pyruvate Kinase) 與產物收尾",
+              page_ref: "第 10-14 頁",
+              intuition: "把最後的高能磷酸基轉給 ADP，正式產出丙酮酸與淨賺 ATP。",
+              logic_chain: [
+                "高能中間物 PEP 將磷酸基直接轉移給 ADP（受質層次磷酸化）。",
+                "一分子葡萄糖裂解後會走兩次此步驟，直接產出 2 個 ATP 與 2 個 Pyruvate。",
+                "上游的 F1,6BP 會前饋活化（Feed-forward activation）此酵素，確保整條管線不塞車。"
+              ],
+              exam_trap: "糖解作用「淨產量」是 2 ATP（總產 4 減投資 2）與 2 NADH，不要忘記扣除投資階段的 2 ATP。",
+              key_terms: ["Pyruvate Kinase", "受質層次磷酸化", "前饋活化", "淨賺 2 ATP"]
+            },
+            {
+              id: "ch01_s01",
+              type: "summary",
+              title: "階段小歸納：糖解作用三大不可逆關卡比較",
+              page_ref: "第 1-14 頁",
+              takeaway: "整條糖解作用共有 10 步，但考試 90% 只考這 3 個不可逆調控關卡。",
+              comparison_table: {
+                headers: ["酵素名稱", "ATP 變化", "主要抑制劑", "主要活化劑"],
+                rows: [
+                  ["Hexokinase", "消耗 1 ATP", "G6P（產物回饋抑制）", "—"],
+                  ["PFK-1（總開關）", "消耗 1 ATP", "ATP、檸檬酸", "AMP、F2,6BP"],
+                  ["Pyruvate Kinase", "產生 ATP", "ATP、Acetyl-CoA、Alanine", "F1,6BP（前饋活化）"]
+                ]
+              }
+            }
+          ]
+        },
+        ch02: {
+          id: "ch02",
+          chapter_title: "第 2 章：檸檬酸循環與能量銜接",
+          page_range: "1-10",
+          source_file: "02_檸檬酸循環.pptx",
+          items: [
+            {
+              id: "ch02_c01",
+              type: "concept",
+              title: "丙酮酸脫氫酶複合體 (PDH) 的不可逆橋樑",
+              page_ref: "第 1-5 頁",
+              intuition: "把糖解產物丙酮酸剪掉一個碳，變成 Acetyl-CoA 才能進入粒線體圓環。",
+              logic_chain: [
+                "細胞質的 Pyruvate 進入粒線體基質。",
+                "PDH 複合體進行氧化脫羧反應：脫去 1 個 CO2，並產生 1 個 NADH。",
+                "將剩下的二碳乙醯基接上 CoA，形成進入檸檬酸循環的鑰匙 Acetyl-CoA。"
+              ],
+              exam_trap: "此反應「不可逆」！這就是為什麼動物無法把脂肪分解產生的 Acetyl-CoA 逆轉變回葡萄糖。",
+              key_terms: ["PDH 複合體", "氧化脫羧", "Acetyl-CoA", "不可逆橋樑"]
+            },
+            {
+              id: "ch02_c02",
+              type: "concept",
+              title: "檸檬酸循環 (TCA Cycle) 的高能還原力產出",
+              page_ref: "第 6-10 頁",
+              intuition: "這圈不是直接印鈔票（ATP），而是瘋狂累積 NADH 與 FADH2 籌碼。",
+              logic_chain: [
+                "Acetyl-CoA (2C) 與草醯乙酸 Oxaloacetate (4C) 縮合成檸檬酸 (6C)。",
+                "經過兩次脫羧釋放 2 個 CO2，回到 4C 的草醯乙酸完成循環。",
+                "每轉一圈直接產出僅 1 GTP(ATP)，但收集了 3 NADH 與 1 FADH2 送往電子傳遞鏈。"
+              ],
+              exam_trap: "題目問「一分子葡萄糖」轉幾圈？答案是 2 圈！因為一分子葡萄糖產生 2 分子 Pyruvate。",
+              key_terms: ["TCA Cycle", "3 NADH + 1 FADH2", "1 GTP", "草醯乙酸"]
+            },
+            {
+              id: "ch02_s01",
+              type: "summary",
+              title: "階段小歸納：糖解 vs. 檸檬酸循環核心對照",
+              page_ref: "第 1-10 頁",
+              takeaway: "糖解發生在細胞質且不需氧；TCA 發生在粒線體基質並大量產出還原輔酶。",
+              comparison_table: {
+                headers: ["比較維度", "糖解作用 (Glycolysis)", "檸檬酸循環 (TCA Cycle)"],
+                rows: [
+                  ["發生位置", "細胞質 (Cytosol)", "粒線體基質 (Matrix)"],
+                  ["需氧與否", "不直接需氧", "需有氧環境（依賴電子傳遞鏈再生 NAD+）"],
+                  ["每分子葡萄糖淨產出", "2 ATP + 2 NADH", "2 GTP + 6 NADH + 2 FADH2（含 PDH 另加 2 NADH）"]
+                ]
+              }
+            }
+          ]
+        }
+      },
+      exams: {
+        exam01: {
+          id: "exam01",
+          title: "期中模擬測驗與名師詳解",
+          source_file: "期中模擬考題與解答.pdf",
+          questions: [
+            {
+              id: "exam01_q01",
+              number: 1,
+              question: "關於糖解作用（Glycolysis）的速率決定步驟酵素 PFK-1，下列哪一項敘述最正確？",
+              options: [
+                "A. 反應過程中會直接產生 1 分子 ATP",
+                "B. 會受到高濃度細胞內檸檬酸（Citrate）的活化",
+                "C. Fructose-2,6-bisphosphate (F2,6BP) 是其最強的異位活化劑",
+                "D. 此步驟在生理條件下屬於可逆反應"
+              ],
+              answer: "C",
+              key_trigger: "看到「PFK-1 速率決定步驟」立刻聯想：消耗 ATP、不可逆、F2,6BP 強力活化、ATP/檸檬酸抑制。",
+              explanation: "PFK-1 催化 F6P 轉變為 F1,6BP，是糖解作用的總開關（不可逆且消耗 1 ATP）。當細胞能量充足時（高 ATP、高檸檬酸）會抑制 PFK-1；反之，F2,6BP 與 AMP 會強力異位活化 PFK-1。",
+              distractor_analysis: [
+                { option: "A", reason: "PFK-1 屬於投資階段，是「消耗」1 ATP 而非產生 ATP。" },
+                { option: "B", reason: "高濃度檸檬酸代表 TCA 循環能量充足，會「抑制」而非活化 PFK-1。" },
+                { option: "D", reason: "糖解作用三大調控關卡（HK、PFK-1、PK）皆為「不可逆」反應。" }
+              ],
+              linked_chapter_id: "ch01",
+              linked_concept_id: "ch01_c02",
+              linked_page_ref: "第 5-9 頁"
+            },
+            {
+              id: "exam01_q02",
+              number: 2,
+              question: "一分子葡萄糖經過糖解作用與 Pyruvate Kinase 催化後，整條路徑「淨產出」幾個 ATP 與幾個 NADH？",
+              options: [
+                "A. 淨產 4 ATP、2 NADH",
+                "B. 淨產 2 ATP、2 NADH",
+                "C. 淨產 2 ATP、4 NADH",
+                "D. 淨產 1 ATP、1 NADH"
+              ],
+              answer: "B",
+              key_trigger: "看到「淨產出」三個字立刻提高警覺：總產量 4 ATP 必須扣掉投資階段消耗的 2 ATP！",
+              explanation: "糖解作用投資階段（HK 與 PFK-1）共消耗 2 ATP；回收階段（含 Pyruvate Kinase）共產生 4 ATP 與 2 NADH，因此淨產量為 2 ATP 與 2 NADH。",
+              distractor_analysis: [
+                { option: "A", reason: "4 ATP 是「總產出」，題目問的是「淨產出」，忘了扣除投資的 2 ATP。" },
+                { option: "C", reason: "一分子葡萄糖僅產生 2 分子 NADH（在 GAPDH 步驟），不是 4 個。" },
+                { option: "D", reason: "這是半分子葡萄糖（單一三碳糖）的產量，題目問的是完整一分子葡萄糖。" }
+              ],
+              linked_chapter_id: "ch01",
+              linked_concept_id: "ch01_c03",
+              linked_page_ref: "第 10-14 頁"
+            },
+            {
+              id: "exam01_q03",
+              number: 3,
+              question: "為什麼人體無法將脂肪酸分解產生的 Acetyl-CoA 淨轉化為葡萄糖？",
+              options: [
+                "A. 因為 Hexokinase 無法磷酸化 Acetyl-CoA",
+                "B. 因為 Pyruvate 轉變為 Acetyl-CoA 的 PDH 反應是不可逆的",
+                "C. 因為檸檬酸循環發生在細胞質中",
+                "D. 因為脂肪酸完全不能進入粒線體"
+              ],
+              answer: "B",
+              key_trigger: "看到「Acetyl-CoA 無法變回葡萄糖」，直接對應第二章 PDH 複合體的「不可逆橋樑」觀念。",
+              explanation: "Pyruvate 經由丙酮酸脫氫酶複合體（PDH）氧化脫羧生成 Acetyl-CoA 並釋放 CO2，該步驟在熱力學上高度放能且不可逆，因此 Acetyl-CoA 無法逆向回到 Pyruvate 進行糖質新生。",
+              distractor_analysis: [
+                { option: "A", reason: "Hexokinase 的受質是葡萄糖等六碳糖，與此代謝瓶頸無關。" },
+                { option: "C", reason: "檸檬酸循環發生在粒線體基質，不是細胞質。" },
+                { option: "D", reason: "脂肪酸可以進入粒線體進行 β-氧化產生 Acetyl-CoA。" }
+              ],
+              linked_chapter_id: "ch02",
+              linked_concept_id: "ch02_c01",
+              linked_page_ref: "第 1-5 頁"
+            }
+          ]
+        }
+      }
+    };
+
+    // -------------------------------------------------------------------------
+    // 主應用程式
+    // -------------------------------------------------------------------------
+    function App() {
+      // 主題設定（白天 / 黑夜）
+      const [darkMode, setDarkMode] = useState(() => {
+        const saved = localStorage.getItem("study_hub_theme");
+        return saved ? saved === "dark" : false;
+      });
+
+      useEffect(() => {
+        const root = document.documentElement;
+        if (darkMode) root.classList.add("dark");
+        else root.classList.remove("dark");
+        localStorage.setItem("study_hub_theme", darkMode ? "dark" : "light");
+      }, [darkMode]);
+
+      // 目錄與科目狀態
+      const [isDemoMode, setIsDemoMode] = useState(false);
+      const [catalog, setCatalog] = useState(null);
+      const [currentSubjectId, setCurrentSubjectId] = useState("");
+      const [meta, setMeta] = useState(null);
+      const [loadingMeta, setLoadingMeta] = useState(true);
+
+      // 章節與考卷快取 (key: `${subjectId}/${file}`)
+      const [chapterCache, setChapterCache] = useState({});
+      const [examCache, setExamCache] = useState({});
+
+      // 分頁與導覽狀態
+      const [activeTab, setActiveTab] = useState("lecture"); // lecture | graph | exam | matrix
+      const [selectedChapterId, setSelectedChapterId] = useState("");
+      const [highlightItemId, setHighlightItemId] = useState(null);
+
+      // 圖譜互動狀態
+      const [graphChapterFilter, setGraphChapterFilter] = useState("ALL");
+      const [selectedGraphItem, setSelectedGraphItem] = useState(null); // { kind: 'node'|'edge', data: ... }
+
+      // 考卷狀態
+      const [selectedExamId, setSelectedExamId] = useState("");
+      const [examMode, setExamMode] = useState("quiz"); // quiz | review
+      const [userAnswers, setUserAnswers] = useState({}); // { qId: 'A' }
+
+      // 全範圍矩陣搜尋
+      const [matrixSearch, setMatrixSearch] = useState("");
+      const [matrixChapterFilter, setMatrixChapterFilter] = useState("ALL");
+
+      // 1. 載入 data/catalog.json（失敗或為空則啟用內建範例）
+      useEffect(() => {
+        let cancelled = false;
+        async function loadCatalog() {
+          try {
+            const res = await fetch("data/catalog.json", { cache: "no-store" });
+            if (!res.ok) throw new Error("catalog not found");
+            const data = await res.json();
+            if (!data.subjects || data.subjects.length === 0) throw new Error("empty subjects");
+            if (!cancelled) {
+              setIsDemoMode(false);
+              setCatalog(data);
+              setCurrentSubjectId(data.subjects[0].id);
+            }
+          } catch (err) {
+            if (!cancelled) {
+              setIsDemoMode(true);
+              setCatalog(DEMO_DATA.catalog);
+              setCurrentSubjectId(DEMO_SUBJECT_ID);
+            }
+          }
+        }
+        loadCatalog();
+        return () => { cancelled = true; };
+      }, []);
+
+      // 2. 載入當前科目的 meta.json
+      useEffect(() => {
+        if (!currentSubjectId || !catalog) return;
+        let cancelled = false;
+
+        async function loadSubjectMeta() {
+          setLoadingMeta(true);
+          if (currentSubjectId === DEMO_SUBJECT_ID) {
+            setMeta(DEMO_DATA.meta);
+            setSelectedChapterId(DEMO_DATA.meta.chapters[0]?.id || "");
+            setSelectedExamId(DEMO_DATA.meta.exams[0]?.id || "");
+            setGraphChapterFilter("ALL");
+            setSelectedGraphItem(null);
+            setLoadingMeta(false);
+            return;
+          }
+
+          const subj = catalog.subjects.find((s) => s.id === currentSubjectId);
+          if (!subj) return;
+          try {
+            const res = await fetch(encodeURI(subj.meta_path), { cache: "no-store" });
+            const data = await res.json();
+            if (!cancelled) {
+              setMeta(data);
+              setSelectedChapterId(data.chapters?.[0]?.id || "");
+              setSelectedExamId(data.exams?.[0]?.id || "");
+              setGraphChapterFilter("ALL");
+              setSelectedGraphItem(null);
+            }
+          } catch (err) {
+            console.error("載入科目 meta 失敗:", err);
+          } finally {
+            if (!cancelled) setLoadingMeta(false);
+          }
+        }
+        loadSubjectMeta();
+        return () => { cancelled = true; };
+      }, [currentSubjectId, catalog]);
+
+      // 按需載入章節 JSON
+      const ensureChapterLoaded = useCallback(async (chapterId) => {
+        if (!meta || !chapterId) return null;
+        const cacheKey = `${currentSubjectId}::${chapterId}`;
+        if (chapterCache[cacheKey]) return chapterCache[cacheKey];
+
+        if (currentSubjectId === DEMO_SUBJECT_ID) {
+          const d = DEMO_DATA.chapters[chapterId];
+          if (d) {
+            setChapterCache((prev) => ({ ...prev, [cacheKey]: d }));
+            return d;
+          }
+          return null;
+        }
+
+        const chMeta = meta.chapters?.find((c) => c.id === chapterId);
+        if (!chMeta) return null;
+        const path = `data/${currentSubjectId}/${chMeta.file}`;
+        const res = await fetch(encodeURI(path), { cache: "no-store" });
+        const data = await res.json();
+        setChapterCache((prev) => ({ ...prev, [cacheKey]: data }));
+        return data;
+      }, [meta, currentSubjectId, chapterCache]);
+
+      // 當選擇的章節改變時載入該章節
+      useEffect(() => {
+        if (selectedChapterId && meta) {
+          ensureChapterLoaded(selectedChapterId);
+        }
+      }, [selectedChapterId, meta, ensureChapterLoaded]);
+
+      // 當切換到「全範圍結構總拆解」時，確保所有章節都已載入
+      useEffect(() => {
+        if (activeTab === "matrix" && meta?.chapters) {
+          meta.chapters.forEach((ch) => ensureChapterLoaded(ch.id));
+        }
+      }, [activeTab, meta, ensureChapterLoaded]);
+
+      // 當選擇的考卷改變時載入考卷 JSON
+      useEffect(() => {
+        if (!selectedExamId || !meta) return;
+        const cacheKey = `${currentSubjectId}::${selectedExamId}`;
+        if (examCache[cacheKey]) return;
+
+        if (currentSubjectId === DEMO_SUBJECT_ID) {
+          const d = DEMO_DATA.exams[selectedExamId];
+          if (d) setExamCache((prev) => ({ ...prev, [cacheKey]: d }));
+          return;
+        }
+
+        const exMeta = meta.exams?.find((e) => e.id === selectedExamId);
+        if (!exMeta) return;
+        const path = `data/${currentSubjectId}/${exMeta.file}`;
+        fetch(encodeURI(path), { cache: "no-store" })
+          .then((r) => r.json())
+          .then((data) => {
+            setExamCache((prev) => ({ ...prev, [cacheKey]: data }));
+          })
+          .catch((err) => console.error("載入考卷失敗:", err));
+      }, [selectedExamId, meta, currentSubjectId, examCache]);
+
+      // 跨分頁跳轉輔助函式
+      const jumpToConceptInLecture = useCallback(async (chapterId, conceptId) => {
+        if (!chapterId) return;
+        setActiveTab("lecture");
+        setSelectedChapterId(chapterId);
+        await ensureChapterLoaded(chapterId);
+        if (conceptId) {
+          setHighlightItemId(conceptId);
+          setTimeout(() => {
+            const el = document.getElementById(`item-${conceptId}`);
+            if (el) {
+              el.scrollIntoView({ behavior: "smooth", block: "center" });
+            }
+          }, 120);
+          setTimeout(() => setHighlightItemId(null), 3000);
+        }
+      }, [ensureChapterLoaded]);
+
+      const jumpToConceptInGraph = useCallback((conceptId, chapterId) => {
+        setActiveTab("graph");
+        setGraphChapterFilter("ALL");
+        const node = meta?.graph?.nodes?.find((n) => n.id === conceptId);
+        if (node) {
+          setSelectedGraphItem({ kind: "node", data: node });
+        } else if (chapterId) {
+          setGraphChapterFilter(chapterId);
+        }
+      }, [meta]);
+
+      const currentChapterData = chapterCache[`${currentSubjectId}::${selectedChapterId}`] || null;
+      const currentExamData = examCache[`${currentSubjectId}::${selectedExamId}`] || null;
+
+      return (
+        <div className="min-h-screen flex flex-col">
+          {/* 頂部導覽列 */}
+          <header className="sticky top-0 z-30 border-b border-stone-200 dark:border-zinc-800 bg-[#FBFBF9]/90 dark:bg-[#191919]/90 backdrop-blur-md">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
+              {/* 左側：品牌與科目切換 */}
+              <div className="flex items-center gap-3 min-w-0">
+                <div className="flex items-center gap-2 font-semibold text-sm sm:text-base tracking-tight shrink-0">
+                  <span className="w-7 h-7 rounded-md border border-stone-300 dark:border-zinc-700 flex items-center justify-center bg-white dark:bg-zinc-900">
+                    <Icon name="BookOpenCheck" className="w-4 h-4 text-stone-700 dark:text-zinc-200" />
+                  </span>
+                  <span className="hidden sm:inline">名師精讀圖譜</span>
+                </div>
+
+                <span className="text-stone-300 dark:text-zinc-700">/</span>
+
+                {/* 科目切換下拉選單 */}
+                {catalog && (
+                  <div className="relative flex items-center">
+                    <select
+                      value={currentSubjectId}
+                      onChange={(e) => setCurrentSubjectId(e.target.value)}
+                      className="appearance-none bg-white dark:bg-zinc-900 border border-stone-200 dark:border-zinc-700 rounded-md pl-3 pr-8 py-1.5 text-sm font-medium focus:outline-none focus:ring-1 focus:ring-stone-400 dark:focus:ring-zinc-500 cursor-pointer max-w-[200px] sm:max-w-xs truncate"
+                    >
+                      {catalog.subjects.map((s) => (
+                        <option key={s.id} value={s.id}>
+                          {s.name}
+                        </option>
+                      ))}
+                    </select>
+                    <Icon name="ChevronDown" className="w-3.5 h-3.5 text-stone-400 pointer-events-none absolute right-2.5" />
+                  </div>
+                )}
+
+                {isDemoMode && (
+                  <span className="hidden md:inline-flex items-center gap-1 text-xs px-2 py-0.5 rounded border border-stone-200 dark:border-zinc-700 text-stone-500 dark:text-zinc-400 bg-stone-100/70 dark:bg-zinc-800/60">
+                    <Icon name="Sparkles" className="w-3 h-3" />
+                    內建預覽範例
+                  </span>
+                )}
+              </div>
+
+              {/* 右側：主題切換 */}
+              <div className="flex items-center gap-2">
+                {meta && (
+                  <span className="hidden lg:inline text-xs text-stone-400 dark:text-zinc-500 mr-2">
+                    共 {meta.chapters?.length || 0} 章・{meta.graph?.nodes?.length || 0} 知識點・{meta.exams?.length || 0} 份考卷
+                  </span>
+                )}
+                <button
+                  onClick={() => setDarkMode((d) => !d)}
+                  title={darkMode ? "切換為白天模式" : "切換為黑夜模式"}
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-stone-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 hover:bg-stone-50 dark:hover:bg-zinc-800 text-xs font-medium transition-colors"
+                >
+                  <Icon name={darkMode ? "Sun" : "Moon"} className="w-3.5 h-3.5" />
+                  <span className="hidden sm:inline">{darkMode ? "白天" : "黑夜"}</span>
+                </button>
+              </div>
+            </div>
+
+            {/* 四大互通功能分頁列 */}
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center gap-1 overflow-x-auto border-t border-stone-100 dark:border-zinc-800/80">
+              {[
+                { id: "lecture", label: "講義精讀與小總結", icon: "BookText" },
+                { id: "graph", label: "互動概念連線圖譜", icon: "Network" },
+                { id: "exam", label: "考卷與標準答案釋出", icon: "ClipboardCheck" },
+                { id: "matrix", label: "全範圍結構總拆解", icon: "Table2" },
+              ].map((tab) => {
+                const active = activeTab === tab.id;
+                return (
+                  <button
+                    key={tab.id}
+                    onClick={() => setActiveTab(tab.id)}
+                    className={`flex items-center gap-1.5 px-3 py-2.5 text-sm whitespace-nowrap border-b-2 transition-colors ${
+                      active
+                        ? "border-stone-800 dark:border-zinc-100 font-semibold text-stone-900 dark:text-zinc-100"
+                        : "border-transparent text-stone-500 dark:text-zinc-400 hover:text-stone-800 dark:hover:text-zinc-200"
+                    }`}
+                  >
+                    <Icon name={tab.icon} className="w-4 h-4" />
+                    <span>{tab.label}</span>
+                  </button>
+                );
+              })}
+            </div>
+          </header>
+
+          {/* 主內容區 */}
+          <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6">
+            {loadingMeta || !meta ? (
+              <div className="py-20 text-center text-sm text-stone-400 dark:text-zinc-500">
+                正在載入科目資料...
+              </div>
+            ) : (
+              <>
+                {activeTab === "lecture" && (
+                  <LectureTab
+                    meta={meta}
+                    selectedChapterId={selectedChapterId}
+                    setSelectedChapterId={setSelectedChapterId}
+                    chapterData={currentChapterData}
+                    highlightItemId={highlightItemId}
+                    onJumpToGraph={jumpToConceptInGraph}
+                  />
+                )}
+                {activeTab === "graph" && (
+                  <GraphTab
+                    meta={meta}
+                    chapterFilter={graphChapterFilter}
+                    setChapterFilter={setGraphChapterFilter}
+                    selectedItem={selectedGraphItem}
+                    setSelectedItem={setSelectedGraphItem}
+                    onJumpToLecture={jumpToConceptInLecture}
+                  />
+                )}
+                {activeTab === "exam" && (
+                  <ExamTab
+                    meta={meta}
+                    selectedExamId={selectedExamId}
+                    setSelectedExamId={setSelectedExamId}
+                    examData={currentExamData}
+                    examMode={examMode}
+                    setExamMode={setExamMode}
+                    userAnswers={userAnswers}
+                    setUserAnswers={setUserAnswers}
+                    onJumpToLecture={jumpToConceptInLecture}
+                  />
+                )}
+                {activeTab === "matrix" && (
+                  <MatrixTab
+                    meta={meta}
+                    currentSubjectId={currentSubjectId}
+                    chapterCache={chapterCache}
+                    search={matrixSearch}
+                    setSearch={setMatrixSearch}
+                    chapterFilter={matrixChapterFilter}
+                    setChapterFilter={setMatrixChapterFilter}
+                    onJumpToLecture={jumpToConceptInLecture}
+                    onJumpToGraph={jumpToConceptInGraph}
+                  />
+                )}
+              </>
+            )}
+          </main>
+        </div>
+      );
+    }
+
+    // -------------------------------------------------------------------------
+    // 分頁一：講義精讀與小總結
+    // -------------------------------------------------------------------------
+    function LectureTab({
+      meta,
+      selectedChapterId,
+      setSelectedChapterId,
+      chapterData,
+      highlightItemId,
+      onJumpToGraph,
+    }) {
+      const chapters = meta.chapters || [];
+      if (chapters.length === 0) {
+        return <EmptyState icon="FileX" message="此科目尚未建立任何講義資料。" />;
+      }
+
+      const items = chapterData?.items || [];
+
+      const scrollToItem = (id) => {
+        const el = document.getElementById(`item-${id}`);
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+      };
+
+      return (
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          {/* 左側：章節與頁碼微目錄 */}
+          <aside className="lg:col-span-4 xl:col-span-3 lg:sticky lg:top-28 space-y-4">
+            <div className="border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] p-3">
+              <div className="text-xs font-semibold uppercase tracking-wider text-stone-400 dark:text-zinc-500 px-2 mb-2">
+                章節目錄
+              </div>
+              <div className="space-y-1">
+                {chapters.map((ch) => {
+                  const active = ch.id === selectedChapterId;
+                  return (
+                    <button
+                      key={ch.id}
+                      onClick={() => setSelectedChapterId(ch.id)}
+                      className={`w-full text-left px-2.5 py-2 rounded-md text-sm transition-colors ${
+                        active
+                          ? "bg-stone-100 dark:bg-zinc-800 font-semibold text-stone-900 dark:text-zinc-100"
+                          : "text-stone-600 dark:text-zinc-400 hover:bg-stone-50 dark:hover:bg-zinc-800/50"
+                      }`}
+                    >
+                      <div className="truncate">{ch.title}</div>
+                      <div className="text-[11px] text-stone-400 dark:text-zinc-500 mt-0.5 flex items-center gap-2">
+                        <span>{ch.concept_count} 知識點</span>
+                        {ch.page_range && <span>・p.{ch.page_range}</span>}
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* 當前章節微目錄 */}
+            {items.length > 0 && (
+              <div className="border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] p-3 max-h-[50vh] overflow-y-auto">
+                <div className="text-xs font-semibold uppercase tracking-wider text-stone-400 dark:text-zinc-500 px-2 mb-2">
+                  頁碼微目錄
+                </div>
+                <div className="space-y-1">
+                  {items.map((item) => (
+                    <button
+                      key={item.id}
+                      onClick={() => scrollToItem(item.id)}
+                      className="w-full text-left px-2 py-1.5 rounded text-xs hover:bg-stone-50 dark:hover:bg-zinc-800/60 flex items-start gap-2 transition-colors"
+                    >
+                      <span
+                        className={`shrink-0 mt-0.5 px-1.5 py-0.5 rounded text-[10px] font-mono border ${
+                          item.type === "summary"
+                            ? "border-amber-300/70 dark:border-amber-700/60 text-amber-700 dark:text-amber-300"
+                            : "border-stone-200 dark:border-zinc-700 text-stone-500 dark:text-zinc-400"
+                        }`}
+                      >
+                        {item.type === "summary" ? "總結" : item.page_ref || "頁"}
+                      </span>
+                      <span className="text-stone-700 dark:text-zinc-300 line-clamp-2 leading-relaxed">
+                        {item.title}
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+          </aside>
+
+          {/* 右側：知識點卡片與階段小總結 */}
+          <section className="lg:col-span-8 xl:col-span-9 space-y-5">
+            {!chapterData ? (
+              <div className="py-16 text-center text-sm text-stone-400">載入章節內容中...</div>
+            ) : (
+              <>
+                <div className="border-b border-stone-200 dark:border-zinc-800 pb-4">
+                  <div className="text-xs text-stone-400 dark:text-zinc-500 mb-1 flex items-center gap-2">
+                    <span>來源檔案：{chapterData.source_file}</span>
+                    {chapterData.page_range && <span>・頁碼範圍：{chapterData.page_range}</span>}
+                  </div>
+                  <h1 className="text-xl sm:text-2xl font-bold tracking-tight">
+                    {chapterData.chapter_title}
+                  </h1>
+                </div>
+
+                {items.map((item) => {
+                  const isHighlighted = highlightItemId === item.id;
+                  if (item.type === "summary") {
+                    return (
+                      <article
+                        id={`item-${item.id}`}
+                        key={item.id}
+                        className={`border border-stone-200 dark:border-zinc-800 border-l-4 border-l-stone-700 dark:border-l-zinc-300 rounded-lg bg-stone-50/70 dark:bg-[#202020] p-5 space-y-4 ${
+                          isHighlighted ? "card-highlight ring-2 ring-stone-500" : ""
+                        }`}
+                      >
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <div className="flex items-center gap-2">
+                            <span className="inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded bg-stone-200/80 dark:bg-zinc-800 text-stone-800 dark:text-zinc-200">
+                              <Icon name="Layers" className="w-3.5 h-3.5" />
+                              階段小歸納總結
+                            </span>
+                            {item.page_ref && (
+                              <span className="text-xs font-mono text-stone-500 dark:text-zinc-400">
+                                {item.page_ref}
+                              </span>
+                            )}
+                          </div>
+                        </div>
+
+                        <h2 className="text-lg font-bold">{item.title}</h2>
+
+                        {item.takeaway && (
+                          <p className="text-sm text-stone-700 dark:text-zinc-300 leading-relaxed bg-white dark:bg-[#262626] border border-stone-200/80 dark:border-zinc-800 rounded-md px-3.5 py-2.5">
+                            <span className="font-semibold mr-1.5">核心脈絡：</span>
+                            {item.takeaway}
+                          </p>
+                        )}
+
+                        {item.comparison_table && (
+                          <div className="overflow-x-auto border border-stone-200 dark:border-zinc-800 rounded-md bg-white dark:bg-[#222222]">
+                            <table className="w-full text-sm text-left border-collapse">
+                              <thead>
+                                <tr className="border-b border-stone-200 dark:border-zinc-800 bg-stone-100/70 dark:bg-zinc-800/60">
+                                  {(item.comparison_table.headers || []).map((h, i) => (
+                                    <th key={i} className="px-3.5 py-2.5 font-semibold text-stone-700 dark:text-zinc-200 whitespace-nowrap">
+                                      {h}
+                                    </th>
+                                  ))}
+                                </tr>
+                              </thead>
+                              <tbody className="divide-y divide-stone-100 dark:divide-zinc-800">
+                                {(item.comparison_table.rows || []).map((row, rIdx) => (
+                                  <tr key={rIdx} className="hover:bg-stone-50/70 dark:hover:bg-zinc-800/30">
+                                    {row.map((cell, cIdx) => (
+                                      <td key={cIdx} className={`px-3.5 py-2.5 text-stone-700 dark:text-zinc-300 ${cIdx === 0 ? "font-medium" : ""}`}>
+                                        {cell}
+                                      </td>
+                                    ))}
+                                  </tr>
+                                ))}
+                              </tbody>
+                            </table>
+                          </div>
+                        )}
+                      </article>
+                    );
+                  }
+
+                  // type === "concept"
+                  const logicSteps = Array.isArray(item.logic_chain)
+                    ? item.logic_chain
+                    : item.logic_chain
+                    ? [item.logic_chain]
+                    : [];
+
+                  return (
+                    <article
+                      id={`item-${item.id}`}
+                      key={item.id}
+                      className={`border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] p-5 space-y-4 transition-shadow ${
+                        isHighlighted ? "card-highlight ring-2 ring-stone-500 dark:ring-zinc-400" : ""
+                      }`}
+                    >
+                      <div className="flex flex-wrap items-start justify-between gap-3">
+                        <div className="space-y-1">
+                          <div className="flex items-center gap-2">
+                            <span className="text-xs font-mono px-2 py-0.5 rounded border border-stone-200 dark:border-zinc-700 text-stone-500 dark:text-zinc-400">
+                              {item.page_ref || "講義重點"}
+                            </span>
+                            <span className="text-[11px] font-mono text-stone-400 dark:text-zinc-500">
+                              #{item.id}
+                            </span>
+                          </div>
+                          <h2 className="text-lg font-bold leading-snug">{item.title}</h2>
+                        </div>
+
+                        <button
+                          onClick={() => onJumpToGraph(item.id, selectedChapterId)}
+                          className="shrink-0 inline-flex items-center gap-1 text-xs font-medium px-2.5 py-1.5 rounded-md border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800 text-stone-600 dark:text-zinc-300 transition-colors"
+                        >
+                          <span>查看此概念連線圖 ↗</span>
+                        </button>
+                      </div>
+
+                      {/* 一句話白話破題 */}
+                      {item.intuition && (
+                        <div className="border border-stone-200/80 dark:border-zinc-800 rounded-md bg-[#FBFBF9] dark:bg-[#1C1C1C] px-3.5 py-2.5">
+                          <div className="text-xs font-semibold text-stone-500 dark:text-zinc-400 mb-1 flex items-center gap-1.5">
+                            <Icon name="Lightbulb" className="w-3.5 h-3.5" />
+                            一句話白話破題
+                          </div>
+                          <p className="text-sm font-medium text-stone-800 dark:text-zinc-100 leading-relaxed">
+                            {item.intuition}
+                          </p>
+                        </div>
+                      )}
+
+                      {/* 完整因果邏輯鏈 */}
+                      {logicSteps.length > 0 && (
+                        <div>
+                          <div className="text-xs font-semibold text-stone-500 dark:text-zinc-400 mb-2 flex items-center gap-1.5">
+                            <Icon name="GitCommitHorizontal" className="w-3.5 h-3.5" />
+                            完整因果邏輯鏈
+                          </div>
+                          <ol className="space-y-1.5 pl-1">
+                            {logicSteps.map((step, sIdx) => (
+                              <li key={sIdx} className="flex items-start gap-2.5 text-sm text-stone-700 dark:text-zinc-300 leading-relaxed">
+                                <span className="shrink-0 w-5 h-5 rounded-full border border-stone-300 dark:border-zinc-700 text-[11px] font-mono flex items-center justify-center mt-0.5 text-stone-500 dark:text-zinc-400">
+                                  {sIdx + 1}
+                                </span>
+                                <span>{step}</span>
+                              </li>
+                            ))}
+                          </ol>
+                        </div>
+                      )}
+
+                      {/* 老師劃重點與陷阱 */}
+                      {item.exam_trap && (
+                        <div className="border-t border-stone-100 dark:border-zinc-800 pt-3 flex items-start gap-2 text-sm">
+                          <Icon name="AlertTriangle" className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
+                          <div className="text-stone-700 dark:text-zinc-300 leading-relaxed">
+                            <span className="font-semibold text-stone-900 dark:text-zinc-100 mr-1">
+                              老師劃重點與陷阱：
+                            </span>
+                            {item.exam_trap}
+                          </div>
+                        </div>
+                      )}
+
+                      {/* 關鍵詞標籤 */}
+                      {item.key_terms && item.key_terms.length > 0 && (
+                        <div className="flex flex-wrap gap-1.5 pt-1">
+                          {item.key_terms.map((kw, kIdx) => (
+                            <span
+                              key={kIdx}
+                              className="text-[11px] px-2 py-0.5 rounded bg-stone-100 dark:bg-zinc-800 text-stone-600 dark:text-zinc-400"
+                            >
+                              {kw}
+                            </span>
+                          ))}
+                        </div>
+                      )}
+                    </article>
+                  );
+                })}
+              </>
+            )}
+          </section>
+        </div>
+      );
+    }
+
+    // -------------------------------------------------------------------------
+    // 分頁二：互動概念連線圖譜（支援拖曳節點、章節篩選、點擊節點/連線解說）
+    // -------------------------------------------------------------------------
+    function GraphTab({
+      meta,
+      chapterFilter,
+      setChapterFilter,
+      selectedItem,
+      setSelectedItem,
+      onJumpToLecture,
+    }) {
+      const allNodes = meta.graph?.nodes || [];
+      const allEdges = meta.graph?.edges || [];
+
+      const visibleNodes = useMemo(() => {
+        if (chapterFilter === "ALL") return allNodes;
+        return allNodes.filter((n) => n.chapter_id === chapterFilter);
+      }, [allNodes, chapterFilter]);
+
+      const visibleNodeIds = useMemo(
+        () => new Set(visibleNodes.map((n) => n.id)),
+        [visibleNodes]
+      );
+
+      const visibleEdges = useMemo(
+        () => allEdges.filter((e) => visibleNodeIds.has(e.from) && visibleNodeIds.has(e.to)),
+        [allEdges, visibleNodeIds]
+      );
+
+      // 節點座標狀態（可拖曳）
+      const [positions, setPositions] = useState({});
+      const svgRef = useRef(null);
+      const draggingRef = useRef(null);
+
+      // 初始化或篩選變更時計算乾淨的網格/環狀佈局
+      useEffect(() => {
+        const width = 820;
+        const height = 520;
+        const nextPos = {};
+        const count = visibleNodes.length;
+        if (count === 0) {
+          setPositions({});
+          return;
+        }
+        const cols = Math.max(2, Math.ceil(Math.sqrt(count * 1.4)));
+        const rows = Math.ceil(count / cols);
+        const padX = 110;
+        const padY = 90;
+        const usableW = width - padX * 2;
+        const usableH = height - padY * 2;
+
+        visibleNodes.forEach((node, idx) => {
+          const r = Math.floor(idx / cols);
+          const c = idx % cols;
+          const x = cols === 1 ? width / 2 : padX + (c / (cols - 1)) * usableW;
+          const y = rows === 1 ? height / 2 : padY + (r / (rows - 1)) * usableH;
+          // 稍微錯開偶數列讓連線更清晰
+          const offset = r % 2 === 1 && cols > 2 ? 24 : 0;
+          nextPos[node.id] = { x: Math.min(width - 80, x + offset), y };
+        });
+        setPositions(nextPos);
+      }, [visibleNodes]);
+
+      const getSvgCoords = (e) => {
+        const svg = svgRef.current;
+        if (!svg) return { x: 0, y: 0 };
+        const rect = svg.getBoundingClientRect();
+        const scaleX = 820 / rect.width;
+        const scaleY = 520 / rect.height;
+        return {
+          x: (e.clientX - rect.left) * scaleX,
+          y: (e.clientY - rect.top) * scaleY,
+        };
+      };
+
+      const handlePointerDownNode = (e, node) => {
+        e.stopPropagation();
+        const coords = getSvgCoords(e);
+        const curr = positions[node.id] || { x: 100, y: 100 };
+        draggingRef.current = {
+          id: node.id,
+          offsetX: coords.x - curr.x,
+          offsetY: coords.y - curr.y,
+          moved: false,
+        };
+      };
+
+      const handlePointerMove = (e) => {
+        if (!draggingRef.current) return;
+        const coords = getSvgCoords(e);
+        draggingRef.current.moved = true;
+        const newX = Math.max(70, Math.min(750, coords.x - draggingRef.current.offsetX));
+        const newY = Math.max(40, Math.min(480, coords.y - draggingRef.current.offsetY));
+        setPositions((prev) => ({
+          ...prev,
+          [draggingRef.current.id]: { x: newX, y: newY },
+        }));
+      };
+
+      const handlePointerUp = () => {
+        if (draggingRef.current && !draggingRef.current.moved) {
+          const node = visibleNodes.find((n) => n.id === draggingRef.current.id);
+          if (node) setSelectedItem({ kind: "node", data: node });
+        }
+        draggingRef.current = null;
+      };
+
+      if (allNodes.length === 0) {
+        return <EmptyState icon="Network" message="此科目尚未建立概念連線圖譜。" />;
+      }
+
+      const nodeMap = useMemo(() => {
+        const m = {};
+        allNodes.forEach((n) => { m[n.id] = n; });
+        return m;
+      }, [allNodes]);
+
+      return (
+        <div className="space-y-4">
+          {/* 控制列 */}
+          <div className="flex flex-wrap items-center justify-between gap-3 border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] px-4 py-3">
+            <div className="flex items-center gap-3">
+              <span className="text-xs font-semibold text-stone-500 dark:text-zinc-400">範圍篩選：</span>
+              <select
+                value={chapterFilter}
+                onChange={(e) => {
+                  setChapterFilter(e.target.value);
+                  setSelectedItem(null);
+                }}
+                className="bg-[#FBFBF9] dark:bg-zinc-900 border border-stone-200 dark:border-zinc-700 rounded-md px-2.5 py-1 text-sm focus:outline-none"
+              >
+                <option value="ALL">全科目知識圖譜（{allNodes.length} 節點）</option>
+                {(meta.chapters || []).map((ch) => (
+                  <option key={ch.id} value={ch.id}>
+                    {ch.title}
+                  </option>
+                ))}
+              </select>
+            </div>
+            <div className="text-xs text-stone-400 dark:text-zinc-500 flex items-center gap-1.5">
+              <Icon name="MousePointerClick" className="w-3.5 h-3.5" />
+              <span>可拖曳節點位置，點擊節點或連線查看老師白話解說</span>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+            {/* 互動式 SVG 圖譜畫布 */}
+            <div className="lg:col-span-8 border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] overflow-hidden">
+              <svg
+                ref={svgRef}
+                viewBox="0 0 820 520"
+                className="w-full h-[460px] sm:h-[520px] select-none cursor-grab active:cursor-grabbing"
+                onPointerMove={handlePointerMove}
+                onPointerUp={handlePointerUp}
+                onPointerLeave={handlePointerUp}
+              >
+                <defs>
+                  <marker
+                    id="arrow-default"
+                    viewBox="0 0 10 10"
+                    refX="9"
+                    refY="5"
+                    markerWidth="6"
+                    markerHeight="6"
+                    orient="auto-start-reverse"
+                  >
+                    <path d="M 0 1 L 10 5 L 0 9 z" className="fill-stone-400 dark:fill-zinc-500" />
+                  </marker>
+                  <marker
+                    id="arrow-active"
+                    viewBox="0 0 10 10"
+                    refX="9"
+                    refY="5"
+                    markerWidth="7"
+                    markerHeight="7"
+                    orient="auto-start-reverse"
+                  >
+                    <path d="M 0 1 L 10 5 L 0 9 z" className="fill-stone-900 dark:fill-zinc-100" />
+                  </marker>
+                </defs>
+
+                {/* 連線 Edges */}
+                {visibleEdges.map((edge, idx) => {
+                  const p1 = positions[edge.from];
+                  const p2 = positions[edge.to];
+                  if (!p1 || !p2) return null;
+
+                  const dx = p2.x - p1.x;
+                  const dy = p2.y - p1.y;
+                  const dist = Math.hypot(dx, dy) || 1;
+                  // 縮短端點讓箭頭剛好停在節點邊緣
+                  const offset = 34;
+                  const x1 = p1.x + (dx / dist) * offset;
+                  const y1 = p1.y + (dy / dist) * offset;
+                  const x2 = p2.x - (dx / dist) * offset;
+                  const y2 = p2.y - (dy / dist) * offset;
+                  const midX = (x1 + x2) / 2;
+                  const midY = (y1 + y2) / 2;
+
+                  const isEdgeSelected =
+                    selectedItem?.kind === "edge" &&
+                    selectedItem.data.from === edge.from &&
+                    selectedItem.data.to === edge.to;
+
+                  return (
+                    <g
+                      key={`${edge.from}-${edge.to}-${idx}`}
+                      className="cursor-pointer"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setSelectedItem({ kind: "edge", data: edge });
+                      }}
+                    >
+                      {/* 隱形加粗點擊區 */}
+                      <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="transparent" strokeWidth="16" />
+                      <line
+                        x1={x1}
+                        y1={y1}
+                        x2={x2}
+                        y2={y2}
+                        className={
+                          isEdgeSelected
+                            ? "stroke-stone-900 dark:stroke-zinc-100"
+                            : "stroke-stone-300 dark:stroke-zinc-600"
+                        }
+                        strokeWidth={isEdgeSelected ? 2.5 : 1.75}
+                        markerEnd={isEdgeSelected ? "url(#arrow-active)" : "url(#arrow-default)"}
+                      />
+                      {edge.relation && (
+                        <g transform={`translate(${midX}, ${midY})`}>
+                          <rect
+                            x="-46"
+                            y="-10"
+                            width="92"
+                            height="20"
+                            rx="4"
+                            className={
+                              isEdgeSelected
+                                ? "fill-stone-800 dark:fill-zinc-100"
+                                : "fill-[#FBFBF9] dark:fill-[#1C1C1C] stroke-stone-200 dark:stroke-zinc-700"
+                            }
+                            strokeWidth="1"
+                          />
+                          <text
+                            textAnchor="middle"
+                            dominantBaseline="central"
+                            className={`text-[10px] font-medium ${
+                              isEdgeSelected
+                                ? "fill-white dark:fill-zinc-900"
+                                : "fill-stone-600 dark:fill-zinc-300"
+                            }`}
+                          >
+                            {edge.relation.length > 9 ? edge.relation.slice(0, 8) + "…" : edge.relation}
+                          </text>
+                        </g>
+                      )}
+                    </g>
+                  );
+                })}
+
+                {/* 節點 Nodes */}
+                {visibleNodes.map((node) => {
+                  const pos = positions[node.id];
+                  if (!pos) return null;
+                  const isSelected =
+                    selectedItem?.kind === "node" && selectedItem.data.id === node.id;
+                  const shortTitle =
+                    node.title.length > 14 ? node.title.slice(0, 13) + "…" : node.title;
+
+                  return (
+                    <g
+                      key={node.id}
+                      transform={`translate(${pos.x}, ${pos.y})`}
+                      onPointerDown={(e) => handlePointerDownNode(e, node)}
+                      className="cursor-pointer"
+                    >
+                      <rect
+                        x="-68"
+                        y="-26"
+                        width="136"
+                        height="52"
+                        rx="8"
+                        className={
+                          isSelected
+                            ? "fill-stone-900 dark:fill-zinc-100 stroke-stone-900 dark:stroke-zinc-100"
+                            : "fill-white dark:fill-zinc-900 stroke-stone-300 dark:stroke-zinc-700 hover:stroke-stone-500"
+                        }
+                        strokeWidth={isSelected ? 2 : 1.25}
+                      />
+                      <text
+                        y="-5"
+                        textAnchor="middle"
+                        className={`text-[11px] font-semibold ${
+                          isSelected
+                            ? "fill-white dark:fill-zinc-900"
+                            : "fill-stone-800 dark:fill-zinc-100"
+                        }`}
+                      >
+                        {shortTitle}
+                      </text>
+                      <text
+                        y="13"
+                        textAnchor="middle"
+                        className={`text-[10px] font-mono ${
+                          isSelected
+                            ? "fill-stone-300 dark:fill-zinc-600"
+                            : "fill-stone-400 dark:fill-zinc-500"
+                        }`}
+                      >
+                        {node.page_ref || node.chapter_id}
+                      </text>
+                    </g>
+                  );
+                })}
+              </svg>
+            </div>
+
+            {/* 右側：老師白話解說側邊欄 */}
+            <aside className="lg:col-span-4 border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] p-5 space-y-4">
+              {!selectedItem ? (
+                <div className="py-12 text-center space-y-2 text-stone-400 dark:text-zinc-500">
+                  <Icon name="Pointer" className="w-7 h-7 mx-auto opacity-60" />
+                  <p className="text-sm">點擊左側任一「概念節點」或「連線標籤」，這裡會顯示老師的白話因果解說。</p>
+                </div>
+              ) : selectedItem.kind === "node" ? (
+                <>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-mono px-2 py-0.5 rounded border border-stone-200 dark:border-zinc-700 text-stone-500 dark:text-zinc-400">
+                      {selectedItem.data.page_ref || "知識點"}
+                    </span>
+                    <button
+                      onClick={() =>
+                        onJumpToLecture(selectedItem.data.chapter_id, selectedItem.data.id)
+                      }
+                      className="text-xs font-medium px-2.5 py-1 rounded border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800 transition-colors"
+                    >
+                      跳回講義精讀 ↗
+                    </button>
+                  </div>
+
+                  <div>
+                    <div className="text-xs text-stone-400 dark:text-zinc-500 mb-1">
+                      {selectedItem.data.chapter_title}
+                    </div>
+                    <h3 className="text-base font-bold">{selectedItem.data.title}</h3>
+                  </div>
+
+                  {selectedItem.data.intuition && (
+                    <div className="text-sm bg-[#FBFBF9] dark:bg-[#1C1C1C] border border-stone-200/80 dark:border-zinc-800 rounded-md p-3 leading-relaxed">
+                      <span className="font-semibold block text-xs text-stone-500 dark:text-zinc-400 mb-1">
+                        一句話破題
+                      </span>
+                      {selectedItem.data.intuition}
+                    </div>
+                  )}
+
+                  {/* 相關連線列表 */}
+                  <div className="space-y-2 pt-2 border-t border-stone-100 dark:border-zinc-800">
+                    <div className="text-xs font-semibold text-stone-500 dark:text-zinc-400">
+                      相關因果連線
+                    </div>
+                    {allEdges.filter(
+                      (e) => e.from === selectedItem.data.id || e.to === selectedItem.data.id
+                    ).length === 0 ? (
+                      <p className="text-xs text-stone-400">暫無直接連線。</p>
+                    ) : (
+                      allEdges
+                        .filter(
+                          (e) => e.from === selectedItem.data.id || e.to === selectedItem.data.id
+                        )
+                        .map((e, i) => {
+                          const isOut = e.from === selectedItem.data.id;
+                          const other = nodeMap[isOut ? e.to : e.from];
+                          return (
+                            <button
+                              key={i}
+                              onClick={() => setSelectedItem({ kind: "edge", data: e })}
+                              className="w-full text-left p-2.5 rounded border border-stone-200/80 dark:border-zinc-800 hover:bg-stone-50 dark:hover:bg-zinc-800/50 text-xs space-y-1 transition-colors"
+                            >
+                              <div className="font-semibold flex items-center gap-1.5">
+                                <span>{isOut ? "連向 →" : "來自 ←"}</span>
+                                <span className="truncate">{other?.title || (isOut ? e.to : e.from)}</span>
+                              </div>
+                              <div className="text-stone-500 dark:text-zinc-400">
+                                關係：{e.relation}
+                              </div>
+                            </button>
+                          );
+                        })
+                    )}
+                  </div>
+                </>
+              ) : (
+                /* 選中連線 Edge */
+                <>
+                  <div className="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded bg-stone-100 dark:bg-zinc-800">
+                    <Icon name="GitCompareArrows" className="w-3.5 h-3.5" />
+                    <span>{selectedItem.data.relation}</span>
+                  </div>
+
+                  <div className="space-y-2 text-sm">
+                    <div className="p-2.5 rounded border border-stone-200 dark:border-zinc-800">
+                      <div className="text-[11px] text-stone-400">起點概念</div>
+                      <div className="font-semibold">
+                        {nodeMap[selectedItem.data.from]?.title || selectedItem.data.from}
+                      </div>
+                    </div>
+                    <div className="flex justify-center text-stone-400">
+                      <Icon name="ArrowDown" className="w-4 h-4" />
+                    </div>
+                    <div className="p-2.5 rounded border border-stone-200 dark:border-zinc-800">
+                      <div className="text-[11px] text-stone-400">終點概念</div>
+                      <div className="font-semibold">
+                        {nodeMap[selectedItem.data.to]?.title || selectedItem.data.to}
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="bg-[#FBFBF9] dark:bg-[#1C1C1C] border border-stone-200 dark:border-zinc-800 rounded-md p-3.5 space-y-1">
+                    <div className="text-xs font-semibold text-stone-500 dark:text-zinc-400">
+                      老師白話連線解說
+                    </div>
+                    <p className="text-sm leading-relaxed text-stone-800 dark:text-zinc-200">
+                      {selectedItem.data.teacher_note}
+                    </p>
+                  </div>
+
+                  <div className="flex gap-2 pt-1">
+                    {nodeMap[selectedItem.data.from] && (
+                      <button
+                        onClick={() =>
+                          onJumpToLecture(
+                            nodeMap[selectedItem.data.from].chapter_id,
+                            selectedItem.data.from
+                          )
+                        }
+                        className="flex-1 text-xs py-1.5 px-2 rounded border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800"
+                      >
+                        看起點講義 ↗
+                      </button>
+                    )}
+                    {nodeMap[selectedItem.data.to] && (
+                      <button
+                        onClick={() =>
+                          onJumpToLecture(
+                            nodeMap[selectedItem.data.to].chapter_id,
+                            selectedItem.data.to
+                          )
+                        }
+                        className="flex-1 text-xs py-1.5 px-2 rounded border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800"
+                      >
+                        看終點講義 ↗
+                      </button>
+                    )}
+                  </div>
+                </>
+              )}
+            </aside>
+          </div>
+        </div>
+      );
+    }
+
+    // -------------------------------------------------------------------------
+    // 分頁三：考卷與標準答案釋出
+    // -------------------------------------------------------------------------
+    function ExamTab({
+      meta,
+      selectedExamId,
+      setSelectedExamId,
+      examData,
+      examMode,
+      setExamMode,
+      userAnswers,
+      setUserAnswers,
+      onJumpToLecture,
+    }) {
+      const exams = meta.exams || [];
+      if (exams.length === 0) {
+        return <EmptyState icon="ClipboardX" message="此科目尚未放入考卷或標準答案檔案。" />;
+      }
+
+      const questions = examData?.questions || [];
+
+      const handleSelectOption = (qId, optText) => {
+        if (examMode !== "quiz") return;
+        const letter = optText.trim().charAt(0).toUpperCase();
+        setUserAnswers((prev) => ({ ...prev, [qId]: letter }));
+      };
+
+      return (
+        <div className="space-y-5 max-w-4xl mx-auto">
+          {/* 頂部控制列 */}
+          <div className="flex flex-wrap items-center justify-between gap-3 border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] px-4 py-3">
+            <div className="flex items-center gap-3">
+              <span className="text-xs font-semibold text-stone-500 dark:text-zinc-400">選擇考卷：</span>
+              <select
+                value={selectedExamId}
+                onChange={(e) => setSelectedExamId(e.target.value)}
+                className="bg-[#FBFBF9] dark:bg-zinc-900 border border-stone-200 dark:border-zinc-700 rounded-md px-2.5 py-1 text-sm focus:outline-none"
+              >
+                {exams.map((ex) => (
+                  <option key={ex.id} value={ex.id}>
+                    {ex.title}（{ex.question_count} 題）
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            {/* 自我測驗 vs 名師檢討切換 */}
+            <div className="inline-flex rounded-md border border-stone-200 dark:border-zinc-700 p-0.5 bg-stone-100/70 dark:bg-zinc-900">
+              <button
+                onClick={() => setExamMode("quiz")}
+                className={`px-3 py-1 text-xs font-medium rounded transition-colors ${
+                  examMode === "quiz"
+                    ? "bg-white dark:bg-zinc-800 text-stone-900 dark:text-zinc-100 shadow-sm"
+                    : "text-stone-500 dark:text-zinc-400"
+                }`}
+              >
+                自我測驗模式
+              </button>
+              <button
+                onClick={() => setExamMode("review")}
+                className={`px-3 py-1 text-xs font-medium rounded transition-colors ${
+                  examMode === "review"
+                    ? "bg-white dark:bg-zinc-800 text-stone-900 dark:text-zinc-100 shadow-sm"
+                    : "text-stone-500 dark:text-zinc-400"
+                }`}
+              >
+                名師檢討模式
+              </button>
+            </div>
+          </div>
+
+          {/* 題目列表 */}
+          {!examData ? (
+            <div className="py-16 text-center text-sm text-stone-400">載入考卷中...</div>
+          ) : (
+            <div className="space-y-4">
+              {questions.map((q) => {
+                const chosen = userAnswers[q.id];
+                const isReview = examMode === "review";
+                const ansLetter = (q.answer || "").trim().charAt(0).toUpperCase();
+
+                return (
+                  <article
+                    key={q.id}
+                    className="border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] p-5 space-y-4"
+                  >
+                    <div className="flex items-start justify-between gap-3">
+                      <h3 className="text-base font-semibold leading-relaxed">
+                        <span className="font-mono text-stone-400 dark:text-zinc-500 mr-2">
+                          Q{q.number}.
+                        </span>
+                        {q.question}
+                      </h3>
+                    </div>
+
+                    {/* 選項 */}
+                    {q.options && q.options.length > 0 && (
+                      <div className="space-y-2">
+                        {q.options.map((opt, oIdx) => {
+                          const letter = opt.trim().charAt(0).toUpperCase();
+                          const isSelected = chosen === letter;
+                          const isCorrect = letter === ansLetter;
+
+                          let styleClass =
+                            "border-stone-200 dark:border-zinc-800 hover:bg-stone-50 dark:hover:bg-zinc-800/50";
+                          if (isReview) {
+                            if (isCorrect) {
+                              styleClass =
+                                "border-emerald-500/70 bg-emerald-50/60 dark:bg-emerald-950/30 text-emerald-900 dark:text-emerald-200 font-medium";
+                            } else if (isSelected && !isCorrect) {
+                              styleClass =
+                                "border-rose-400/70 bg-rose-50/60 dark:bg-rose-950/30 text-rose-900 dark:text-rose-200";
+                            }
+                          } else if (isSelected) {
+                            styleClass =
+                              "border-stone-800 dark:border-zinc-200 bg-stone-100 dark:bg-zinc-800 font-medium";
+                          }
+
+                          return (
+                            <button
+                              key={oIdx}
+                              onClick={() => handleSelectOption(q.id, opt)}
+                              className={`w-full text-left px-3.5 py-2.5 rounded-md border text-sm transition-colors ${styleClass}`}
+                            >
+                              {opt}
+                            </button>
+                          );
+                        })}
+                      </div>
+                    )}
+
+                    {/* 名師檢討詳解區 */}
+                    {isReview && (
+                      <div className="border-t border-stone-100 dark:border-zinc-800 pt-4 space-y-3">
+                        <div className="flex flex-wrap items-center gap-2 text-xs">
+                          <span className="px-2 py-0.5 rounded bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-200 font-semibold">
+                            標準答案：{q.answer}
+                          </span>
+                          {chosen && (
+                            <span className="text-stone-500 dark:text-zinc-400">
+                              （你的作答：{chosen} {chosen === ansLetter ? "✓ 正確" : "✗ 待加強"}）
+                            </span>
+                          )}
+                        </div>
+
+                        {q.key_trigger && (
+                          <div className="text-sm bg-[#FBFBF9] dark:bg-[#1C1C1C] border border-stone-200/80 dark:border-zinc-800 rounded-md p-3">
+                            <span className="font-semibold text-xs text-stone-500 dark:text-zinc-400 block mb-1">
+                              破題關鍵字
+                            </span>
+                            {q.key_trigger}
+                          </div>
+                        )}
+
+                        {q.explanation && (
+                          <div className="text-sm text-stone-700 dark:text-zinc-300 leading-relaxed">
+                            <span className="font-semibold text-stone-900 dark:text-zinc-100">
+                              講義範圍內推導：
+                            </span>
+                            {q.explanation}
+                          </div>
+                        )}
+
+                        {q.distractor_analysis && q.distractor_analysis.length > 0 && (
+                          <div className="space-y-1.5">
+                            <div className="text-xs font-semibold text-stone-500 dark:text-zinc-400">
+                              錯誤選項排雷
+                            </div>
+                            <ul className="space-y-1 text-xs sm:text-sm text-stone-600 dark:text-zinc-400">
+                              {q.distractor_analysis.map((d, dIdx) => (
+                                <li key={dIdx} className="flex items-start gap-2">
+                                  <span className="font-mono font-semibold text-stone-700 dark:text-zinc-300 shrink-0">
+                                    ({d.option})
+                                  </span>
+                                  <span>{d.reason}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        )}
+                      </div>
+                    )}
+
+                    {/* 考點來源跳轉按鈕 */}
+                    {q.linked_chapter_id && (
+                      <div className="pt-1 flex justify-end">
+                        <button
+                          onClick={() =>
+                            onJumpToLecture(q.linked_chapter_id, q.linked_concept_id)
+                          }
+                          className="inline-flex items-center gap-1 text-xs font-medium px-2.5 py-1.5 rounded-md border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800 text-stone-600 dark:text-zinc-300 transition-colors"
+                        >
+                          <span>
+                            考點來源 {q.linked_page_ref ? `(${q.linked_page_ref})` : ""} ↗
+                          </span>
+                        </button>
+                      </div>
+                    )}
+                  </article>
+                );
+              })}
+            </div>
+          )}
+        </div>
+      );
+    }
+
+    // -------------------------------------------------------------------------
+    // 分頁四：全範圍結構總拆解（考前衝刺鳥瞰矩陣總表）
+    // -------------------------------------------------------------------------
+    function MatrixTab({
+      meta,
+      currentSubjectId,
+      chapterCache,
+      search,
+      setSearch,
+      chapterFilter,
+      setChapterFilter,
+      onJumpToLecture,
+      onJumpToGraph,
+    }) {
+      const chapters = meta.chapters || [];
+      const edges = meta.graph?.edges || [];
+
+      const rows = useMemo(() => {
+        const list = [];
+        chapters.forEach((ch) => {
+          const data = chapterCache[`${currentSubjectId}::${ch.id}`];
+          if (!data) return;
+          (data.items || [])
+            .filter((it) => it.type === "concept")
+            .forEach((c) => {
+              const linkCount = edges.filter(
+                (e) => e.from === c.id || e.to === c.id
+              ).length;
+              list.push({
+                chapterId: ch.id,
+                chapterTitle: ch.title,
+                concept: c,
+                linkCount,
+              });
+            });
+        });
+        return list;
+      }, [chapters, chapterCache, currentSubjectId, edges]);
+
+      const filteredRows = useMemo(() => {
+        const q = search.trim().toLowerCase();
+        return rows.filter((r) => {
+          if (chapterFilter !== "ALL" && r.chapterId !== chapterFilter) return false;
+          if (!q) return true;
+          const haystack = [
+            r.chapterTitle,
+            r.concept.title,
+            r.concept.intuition,
+            r.concept.exam_trap,
+            ...(r.concept.key_terms || []),
+          ]
+            .join(" ")
+            .toLowerCase();
+          return haystack.includes(q);
+        });
+      }, [rows, search, chapterFilter]);
+
+      if (chapters.length === 0) {
+        return <EmptyState icon="Table2" message="此科目尚未建立講義知識點。" />;
+      }
+
+      return (
+        <div className="space-y-4">
+          {/* 搜尋與篩選列 */}
+          <div className="flex flex-wrap items-center justify-between gap-3 border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] px-4 py-3">
+            <div className="relative flex-1 min-w-[220px] max-w-md">
+              <Icon name="Search" className="w-4 h-4 text-stone-400 absolute left-3 top-1/2 -translate-y-1/2" />
+              <input
+                type="text"
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                placeholder="搜尋關鍵字、陷阱、酵素或專有名詞..."
+                className="w-full pl-9 pr-3 py-1.5 text-sm rounded-md border border-stone-200 dark:border-zinc-700 bg-[#FBFBF9] dark:bg-zinc-900 focus:outline-none focus:ring-1 focus:ring-stone-400"
+              />
+            </div>
+
+            <div className="flex items-center gap-3">
+              <select
+                value={chapterFilter}
+                onChange={(e) => setChapterFilter(e.target.value)}
+                className="bg-[#FBFBF9] dark:bg-zinc-900 border border-stone-200 dark:border-zinc-700 rounded-md px-2.5 py-1.5 text-sm focus:outline-none"
+              >
+                <option value="ALL">全部章節</option>
+                {chapters.map((ch) => (
+                  <option key={ch.id} value={ch.id}>
+                    {ch.title}
+                  </option>
+                ))}
+              </select>
+              <span className="text-xs text-stone-400 dark:text-zinc-500 whitespace-nowrap">
+                顯示 {filteredRows.length} / {rows.length} 筆
+              </span>
+            </div>
+          </div>
+
+          {/* 鳥瞰矩陣總表 */}
+          <div className="border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] overflow-x-auto">
+            <table className="w-full text-sm text-left border-collapse">
+              <thead>
+                <tr className="border-b border-stone-200 dark:border-zinc-800 bg-stone-50 dark:bg-zinc-800/60 text-xs text-stone-500 dark:text-zinc-400 uppercase tracking-wider">
+                  <th className="px-4 py-3 font-semibold whitespace-nowrap">章節與頁碼</th>
+                  <th className="px-4 py-3 font-semibold min-w-[180px]">核心知識點</th>
+                  <th className="px-4 py-3 font-semibold min-w-[220px]">一句話白話破題</th>
+                  <th className="px-4 py-3 font-semibold min-w-[220px]">必考重點／陷阱</th>
+                  <th className="px-4 py-3 font-semibold text-right whitespace-nowrap">快速跳轉</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-stone-100 dark:divide-zinc-800">
+                {filteredRows.length === 0 ? (
+                  <tr>
+                    <td colSpan="5" className="px-4 py-12 text-center text-stone-400">
+                      沒有符合搜尋條件的知識點。
+                    </td>
+                  </tr>
+                ) : (
+                  filteredRows.map(({ chapterId, chapterTitle, concept, linkCount }) => (
+                    <tr
+                      key={concept.id}
+                      className="hover:bg-stone-50/70 dark:hover:bg-zinc-800/30 align-top"
+                    >
+                      <td className="px-4 py-3 whitespace-nowrap">
+                        <div className="text-xs font-medium text-stone-700 dark:text-zinc-300 max-w-[150px] truncate">
+                          {chapterTitle}
+                        </div>
+                        <div className="text-[11px] font-mono text-stone-400 mt-0.5">
+                          {concept.page_ref || chapterId}
+                        </div>
+                      </td>
+                      <td className="px-4 py-3 font-semibold text-stone-900 dark:text-zinc-100">
+                        {concept.title}
+                      </td>
+                      <td className="px-4 py-3 text-stone-600 dark:text-zinc-300 leading-relaxed">
+                        {concept.intuition}
+                      </td>
+                      <td className="px-4 py-3 text-stone-600 dark:text-zinc-400 leading-relaxed">
+                        {concept.exam_trap || "—"}
+                      </td>
+                      <td className="px-4 py-3 text-right whitespace-nowrap">
+                        <div className="inline-flex items-center gap-1.5">
+                          <button
+                            onClick={() => onJumpToLecture(chapterId, concept.id)}
+                            className="text-xs px-2 py-1 rounded border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800"
+                          >
+                            精讀 ↗
+                          </button>
+                          <button
+                            onClick={() => onJumpToGraph(concept.id, chapterId)}
+                            className="text-xs px-2 py-1 rounded border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800"
+                            title={`關聯連線數：${linkCount}`}
+                          >
+                            圖譜({linkCount}) ↗
+                          </button>
+                        </div>
+                      </td>
+                    </tr>
+                  ))
+                )}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      );
+    }
+
+    function EmptyState({ icon, message }) {
+      return (
+        <div className="border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] py-16 text-center space-y-2 text-stone-400 dark:text-zinc-500">
+          <Icon name={icon} className="w-8 h-8 mx-auto opacity-60" />
+          <p className="text-sm">{message}</p>
+        </div>
+      );
+    }
+
+    const root = ReactDOM.createRoot(document.getElementById("root"));
+    root.render(<App />);
+  </script>
+</body>
+</html>
