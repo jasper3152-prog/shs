@@ -1,6 +1,6 @@
 {
   "subject": "細菌",
-  "updated_at": "2026-12-13T15:04:54",
+  "updated_at": "2026-12-13T15:19:21",
   "chapters": [
     {
       "id": "ch01",
@@ -41,6 +41,16 @@
       "page_range": "1-29",
       "concept_count": 11,
       "summary_count": 4
+    },
+    {
+      "id": "ch05",
+      "title": "Part 10 植物組織過度增生與腫瘤病害（Hyperplastic Overgrowth Diseases：冠癭病、毛根病與其他增生性病害）",
+      "source_file": "Part 10  Hyperplastic overgrowth diseases.pdf",
+      "file": "ch05.json",
+      "total_pages": 9,
+      "page_range": "1-9",
+      "concept_count": 4,
+      "summary_count": 2
     }
   ],
   "exams": [],
@@ -396,6 +406,42 @@
         "slide_range": "p.28-p.29",
         "page_ref": "第 28-29 頁",
         "intuition": "壞死性細菌病沒有單一神藥，要多管齊下且以預防為主：最有效是選抗病品種（蘋果有中抗品種、梨選擇有限），再配合清除越冬潰瘍、修剪工具消毒、減少傷口與控蟲、避免頭頂灑水，雹災後立刻噴鏈黴素或銅劑！"
+      },
+      {
+        "id": "ch05_c01",
+        "chapter_id": "ch05",
+        "chapter_title": "Part 10 植物組織過度增生與腫瘤病害（Hyperplastic Overgrowth Diseases：冠癭病、毛根病與其他增生性病害）",
+        "title": "過度增生病害總覽與細菌四大致病機制分工、冠癭病（Crown Gall）病原與生態病徵",
+        "slide_range": "p.1-p.2",
+        "page_ref": "第 1-2 頁",
+        "intuition": "跟前面把組織殺死腐爛的壞死菌完全相反，過度增生病害是逼植物細胞「失控狂分裂」長出腫瘤或畸形組織！其中最具代表性的冠癭病（Crown gall）由農桿菌家族引起，牠不打細胞毒殺素，而是動用第四型分泌系統（T4SS）直接把 Ti 質體上的 T-DNA 塞進植物染色體裡！"
+      },
+      {
+        "id": "ch05_c02",
+        "chapter_id": "ch05",
+        "chapter_title": "Part 10 植物組織過度增生與腫瘤病害（Hyperplastic Overgrowth Diseases：冠癭病、毛根病與其他增生性病害）",
+        "title": "農桿菌（Agrobacterium）生物學特性、分析寄主、傷口酚類訊號與田間病害循環",
+        "slide_range": "p.3-p.4",
+        "page_ref": "第 3-4 頁",
+        "intuition": "農桿菌是住在土裡的「好氧、不難養」α-變形菌小桿菌，能攻擊超過 93 科植物！但它啟動 T4SS 動手術的開關很講究：一定要先「附著在植物細胞上」，再聞到植物傷口流出來的「酚類化合物」，才會啟動基因把 T-DNA 送進去，2～3 週後就長出大腫瘤！"
+      },
+      {
+        "id": "ch05_c03",
+        "chapter_id": "ch05",
+        "chapter_title": "Part 10 植物組織過度增生與腫瘤病害（Hyperplastic Overgrowth Diseases：冠癭病、毛根病與其他增生性病害）",
+        "title": "Ti 質體構造、T-DNA 三大激素基因（tms / tmr / tml）突變表型與冠癭素（Opines）生態利己機制",
+        "slide_range": "p.5-p.6",
+        "page_ref": "第 5-6 頁",
+        "intuition": "Ti 質體是一張約 200 kb 的「植物改造藍圖」：一部分是負責轉移工程的 vir 操縱組（不在 T-DNA 裡！），另一部分 T-DNA 則夾帶兩套奸詐武器——一套逼植物狂造生長素（iaaH/iaaM）與細胞分裂素（ipt）長大腫瘤工廠，另一套逼腫瘤專為自己生產只有本菌能吃的專屬營養餐「冠癭素（Opines）」！"
+      },
+      {
+        "id": "ch05_c04",
+        "chapter_id": "ch05",
+        "chapter_title": "Part 10 植物組織過度增生與腫瘤病害（Hyperplastic Overgrowth Diseases：冠癭病、毛根病與其他增生性病害）",
+        "title": "農桿菌遺傳轉殖工具應用與另外四大過度增生病害（毛根病、橄欖／夾竹桃瘤、滿天星癭、帶化病）",
+        "slide_range": "p.7-p.9",
+        "page_ref": "第 7-9 頁",
+        "intuition": "除了做植物基因轉殖的超級工程車（實驗室裡連酵母、絲狀真菌甚至人類細胞都能轉！），植物界還有另外四個「長怪東西」的過度增生病害：毛根病靠 Ri 質體狂長不定根、橄欖與夾竹桃瘤病是 Pseudomonas 惹的禍、滿天星癭病出自 Pantoea agglomerans，而會讓莖扁平像緞帶的「帶化／葉癭病」則是革蘭氏陽性的 Rhodococcus fascians！"
       }
     ],
     "edges": [
@@ -740,6 +786,48 @@
         "to": "ch03_c09",
         "relation": "防治策略對照",
         "teacher_note": "Part 8 針對 Xylella 使用四環黴素、耐病品種與生防，本章壞死性細菌則強調抗病品種、消除接種源與鏈黴素／銅劑，部分策略（抗病品種、修剪消毒）互通。"
+      },
+      {
+        "from": "ch04_c01",
+        "to": "ch05_c01",
+        "relation": "對比與機制分支",
+        "teacher_note": "Part 9 的壞死性細菌用 T3SS 殺細胞引起水浸塌陷，而 Part 10 的 Agrobacterium 則用 T4SS 送 T-DNA 進植物染色體引起過度增生腫瘤！"
+      },
+      {
+        "from": "ch01_c04",
+        "to": "ch05_c02",
+        "relation": "同綱對比（難養 vs. 非難養）",
+        "teacher_note": "Liberibacter 與 Agrobacterium 同屬 α-變形菌綱，但黃龍病菌基因組極度縮減且至今無法純培養，農桿菌卻是不難養（non-fastidious）的土壤桿菌。"
+      },
+      {
+        "from": "ch05_c01",
+        "to": "ch05_c02",
+        "relation": "入侵前提與病程",
+        "teacher_note": "擁有 Ti 質體與 T4SS 的農桿菌必須在土壤與雜草根面存活後，經由傷口遇到「酚類化合物」並完成「細胞附著」，才真正啟動病害循環。"
+      },
+      {
+        "from": "ch05_c02",
+        "to": "ch05_c03",
+        "relation": "分子機制實現",
+        "teacher_note": "傷口酚類啟動 vir regulon 並透過 T4SS 將 T-DNA 整合至染色體，進而表現 tms/tmr/tml 調控植物激素產生腫瘤，並合成專屬 opines 回饋給細菌。"
+      },
+      {
+        "from": "ch02_c05",
+        "to": "ch05_c03",
+        "relation": "荷爾蒙調控機制對比",
+        "teacher_note": "菌質體用 Sec 系統釋放 TENGU 等效應蛋白干擾植物激素造成叢枝，農桿菌則更直接把 auxin 與 cytokinin 合成基因（T-DNA）寫進宿主染色體！"
+      },
+      {
+        "from": "ch05_c03",
+        "to": "ch05_c04",
+        "relation": "工具化延伸與同類病害",
+        "teacher_note": "掌握 Ti 質體 T-DNA 整合原理後，人類將農桿菌改造成跨界基因轉殖工具；自然界中還有靠 Ri 質體的毛根病與其他三種增生病害。"
+      },
+      {
+        "from": "ch04_c08",
+        "to": "ch05_c04",
+        "relation": "屬別致病多樣性對比",
+        "teacher_note": "Part 9 的 Pseudomonas syringae 引起快速壞死與潰瘍流膠，但同屬的 P. savastanoi 卻屬於 Part 10 引發橄欖與夾竹桃瘤病的增生性病原。"
       }
     ]
   }

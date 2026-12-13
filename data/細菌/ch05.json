@@ -1,0 +1,222 @@
+{
+  "id": "ch05",
+  "chapter_title": "Part 10 植物組織過度增生與腫瘤病害（Hyperplastic Overgrowth Diseases：冠癭病、毛根病與其他增生性病害）",
+  "total_pages": 9,
+  "page_range": "1-9",
+  "source_file": "Part 10  Hyperplastic overgrowth diseases.pdf",
+  "items": [
+    {
+      "id": "ch05_c01",
+      "type": "concept",
+      "title": "過度增生病害總覽與細菌四大致病機制分工、冠癭病（Crown Gall）病原與生態病徵",
+      "slide_range": "p.1-p.2",
+      "page_ref": "第 1-2 頁",
+      "intuition": "跟前面把組織殺死腐爛的壞死菌完全相反，過度增生病害是逼植物細胞「失控狂分裂」長出腫瘤或畸形組織！其中最具代表性的冠癭病（Crown gall）由農桿菌家族引起，牠不打細胞毒殺素，而是動用第四型分泌系統（T4SS）直接把 Ti 質體上的 T-DNA 塞進植物染色體裡！",
+      "logic_chain": [
+        "步驟一（五大增生性病害與四大分泌系統對照）：本章涵蓋五大過度增生病害（Hyperplastic overgrowth diseases）——Crown gall（冠癭病）、Hairy root（毛根病）、Olive and oleander knot（橄欖與夾竹桃瘤病）、Gypsophila gall（滿天星癭病）與 Fasciation（帶化／葉癭病）。首頁圖鑑對比四大典型細菌毒力機制（Abramovitch et al., 2006）：Pseudomonas 靠 T3SS 注入效應蛋白（Bacterial speck）；Agrobacterium 靠 T4SS 將 Ti 質體的 T-DNA 送入植物細胞並整合進植物染色體（Crown gall）；Erwinia 靠 T2SS 分泌細胞壁降解酵素（Blackleg）；Ralstonia solanacearum 在木質部大量產生 EPS 堵水（Bacterial wilt）。",
+        "步驟二（冠癭病病原與核心病徵）：冠癭病的病原為農桿菌複合種 Agrobacterium tumefaciens species complex（Atsc）與葡萄農桿菌 Allorhizobium vitis。典型病徵為根部及木本植物地際基部（即「冠部 crown」）長出腫瘤狀癭瘤（galls），常見於果樹與堅果樹，嚴重感染會導致植株矮化表型（dwarf phenotype，如投影片所示接枝或盆栽比較）。",
+        "步驟三（經濟影響範圍與土壤存活）：除木本果樹（杏樹、蘋果砧木、榆樹）外，也會在玫瑰、菊屬（Chrysanthemum spp.）、葡萄與覆盆子等觀賞與果樹作物形成癭瘤；雖然在棉花、甜菜、番茄、豆類與苜蓿等大田作物也可見癭瘤，但不會對這些大田作物造成經濟損失。病原菌可在通氣良好的土壤（如曾種過病株的砂質壤土 sandy loams）中自由營生存活，也能存活於許多果園雜草的根面（rhizoplane）。"
+      ],
+      "exam_trap": "必考名詞與對照細節：① 農桿菌用 **T4SS（第四型分泌系統）** 轉送 **T-DNA** 並整合至植物染色體（別和 Pseudomonas 的 T3SS、Erwinia/Pectobacterium 的 T2SS 搞混！）；② 葡萄冠癭病病原是 **Allorhizobium vitis**，與 **Atsc（A. tumefaciens species complex）** 並列；③ 牠是大田作物（棉、甜菜、番茄、豆、苜蓿）上看得到癭瘤但「沒有經濟衝擊」；④ 在果園中靠 **通氣良好土壤（sandy loams）** 與 **雜草根面（rhizoplane）** 長期存活。",
+      "key_terms": [
+        "Hyperplastic overgrowth diseases (五大病害)",
+        "Type IV secretion system (T4SS) & T-DNA",
+        "Agrobacterium tumefaciens species complex (Atsc) / Allorhizobium vitis",
+        "Crown gall / Dwarf phenotype",
+        "Rhizoplane / Sandy loams"
+      ]
+    },
+    {
+      "id": "ch05_c02",
+      "type": "concept",
+      "title": "農桿菌（Agrobacterium）生物學特性、分析寄主、傷口酚類訊號與田間病害循環",
+      "slide_range": "p.3-p.4",
+      "page_ref": "第 3-4 頁",
+      "intuition": "農桿菌是住在土裡的「好氧、不難養」α-變形菌小桿菌，能攻擊超過 93 科植物！但它啟動 T4SS 動手術的開關很講究：一定要先「附著在植物細胞上」，再聞到植物傷口流出來的「酚類化合物」，才會啟動基因把 T-DNA 送進去，2～3 週後就長出大腫瘤！",
+      "logic_chain": [
+        "步驟一（寄主範圍與實驗測定寄主）：實驗接種證實超過 93 個植物科對冠癭病具感受性；因具有極高感受性，曼陀羅（Jimson weed, Datura stramonium，茄科）與向日葵（Sunflower, Helianthus annuus，菊科）常被當作測定 A. tumefaciens 毒力強弱的分析寄主（assay hosts）。",
+        "步驟二（農桿菌六大生物與致病特徵）：① 棲息於土壤的革蘭氏陰性菌，屬於 α-變形菌綱（α-Proteobacteria）；② 絕對好氧（strictly aerobic）、1 × 3 µm 桿菌，營養需求「非難養（non-fastidious）」；③ 對大多數雙子葉植物、部分單子葉植物與裸子植物皆具致病力；④ 致病性由攜帶 T-DNA 與 T4SS 的 Ti（tumor-inducing）質體決定；⑤ 「附著（attachment）」到植物細胞是啟動 T-DNA 轉移的先決條件；⑥ 植物傷口釋放的「酚類化合物（phenolic compounds）」是表現 T4SS 並轉位 T-DNA 進而誘發腫瘤的必要條件。",
+        "步驟三（田間病害循環、流行病學與原位雜交證據）：病原菌自然棲息於木本與草本雜草根面及土壤中，灌溉水流會協助菌體擴散；初次傳播靠受感染的種苗（planting stocks），二次傳播則常發生在修剪與耕作機械（尤其是用同一把剪刀人工切除癭瘤後又去修剪，或耕耘機切過樹幹基部癭瘤而汙染）。移除病樹後原地重種（replanting in the same spot）是極差的做法，因為脫落腐解的癭瘤（sloughed off galls）會釋出大量農桿菌成為菌源；初始腫瘤大小取決於接種源（inoculum）數量。將 A. tumefaciens 接種到盆栽曼陀羅莖部 2～3 週即可形成冠癭腫瘤；C. Kado 以氚（tritium）標定 T-DNA 進行染色體原位 DNA-DNA 雜交，在 X 光乳劑底片上直接看見黑帶證實 T-DNA 確實整合進腫瘤細胞染色體中。"
+      ],
+      "exam_trap": "考卷問答超愛考這五個點：① 農桿菌屬 **α-變形菌綱**、**絕對好氧**、**非難養（non-fastidious）**；② **曼陀羅（Datura stramonium，茄科）** 與 **向日葵（Helianthus annuus，菊科）** 是標準毒力分析寄主；③ T-DNA 轉移兩大前提：**細胞附著（attachment）**＋**傷口酚類（phenolic compounds）誘導 T4SS**；④ 為什麼病樹挖掉後不能原地補植？因為 **脫落癭瘤（sloughed off galls）含大量農桿菌**；⑤ **初始腫瘤大小與接種源量成正比**！",
+      "key_terms": [
+        "α-Proteobacteria / Non-fastidious / Strictly aerobic",
+        "Datura stramonium / Helianthus annuus (assay hosts)",
+        "Attachment / Phenolic compounds (傷口訊號)",
+        "Sloughed off galls / Pruning & tilling equipment",
+        "In situ T-DNA-DNA hybridization"
+      ]
+    },
+    {
+      "id": "ch05_s01",
+      "type": "summary",
+      "title": "階段小歸納：冠癭病病原生物學特徵、入侵條件與防治忌諱總整理",
+      "slide_range": "p.1-p.4",
+      "page_ref": "第 1-4 頁",
+      "takeaway": "A. tumefaciens 靠 Ti 質體＋T4SS 運作；沒有植物傷口釋放的酚類與細胞附著就進不去，但一旦成功整合 T-DNA（原位雜交可證實），連脫落的腫瘤與雜草根面都會變成下一次感染的大倉庫。",
+      "comparison_table": {
+        "headers": [
+          "檢視構面",
+          "講義關鍵內容",
+          "名師考點提醒"
+        ],
+        "rows": [
+          [
+            "分類與生理",
+            "革蘭氏陰性、α-Proteobacteria、絕對好氧、1×3 µm 桿菌、非難養",
+            "與同屬 α-變形菌但極難養的 Liberibacter 對比"
+          ],
+          [
+            "寄主與測定株",
+            "超過 93 科（多數雙子葉、部分單子葉、裸子植物）；測定寄主：曼陀羅、向日葵",
+            "大田作物雖可生癭但不具經濟危害"
+          ],
+          [
+            "啟動 T-DNA 兩大前提",
+            "1. 先附著於植物細胞（attachment）；2. 傷口釋出酚類化合物誘導 T4SS",
+            "兩者缺一不可，最後由 C. Kado 原位雜交證實整合"
+          ],
+          [
+            "傳播與園藝禁忌",
+            "種苗傳播、修剪/耕耘刀具二次傳播、灌溉助擴散；忌挖除病株後原地重種",
+            "脫落癭瘤含海量菌體；初始腫瘤大小看接種量"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ch05_c03",
+      "type": "concept",
+      "title": "Ti 質體構造、T-DNA 三大激素基因（tms / tmr / tml）突變表型與冠癭素（Opines）生態利己機制",
+      "slide_range": "p.5-p.6",
+      "page_ref": "第 5-6 頁",
+      "intuition": "Ti 質體是一張約 200 kb 的「植物改造藍圖」：一部分是負責轉移工程的 vir 操縱組（不在 T-DNA 裡！），另一部分 T-DNA 則夾帶兩套奸詐武器——一套逼植物狂造生長素（iaaH/iaaM）與細胞分裂素（ipt）長大腫瘤工廠，另一套逼腫瘤專為自己生產只有本菌能吃的專屬營養餐「冠癭素（Opines）」！",
+      "logic_chain": [
+        "步驟一（Ti 質體功能分區）：A. tumefaciens 的致病性與寄主範圍由約 200 kb 雙股環狀「Ti（tumor-inducing）質體」賦予。質體包含四大主要區域：① T-DNA 區（負責送入植物並產生腫瘤與合成 opine）；② vir regulon（virA, B, G, C, D, E 等，負責 T-DNA 轉移功能）；③ Opine utilization 區（位於 T-DNA 之外的 Ti 質體上，負責分解利用 nopaline、octopine、agrocinopine 等）；④ Origin of replication（複製起點）。",
+        "步驟二（T-DNA 基因圖譜與經典突變表型）：T-DNA 上從左至右包含：① tms 基因座（iaaH 與 iaaM）：負責植物生長素（auxin）生合成，若 tms 發生突變或缺失（生長素變少、細胞分裂素相對偏高）會產生「長芽的腫瘤（Shooty tumors）」；② tmr 基因座（ipt）：負責細胞分裂素（cytokinin）生合成，若 tmr 突變或缺失（生長素相對偏高）會產生「長根的腫瘤（Rooty tumors）」；③ tml 基因座（6a 與 6b）：調控腫瘤生長，若 tml 突變或缺失會形成「巨大、未分化的腫瘤（Large, undifferentiated tumors）」；④ octopine synthase 等冠癭素合成基因。",
+        "步驟三（病原菌的「生態包場」：Opines 冠癭素機制）：農桿菌從昆蟲取食或移植造成的傷口入侵後，T-DNA 迫使宿主過量產生 auxins 與 cytokinins 造成腫瘤，同時也製造各種冠癭素（opines：胺基酸與糖類衍生物，如 nopaline、octopine、agrocinopine）。Opines 可作為定殖農桿菌的碳源與能源（部分情況亦提供氮源與磷源）。關鍵分工在於：「opine 生合成基因位於 T-DNA 上」（讓植物蓋工廠），而「opine 分解代謝（catabolism）基因位於 Ti 質體的另一部分」且會受到 opine 本身誘導表現；一般而言，每一株農桿菌「只能利用它自己指揮腫瘤製造的那一種 opine」！"
+      ],
+      "exam_trap": "這兩頁是期末考大魔王，三個細節務必一次記死：① **tms（iaaH/iaaM，auxin）突變 → Shooty tumor（長芽）**；**tmr（ipt，cytokinin）突變 → Rooty tumor（長根）**；**tml（6a/6b）突變 → 巨大未分化腫瘤**（口訣：**沒 S 生長素就長 Shoot 芽；沒 R 分裂素就長 Root 根**，超好記！）；② **vir regulon（A/B/G/C/D/E）位在 Ti 質體上，不在要被轉移的 T-DNA 內**；③ **Opine 合成基因在 T-DNA（送給植物表現），但 Opine 分解基因留在細菌 Ti 質體其他部位（細菌自己吃）**，而且「只吃自己叫腫瘤做的那一種 opine」！",
+      "key_terms": [
+        "Ti plasmid (~200 kb dsDNA circular)",
+        "vir regulon (A, B, G, C, D, E)",
+        "tms (iaaH/iaaM -> Shooty) / tmr (ipt -> Rooty) / tml (6a/6b)",
+        "Opines (Nopaline / Octopine / Agrocinopine)",
+        "Opine biosynthesis (on T-DNA) vs. catabolism (on Ti plasmid)"
+      ]
+    },
+    {
+      "id": "ch05_c04",
+      "type": "concept",
+      "title": "農桿菌遺傳轉殖工具應用與另外四大過度增生病害（毛根病、橄欖／夾竹桃瘤、滿天星癭、帶化病）",
+      "slide_range": "p.7-p.9",
+      "page_ref": "第 7-9 頁",
+      "intuition": "除了做植物基因轉殖的超級工程車（實驗室裡連酵母、絲狀真菌甚至人類細胞都能轉！），植物界還有另外四個「長怪東西」的過度增生病害：毛根病靠 Ri 質體狂長不定根、橄欖與夾竹桃瘤病是 Pseudomonas 惹的禍、滿天星癭病出自 Pantoea agglomerans，而會讓莖扁平像緞帶的「帶化／葉癭病」則是革蘭氏陽性的 Rhodococcus fascians！",
+      "logic_chain": [
+        "步驟一（基因轉殖利器與毛根病 Hairy root disease）：在實驗室中，A. tumefaciens 已被改造成遺傳轉殖工具（Bent, 2000），可轉殖廣泛雙子葉植物、單子葉植物、酵母菌（yeast）、絲狀真菌（filamentous fungi）乃至人類細胞（human cells）。親戚 Rhizobium (Agrobacterium) rhizogenes 則引起雙子葉植物的「毛根病（Hairy root disease）」，在感染處誘發大量增生、多分枝的不定根（hairy roots），並伴隨根系失去完全向地性（not completely geotropic）的過度發育與葉片皺縮變形（wrinkled leaf morphology）；其致病性來自與 A. tumefaciens 類似的「生根誘導質體（Ri plasmid, root-inducing plasmid）」。",
+        "步驟二（橄欖／夾竹桃瘤病與滿天星癭病）：① 橄欖與夾竹桃瘤病（Olive and oleander knot）：病原為 Pseudomonas savastanoi pv. savastanoi 與 pv. nerii，寄主為橄欖（Olea europaea）、梣樹（ash, Fraxinus excelsior）與夾竹桃（Nerium oleander）；② 滿天星癭病（Gypsophila gall）：病原為 Pantoea agglomerans（異名 Erwinia herbicola、Enterobacter agglomerans、Erwinia melletiae），寄主包含滿天星（Gypsophila paniculata L.）與甜菜（Beta vulgaris L.）等（投影片比較接種 P. agglomerans 不同 pathovar—Pag、Pab 與 A. tumefaciens 兩週後之癭瘤）。",
+        "步驟三（帶化／葉癭病 Fasciation / leafy gall）：病原為 Rhodococcus fascians（異名 Corynebacterium fascians），可感染許多雙子葉與單子葉觀賞植物，造成莖部扁平宛如緞帶（a ribbon of fasciated stems）及叢生葉癭。三大傳播途徑為：（1）從罹病母株採取插穗（cuttings）；（2）種植受感染種子（infected seed）；（3）透過手或工具（hands or tools）機械傳播。"
+      ],
+      "exam_trap": "把這四個病害的「病原學名／質體／異名／傳播」背成表格就穩拿分：① **Hairy root＝Rhizobium (Agrobacterium) rhizogenes＋Ri plasmid（根失去向地性＋皺葉，雙子葉）**；② **Olive & oleander knot＝Pseudomonas savastanoi pv. savastanoi & pv. nerii**（注意假單胞菌不只會壞死，這個 pathovar 會長瘤！）；③ **Gypsophila gall（滿天星癭病）＝Pantoea agglomerans（舊名 Erwinia herbicola 等，記住這個同義名超常考！）**；④ **Fasciation（帶化／葉癭病）＝Rhodococcus fascians（舊名 Corynebacterium fascians）**，可害雙子葉與單子葉觀賞植物，靠 **插穗、帶菌種子、手與工具** 三途徑傳播！",
+      "key_terms": [
+        "Genetic transformation tool (yeast, fungi, human cells)",
+        "Hairy root / Rhizobium (Agrobacterium) rhizogenes / Ri plasmid",
+        "Pseudomonas savastanoi pv. savastanoi & pv. nerii",
+        "Pantoea agglomerans (syn. Erwinia herbicola) / Gypsophila gall",
+        "Rhodococcus fascians (syn. Corynebacterium fascians) / Fasciation"
+      ]
+    },
+    {
+      "id": "ch05_s02",
+      "type": "summary",
+      "title": "階段小歸納：五大過度增生性細菌病害（Hyperplastic Overgrowth Diseases）全景對照表",
+      "slide_range": "p.5-p.9",
+      "page_ref": "第 5-9 頁",
+      "takeaway": "看到「長瘤／長毛根／扁平帶化」立刻對應本章五大病原：Agrobacterium（Ti＋T4SS＋Opine）、R. rhizogenes（Ri＋毛根）、P. savastanoi（橄欖／夾竹桃瘤）、P. agglomerans（滿天星癭）、R. fascians（雙單子葉觀賞植物帶化葉癭）。",
+      "comparison_table": {
+        "headers": [
+          "病害名稱",
+          "主要病原與同義名",
+          "寄主範圍",
+          "關鍵特徵／質體／傳播"
+        ],
+        "rows": [
+          [
+            "冠癭病 (Crown gall)",
+            "Agrobacterium tumefaciens species complex (Atsc)、Allorhizobium vitis",
+            ">93 科（果樹、木本、玫瑰、菊、葡萄；測定株：曼陀羅、向日葵）",
+            "Ti 質體 (200 kb, vir+T-DNA)＋T4SS；傷口酚類與附著；產 opines"
+          ],
+          [
+            "毛根病 (Hairy root)",
+            "Rhizobium (Agrobacterium) rhizogenes",
+            "雙子葉植物 (Dicotyledonous plants)",
+            "Ri (root-inducing) 質體；多分枝不定根（不全向地性）＋皺縮葉"
+          ],
+          [
+            "橄欖與夾竹桃瘤病 (Olive & oleander knot)",
+            "Pseudomonas savastanoi pv. savastanoi 與 pv. nerii",
+            "橄欖、梣樹 (ash)、夾竹桃 (oleander)",
+            "木本莖枝長瘤（結節）"
+          ],
+          [
+            "滿天星癭病 (Gypsophila gall)",
+            "Pantoea agglomerans（syn. Erwinia herbicola, Enterobacter agglomerans, E. melletiae）",
+            "滿天星 (Gypsophila paniculata)、甜菜 (Beta vulgaris) 等",
+            "Pag / Pab 致病型可於滿天星插條誘發類似冠癭之癭瘤"
+          ],
+          [
+            "帶化／葉癭病 (Fasciation / leafy gall)",
+            "Rhodococcus fascians（syn. Corynebacterium fascians）",
+            "許多觀賞植物（雙子葉與單子葉皆有）",
+            "扁平緞帶狀莖；靠病株插穗、染菌種子、手或工具傳播"
+          ]
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "ch04_c01",
+      "to": "ch05_c01",
+      "relation": "對比與機制分支",
+      "teacher_note": "Part 9 的壞死性細菌用 T3SS 殺細胞引起水浸塌陷，而 Part 10 的 Agrobacterium 則用 T4SS 送 T-DNA 進植物染色體引起過度增生腫瘤！"
+    },
+    {
+      "from": "ch01_c04",
+      "to": "ch05_c02",
+      "relation": "同綱對比（難養 vs. 非難養）",
+      "teacher_note": "Liberibacter 與 Agrobacterium 同屬 α-變形菌綱，但黃龍病菌基因組極度縮減且至今無法純培養，農桿菌卻是不難養（non-fastidious）的土壤桿菌。"
+    },
+    {
+      "from": "ch05_c01",
+      "to": "ch05_c02",
+      "relation": "入侵前提與病程",
+      "teacher_note": "擁有 Ti 質體與 T4SS 的農桿菌必須在土壤與雜草根面存活後，經由傷口遇到「酚類化合物」並完成「細胞附著」，才真正啟動病害循環。"
+    },
+    {
+      "from": "ch05_c02",
+      "to": "ch05_c03",
+      "relation": "分子機制實現",
+      "teacher_note": "傷口酚類啟動 vir regulon 並透過 T4SS 將 T-DNA 整合至染色體，進而表現 tms/tmr/tml 調控植物激素產生腫瘤，並合成專屬 opines 回饋給細菌。"
+    },
+    {
+      "from": "ch02_c05",
+      "to": "ch05_c03",
+      "relation": "荷爾蒙調控機制對比",
+      "teacher_note": "菌質體用 Sec 系統釋放 TENGU 等效應蛋白干擾植物激素造成叢枝，農桿菌則更直接把 auxin 與 cytokinin 合成基因（T-DNA）寫進宿主染色體！"
+    },
+    {
+      "from": "ch05_c03",
+      "to": "ch05_c04",
+      "relation": "工具化延伸與同類病害",
+      "teacher_note": "掌握 Ti 質體 T-DNA 整合原理後，人類將農桿菌改造成跨界基因轉殖工具；自然界中還有靠 Ri 質體的毛根病與其他三種增生病害。"
+    },
+    {
+      "from": "ch04_c08",
+      "to": "ch05_c04",
+      "relation": "屬別致病多樣性對比",
+      "teacher_note": "Part 9 的 Pseudomonas syringae 引起快速壞死與潰瘍流膠，但同屬的 P. savastanoi 卻屬於 Part 10 引發橄欖與夾竹桃瘤病的增生性病原。"
+    }
+  ]
+}
