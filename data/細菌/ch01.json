@@ -1,0 +1,404 @@
+{
+  "id": "ch01",
+  "chapter_title": "Part 6 難養植物病原原核生物導論與韌皮部桿菌屬 (Fastidious Prokaryotes & Liberibacters)",
+  "total_pages": 24,
+  "page_range": "1-24",
+  "source_file": "Part 6 Fastidious bacteria (Introduction and Liberibacters).pdf",
+  "items": [
+    {
+      "id": "ch01_c01",
+      "type": "concept",
+      "title": "難養植物病原原核生物（Fastidious Prokaryotes）定義、Candidatus 命名規範與細菌分類地位",
+      "slide_range": "p.1-p.2",
+      "page_ref": "第 1-2 頁",
+      "intuition": "「難養菌（Fastidious）」就像挑食到極致的房客：最挑食的完全養不活在人工培養基上（只能掛上『暫定種 Candidatus』頭銜），稍微好一點的則要餵特製營養大餐才肯長；分類上牠們橫跨革蘭氏陰性變形菌門、革蘭氏陽性放線菌門與沒細胞壁的軟壁菌門！",
+      "logic_chain": [
+        "步驟一（難養原核生物兩大層級定義）：植物病原難養原核生物依人工培養難易分為兩群——① 完全無法在人工培養基生長（Unable to grow in artificial media）：包含菌質體 Phytoplasmas（Candidatus Phytoplasma）、韌皮部桿菌 Liberibacters（Candidatus Liberibacter）與草莓邊緣黃化病菌 Candidatus Phlomobacter fragariae；② 需要特殊營養強化培養基才能生長（Require specific, enriched media，屬部分難養 partially fastidious）：包含螺旋菌質體 Spiroplasma、木質部難養菌 Xylella 與棒狀桿菌 Clavibacter。",
+        "步驟二（Candidatus 學名與一般俗名書寫鐵律）：凡尚未能以人工純培養維持、僅靠序列與生物特性鑑定的原核生物，正式學名須冠上暫定地位並加單引號（例如 'Candidatus Phytoplasma'、'Candidatus Liberibacter'，其中 Candidatus 斜體、後方屬種名正體）；若作為普通俗名（Common names）使用，則以全小寫正體書寫為 phytoplasma(s)、liberibacter(s)。",
+        "步驟三（植物病原細菌三大門綱分類座標）：① 革蘭氏陰性變形菌門（Proteobacteria）：α-變形菌綱（Alphaproteobacteria）含 Agrobacterium 與 Candidatus Liberibacter；β-變形菌綱含 Ralstonia；γ-變形菌綱（Gammaproteobacteria）含 Erwinia、Dickeya、Pectobacterium、Pantoea、Serratia、Sphingomonas、Pseudomonas、Xanthomonas 與 Xylella。② 革蘭氏陽性放線菌門（Actinobacteria）：含 Streptomyces、Bacillus（講義列於革蘭氏陽性群下）、Leifsonia 與 Clavibacter。③ 軟壁菌門（Tenericutes）柔膜菌綱（Mollicutes）：含 Candidatus Phytoplasma 與 Spiroplasma。"
+      ],
+      "exam_trap": "三大分類與命名必考陷阱：① 千萬別把所有難養菌都當成「完全無法人工培養」——`Spiroplasma`、`Xylella` 與 `Clavibacter` 屬於「需特殊營養強化培養基（partially fastidious）」，是可以人工培養的！② 變形菌門分綱必背：`Candidatus Liberibacter` 屬於 **α-變形菌綱（Alphaproteobacteria，跟農桿菌同綱）**，而 `Xylella` 則屬於 **γ-變形菌綱（Gammaproteobacteria）**！③ 寫暫定種學名時 `'Candidatus Liberibacter'` 外圍要加單引號，只有 *Candidatus* 斜體，一般俗名 `liberibacter(s)` 則不大寫也不斜體！",
+      "key_terms": [
+        "Fastidious prokaryotes (難養原核生物)",
+        "'Candidatus' (暫定種命名規範)",
+        "Alphaproteobacteria (Ca. Liberibacter)",
+        "Gammaproteobacteria (Xylella)",
+        "Tenericutes / Mollicutes (軟壁菌門／柔膜菌綱)"
+      ]
+    },
+    {
+      "id": "ch01_c02",
+      "type": "concept",
+      "title": "細胞壁有無、韌皮部 vs. 木質部維管束棲位分工與汁液理化特性比較",
+      "slide_range": "p.3-p.4",
+      "page_ref": "第 3-4 頁",
+      "intuition": "先問「有沒有穿細胞壁盔甲？」——只有柔膜菌綱兩兄弟（Phytoplasma、Spiroplasma）裸奔沒細胞壁！再問「住哪條水管？」——愛喝高糖鹼性濃湯的住韌皮部，耐酸喝淡礦泉水的住木質部！",
+      "logic_chain": [
+        "步驟一（有無細胞壁二分法）：① 無細胞壁（Does not have cell wall）：僅柔膜菌綱的 Spiroplasmas（Spiroplasma）與 Phytoplasmas（Ca. Phytoplasma）；② 有細胞壁（Have cell walls）：包含所有 Ca. Liberibacter 菌種、Ca. Phlomobacter fragariae（草莓邊緣黃化病）、Xylella fastidiosa、Leifsonia xyli subsp. xyli（甘蔗宿根矮化病，舊名 Clavibacter xyli subsp. xyli）、Leifsonia xyli subsp. cynodontis（狗牙根矮化病）及 Clavibacter michiganensis subsp. sepedonicus（馬鈴薯環腐病）。",
+        "步驟二（植物維管束棲息部位精準切分）：① 韌皮部棲息菌（Phloem-inhabiting）：Spiroplasma、Phytoplasmas（舊稱似菌質體 mycoplasma-like organism, MLO）、Candidatus Liberibacter spp. 與 Ca. Phlomobacter fragariae；② 木質部棲息菌（Xylem-inhabiting）：Xylella fastidiosa、Leifsonia xyli subsp. xyli、Leifsonia xyli subsp. cynodontis 與 Clavibacter michiganensis subsp. sepedonicus。",
+        "步驟三（韌皮部汁液 vs. 木質部汁液五大理化差異與刺吸取食）：韌皮部汁液呈偏鹼性（pH 8.0–8.4）、含極高糖分（80–90% sugar）及豐富含氮物／胺基酸／有機酸／無機養分／植物荷爾蒙，運輸速度比木質部慢約 5 倍（~5 times slower）且為「雙向運輸（bidirectional）」；木質部汁液則呈偏酸性（pH 5.2–6.5），主要含根部合成之含氮化合物與礦質養分（亦含糖、有機酸與植物荷爾蒙），為「由根向葉（root to leaves）」單向運輸。具刺吸式口器（piercing and sucking mouthparts）的媒介昆蟲正是刺入維管束吸取汁液時傳播病原。"
+      ],
+      "exam_trap": "超高頻配對與數字陷阱：① 千萬別以為「住在韌皮部的難養菌都沒有細胞壁」！`Ca. Liberibacter` 與 `Ca. Phlomobacter` 雖然跟菌質體一樣住在韌皮部，但牠們是貨真價實「有細胞壁」的革蘭氏陰性細菌！② 韌皮部與木質部汁液酸鹼度跟流向別記反：韌皮部是「鹼性 pH 8.0–8.4、80–90% 高糖、慢 5 倍、雙向流」；木質部是「酸性 pH 5.2–6.5、由根往葉單向流」！③ 記住學名更迭：甘蔗宿根矮化病菌現名為 *Leifsonia xyli* subsp. *xyli*（舊名 *Clavibacter xyli* subsp. *xyli*），住在「木質部」！",
+      "key_terms": [
+        "Cell wall (細胞壁有無)",
+        "Phloem-inhabiting (韌皮部棲息菌)",
+        "Xylem-inhabiting (木質部棲息菌)",
+        "Phloem fluid (pH 8.0-8.4, 80-90% sugar, 雙向)",
+        "Xylem fluid (pH 5.2-6.5, root to leaves)"
+      ]
+    },
+    {
+      "id": "ch01_c03",
+      "type": "concept",
+      "title": "半翅目媒介昆蟲科別與昆蟲傳毒機制（非循環型 vs. 循環型、經齡期與經卵傳播）",
+      "slide_range": "p.5-p.7",
+      "page_ref": "第 5-7 頁",
+      "intuition": "大多數難養菌都搭「半翅目刺吸式昆蟲」便車，唯獨三種革蘭氏陽性木質部菌不靠蟲傳！搭車還分兩種票：Xylella 只黏在前腸不進血液（一蛻皮就掉光！），而菌質體、螺旋菌質體跟黃龍病菌則鑽進血淋巴全身循環還邊走邊繁殖！",
+      "logic_chain": [
+        "步驟一（蟲媒與非蟲媒界線及半翅目各科分工）：Ca. Liberibacter、Ca. Phlomobacter、Spiroplasma、Phytoplasmas 與 Xylella fastidiosa 主要皆由半翅目（Hemiptera，約 50,000–80,000 種，具刺吸式口器）昆蟲傳播；相反地，Leifsonia xyli 兩亞種與 Clavibacter michiganensis subsp. sepedonicus 並非主要靠昆蟲傳播。半翅目主要傳毒科別中：木蝨總科（Psylloidea）傳播 Ca. Liberibacter 與 Ca. Phytoplasma；葉蟬科（Cicadellidae）傳播 Xylella、Spiroplasma 與 Ca. Phytoplasma；尖胸沫蟬科（Aphrophoridae）傳播 Xylella 與 Ca. Phytoplasma；菱飛蝨科（Cixiidae）傳播 Ca. Phlomobacter 與 Ca. Phytoplasma；飛蝨科、蛾蠟蟬科、蝽科、網椿科、長翅蠟蟬科亦能傳播 Ca. Phytoplasma。",
+        "步驟二（非循環型 Noncirculative vs. 循環型 Circulative 傳毒模式）：依病原留存部位、帶毒時間長短（非持續型數分至數小時、半持續型數天、持續型終生甚至傳子代）及是否穿過腸壁進入血淋巴至唾腺區分——① 非循環型：含口針攜帶非持續型（蚜蟲傳非循環病毒）、前腸攜帶半持續型（蚜蟲傳柑桔萎縮病毒），以及極特殊的「非循環型、前腸攜帶但具持續性（Foregut-borne, persistent）」的 Xylella；② 循環型：含持續非增殖型（Curtoviruses），以及「循環型、持續性且在蟲體內增殖（Circulative, persistent, propagative）」的 Phytoplasmas、Spiroplasmas 與 Liberibacters！",
+        "步驟三（經齡期傳播 Transstadial vs. 經卵傳播 Transovarial 實證比較）：① 經齡期傳播指昆蟲蛻皮跨生活史時期仍保留病原——Xylella 在葉蟬（sharpshooters）體內「沒有經齡期傳播（No transstadial transmission，連若蟲齡期間蛻皮也會脫落）」；② 經卵傳播指病原由親代垂直傳給子代——CLas 具有 2–6% 低比率經卵傳播，甘蔗白葉病菌質體於媒介葉蟬 Matsumuratettix hiroglyphicus 亦具經卵傳播；但並非通則（如榆樹黃化菌質體 'Ca. Phytoplasma ulmi' 與柑橘矮化螺旋菌質體 Spiroplasma citri 皆未發現經卵傳播）。"
+      ],
+      "exam_trap": "全章最愛考的三大傳播陷阱：① `Xylella` 雖然被歸在「持續性（persistent，成蟲可長期傳毒）」，但它只附著在昆蟲外胚層來源的「前腸（Foregut-borne）」，屬於 **Noncirculative（非循環型）**，所以若蟲一蛻皮連前腸內膜一起蛻掉，**完全沒有經齡期傳播（No transstadial transmission）**！② **Phytoplasmas、Spiroplasmas、Liberibacters** 三大韌皮部難養菌全都是 **Circulative + Persistent + Propagative（循環、持續、增殖型）**！③ 千萬別把 *Leifsonia xyli*（甘蔗宿根矮化病）或 *Clavibacter michiganensis* subsp. *sepedonicus*（馬鈴薯環腐病）選成昆蟲主要傳播病害！",
+      "key_terms": [
+        "Hemiptera (半翅目：木蝨／葉蟬／沫蟬／飛蝨)",
+        "Noncirculative foregut-borne (Xylella)",
+        "Circulative persistent propagative",
+        "Transstadial transmission (經齡期傳播)",
+        "Transovarial transmission (經卵傳播：CLas 2-6%)"
+      ]
+    },
+    {
+      "id": "ch01_s01",
+      "type": "summary",
+      "title": "階段小歸納：難養植物病原原核生物分類、細胞壁、維管束棲位與蟲媒機制總表",
+      "slide_range": "p.1-p.7",
+      "page_ref": "第 1-7 頁",
+      "takeaway": "考場遇到任何難養菌，依序套用「分類門綱 → 有無細胞壁 → 住韌皮部或木質部 → 靠哪種半翅目昆蟲、走前腸還是血淋巴循環」四軸交叉定位，所有比較題一秒破案！",
+      "comparison_table": {
+        "headers": [
+          "病原菌群",
+          "分類地位與細胞壁",
+          "人工培養與植物棲位",
+          "主要媒介與傳毒特性"
+        ],
+        "rows": [
+          [
+            "'Ca. Liberibacter' spp.",
+            "革蘭氏陰性 α-變形菌綱；有細胞壁",
+            "無法純培養；棲息韌皮部（pH 8.0-8.4 高糖雙向流）",
+            "木蝨（Psylloidea）；循環、持續、增殖型（CLas 具 2-6% 經卵傳播）"
+          ],
+          [
+            "'Ca. Phytoplasma'",
+            "軟壁菌門柔膜菌綱（Mollicutes）；無細胞壁",
+            "無法人工培養；棲息韌皮部",
+            "葉蟬、飛蝨、木蝨等多科半翅目；循環、持續、增殖型（部分如甘蔗白葉病具經卵傳播）"
+          ],
+          [
+            "Spiroplasma",
+            "軟壁菌門柔膜菌綱（Mollicutes）；無細胞壁",
+            "需特殊營養強化培養基；棲息韌皮部",
+            "葉蟬科（Cicadellidae）；循環、持續、增殖型（S. citri 無經卵傳播）"
+          ],
+          [
+            "Xylella fastidiosa",
+            "革蘭氏陰性 γ-變形菌綱；有細胞壁",
+            "需特殊營養強化培養基；棲息木質部（pH 5.2-6.5 單向流）",
+            "葉蟬科、尖胸沫蟬科；非循環型、前腸攜帶（成蟲持續，但若蟲蛻皮無經齡期傳播！）"
+          ],
+          [
+            "Leifsonia xyli / Clavibacter (Cms)",
+            "革蘭氏陽性放線菌門（Actinobacteria）；有細胞壁",
+            "部分難養（需特殊培養基）；棲息木質部",
+            "非主要靠昆蟲傳播（主要藉機械刀具或種苗塊莖傳播）"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ch01_c04",
+      "type": "concept",
+      "title": "韌皮部桿菌屬（Liberibacters）演化譜系、純培養迷思排雷與柑橘黃龍病三大病原／木蝨配對",
+      "slide_range": "p.8-p.11",
+      "page_ref": "第 8-11 頁",
+      "intuition": "16S rDNA 演化樹把黃龍病菌家族釘在 α-變形菌綱，而且至今「沒有人真正成功純培養出 CLas」（宣稱養出來的論文被打大叉叉！）；全球柑橘黃龍病由亞、非、美三兄弟分頭犯案，分別搭亞洲柑橘木蝨與非洲柑橘木蝨擴散！",
+      "logic_chain": [
+        "步驟一（16S rDNA 親緣演化定位）：以 16S rDNA 序列建構之系統發生樹顯示，'Ca. Liberibacter' 各菌株（asiaticus、africanus、africanus subsp. capensis 等）高度聚集成單系群，隸屬 α-變形菌綱（Alphaproteobacteria，α-2 群，近緣菌包含 Afipia、Bartonella 與 Brucella）；而同樣棲息韌皮部的草莓邊緣黃化病菌 'Ca. Phlomobacter fragariae' 則遠在 γ-變形菌綱（近 E. coli）。",
+        "步驟二（韌皮部定殖與純培養現況勘誤）：電顯切片證實 Liberibacters 專一定殖於植物韌皮部篩管細胞內。針對亞洲型黃龍病菌（CLas），目前學界共識為「仍無法進行純培養（currently unculturable in pure culture）」——2008 年 Davis 等人僅達成與柑橘放線菌共培養（Co-cultivation），而 2009 年 Sechler 等人宣稱成功培養出三種黃龍病菌的報導在講義中被明確打上「✕」否定（無法被重現確認）。",
+        "步驟三（柑橘黃龍病三大病原與兩大木蝨媒介地理配對）：柑橘黃龍病（Citrus greening / Huanglongbing, HLB）由三種韌皮部桿菌引起，皆經木蝨以「循環、持續、增殖型」方式傳播——① 非洲型 Ca. Liberibacter africanus（CLaf）：分布於非洲，主要由「非洲柑橘木蝨（Trioza erytreae）」傳播；② 亞洲型 Ca. Liberibacter asiaticus（CLas，廣泛分布於亞洲、非洲及南北美洲主要柑橘產區）與美洲型 Ca. Liberibacter americanus（CLam，分布南美巴西）：兩者主要由「亞洲柑橘木蝨（Diaphorina citri，簡稱 ACP）」獲毒與傳播！"
+      ],
+      "exam_trap": "必考配對與是非題排雷：① 若考題問「CLas 是否已能單獨在人工培養基純培養完成柯霍氏法則？」答案絕對是 **否定（Unculturable in pure culture）**！② 兩大柑橘木蝨學名與傳播菌種千萬別配反：**非洲柑橘木蝨 *Trioza erytreae*** 傳播非洲型 *Ca. L. africanus*；**亞洲柑橘木蝨 *Diaphorina citri*（ACP）**則同時傳播亞洲型 *Ca. L. asiaticus*（CLas）與美洲型 *Ca. L. americanus*（CLam）！",
+      "key_terms": [
+        "16S rDNA 演化樹 (α-2 變形菌)",
+        "Unculturable in pure culture (無法純培養)",
+        "Citrus greening / HLB (柑橘黃龍病)",
+        "Diaphorina citri (ACP，亞洲柑橘木蝨)",
+        "Trioza erytreae (非洲柑橘木蝨)"
+      ]
+    },
+    {
+      "id": "ch01_c05",
+      "type": "concept",
+      "title": "柑橘黃龍病典型病徵（斑駁黃化、澱粉異常堆積、歪斜果）與 CLas 1.23 Mb 基因組縮減及躲避策略",
+      "slide_range": "p.12-p.15",
+      "page_ref": "第 12-15 頁",
+      "intuition": "染上黃龍病的柑橘因為韌皮部塞車，葉子塞滿澱粉變斑駁黃化、果實長成一邊大一邊小的「歪斜青果」；翻開 CLas 僅 1.23 Mb 的迷你基因組一看，它連第三型分泌系統跟分解酶都丟光了，在植物體內走的是低調「躲避策略」！",
+      "logic_chain": [
+        "步驟一（田間樹勢、葉部澱粉堆積與果實歪斜病徵）：感染 CLas 的柑橘植株出現樹冠局部黃梢、枝條枯死衰弱；葉片呈現典型的不對稱斑駁黃化（leaf chlorosis），且地上部光合細胞與其餘薄壁細胞內皆可觀察到「異常大量的澱粉堆積（starch accumulation）」；果實則變小、轉色異常（果底維持青綠，故稱 citrus greening）、種子敗育黑化，縱切可見中軸彎曲兩側不對稱的「歪斜果（Lopsided fruit）」。",
+        "步驟二（宏基因組定序揭示 1.23 Mb 基因組縮減）：因無法純培養，科學家透過宏基因組學（Metagenomics）解出 CLas 完整基因組，大小僅 1.23 Mb（平均 GC 含量僅 36.5%），遠小於一般自由生活或壞死型植物病原細菌（如 E. coli 4.6 Mb、Dickeya dadantii 4.92 Mb、Xanthomonas campestris pv. campestris 5.15 Mb、Streptomyces scabies 10.15 Mb），展現內共生／絕對寄生細菌典型的「基因組縮減（Genome reduction）」現象。",
+        "步驟三（CLas 代謝缺陷、無鞭毛謎團與植物內躲避策略）：CLas 基因組有高比例（4.5%）基因涉及細胞運動與主動運輸（搶奪宿主養分），但「目前並無證據顯示 CLas 細胞具有鞭毛（no evidence that CLas cells are flagellated）」；其有氧呼吸能力有限，且對至少 5 種胺基酸呈營養缺陷（auxotrophic）。更關鍵的是，CLas「缺乏第三型分泌系統（lacks T3SS）」也「缺乏典型的胞外降解酵素」，顯示它在植物體內主要依賴「躲避策略（avoidance strategy）」生存而非正面分泌武器攻堅。"
+      ],
+      "exam_trap": "CLas 基因組特徵是期末問答與是非題重災區，四個反直覺考點務必記死：① 怎麼拿到無法純培養的 CLas 全基因組序列？靠 **Metagenomics（宏基因組學／總體基因組學）**！② 基因組只有 **`1.23 Mb`、低 GC（`36.5%`）**；③ 雖然有 4.5% 運動相關基因，但 **沒有證據顯示長有鞭毛**！④ **沒有 T3SS（第三型分泌系統）也沒有胞外分解酶**，在植物內採 **Avoidance strategy（躲避策略）**！（千萬別把壞死型細菌的 T3SS 與果膠酶套到黃龍病菌頭上！）",
+      "key_terms": [
+        "Starch accumulation (澱粉異常堆積)",
+        "Lopsided fruit (不對稱歪斜果)",
+        "Metagenomics (1.23 Mb, 36.5% GC)",
+        "Genome reduction (基因組縮減)",
+        "Lacks T3SS / Avoidance strategy (無T3SS與躲避策略)"
+      ]
+    },
+    {
+      "id": "ch01_c06",
+      "type": "concept",
+      "title": "CLas「駭入昆蟲行為」：操控木蝨生殖力、嗅覺趨性與亮腹釉小蜂（Tamarixia radiata）的三界互動",
+      "slide_range": "p.16-p.17",
+      "page_ref": "第 16-17 頁",
+      "intuition": "黃龍病菌根本是心機大師！它一方面讓帶菌母木蝨狂生蛋，一方面讓病樹散發香味（MeSA）騙健康木蝨飛過來吸毒再傳出去；沒想到這股求救香味也同時引來了木蝨的頭號殺手——亮腹釉小蜂！",
+      "logic_chain": [
+        "步驟一（提升媒介木蝨生殖力）：實驗比較健康木蝨與帶菌木蝨（Las-infected / Las-positive D. citri）發現，感染 CLas 的雌木蝨無論在 25 天累積產卵數或每 5 天平均產卵數上，皆「顯著高於未帶菌雌蟲」，藉由促進媒介昆蟲繁殖來放大傳播潛力。",
+        "步驟二（操控木蝨趨性行為 'hacks insect behaviour'）：Y 型嗅覺儀行為實驗證實，無論是未帶菌或已帶菌的雌、雄亞洲柑橘木蝨（D. citri），對「受 CLas 感染柑橘植株（Infected plant）」的氣味反應比例皆顯著高於健康未感染植株（*P < 0.05），誘使木蝨優先降落病株取食獲毒。",
+        "步驟三（牽動寄生蜂天敵的跨營養級交互作用）：受 CLas 感染的柑橘植株會釋放揮發性誘導物（如水楊酸甲酯 Methyl salicylate, MeSA），這股氣味同時強烈吸引亞洲柑橘木蝨的外寄生蜂天敵——亮腹釉小蜂（Tamarixia radiata）！實驗顯示感染病株上與放置 MeSA 誘餌（MeSA Lure）處理組中，木蝨若蟲被亮腹釉小蜂寄生的平均數量皆極顯著高於未感染對照組（P < 0.001）。"
+      ],
+      "exam_trap": "生態行為實驗判讀必考三件事：① CLas 對亞洲柑橘木蝨產卵量是「正面促進（生更多蛋）」而非抑制；② 病株揮發物（含 **MeSA 水楊酸甲酯**）同時吸引「媒介木蝨 *D. citri*」與「木蝨寄生蜂天敵 ***Tamarixia radiata*（亮腹釉小蜂）**」；③ 記熟這隻生物防治明星天敵的學名 ***Tamarixia radiata***，後面防治題還會再考一次！",
+      "key_terms": [
+        "Psyllid reproduction (提升木蝨產卵量)",
+        "Hacks insect behaviour (操控嗅覺趨向病株)",
+        "Tamarixia radiata (亮腹釉小蜂)",
+        "MeSA (水楊酸甲酯揮發物誘引)",
+        "三營養級交互作用 (柑橘—木蝨—寄生蜂)"
+      ]
+    },
+    {
+      "id": "ch01_s02",
+      "type": "summary",
+      "title": "階段小歸納：柑橘黃龍病（HLB）三大病原配對、CLas 基因組特性與跨界行為操控對照",
+      "slide_range": "p.8-p.17",
+      "page_ref": "第 8-17 頁",
+      "takeaway": "把「三種黃龍病菌與兩種木蝨配對」、「1.23 Mb 縮減基因組的五無五有」與「病株氣味對木蝨及釉小蜂的雙重吸引」串成一條故事線，申論題就能寫得既精準又有深度。",
+      "comparison_table": {
+        "headers": [
+          "核心主題",
+          "關鍵事實與數據",
+          "對照組／反例",
+          "考試高頻考點"
+        ],
+        "rows": [
+          [
+            "HLB 病原與木蝨配對",
+            "CLas（亞洲型）與 CLam（美洲型）皆由亞洲柑橘木蝨 Diaphorina citri (ACP) 傳播",
+            "CLaf（非洲型）由非洲柑橘木蝨 Trioza erytreae 傳播",
+            "皆屬 α-變形菌綱、定殖韌皮部、目前皆無法純培養（2009 純培養論文無效）"
+          ],
+          [
+            "HLB 典型病徵",
+            "不對稱斑駁黃化、地上部細胞大量澱粉堆積、果實變小轉色不均與歪斜果（Lopsided fruit）",
+            "健康柑橘韌皮部暢通無異常澱粉堆積、果實中軸對稱",
+            "葉片澱粉異常堆積可直接用於碘液快速初步診斷"
+          ],
+          [
+            "CLas 基因組特徵",
+            "1.23 Mb、36.5% GC（宏基因組定序）；至少 5 種胺基酸營養缺陷、有氧呼吸受限",
+            "自由生活／壞死菌基因組大（E. coli 4.6 Mb、Xcc 5.15 Mb、Streptomyces 10.15 Mb）",
+            "具 4.5% 運動基因但無鞭毛證據；缺 T3SS 與胞外分解酶，採躲避策略（Avoidance）"
+          ],
+          [
+            "病菌—木蝨—寄生蜂互動",
+            "帶菌雌木蝨產卵量顯著增加；病株氣味（MeSA）強烈吸引木蝨趨向病株",
+            "病株釋放之 MeSA 同時極顯著提升亮腹釉小蜂 Tamarixia radiata 對木蝨若蟲之寄生率",
+            "病原操控宿主氣味促進自身傳播，植物亦藉揮發物招來天敵反制媒介"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ch01_c07",
+      "type": "concept",
+      "title": "柑橘黃龍病四大診斷技術與綜合防治管理（化學、生防、熱療、間作白番石榴與移除月橘）",
+      "slide_range": "p.18-p.20",
+      "page_ref": "第 18-20 頁",
+      "intuition": "抓黃龍病有「測澱粉、照電顯、跑 PCR、定量 qPCR」四把放大鏡；治病防蟲則要海陸空並進——噴藥防抗藥性、放亮腹釉小蜂咬若蟲、給病樹打抗生素或罩帳篷蒸熱水澡，果園外種防風林、裡面間作芭樂、再把木蝨最愛躲的七里香（月橘）清乾淨！",
+      "logic_chain": [
+        "步驟一（黃龍病四大診斷方法）：① 檢測澱粉異常堆積（Detection of starch accumulation）；② 電子顯微鏡觀察韌皮部菌體（Electron microscopy）；③ 傳統聚合酶連鎖反應（PCR，電泳觀察專一性增幅條帶）；④ 即時定量聚合酶連鎖反應（qPCR，透過螢光增幅曲線高靈敏度定量檢測低濃度菌量）。",
+        "步驟二（媒介木蝨防治與病株直接治療）：① 殺蟲劑防治（Insecticides）：需注意田間不同木蝨族群對藥劑感受性差異大（抗藥性風險）；② 生物防治（Biological control）：施用昆蟲病原菌（Pathogens）或天敵如外寄生蜂「亮腹釉小蜂（Tamarixia radiata）」（惟不同地區防治成效有差異）；③ 病株治療：對感染植株進行「樹幹注射抗生素（Injection of antibiotics）」以及「熱處理／熱療（Heat treatment，如田間罩透明塑膠溫室帳棚提升溫度抑制對熱敏感的病菌）」。",
+        "步驟三（阻斷蟲媒傳播的田間栽培管理與新策略方向）：① 設置防風林（Windbreaks）減少木蝨遷入；② 間作（Interplanting）：在柑橘園「間作白番石榴／芭樂（White Guava）」，證實隨時間能顯著降低 HLB 發病率與病勢惡化；③ 移除媒介昆蟲的寄主植物（Removal of plant hosts of insect vectors）：清除芸香科替代寄主如月橘／七里香（Murraya exotica、M. paniculata）與咖哩葉（Bergera koenigii）；④ 開發新興策略：利用細菌內共生菌控制族群與副轉基因技術（Paratransgenesis）。"
+      ],
+      "exam_trap": "防治實務問答題最愛考「具體植物名稱與原理」！請牢記三個名字：① 間作哪種果樹能驅避木蝨、降低 HLB 發病率？**白番石榴／芭樂（White Guava）**！② 清除哪種常見綠籬觀賞植物能斷絕亞洲柑橘木蝨的繁殖庇護所？**月橘／七里香（*Murraya paniculata* / *M. exotica*）**（以及 *Bergera koenigii*）！③ 為什麼單靠傳統柯霍氏分離培養不能診斷 HLB？因為 CLas 無法純培養，必須靠 **澱粉檢測、電顯、PCR 或 qPCR**！",
+      "key_terms": [
+        "Diagnosis (澱粉檢測 / 電顯 / PCR / qPCR)",
+        "Heat treatment & Antibiotics (熱療與注射抗生素)",
+        "Windbreaks & Interplanting (防風林與間作白番石榴)",
+        "Murraya paniculata / M. exotica (移除月橘替代寄主)",
+        "Tamarixia radiata (亮腹釉小蜂生防)"
+      ]
+    },
+    {
+      "id": "ch01_c08",
+      "type": "concept",
+      "title": "亞洲柑橘木蝨三大內共生菌分工（Wolbachia、Carsonella、Profftella）與副轉基因（Paratransgenesis）策略",
+      "slide_range": "p.21-p.22",
+      "page_ref": "第 21-22 頁",
+      "intuition": "木蝨肚子裡住著三位共生室友：Carsonella 負責煮營養餐、Profftella 負責做毒素 diaphorin 保鑣防禦、Wolbachia 負責調控生殖與免疫；「副轉基因（Paratransgenesis）」就是不改昆蟲基因，改把抗病武器塞進牠的腸道共生菌裡，讓共生菌從內部直接消滅病原！",
+      "logic_chain": [
+        "步驟一（亞洲柑橘木蝨 D. citri 三大內共生菌與專屬功能）：① Wolbachia (wDi)；② Candidatus Carsonella ruddii：扮演「營養型內共生菌（nutritional endosymbiont）」，協助補充刺吸韌皮部汁液所缺乏的營養素；③ Candidatus Profftella armatura：能合成聚酮類毒素「diaphorin」，扮演「防禦型內共生菌（defensive endosymbiont）」。",
+        "步驟二（利用內共生菌改變傳播效率之跨物種借鏡）：借鏡埃及斑蚊（Aedes aegypti）攜帶特定 Wolbachia 菌株（wMelPop）後，能有效賦予宿主保護力、阻斷細菌（Erwinia）、病毒（登革熱、屈公病）、瘧原蟲與絲蟲傳播的成功典範，科學家致力透過調控木蝨內共生菌來降低 CLas 傳毒效率。",
+        "步驟三（副轉基因技術 Paratransgenesis 四步流程）：① 將抗病原／抗寄生蟲基因片段選殖構築入表現質體（Cloning of plasmid/transgene construct）；② 將重組質體轉型送入昆蟲腸道共生菌中（Transformation of symbionts）；③ 將基因改造後的共生菌重新導入媒介昆蟲腸道（Introduction of transformed symbionts into gut）；④ 改造共生菌於昆蟲腸道定殖並分泌抗病原分子（Anti-parasitic/pathogen molecule），就地在蟲體腸道內清除病原體、徹底切斷傳播鏈。"
+      ],
+      "exam_trap": "名詞解釋與配對必考亮點：① 千萬別把 **Paratransgenesis（副轉基因技術）** 寫成「直接對媒介昆蟲做基因轉殖（Transgenic insect）」！它的精髓是 **「基因改造媒介昆蟲體內的共生微生物（symbionts），讓共生菌在蟲體腸道分泌抗病原物質消滅病原」**！② 木蝨兩隻 *Candidatus* 內共生菌角色別顛倒：***Ca.* Carsonella ruddii** 是「營養型（nutritional）」，***Ca.* Profftella armatura** 是「合成 **diaphorin** 的防禦型（defensive）」！",
+      "key_terms": [
+        "Wolbachia (wDi / wMelPop 阻斷傳毒)",
+        "Candidatus Carsonella ruddii (營養型內共生菌)",
+        "Candidatus Profftella armatura (合成 diaphorin 防禦型)",
+        "Altering transmission efficiency (改變傳毒效率)",
+        "Paratransgenesis (副轉基因改造腸道共生菌)"
+      ]
+    },
+    {
+      "id": "ch01_c09",
+      "type": "concept",
+      "title": "馬鈴薯斑馬紋病（Zebra Chip Disease）：病原 Lso、茄科木蝨媒介、油炸黑條紋成因與跨科寄主總覽",
+      "slide_range": "p.22-p.24",
+      "page_ref": "第 22-24 頁",
+      "intuition": "除了柑橘黃龍病，Liberibacter 家族還有另一號狠角色 Lso，搭著馬鈴薯木蝨重創北美與紐西蘭洋芋片產業——它把馬鈴薯塊莖裡的澱粉偷變成水溶性糖，切片一下油鍋炸立刻焦化成一條條像斑馬一樣的黑紋！",
+      "logic_chain": [
+        "步驟一（馬鈴薯斑馬紋病病原、產區衝擊與媒介木蝨）：馬鈴薯斑馬紋病（Zebra chip disease, ZC）嚴重衝擊北美與紐西蘭馬鈴薯生產，病原為同樣無法純培養的韌皮部桿菌 Candidatus Liberibacter solanacearum（簡稱 Lso；早期於馬鈴薯木蝨黃化病亦稱 Ca. L. psyllaurous），主要由馬鈴薯／番茄木蝨（Bactericerca cockerelli）傳播。",
+        "步驟二（地上部異常病徵與塊莖油炸黑條紋生化機制）：染病植株地上部出現老葉變紫（purple on mature leaves）、幼葉明顯捲曲與黃化（leaf curling and chlorosis）、節間縮短膨大並長出「空中塊莖（aerial tubers）」，最終萎凋提早死亡；地下馬鈴薯塊莖切片經高溫油炸後會浮現明顯的「深色／黑色斑馬條紋（darkened stripes when fried）」，原因正是病原感染促使「馬鈴薯澱粉轉化為水溶性糖類（conversion of potato starch to water-soluble sugar）」，油炸時水溶性糖高溫焦化變黑所致！",
+        "步驟三（其他茄科寄主與 Liberibacter 單倍型／全家族總覽）：Lso 除危害馬鈴薯外，亦感染番茄、甜椒、辣椒（Capsicum sp.）、樹番茄（Tamarillo, Solanum betaceum）與燈籠果（Cape gooseberry, Physalis peruviana），並可藉嫁接傳播（Graft transmission）至曼陀羅（Datura spp.）。依全屬總表（Wang et al., 2017），Lso 具不同單倍型分工：Haplotype A、B 由 B. cockerelli 傳播危害茄科；Haplotype C（Trioza apicalis 傳播）、D、E（Bactericera trigonica 傳播）則危害胡蘿蔔與芹菜！此外家族中尚有梨木蝨傳播無病徵之 Ca. L. europaeus（Leu）、金雀花 Ca. L. brunswickensis（Lbr），以及唯一未冠 Candidatus 前綴之木瓜分離菌 Liberibacter crescens（Lcr）。"
+      ],
+      "exam_trap": "斑馬紋病三大必考問答點：① 病原學名 ***Candidatus* Liberibacter solanacearum（Lso）** ＋ 媒介昆蟲 ***Bactericerca cockerelli***；② 為什麼馬鈴薯炸成洋芋片會出現斑馬黑條紋？必答關鍵句：**「因為馬鈴薯塊莖中的澱粉被轉化為水溶性糖（conversion of potato starch to water-soluble sugar），油炸時高溫褐變產生深色條紋」**（注意跟柑橘黃龍病葉片「堆積澱粉」剛好形成超鮮明對比！）；③ 地上部最具特色病徵除了紫葉捲葉外，還會節間膨大長出 **空中塊莖（aerial tubers）**！",
+      "key_terms": [
+        "Zebra chip disease (馬鈴薯斑馬紋病)",
+        "Candidatus Liberibacter solanacearum (Lso)",
+        "Bactericerca cockerelli (馬鈴薯／番茄木蝨)",
+        "Aerial tubers (空中塊莖)",
+        "Starch to water-soluble sugar (澱粉轉水溶性糖致油炸黑紋)"
+      ]
+    },
+    {
+      "id": "ch01_s03",
+      "type": "summary",
+      "title": "階段小歸納：Liberibacter 兩大代表病害（柑橘黃龍病 vs. 馬鈴薯斑馬紋病）與防治新科技終極對照",
+      "slide_range": "p.18-p.24",
+      "page_ref": "第 18-24 頁",
+      "takeaway": "同屬韌皮部桿菌（Ca. Liberibacter）與木蝨傳播，柑橘黃龍病在葉片「堆積澱粉」並結歪斜青果，馬鈴薯斑馬紋病則在塊莖把「澱粉轉成水溶性糖」炸出黑條紋，兩者碳水化合物代謝異常剛好一正一反，對照記憶永不忘記！",
+      "comparison_table": {
+        "headers": [
+          "比較項目",
+          "柑橘黃龍病 (Citrus greening / HLB)",
+          "馬鈴薯斑馬紋病 (Zebra chip disease, ZC)",
+          "名師破題重點"
+        ],
+        "rows": [
+          [
+            "病原菌學名",
+            "CLas（亞洲型）、CLaf（非洲型）、CLam（美洲型）",
+            "Ca. Liberibacter solanacearum (Lso，單倍型 A/B；C/D/E 感染胡蘿蔔／芹菜)",
+            "皆屬 α-變形菌綱、定殖韌皮部、目前皆無法人工純培養（僅 L. crescens 無 Candidatus）"
+          ],
+          [
+            "媒介木蝨（Psylloidea）",
+            "亞洲柑橘木蝨 Diaphorina citri (傳 CLas/CLam)；非洲柑橘木蝨 Trioza erytreae (傳 CLaf)",
+            "馬鈴薯／番茄木蝨 Bactericerca cockerelli (傳茄科 ZC)",
+            "皆為循環、持續、增殖型（Circulative, persistent, propagative）傳播"
+          ],
+          [
+            "招牌病徵與糖／澱粉變化",
+            "不對稱斑駁黃化、葉片大量「澱粉堆積」、青果與歪斜果（Lopsided fruit）",
+            "老葉紫化、節間膨大長「空中塊莖」、塊莖「澱粉轉水溶性糖」油炸出深色斑馬條紋",
+            "HLB 葉片『積澱粉』（可做碘液診斷）；ZC 塊莖『澱粉變水溶性糖』（油炸焦化黑紋）！"
+          ],
+          [
+            "綜合與新興防治策略",
+            "殺蟲劑、亮腹釉小蜂、注射抗生素、熱療、防風林、間作白番石榴、移除月橘",
+            "防治媒介木蝨、健康種薯與抗病育種（可嫁接傳播至曼陀羅，另感染番茄／椒類／樹番茄／燈籠果）",
+            "次世代策略：調控木蝨內共生菌（Wolbachia/Carsonella/Profftella）與副轉基因（Paratransgenesis）"
+          ]
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "ch01_c01",
+      "to": "ch01_c02",
+      "relation": "分類門綱決定細胞壁有無",
+      "teacher_note": "屬於軟壁菌門柔膜菌綱（Mollicutes）的菌質體與螺旋菌質體天生沒有細胞壁；而屬於變形菌門（Liberibacter、Xylella）與放線菌門（Leifsonia、Clavibacter）的難養菌則全都有細胞壁。"
+    },
+    {
+      "from": "ch01_c02",
+      "to": "ch01_c03",
+      "relation": "維管束棲位對應刺吸口器蟲媒",
+      "teacher_note": "因為這些難養菌深居在植物韌皮部或木質部維管束汁液裡，多數必須仰賴具有刺吸式口器的半翅目昆蟲精準刺入篩管或導管取食，才能完成獲毒與傳播。"
+    },
+    {
+      "from": "ch01_c02",
+      "to": "ch01_c05",
+      "relation": "高糖韌皮部環境促成基因組縮減",
+      "teacher_note": "韌皮部汁液富含 80–90% 糖類與胺基酸等現成養分，長期定殖於此的 CLas 遂演化出僅 1.23 Mb 的縮減基因組，丟棄多種胺基酸合成基因並高度依賴主動運輸直接吸取宿主營養。"
+    },
+    {
+      "from": "ch01_c01",
+      "to": "ch01_c04",
+      "relation": "無法純培養故冠 Candidatus",
+      "teacher_note": "正因 CLas 等韌皮部桿菌至今仍無法在人工培養基上獲得純培養（2009 宣稱培養論文已被否定），依原核生物命名規範必須冠上 'Candidatus Liberibacter' 暫定種頭銜。"
+    },
+    {
+      "from": "ch01_c04",
+      "to": "ch01_c05",
+      "relation": "無法純培養改用宏基因組解序",
+      "teacher_note": "由於 CLas 無法在培養皿養出純菌落抽 DNA，科學家直接從帶菌宿主或木蝨樣本進行宏基因組學（Metagenomics）定序，才成功拼出 1.23 Mb 完整基因組。"
+    },
+    {
+      "from": "ch01_c03",
+      "to": "ch01_c04",
+      "relation": "木蝨循環增殖型傳播黃龍病",
+      "teacher_note": "半翅目木蝨總科（亞洲柑橘木蝨與非洲柑橘木蝨）以循環、持續且在蟲體內增殖（propagative）的模式傳播三種柑橘黃龍病菌，CLas 甚至具備 2–6% 經卵垂直傳播能力。"
+    },
+    {
+      "from": "ch01_c04",
+      "to": "ch01_c06",
+      "relation": "病原操控媒介木蝨擴大傳播",
+      "teacher_note": "CLas 仰賴亞洲柑橘木蝨（ACP）傳播，因此演化出提高帶菌母木蝨產卵數、並改變病株揮發物吸引木蝨前來取食的精巧操控機制。"
+    },
+    {
+      "from": "ch01_c06",
+      "to": "ch01_c07",
+      "relation": "天然寄生蜂轉化為生物防治利器",
+      "teacher_note": "受 CLas 感染病株釋放 MeSA 吸引來的木蝨專一性天敵「亮腹釉小蜂（Tamarixia radiata）」，在田間管理上被直接應用為防治亞洲柑橘木蝨的核心生物防治天敵。"
+    },
+    {
+      "from": "ch01_c05",
+      "to": "ch01_c07",
+      "relation": "澱粉堆積病徵用於快速診斷",
+      "teacher_note": "CLas 堵塞韌皮部導致地上部葉片光合細胞出現異常大量澱粉堆積，這項生理病徵搭配 PCR、qPCR 與電顯，成為診斷柑橘黃龍病的四大實務工具。"
+    },
+    {
+      "from": "ch01_c07",
+      "to": "ch01_c08",
+      "relation": "傳統防治瓶頸催生共生菌新策略",
+      "teacher_note": "鑑於木蝨對殺蟲劑產生抗藥性且生防成效因地而異，科學家進一步鎖定木蝨體內的三大內共生菌與副轉基因技術（Paratransgenesis），從蟲體內部阻斷傳毒效率。"
+    },
+    {
+      "from": "ch01_c04",
+      "to": "ch01_c09",
+      "relation": "同屬姊妹菌危害茄科與繖形科",
+      "teacher_note": "Liberibacter 家族除了由柑橘木蝨傳播引起黃龍病外，同屬的 Ca. L. solanacearum（Lso）則改搭馬鈴薯木蝨等媒介，引發馬鈴薯斑馬紋病與胡蘿蔔黃化病。"
+    },
+    {
+      "from": "ch01_c05",
+      "to": "ch01_c09",
+      "relation": "韌皮部受損引發碳水化合物失調",
+      "teacher_note": "同為韌皮部定殖菌干擾碳水化合物運輸代謝：CLas 在柑橘葉片造成「澱粉異常堆積」，Lso 則在馬鈴薯塊莖促使「澱粉轉化為水溶性糖」導致油炸出現黑褐色斑馬紋。"
+    }
+  ]
+}
