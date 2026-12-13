@@ -1,6 +1,6 @@
 {
   "subject": "生化",
-  "updated_at": "2026-12-13T10:28:48",
+  "updated_at": "2026-12-13T10:35:19",
   "chapters": [
     {
       "id": "ch01",
@@ -103,6 +103,13 @@
       "source_file": "114-1生物化學期末考.pdf",
       "file": "exam10.json",
       "question_count": 35
+    },
+    {
+      "id": "exam11",
+      "title": "生物化學期末考英文版全卷（Biochemistry Final Exam English Version 申論與單複選詳解）",
+      "source_file": "Biochemistry final exam english version.docx",
+      "file": "exam11.json",
+      "question_count": 21
     }
   ],
   "graph": {
