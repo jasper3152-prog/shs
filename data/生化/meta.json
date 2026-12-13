@@ -1,6 +1,6 @@
 {
   "subject": "生化",
-  "updated_at": "2026-12-13T10:19:27",
+  "updated_at": "2026-12-13T10:24:57",
   "chapters": [
     {
       "id": "ch01",
@@ -89,6 +89,13 @@
       "source_file": "112 生物化學期末小考.pdf",
       "file": "exam08.json",
       "question_count": 14
+    },
+    {
+      "id": "exam09",
+      "title": "112-1 生物化學期末考（中興植病考古題：文字填空與圖片結構判讀全解）",
+      "source_file": "112-1 生物化學期末考HSU.pdf",
+      "file": "exam09.json",
+      "question_count": 28
     }
   ],
   "graph": {

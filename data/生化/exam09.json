@@ -1,0 +1,441 @@
+{
+  "id": "exam09",
+  "title": "112-1 生物化學期末考（中興植病考古題：文字填空與圖片結構判讀全解）",
+  "source_file": "112-1 生物化學期末考HSU.pdf",
+  "questions": [
+    {
+      "id": "exam09_q01",
+      "number": 1,
+      "question": "[A. 文字填空題 1] Several mRNA codons may correspond to the same amino acids is said to be ____________.",
+      "options": [],
+      "answer": "degenerate（或 degeneracy，遺傳密碼的簡併性／兼併性）",
+      "key_trigger": "多個不同 mRNA 密碼子對應同一種胺基酸的特性稱為遺傳密碼的「degenerate（簡併性）」！",
+      "explanation": "本題屬蛋白質轉譯與遺傳密碼章節（Ch.28，未收錄於目前上傳之 Ch.4/24/27 講義檔）。64 組密碼子中有 61 組編碼 20 種標準胺基酸，絕大多數胺基酸由 2～6 組同義密碼子共同編碼，此現象在英文教科書標準術語稱為 degenerate（形容詞，受詞補語首選）或 degeneracy（名詞）。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam09_q02",
+      "number": 2,
+      "question": "[A. 文字填空題 2] In the standard genetic code, the only amino acids with single codons are ____________ and ____________.",
+      "options": [],
+      "answer": "methionine (Met, AUG) 與 tryptophan (Trp, UGG)",
+      "key_trigger": "20 種胺基酸中唯二「沒有同義密碼子（只對應單一密碼子）」的孤家寡人：Met（AUG）與 Trp（UGG）！",
+      "explanation": "本題屬遺傳密碼表核心記憶點（Ch.28，未收錄於目前上傳之講義檔）。標準遺傳密碼中僅甲硫胺酸（Methionine，密碼子 AUG，兼作起始密碼子）與色胺酸（Tryptophan，密碼子 UGG）各自只擁有 1 組密碼子。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam09_q03",
+      "number": 3,
+      "question": "[A. 文字填空題 3] The ____________ hypothesis stated the third codon position and the 5' anticodon position experience some flexibility in the geometry of their hydrogen bonding thus allows some tRNAs to recognize more one codon.",
+      "options": [],
+      "answer": "wobble（搖擺假說，Wobble hypothesis）",
+      "key_trigger": "看到「密碼子第 3 位（3' 端）對反密碼子 5' 第 1 位氫鍵幾何具彈性、使單一 tRNA 可辨識多種密碼子」→ 秒填 wobble！",
+      "explanation": "本題屬轉譯解碼機制（Ch.28，未收錄於目前上傳之講義檔）。Crick 提出的搖擺假說（Wobble hypothesis）指出 mRNA 密碼子第 3 個鹼基與 tRNA 反密碼子 5' 端第 1 個鹼基（如 Inosine, I）配對時容許非典型氫鍵幾何，因此細胞不需備齊 61 種不同反密碼子的 tRNA 即可解讀所有有義密碼子。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam09_q04",
+      "number": 4,
+      "question": "[A. 文字填空題 4] tRNAs bear the same amino acid but have different anticodons are called ____________ tRNAs.",
+      "options": [],
+      "answer": "isoaccepting（或 isoacceptor，同功受體 tRNA）",
+      "key_trigger": "攜帶「相同胺基酸」但擁有「不同反密碼子」的一群 tRNA 稱為 isoaccepting tRNAs！",
+      "explanation": "本題屬 tRNA 與胺醯基合成酶辨識章節（Ch.28，未收錄於目前上傳之講義檔）。同一種胺醯-tRNA 合成酶可辨識並將同一種胺基酸裝載到數種具有不同反密碼子的同功受體 tRNA（isoaccepting tRNAs）上。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam09_q05",
+      "number": 5,
+      "question": "[A. 文字填空題 5] The three remaining codons: ____________, ____________ and ____________ are termination codons, or stop codons.",
+      "options": [],
+      "answer": "UAA, UAG, UGA",
+      "key_trigger": "三大終止密碼子必背鐵三角：UAA、UAG、UGA（千萬別把起始密碼子 AUG 或色胺酸 UGG 寫進去）！",
+      "explanation": "本題屬標準遺傳密碼表（Ch.28，未收錄於目前上傳之講義檔）。64 組密碼子扣除 61 組有義密碼子後，剩餘的 UAA（ochre）、UAG（amber）與 UGA（opal）不對應任何標準胺基酸，由釋放因子（Release factors）辨識以終止轉譯（注意題目問的是 mRNA codons，請寫 U 而非 DNA 的 T）。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam09_q06",
+      "number": 6,
+      "question": "[A. 文字填空題 6] Method for determining whether a nucleic acid sequence is a gene: By computer scanning for the presence or absence of specific start or stop codons. DNA sequences that may be transcribed or translated are referred to as ____________.",
+      "options": [],
+      "answer": "open reading frames（或 open reading frame / ORFs，開放閱讀框）",
+      "key_trigger": "講義 Ch.27 第 8 頁原文照搬挖空！「電腦掃描起始與終止密碼子所找出可能被轉錄／轉譯的區段」＝ open reading frames (ORFs)！",
+      "explanation": "完全對應 Ch.27 講義第 8 頁：利用電腦程式掃描特定起始與終止密碼子之間無中斷的潛在編碼區段，稱為開放閱讀框（open reading frames, ORFs）；講義並提醒單靠電腦掃描 ORF 容易「高估（overestimate）」基因數量。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c03",
+      "linked_page_ref": "第 7-9 頁"
+    },
+    {
+      "id": "exam09_q07",
+      "number": 7,
+      "question": "[A. 文字填空題 7] ____________s is segments of DNA sequence that are located upstream or downstream of a promoter. A single gene may have more than one ____________ functionally associated with it. (Same answers)",
+      "options": [],
+      "answer": "Enhancer / enhancer（強化子／增強子；第一格字首大寫 Enhancer 接字尾 s 成 Enhancers，第二格單數 enhancer）",
+      "key_trigger": "位於啟動子上游或下游皆可、單一基因可擁有多個的順式調控 DNA 序列（`-er` 結尾）＝ Enhancer！",
+      "explanation": "完全對應 Ch.27 講義第 35 頁原文：「Enhancers: segments of DNA sequence that are located upstream or downstream of a promoter. A single gene may have more than one enhancer functionally associated with it.」",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c11",
+      "linked_page_ref": "第 35-39 頁"
+    },
+    {
+      "id": "exam09_q08",
+      "number": 8,
+      "question": "[A. 文字填空題 8] The proteins that bind to enhancers are commonly called ____________.",
+      "options": [],
+      "answer": "activators（活化子蛋白）",
+      "key_trigger": "講義 `-er`（DNA 序列）配 `-or`（蛋白質）口訣：結合在 enhancer 上的蛋白質就叫 activators！",
+      "explanation": "完全對應 Ch.27 講義第 35 頁原文：「The proteins that bind to enhancers are commonly called activators.」活化子結合強化子後，可藉由 DNA 彎曲與 Mediator 複合體搭橋促進 RNA 聚合酶起始轉錄。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c11",
+      "linked_page_ref": "第 35-39 頁"
+    },
+    {
+      "id": "exam09_q09",
+      "number": 9,
+      "question": "[A. 文字填空題 9] A gene may have associated silencer sequences that bind proteins known as ____________.",
+      "options": [],
+      "answer": "repressors（抑制子蛋白）",
+      "key_trigger": "同樣套用 `-er` 配 `-or`：結合在 silencer（沉默子序列）上抑制轉錄的蛋白質叫做 repressors！",
+      "explanation": "完全對應 Ch.27 講義第 35 頁原文：「A gene may have associated silencer sequences that bind proteins known as repressors.」",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c11",
+      "linked_page_ref": "第 35-39 頁"
+    },
+    {
+      "id": "exam09_q10",
+      "number": 10,
+      "question": "[A. 文字填空題 10] ____________ contains a protein that act as a reverse transcriptase and a short piece of RNA that act as a template.",
+      "options": [],
+      "answer": "Telomerase（端粒酶）",
+      "key_trigger": "自帶「反轉錄酶活性蛋白（TERT）」＋「內建短段 RNA 模板（TERC）」的核糖核蛋白酵素 ＝ Telomerase（端粒酶）！",
+      "explanation": "本題屬真核線性染色體末端複製章節（Ch.25，未收錄於目前上傳之講義檔）。端粒酶（Telomerase）是一種特殊的核糖核蛋白（RNP），內部自備一段與端粒重複序列互補的短 RNA 作為模板，並利用其蛋白質次單元的反轉錄酶活性延長染色體 3' 端，解決線性 DNA 複製末端縮短問題。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam09_q11",
+      "number": 11,
+      "question": "[A. 文字填空題 11] ____________ DNA consists of arrays of tandemly repeating sequences that are widely present (>30%) in the genome.",
+      "options": [],
+      "answer": "Satellite（衛星 DNA，Satellite DNA）",
+      "key_trigger": "講義 Ch.24 第 14 頁第一句原文挖空！看到「arrays of tandemly repeating sequences」＋「>30% in the genome」→ 秒填 Satellite！",
+      "explanation": "完全對應 Ch.24 講義第 14 頁原文：「Satellite DNA consists of arrays of tandemly repeating sequences that are widely present (>30%) in the genome.」因其鹼基組成偏向使浮力密度異於主體 DNA，在密度梯度離心時於主帶旁形成衛星副帶而得名。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c04",
+      "linked_page_ref": "第 14-17 頁"
+    },
+    {
+      "id": "exam09_q12",
+      "number": 12,
+      "question": "[A. 文字填空題 12] Although popularly satellite DNA is thought to be part of ____________ or ____________ which occupy the genome but have no effect on the fitness of an organism, recent studies show several distinct biological functions.",
+      "options": [],
+      "answer": "junk DNA 與 selfish DNA（垃圾 DNA 與自私 DNA）",
+      "key_trigger": "講義 Ch.24 第 18 頁原文雙空格！衛星 DNA 過去常被誤認為無功能的「junk DNA」或「selfish DNA」！",
+      "explanation": "完全對應 Ch.24 講義第 18 頁原文：「Although popularly satellite DNA is thought to be part of \"junk DNA\" or \"selfish DNA\", which occupy the genome, having no effect on the fitness of an organism, recent studies show several distinct biological functions.」（如維持著絲粒與端粒結構、參與異染色質調控及作為 DNA 指紋鑑定標記）。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c05",
+      "linked_page_ref": "第 18-21 頁"
+    },
+    {
+      "id": "exam09_q13",
+      "number": 13,
+      "question": "[B. 圖片填空題 1] What enzyme catalyzes the binding of a specific amino acid with a specific tRNA?\n反應式：Amino acid + tRNA + ATP → Aminoacyl-tRNA + AMP + PPi",
+      "options": [],
+      "answer": "aminoacyl-tRNA synthetase（胺醯-tRNA 合成酶）",
+      "key_trigger": "消耗 ATP 釋出 AMP + PPi、把特定胺基酸共價接上專屬 tRNA 3'-CCA 末端的酵素 ＝ aminoacyl-tRNA synthetase！",
+      "explanation": "本題屬蛋白質轉譯活化步驟（Ch.28，未收錄於目前上傳之講義檔）。Aminoacyl-tRNA synthetase 先以 ATP 活化胺基酸形成 aminoacyl-AMP（釋出 PPi），再將胺醯基轉移至對應 tRNA 3' 端腺苷酸上，是確保遺傳密碼正確翻譯成胺基酸的關鍵守門員。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam09_q14",
+      "number": 14,
+      "question": "[B. 圖片填空題 2] 點突變三種類型判讀（由原始密碼子 UCA [Codon for serine] 突變）：\n• A（UCA → UAA [Termination codon]）：____________ mutation\n• B（UCA → UCU [Codon for serine]）：____________ mutation\n• C（UCA → CCA [Codon for proline]）：____________ mutation",
+      "options": [],
+      "answer": "A: nonsense（無義突變）；B: silent（靜默突變／同義突變 synonymous）；C: missense（錯義突變）",
+      "key_trigger": "點突變看圖秒殺三口訣：變終止密碼子叫「nonsense（無義）」、胺基酸沒變叫「silent（靜默）」、換成別種胺基酸叫「missense（錯義）」！",
+      "explanation": "本題屬點突變對轉譯影響分類（Ch.25/Ch.28，未收錄於目前上傳之講義檔）：\n• A（UCA 絲胺酸 → UAA 終止密碼子）：提前產生終止訊號導致多胜肽截短，為 nonsense mutation。\n• B（UCA 絲胺酸 → UCU 仍為絲胺酸）：因密碼子簡併性未改變胺基酸序列，為 silent mutation。\n• C（UCA 絲胺酸 → CCA 脯胺酸）：改編碼為另一種胺基酸，為 missense mutation。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam09_q15",
+      "number": 15,
+      "question": "[B. 圖片填空題 3] The ____________ deals with the detailed residue-by-residue transfer of sequential information. It states that such information cannot be transferred back from protein to either protein or nucleic acid.（附 DNA replication / transcription / reverse transcription / RNA replication / translation 訊息流向圖）",
+      "options": [],
+      "answer": "central dogma（分子生物學中心法則，Central dogma of molecular biology）",
+      "key_trigger": "講義 Ch.27 第 2–3 頁原圖與 Crick 原文定義！看到「cannot be transferred back from protein to either protein or nucleic acid」→ 秒填 central dogma！",
+      "explanation": "完全對應 Ch.27 講義第 2–3 頁圖表與定義：分子生物學中心法則（Central dogma）描述核酸與蛋白質間逐一殘基對應的序列資訊傳遞，並明確指出序列資訊一旦進入蛋白質，便無法再逆向傳回蛋白質或核酸。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c01",
+      "linked_page_ref": "第 1-4 頁"
+    },
+    {
+      "id": "exam09_q16",
+      "number": 16,
+      "question": "[B. 圖片填空題 4] The following figure shows the process of ____________ formation during gene expression.（附雙股 DNA 局部解開、Coding strand / Template strand / Short RNA-DNA helix 示意圖）",
+      "options": [],
+      "answer": "transcription bubble（轉錄泡泡）",
+      "key_trigger": "講義 Ch.27 第 18 頁全中文標註原圖！雙股 DNA 局部撐開約 18 bp 供 RNA 聚合酶合成短段 RNA-DNA 雜合螺旋的構造 ＝ transcription bubble！",
+      "explanation": "完全對應 Ch.27 講義第 18 頁圖題與內容：轉錄進行時雙股 DNA 局部解旋形成約 18 bp 的轉錄泡泡（transcription bubble），下方股為實際配對的 Template strand（anti-sense strand），上方股為序列與 mRNA 對應（T 換 U）的 Coding strand（sense strand）。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c06",
+      "linked_page_ref": "第 16-18 頁"
+    },
+    {
+      "id": "exam09_q17",
+      "number": 17,
+      "question": "[B. 圖片填空題 5] In E. coli transcription, ____________ protein associates with the complex, facilitating the transition of RNA polymerase into the elongation. (Tips: a. NusA / b. ρ(Rho) protein / c. TBP / d. TFIIB / e. RRF / f. SecA)",
+      "options": [
+        "A. NusA (原卷代號 a)",
+        "B. ρ(Rho) protein (原卷代號 b)",
+        "C. TBP (原卷代號 c)",
+        "D. TFIIB (原卷代號 d)",
+        "E. RRF (原卷代號 e)",
+        "F. SecA (原卷代號 f)"
+      ],
+      "answer": "A",
+      "key_trigger": "原核大腸桿菌脫離啟動子進入延長期的交接口訣：「σ 因子下車、NusA 蛋白上車（a. NusA）」！",
+      "explanation": "完全對應 Ch.27 講義第 19 頁紅箭頭重點（原卷填 `a` 或 `NusA`）：大腸桿菌轉錄起始完成脫離啟動子（promoter clearance）時，σ 次單元離開核心酶，改由 NusA protein 結合上複合體，協助 RNA 聚合酶順利進入穩定的延長期（elongation）。",
+      "distractor_analysis": [
+        {
+          "option": "B",
+          "reason": "ρ (Rho) protein 為原核 Rho 依賴型「轉錄終止」因子（消耗 ATP 解離轉錄本），並非起始轉入延長的因子。"
+        },
+        {
+          "option": "C, D",
+          "reason": "TBP（TATA-binding protein）與 TFIIB 皆為「真核生物」轉錄起始前複合體（PIC）的通用轉錄因子，不存在於大腸桿菌轉錄系統。"
+        },
+        {
+          "option": "E, F",
+          "reason": "RRF（核糖體回收因子）參與轉譯終止後核糖體拆解；SecA 參與細菌蛋白質跨膜分泌運輸，皆與轉錄延長無關。"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c07",
+      "linked_page_ref": "第 19-20 頁"
+    },
+    {
+      "id": "exam09_q18",
+      "number": 18,
+      "question": "[B. 圖片填空題 6] The CTD is phosphorylated during initiation. ____________ escapes the promoter. (Tips: a. RNA polymerase I / b. RNA polymerase II / c. RNA polymerase III / d. RNA polymerase IV)",
+      "options": [
+        "A. RNA polymerase I (原卷代號 a)",
+        "B. RNA polymerase II (原卷代號 b)",
+        "C. RNA polymerase III (原卷代號 c)",
+        "D. RNA polymerase IV (原卷代號 d)"
+      ],
+      "answer": "B",
+      "key_trigger": "擁有獨特羧基端重複尾巴（CTD）且靠「CTD 磷酸化」彈射脫離啟動子的真核聚合酶 ＝ RNA polymerase II（b）！",
+      "explanation": "完全對應 Ch.27 講義第 20 頁原圖與紅箭頭考點（原卷填 `b` 或 `RNA polymerase II`）：真核生物負責轉錄 mRNA 的 RNA polymerase II 在起始階段其 CTD（C-terminal domain）會被大量磷酸化（圖中尾巴標示多個 P），藉此擺脫啟動子上的起始複合體進入 Elongation complex。",
+      "distractor_analysis": [
+        {
+          "option": "A, C, D",
+          "reason": "Pol I（合成 28S/18S/5.8S rRNA）、Pol III（合成 tRNA 與 5S rRNA）與植物特有之 Pol IV 皆不具備 Pol II 特有的 CTD 磷酸化脫離啟動子機制。"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c07",
+      "linked_page_ref": "第 19-20 頁"
+    },
+    {
+      "id": "exam09_q19",
+      "number": 19,
+      "question": "[B. 圖片填空題 7] After the newly synthesized RNA leaves the polymerase, what is the name of the structure?（大括號指向 3' 端 UUUUUUU-OH 前方富含 G≡C 自我回折配對的立體結構）",
+      "options": [],
+      "answer": "stem-loop structure（或 GC-rich stem-loop / hairpin structure，莖環結構／髮夾結構）",
+      "key_trigger": "講義 Ch.27 第 22 頁原核自發性轉錄終止原圖！前方富含 G-C 回折成硬桿加圓環、後方拖一串 UUUUUUU 的煞車構造 ＝ stem-loop（莖環／髮夾結構）！",
+      "explanation": "完全對應 Ch.27 講義第 22 頁：原核非依賴 Rho 之內在轉錄終止子（intrinsic terminator）轉錄出的新生 RNA 會藉由反向重複序列自我互補配對，摺疊出富含 G-C 的穩定莖環結構（GC-rich stem-loop / hairpin），迫使 RNA 聚合酶暫停並讓後方脆弱的 rU-dA 配對斷裂釋出轉錄本。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c08",
+      "linked_page_ref": "第 21-25 頁"
+    },
+    {
+      "id": "exam09_q20",
+      "number": 20,
+      "question": "[B. 圖片填空題 8] What is the name of enzyme in figure?（圖題：Repair of Guanine Alkylation；圖示酵素 MGMT 以自身 Cysteine 接收鳥嘌呤 O⁶ 上的 -CH₃ 後即走向降解且作為轉錄活化子）",
+      "options": [],
+      "answer": "O6-methylguanine-DNA methyltransferase（簡稱 MGMT；亦稱 O6-alkylguanine-DNA alkyltransferase，O⁶-甲基鳥嘌呤-DNA 甲基轉移酶）",
+      "key_trigger": "圖中圓球已直接印出縮寫提示「MGMT」！全名就是把受質跟動作拼起來：O6-methylguanine-DNA methyltransferase（自殺式直接修復酵素）！",
+      "explanation": "本題屬 DNA 損傷直接修復章節（Ch.25，未收錄於目前上傳之講義檔）。鳥嘌呤 6 號氧被異常甲基化形成 O⁶-methylguanine 時，MGMT（O⁶-methylguanine-DNA methyltransferase）會將該甲基不可逆地轉移到自身活性位點的半胱胺酸（Cysteine）硫原子上，使鳥嘌呤瞬間還原；而裝了甲基的 MGMT 無法重複催化（故嚴格來說不符催化劑重複使用定義），隨即走向降解並充當轉錄活化子誘導細胞合成更多修復酶。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam09_q21",
+      "number": 21,
+      "question": "[B. 配合題 9] ____________ Repair（圖示：偵測到 damaged nucleotide 先以 helicase 把雙股打開 → endonuclease 切下含錯誤核苷酸位置一整段約 30 個核苷酸片段 → DNA polymerase 補齊並由 DNA ligase 連結完成修復）",
+      "options": [
+        "A. Direct repair (原卷代號 a)",
+        "B. Nucleotide excision repair (原卷代號 b)",
+        "C. Base excision repair (原卷代號 c)",
+        "D. Daughter strand gap repair (原卷代號 d)",
+        "E. Translesion synthesis (原卷代號 e)",
+        "F. Double strand break repair (原卷代號 f)"
+      ],
+      "answer": "B",
+      "key_trigger": "看到圖上關鍵中文提示「切到含錯誤核苷酸位置一整段約 30 個核苷酸片段」→ 整段寡核苷酸挖掉重補就是 Nucleotide excision repair（NER，b）！",
+      "explanation": "本題屬 DNA 修復機制比較（Ch.25，未收錄於目前上傳之講義檔；原卷填 `b` 或 `Nucleotide excision repair`）。核苷酸切除修復（NER）專門處理造成雙螺旋扭曲的龐大損傷（如嘧啶二聚體），先以螺旋酶解開雙股，再由內切酶於損傷兩側下刀移除一整段寡核苷酸（原核約 12–13 nt、真核約 24–30 nt），最後由 DNA 聚合酶填補與連接酶封口。",
+      "distractor_analysis": [
+        {
+          "option": "C",
+          "reason": "Base excision repair（鹼基切除修復，BER）是先由 DNA glycosylase 單獨切掉「1 顆受損鹼基」產生 AP 位點，而非一次切下約 30 nt 的長片段。"
+        },
+        {
+          "option": "A, D, E, F",
+          "reason": "Direct repair 不切磷酸雙酯骨架；Daughter strand gap repair 動用同源重組；Translesion synthesis 以容錯聚合酶硬跨損傷；Double strand break repair 修復雙股同時斷裂。"
+        }
+      ],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam09_q22",
+      "number": 22,
+      "question": "[B. 配合題 10] ____________ Repair（圖示：複製叉遇模板損傷跳過留下子股缺口 → RecA, RecF, RecO, RecR, SSB 介導股交換重組 → RuvA, RuvB, RuvC 解開交叉並由 DNA polymerase, ligase 補齊缺口）",
+      "options": [
+        "A. Direct repair (原卷代號 a)",
+        "B. Nucleotide excision repair (原卷代號 b)",
+        "C. Base excision repair (原卷代號 c)",
+        "D. Daughter strand gap repair (原卷代號 d)",
+        "E. Translesion synthesis (原卷代號 e)",
+        "F. Double strand break repair (原卷代號 f)"
+      ],
+      "answer": "D",
+      "key_trigger": "看到複製叉留下單股缺口＋同源重組天團「RecA/RecFOR ＋ RuvABC」進場救援 → 秒選 Daughter strand gap repair（子股缺口修復，d）！",
+      "explanation": "本題屬複製後重組修復機制（Ch.25，未收錄於目前上傳之講義檔；原卷填 `d` 或 `Daughter strand gap repair`）。當複製叉遇到未及時修復的模板損傷而跳過時，會在新生子股留下單股缺口（daughter-strand gap）；細菌動用 RecA、RecFOR 與 RuvABC 同源重組系統，向另一條完好的姊妹雙股借用正確互補股填平缺口。",
+      "distractor_analysis": [
+        {
+          "option": "E",
+          "reason": "Translesion synthesis（跨損傷合成）是由低保真度 DNA Pol IV / Pol V（SOS 反應）直接跨越損傷處硬填鹼基，不經 RecA/RuvABC 同源重組。"
+        }
+      ],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam09_q23",
+      "number": 23,
+      "question": "[B. 配合題 11] ____________ Repair（圖示：雙股 DNA 完全斷開成兩截 → 1. Ku 蛋白質辨識雙股斷裂處並附著協助對正 alignment → 2. nuclease, polymerase 修整補齊 → 3. ligase 完成斷片銜接）",
+      "options": [
+        "A. Direct repair (原卷代號 a)",
+        "B. Nucleotide excision repair (原卷代號 b)",
+        "C. Base excision repair (原卷代號 c)",
+        "D. Daughter strand gap repair (原卷代號 d)",
+        "E. Translesion synthesis (原卷代號 e)",
+        "F. Double strand break repair (原卷代號 f)"
+      ],
+      "answer": "F",
+      "key_trigger": "圖中步驟 1 白紙黑字寫著「Ku 蛋白質會辨識雙股 DNA 的斷裂處」！雙股齊斷＋Ku 蛋白對正黏回 ＝ Double strand break repair（f）！",
+      "explanation": "本題屬雙股斷裂之非同源末端接合（NHEJ）修復（Ch.25，未收錄於目前上傳之講義檔；原卷填 `f` 或 `Double strand break repair`）。當雙股 DNA 遭遇游離輻射等造成雙股同時斷裂時，Ku70/Ku80 異二聚體會率先夾住兩端斷口對齊，經核酸酶修邊與聚合酶填補後由 DNA ligase 完成接合。",
+      "distractor_analysis": [
+        {
+          "option": "A, B, C, D, E",
+          "reason": "其餘五種機制皆針對單股上的鹼基修飾、單股切除或複製缺口，唯有 f 專責處理雙股骨架同時斷開且由標誌性 Ku 蛋白啟動。"
+        }
+      ],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam09_q24",
+      "number": 24,
+      "question": "[B. 圖片填空題 12] 真核／複製叉酵素構造標示圖填空：\n• A（兩條引線指向上方已解開之單股模板 DNA 上一排深色圓球蛋白）：____________\n• B（引線指向複製叉最右方、螺旋酶前方環抱母股雙螺旋之圓筒狀酵素）：____________",
+      "options": [],
+      "answer": "A: Single-strand binding proteins（SSB，單股 DNA 結合蛋白；真核細胞亦稱 RPA）\nB: Topoisomerase（拓撲異構酶；原核亦稱 DNA gyrase）",
+      "key_trigger": "順著引線看清楚指到哪裡！A 的兩條線指著「貼在單股裸露 DNA 上防回黏的一排小圓珠」＝ SSB（單股結合蛋白）；B 指著「走在螺旋酶前面幫雙螺旋洩壓解超螺旋的套環」＝ Topoisomerase（拓撲異構酶）！",
+      "explanation": "本題屬 DNA 複製叉複合體分工（Ch.25，未收錄於目前上傳之講義檔）：\n• A：Helicase（螺旋酶）解開雙股後，單股 DNA 結合蛋白（Single-strand binding proteins, SSB；真核對應蛋白為 Replication Protein A, RPA）會立即覆蓋裸露單股，防止單股自我回折配對或遭核酸酶降解。\n• B：螺旋酶快速往前推進會在前方未解開的母股雙螺旋累積正超螺旋扭力，必須靠前方的 Topoisomerase（拓撲異構酶）切開再接回骨架以釋放超螺旋張力。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam09_q25",
+      "number": 25,
+      "question": "[B. 圖片填空題 13] called ____________.（圖示：replisome 往左移動，上方 5' Leading strand 連續合成，下方 3' Lagging strand 由多個「Synthesis start from RNA primer」的不連續短箭頭片段［標號 13］組成）",
+      "options": [],
+      "answer": "Okazaki fragments（岡崎片段）",
+      "key_trigger": "延遲股（Lagging strand）上每一段由 RNA 引子起頭、背離複製叉方向不連續合成的短 DNA 片段 ＝ Okazaki fragments（岡崎片段）！",
+      "explanation": "本題屬半不連續 DNA 複製機制（Ch.25，未收錄於目前上傳之講義檔）。由於所有 DNA 聚合酶皆只能沿 5' → 3' 方向延伸，與複製叉移動方向相反的延遲股（Lagging strand）必須每隔一段距離重新合成一段 RNA primer，分段合成出許多短鏈 DNA，稱為岡崎片段（Okazaki fragments）。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam09_q26",
+      "number": 26,
+      "question": "[B. 圖片填空題 14] 14. ____________:cytosine（圖示：左側雙環嘌呤以 C6=O、N1-H、C2-NH₂ 與右側胞嘧啶 C 形成 3 條氫鍵配對）",
+      "options": [],
+      "answer": "guanine（鳥嘌呤，G）",
+      "key_trigger": "講義 Ch.4 第 14 頁左半邊原圖！跟胞嘧啶（cytosine）牽起標準 3 條氫鍵的雙環嘌呤 ＝ guanine！",
+      "explanation": "完全對應 Ch.4 講義第 12 頁與第 14 頁：鳥嘌呤（guanine, G）為 2-胺基-6-酮基嘌呤，與胞嘧啶（cytosine, C）之間形成 3 個穩定的氫鍵（G≡C）。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c04",
+      "linked_page_ref": "第 11-14 頁"
+    },
+    {
+      "id": "exam09_q27",
+      "number": 27,
+      "question": "[B. 圖片填空題 15] 15. ____________:thymine（高頻陷阱題！請仔細觀察圖中左側雙環嘌呤：除了上方 C6-NH₂ 與中間 N1 外，最下方 C2 位置也帶有一個 -NH₂，與右側胸腺嘧啶 T 總共形成了「3 條」虛線氫鍵！）",
+      "options": [],
+      "answer": "2-aminoadenine（代號 Z，又稱 2,6-diaminopurine，2-胺基腺嘌呤）",
+      "key_trigger": "全卷最狠視覺陷阱！千萬別瞄到 `:thymine` 就無腦寫 adenine——數一下中間虛線居然有「3 條氫鍵」！這是 Ch.4 第 14 頁噬菌體特殊鹼基原圖：C2 多掛一顆胺基的「2-aminoadenine（Z）」！",
+      "explanation": "完全對應 Ch.4 講義第 14 頁原圖（原圖下方圖說即為 `guanine:cytosine` 對照 `2-aminoadenine:thymine`）！一般 adenine（A）在 C2 位置沒有胺基，只能與 thymine（T）形成 2 條氫鍵；而某些噬菌體為強化雙股穩定度並躲避宿主限制酶切割，以 `2-aminoadenine`（簡稱 Z）取代 A，其 C2 上的 `-NH₂` 恰好與 T 下方原本閒置的 `C2=O` 補上第 3 條氫鍵！",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c04",
+      "linked_page_ref": "第 11-14 頁"
+    },
+    {
+      "id": "exam09_q28",
+      "number": 28,
+      "question": "[B. 圖片填空題 16] 限制酶末端比較圖：上方 PstI 切割 5'-CTGCAG-3' 產生 3' protruding ends（16. ____________ end）；下方 EcoRV 切割 5'-GATATC-3' 產生 Blunt end。",
+      "options": [],
+      "answer": "sticky（或 cohesive / overhanging，黏性末端／突出末端）",
+      "key_trigger": "對比下方 EcoRV 對齊切出的「Blunt end（平端）」，上方 PstI 錯開切出單股突出的末端就叫「sticky end（或 cohesive / overhanging end，黏性末端）」！",
+      "explanation": "完全對應 Ch.24 講義第 51–52 頁：第二型限制酶錯開切割雙股對稱迴文序列（如 PstI 切在 `CTGCA↓G` 留下 3' 突出端）時，產生的單股突出端可與互補末端藉氫鍵黏合，故稱為 sticky end（亦稱 cohesive end 或 overhanging end）。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c15",
+      "linked_page_ref": "第 51-54 頁"
+    }
+  ]
+}
