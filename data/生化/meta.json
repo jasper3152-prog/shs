@@ -1,6 +1,6 @@
 {
   "subject": "生化",
-  "updated_at": "2026-12-13T10:16:39",
+  "updated_at": "2026-12-13T10:19:27",
   "chapters": [
     {
       "id": "ch01",
@@ -82,6 +82,13 @@
       "source_file": "108-1生物化學期末考(A).pdf",
       "file": "exam07.json",
       "question_count": 15
+    },
+    {
+      "id": "exam08",
+      "title": "112 學年度 生物化學期末小考（陳曄老師課堂挖空與手繪問答全解）",
+      "source_file": "112 生物化學期末小考.pdf",
+      "file": "exam08.json",
+      "question_count": 14
     }
   ],
   "graph": {

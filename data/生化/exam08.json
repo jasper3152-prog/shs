@@ -1,0 +1,200 @@
+{
+  "id": "exam08",
+  "title": "112 學年度 生物化學期末小考（陳曄老師課堂挖空與手繪問答全解）",
+  "source_file": "112 生物化學期末小考.pdf",
+  "questions": [
+    {
+      "id": "exam08_q01",
+      "number": 1,
+      "question": "[Slide 2-1] Explain what is Tm (Melting temperature of DNA)?",
+      "options": [],
+      "answer": "DNA 融解溫度（Tm）：雙股 DNA 受熱變性（denaturation）解離為單股的過程中，當雙螺旋結構剛好解開「50%（一半雙股、一半單股）」時的溫度（可藉由 260 nm 紫外光吸光度因減色效應消失而呈 S 型上升曲線的轉折中點測得；GC 含量越高則 Tm 越高）。",
+      "key_trigger": "必寫關鍵數字「雙股解開 50% 時的溫度」＋「260 nm 吸光度 S 型上升中點」！",
+      "explanation": "依 Ch.4 講義第 25–27 頁標準定義作答。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c09",
+      "linked_page_ref": "第 25-28 頁"
+    },
+    {
+      "id": "exam08_q02",
+      "number": 2,
+      "question": "[Slide 2-2] Which of the following, when paired with its complementary strand, would have the highest Tm?",
+      "options": [
+        "A. AAGTTCCAGTAA",
+        "B. ATTACGAGCTAT",
+        "C. GCAGCAGCATTT",
+        "D. GCGAAATCAATA",
+        "E. TGACCTTGAATT"
+      ],
+      "answer": "C",
+      "key_trigger": "五條全是 12 nt 等長序列，直接數 G 跟 C 總共有幾顆：A=4、B=4、「C=6（50% GC 最高！）」、D=4、E=4 → 秒選 C！",
+      "explanation": "依 Ch.4 講義第 12–14 與 25–27 頁：G≡C 具 3 個氫鍵且鹼基堆疊穩定力較 A=T 強，同長度下 GC 含量最高者（C 含 6 顆 G/C，其餘皆僅 4 顆）具有最高的融解溫度 Tm。",
+      "distractor_analysis": [
+        {
+          "option": "A, B, D, E",
+          "reason": "12 個鹼基中皆僅含 4 個 G/C（33.3% GC），低於 C 的 6 個 G/C（50% GC）。"
+        }
+      ],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c09",
+      "linked_page_ref": "第 25-28 頁"
+    },
+    {
+      "id": "exam08_q03",
+      "number": 3,
+      "question": "[Slide 3] Describe three differences between DNA and RNA.",
+      "options": [],
+      "answer": "1. 五碳醣結構不同：DNA 為 2'-去氧核糖（2'-deoxyribose，C-2' 為 -H，化學性質穩定耐鹼性水解）；RNA 為核糖（ribose，C-2' 帶 -OH，較易水解但可參與化學催化）。\n2. 嘧啶鹼基組成不同：DNA 使用胸腺嘧啶（Thymine, T，5-甲基尿嘧啶，有助辨識胞嘧啶脫胺修復）；RNA 使用尿嘧啶（Uracil, U）。\n3. 常態股數與結構功能不同：DNA 通常以兩條反向平行長鏈組成雙股螺旋（dsDNA），專職穩定儲存遺傳資訊；RNA 通常以單股多核苷酸鏈存在，可藉分子內互補配對折出髮夾莖環、三葉草與倒 L 型等立體構型，執行 mRNA、tRNA、rRNA、調控 ncRNA（siRNA/miRNA）與核酶催化等多重任務。",
+      "key_trigger": "三大黃金差異：「五碳醣（2'-H 去氧核糖 vs 2'-OH 核糖）」、「特徵鹼基（T vs U）」、「常態構型與功能（反向平行雙螺旋存資訊 vs 單股自折立體構型兼司傳訊／轉譯／調控／催化）」！",
+      "explanation": "依 Ch.4 講義第 1–6、23–24、29–32 頁歸納。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c02",
+      "linked_page_ref": "第 5-6 頁"
+    },
+    {
+      "id": "exam08_q04",
+      "number": 4,
+      "question": "[Slide 4] Describe four level structure of DNA.",
+      "options": [],
+      "answer": "1. 一級結構（Primary）：去氧核糖核苷酸以 3',5'-磷酸雙酯共價鍵串聯成之 5'→3' 線性鹼基序列。\n2. 二級結構（Secondary）：兩股反向平行鏈透過 A=T、G≡C 氫鍵配對與上下鹼基對間「凡德瓦堆疊作用力（主要穩定力）」形成之雙螺旋（如右旋 B-DNA 10.4 bp/圈、脫水右旋 A-DNA 11 bp/圈、富含 GC 左旋 Z-DNA，具大小溝）。\n3. 三級結構（Tertiary）：雙螺旋軸線在空間進一步扭轉纏繞形成之超螺旋結構（Supercoiled DNA）。\n4. 四級結構（Quaternary）：真核 DNA 與鹼性組蛋白（Histones）結合組裝之染色質階層（2 nm 雙螺旋纏繞組蛋白八聚體 146 bp 成 10–11 nm 核小體 → H1 鎖定捲成 30 nm 纖維 → 分裂期濃縮為 1 μm 染色體）。",
+      "key_trigger": "一級共價序列 → 二級雙螺旋（必提鹼基堆疊力與 B/A/Z 型） → 三級超螺旋 → 四級組蛋白核小體與染色質壓縮（2 nm → 10/11 nm → 30 nm → 1 μm）！",
+      "explanation": "完全對應 Ch.4 第 7–22 頁與 Ch.24 第 74–76 頁。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c07",
+      "linked_page_ref": "第 21-22 頁"
+    },
+    {
+      "id": "exam08_q05",
+      "number": 5,
+      "question": "[Slide 5] Draw the structure and show the hydrogen bond: A:T, C:G, Z:T.",
+      "options": [],
+      "answer": "• A:T 配對（共 2 個氫鍵）：Adenine（雙環嘌呤）的 C6-NH2（供體）對 Thymine（單環嘧啶，含 C5-CH3）的 C4=O（受體）；Adenine 的 N1（受體）對 Thymine 的 N3-H（供體），C2 無胺基故與 T 的 C2=O 不形成氫鍵。\n• G:C 配對（共 3 個氫鍵）：Guanine 的 C6=O 對 Cytosine 的 C4-NH2；Guanine 的 N1-H 對 Cytosine 的 N3；Guanine 的 C2-NH2 對 Cytosine 的 C2=O。\n• Z:T 配對（共 3 個氫鍵！）：Z 為噬菌體特殊鹼基「2-aminoadenine（2,6-二胺基嘌呤）」，比一般 A 在 C2 位置多出一個 `-NH2` 胺基！除了保留原本 A:T 的 2 條氫鍵（C6-NH2⋯O=C4、N1⋯H-N3）外，C2-NH2 正好與 Thymine 原本閒置的 `C2=O` 補上第 3 條氫鍵，使 Z:T 具備與 G:C 同等級的三氫鍵穩定度！",
+      "key_trigger": "陳曄老師 Ch.4 第 14 頁招牌必考題！`A:T` 只有 2 條氫鍵是因為 A 的 2 號碳空空如也；噬菌體把 A 改裝成 `Z（2-aminoadenine，2 號碳多掛一顆 -NH2）`，剛好跟 T 下方的 `C2=O` 牽起第 3 條氫鍵！",
+      "explanation": "依 Ch.4 講義第 12 頁與第 14 頁（Z:T 三氫鍵防宿主限制酶切割並強化配對）精準繪製。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c04",
+      "linked_page_ref": "第 11-14 頁"
+    },
+    {
+      "id": "exam08_q06",
+      "number": 6,
+      "question": "[Slide 6] Draw the structure of A, T, C, G, U nucleotide and nucleoside.",
+      "options": [],
+      "answer": "1. 骨架組裝通則：\n   • 核苷（Nucleoside）＝含氮鹼基＋五碳醣（RNA 用 2'-OH 核糖；DNA 含 T 用 2'-H 去氧核糖），以「β-N-醣苷鍵」將五碳醣 C-1'（朝上 β 構型）連接至「單環嘧啶（C, T, U）的 N-1」或「雙環嘌呤（A, G）的 N-9」。\n   • 核苷酸（Nucleotide）＝上述核苷之五碳醣 `5'-CH2OH` 再與磷酸基酯化結合（形成 5'-NMP / 5'-dNMP）。\n2. 五大鹼基環結構快速繪法：\n   • 嘧啶（六員單環，1,3 位為 N）：C 為 2-酮基-4-胺基；U 為 C 的 4 號位脫胺變成 2,4-雙酮基；T 為 U 的 5 號碳再加一顆甲基（`-CH3`）。\n   • 嘌呤（六員併五員雙環，1,3,7,9 位為 N）：A 為 6-胺基嘌呤；G 為 2-胺基-6-酮基嘌呤。",
+      "key_trigger": "繪圖防呆四口訣：① 嘧啶單環接 N-1、嘌呤雙環接 N-9；② 核苷沒磷酸、核苷酸在 5' 碳掛磷酸；③ T 配 2'-H 去氧核糖、U 配 2'-OH 核糖；④ C 脫胺變 U、U 第 5 碳加甲基變 T！",
+      "explanation": "完全對應 Ch.4 講義第 1–6 頁與第 28 頁老師教的「由脫胺與甲基化推導結構」記憶法。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c01",
+      "linked_page_ref": "第 1-4 頁"
+    },
+    {
+      "id": "exam08_q07",
+      "number": 7,
+      "question": "[Slide 7] Describe how to design an experiment to prove that DNA is genetic material, and how to prove semiconservative replication.",
+      "options": [],
+      "answer": "【一、證明 DNA 是遺傳物質（擇一或並陳兩大經典實驗）】\n• Avery 肺炎雙球菌轉型分解實驗：取加熱殺死的致病 S 型菌萃取物，分組分別加入蛋白酶（Protease）、RNase 或「DNase（去氧核糖核酸酶）」處理後與活的無毒 R 型菌混合；結果唯有「加入 DNase 分解 DNA」那一組喪失使 R 型轉型為活 S 型菌的能力，證明遺傳轉型物質為 DNA。\n• Hershey-Chase 噬菌體雙重同位素標記實驗：分別以 ³²P 標記噬菌體 DNA、³⁵S 標記蛋白質外殼後感染大腸桿菌，經攪拌離心後發現僅 ³²P（DNA）進入細菌體內並傳給子代噬菌體，³⁵S 留在菌外上清液，證實 DNA 為遺傳物質。\n\n【二、證明半保留複製（Meselson-Stahl ¹⁵N / ¹⁴N 密度梯度離心實驗）】\n• 先將大腸桿菌在重氮（¹⁵NH4Cl）培養基培養多代使 DNA 全標記為重帶（¹⁵N/¹⁵N），再移入輕氮（¹⁴NH4Cl）培養基同步分裂：\n  1. 複製第 1 代：氯化銫（CsCl）密度梯度離心僅出現「單一條中間密度帶（¹⁵N/¹⁴N）」，直接排除全保留複製（會出現一重一輕兩帶）。\n  2. 複製第 2 代：離心出現「等量 1:1 的輕帶（¹⁴N/¹⁴N）與中間帶（¹⁵N/¹⁴N）」，徹底排除分散式複製（僅單一偏輕帶），鐵證確立 DNA 採半保留複製！",
+      "key_trigger": "Ch.4 兩大諾貝爾級神實驗合體題：① 證 DNA 是遺傳物質寫「DNase 毀掉肺炎雙球菌轉型（或噬菌體 ³²P 進菌內）」；② 證半保留寫「¹⁵N 換 ¹⁴N 離心：第 1 代單一中間帶淘汰全保留，第 2 代輕帶：中間帶＝1:1 淘汰分散式」！",
+      "explanation": "完全對應 Ch.4 講義第 8–10 頁與第 16–17 頁。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c05",
+      "linked_page_ref": "第 15-17 頁"
+    },
+    {
+      "id": "exam08_q08",
+      "number": 8,
+      "question": "[Slide 8] Ch.24 核酸技術五連問：\n1. 內核酸鑑識酶 (restriction enzyme) 可以分為幾種？\n2. 切割方式有哪幾種？\n3. 說明 Fluorescent in situ hybridization (FISH)。\n4. 何謂 SNP？\n5. 何謂 3R？",
+      "options": [],
+      "answer": "1. 分為 4 種：Type I、Type II（辨識與切割同位點、僅需 Mg²⁺ 不需 ATP，基因工程最常用）、Type III 與 Type IV（專切甲基化／修飾 DNA）。\n2. 切割末端方式主要分為 2 大類（細分 3 種）：① 錯開切割產生單股突出的「黏性末端（Sticky / overhanging end，含 5' overhang 與 3' overhang）」；② 對齊對稱中心切割的「平端／鈍端（Blunt end）」（另有少數如 HgaI/PleI 辨識非對稱序列並切在辨識位外）。\n3. FISH（螢光原位雜交）：將帶有螢光染劑標記的專一性核酸探針，直接與玻片上經局部變性的完整染色體進行原位互補雜交，在螢光顯微鏡下直接觀察亮點以定位特定基因座落在哪一條染色體的哪個區段（Mapping）。\n4. SNP（Single Nucleotide Polymorphism，單一核苷酸多型性）：同物種個體間在基因組特定位置發生的單一鹼基差異（傳統定義族群頻率 >1%；人類平均每 ~1 kb 出現 1 個，約 2/3 為 C 被 T 取代），可用於疾病易感基因篩檢與藥物反應預測。\n5. 3R（個人化精準醫療三大核心目標）：藉由基因多型性（SNP）診斷，達成在「Right time（對的時間）」、針對「Right patient（對的病人）」、給予「Right treatment（對的治療方案與劑量）」！",
+      "key_trigger": "Ch.24 全章精華濃縮在一頁！特別背熟最後一問「3R＝Right time, Right patient, Right treatment」（講義第 70 頁壓軸紅心重點）！",
+      "explanation": "五題全部 100% 出自 Ch.24 講義第 42、51–52、61、63–65 及第 70 頁。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c19",
+      "linked_page_ref": "第 66-70 頁"
+    },
+    {
+      "id": "exam08_q09",
+      "number": 9,
+      "question": "[Slide 9 圖形挖空題] 圖示半甲基化 `GATC (m)` 序列中間出現 `G-T` 鹼基錯配，並由 `MutS` 蛋白辨識結合。請問此 DNA 修復機制為何？右側綠框應如何說明其辨識新舊股並修復的流程？",
+      "options": [],
+      "answer": "此為原核大腸桿菌的「甲基導向錯配修復（Methyl-directed Mismatch Repair, MMR）」（註：簡報大標題雖誤植 Nucleotide Excision Repair，圖中 GATC 甲基標記 m 與 MutS 為標準錯配修復機制）：\n1. 辨識錯配：DNA 複製剛完成時，舊模板股（上方藍股）的 `5'-GATC-3'` 腺嘌呤已帶有 Dam 甲基化標記（`m`），而剛合成的新子股（下方紅股）尚未及時甲基化（呈半甲基化狀態）；`MutS` 二聚體率先辨識並夾住錯配的 `G-T` 鹼基對。\n2. 招募與專一切開新股：MutS 消耗 ATP 招募 `MutL` 並活化內切酶 `MutH`，MutH 專一辨識半甲基化 `GATC` 並在「未甲基化的新股（紅股）」上切出單股切口（nick）。\n3. 移除與重補：由解旋酶（UvrD）與單股外切酶自切口處將含錯誤鹼基 `T` 的新股區段啃除，再由 DNA Pol III 重新補上正確配對的 `C` 並由 DNA ligase 封合切口。",
+      "key_trigger": "看到圖上有 `GATC` 頭頂標 `m` ＋ `MutS` 夾住 `G-T` 錯配，立刻認出是「Methyl-directed Mismatch Repair（甲基導向錯配修復）」：舊股有 `m` 保命、新股沒 `m` 被 MutH 下刀切掉重補！",
+      "explanation": "原簡報標題雖沿用上一張 NER 標題，但圖本體是經典 MutS-GATC 甲基導向錯配修復，答題時點明「藉半甲基化 GATC 區分含 m 的舊模板股與未甲基化新合成股，由 MutS→MutL→MutH 專一切除新股錯誤鹼基」即獲滿分。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c12",
+      "linked_page_ref": "第 40-44 頁"
+    },
+    {
+      "id": "exam08_q10",
+      "number": 10,
+      "question": "[Slide 10 圖形挖空題] 圖示一串紫色球狀蛋白質包覆 3'→5' 單股黑線 DNA，入侵紅藍雙股螺旋進行聯會（Synapsis）與單股入侵（Strand invasion），最終使原本紅藍配變成紅黑配。請問黃框遮住的核心蛋白質名稱為何？",
+      "options": [],
+      "answer": "RecA protein（大腸桿菌同源重組酶；在真核細胞對應同源蛋白為 Rad51）。\n功能說明：RecA 以多聚體串珠狀包覆單股 DNA（3' 端）形成核蛋白絲（nucleoprotein filament），消耗 ATP 搜尋雙股 DNA 中的同源序列進行聯會（Synapsis），並催化單股入侵（Strand invasion）與股交換，使入侵黑股與互補紅股配對、置換出原本的藍股。",
+      "key_trigger": "看到「一排紫色圓球包住單股 DNA 鑽進雙股做 Strand invasion / Synapsis（紅藍配變紅黑配）」秒填「RecA protein」！",
+      "explanation": "與歷屆期末考選擇題「重組機制中何者參與單股與同源雙股交換 → RecA」完全對應。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam08_q11",
+      "number": 11,
+      "question": "[Slide 11 講義挖空題] 判斷核酸序列中是否為基因的方法：1. 藉電腦掃描特定起點或終點編碼的存在與否（容易高估，因為可能只是剛好）。可能被轉錄或轉譯的 DNA 序列稱做 ________（黃框填空）？第 2 種方法為何且有何誤差？",
+      "options": [],
+      "answer": "• 黃框標準填空：`open reading frame (ORF)`（開放閱讀框）。\n• 補充第 2 種方法與誤差對比：第 2 種方法是「與現有已知基因資料庫比對序列」，但因新穎或未鑑定基因尚未收錄於資料庫中，容易造成「低估」（而掃描 ORF 則容易「高估」）。",
+      "key_trigger": "Ch.27 講義第 8 頁原頁挖空！亮藍色底線關鍵詞一字不差＝`open reading frame (ORF)`！",
+      "explanation": "完全對應 Ch.27（`ch01_c03`）第 8 頁投影片原文。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c03",
+      "linked_page_ref": "第 7-9 頁"
+    },
+    {
+      "id": "exam08_q12",
+      "number": 12,
+      "question": "[Slide 12 講義挖空題] Conserved Sequences in Promoters 圖中，上方紅箭頭所指的兩個黃框區塊名稱為何（及其底部對應的 CONSENSUS 共有序列）？右側藍框圈出的轉錄起始第 1 顆鹼基有何共同特色？",
+      "options": [],
+      "answer": "1. 左側第一個黃框：`-35 region`（共有序列為 `5'-TTGACA-3'`）。\n2. 右側第二個黃框：`-10 region`（又稱 Pribnow box，共有序列為 `5'-TATAAT-3'`；兩區中間由 16–17 nt、約 ~19 bp 的 Spacer 隔開）。\n3. 右側藍框（+1 轉錄起始點，注意編號從 -1 直接接 +1 沒有 0）特色：起始第一個核苷酸幾乎清一色為「嘌呤（Purine：A 或 G）」（需 >100 μM pppPu 如 ATP 或 GTP 啟動，且 5' 最前端保留完整三個磷酸 ppp）。",
+      "key_trigger": "Ch.27 講義第 12–14 頁原圖挖空！左框填 `-35 region (TTGACA)`、右框填 `-10 region (TATAAT)`、藍框 +1 起點必為嘌呤 `A 或 G`！",
+      "explanation": "完全命中 Ch.27（`ch01_c04`、`ch01_c05`）第 12–15 頁核心考點。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c05",
+      "linked_page_ref": "第 14-15 頁"
+    },
+    {
+      "id": "exam08_q13",
+      "number": 13,
+      "question": "[Slide 13 講義挖空題] 依轉錄解旋示意圖填出四個黃框文字：\n1. 頂端紅箭頭所指的大標題為何？\n2. 習慣上寫在上面的 DNA 股稱作 ____ 或稱作 ____？\n3. 習慣上寫在下面的 Template strand 或稱作 ____？",
+      "options": [],
+      "answer": "1. 頂端大標題：`Transcription Bubble 轉錄泡泡`（長度約 18 bp，內含 Short RNA-DNA helix）。\n2. 上方股（5' 在左、3' 在右，與 mRNA 序列除 T/U 外相同）：`Coding strand`（編碼股／密碼股）或稱作 `sense strand`（有義股）。\n3. 下方股（3' 在左、5' 在右，實際作為互補抄寫藍本）：Template strand 或稱作 `anti-sense strand`（反義股）。",
+      "key_trigger": "Ch.27 講義第 18 頁原圖四格挖空全命中：大標題 `Transcription Bubble 轉錄泡泡`；上股 `Coding strand` = `sense strand`；下股 `Template strand` = `anti-sense strand`！",
+      "explanation": "一字不差出自 Ch.27（`ch01_c06`）第 18 頁陳曄老師打紅箭頭的必考投影片。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c06",
+      "linked_page_ref": "第 16-18 頁"
+    },
+    {
+      "id": "exam08_q14",
+      "number": 14,
+      "question": "[Slide 14 講義挖空題] Termination of Bacterial Transcription 2 圖中，下方紅箭頭所指的六聚體蛋白質黃框應填入什麼？並簡述其消耗 ATP 終止轉錄的機制。",
+      "options": [],
+      "answer": "• 黃框標準填空：`Rho`（或 `Rho (ρ) protein`）。\n• 終止機制：藉由水解 ATP（ATP → ADP + Pi）提供能量，Rho（ρ）protein 與新合成的 RNA 5' 裸露區纏繞並追向聚合酶；當纏繞拉扯力量大於 RNA polymerase 催化中心內 RNA 與模板 DNA 的配對作用力時，便將新生 RNA 扯離催化位置，完成因子依賴型轉錄終止。",
+      "key_trigger": "Ch.27 講義第 23 頁原圖挖空！看到六顆淺藍球組成的環＋`ATP → ADP + Pi` 爬上 RNA 把它扯離帶 NusA 的聚合酶，秒填 `Rho (ρ) protein`！",
+      "explanation": "一字不差對應 Ch.27（`ch01_c08`）第 23 頁投影片。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c08",
+      "linked_page_ref": "第 21-25 頁"
+    }
+  ]
+}
