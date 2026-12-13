@@ -441,8 +441,9 @@
 
       // 考卷狀態
       const [selectedExamId, setSelectedExamId] = useState("");
-      const [examMode, setExamMode] = useState("quiz"); // quiz | review
-      const [userAnswers, setUserAnswers] = useState({}); // { qId: 'A' }
+      const [userAnswers, setUserAnswers] = useState({}); // { `${subjectId}::${examId}::${qId}`: 'A' }
+      const [userNotes, setUserNotes] = useState({}); // { `${subjectId}::${examId}::${qId}`: '...' }
+      const [revealedQuestions, setRevealedQuestions] = useState({}); // { `${subjectId}::${examId}::${qId}`: true }
 
       // 全範圍矩陣搜尋
       const [matrixSearch, setMatrixSearch] = useState("");
@@ -726,13 +727,16 @@
                 {activeTab === "exam" && (
                   <ExamTab
                     meta={meta}
+                    currentSubjectId={currentSubjectId}
                     selectedExamId={selectedExamId}
                     setSelectedExamId={setSelectedExamId}
                     examData={currentExamData}
-                    examMode={examMode}
-                    setExamMode={setExamMode}
                     userAnswers={userAnswers}
                     setUserAnswers={setUserAnswers}
+                    userNotes={userNotes}
+                    setUserNotes={setUserNotes}
+                    revealedQuestions={revealedQuestions}
+                    setRevealedQuestions={setRevealedQuestions}
                     onJumpToLecture={jumpToConceptInLecture}
                   />
                 )}
@@ -1880,13 +1884,16 @@
     // -------------------------------------------------------------------------
     function ExamTab({
       meta,
+      currentSubjectId,
       selectedExamId,
       setSelectedExamId,
       examData,
-      examMode,
-      setExamMode,
       userAnswers,
       setUserAnswers,
+      userNotes,
+      setUserNotes,
+      revealedQuestions,
+      setRevealedQuestions,
       onJumpToLecture,
     }) {
       const exams = meta.exams || [];
@@ -1895,23 +1902,87 @@
       }
 
       const questions = examData?.questions || [];
+      const examKeyPrefix = `${currentSubjectId}::${selectedExamId}::`;
+      const getQKey = (qId) => `${examKeyPrefix}${qId}`;
 
       const handleSelectOption = (qId, optText) => {
-        if (examMode !== "quiz") return;
         const letter = optText.trim().charAt(0).toUpperCase();
-        setUserAnswers((prev) => ({ ...prev, [qId]: letter }));
+        const key = getQKey(qId);
+        setUserAnswers((prev) => ({ ...prev, [key]: letter }));
+      };
+
+      const handleNoteChange = (qId, value) => {
+        const key = getQKey(qId);
+        setUserNotes((prev) => ({ ...prev, [key]: value }));
+      };
+
+      const toggleQuestionReveal = (qId) => {
+        const key = getQKey(qId);
+        setRevealedQuestions((prev) => ({ ...prev, [key]: !prev[key] }));
+      };
+
+      const allRevealed =
+        questions.length > 0 && questions.every((q) => Boolean(revealedQuestions[getQKey(q.id)]));
+
+      const handleToggleAllReveal = () => {
+        const nextVal = !allRevealed;
+        setRevealedQuestions((prev) => {
+          const next = { ...prev };
+          questions.forEach((q) => {
+            next[getQKey(q.id)] = nextVal;
+          });
+          return next;
+        });
+      };
+
+      const answeredCount = questions.reduce((acc, q) => {
+        const key = getQKey(q.id);
+        const isMC = q.options && q.options.length > 0;
+        if (isMC ? Boolean(userAnswers[key]) : Boolean((userNotes[key] || "").trim())) {
+          return acc + 1;
+        }
+        return acc;
+      }, 0);
+
+      const hasAnyProgress =
+        answeredCount > 0 || questions.some((q) => Boolean(revealedQuestions[getQKey(q.id)]));
+
+      const handleClearAll = () => {
+        setUserAnswers((prev) => {
+          const next = { ...prev };
+          Object.keys(next).forEach((k) => {
+            if (k.startsWith(examKeyPrefix)) delete next[k];
+          });
+          return next;
+        });
+        setUserNotes((prev) => {
+          const next = { ...prev };
+          Object.keys(next).forEach((k) => {
+            if (k.startsWith(examKeyPrefix)) delete next[k];
+          });
+          return next;
+        });
+        setRevealedQuestions((prev) => {
+          const next = { ...prev };
+          Object.keys(next).forEach((k) => {
+            if (k.startsWith(examKeyPrefix)) delete next[k];
+          });
+          return next;
+        });
       };
 
       return (
         <div className="space-y-5 max-w-4xl mx-auto">
-          {/* 頂部控制列 */}
-          <div className="flex flex-wrap items-center justify-between gap-3 border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] px-4 py-3">
-            <div className="flex items-center gap-3">
-              <span className="text-xs font-semibold text-stone-500 dark:text-zinc-400">選擇考卷：</span>
+          {/* 頂部浮動控制列 (Sticky) */}
+          <div className="sticky top-[99px] z-20 flex flex-wrap items-center justify-between gap-3 border border-stone-200 dark:border-zinc-800 rounded-lg bg-white/95 dark:bg-[#222222]/95 backdrop-blur-md shadow-sm px-4 py-3">
+            <div className="flex flex-wrap items-center gap-2.5 min-w-0">
+              <span className="text-xs font-semibold text-stone-500 dark:text-zinc-400 shrink-0">
+                選擇考卷：
+              </span>
               <select
                 value={selectedExamId}
                 onChange={(e) => setSelectedExamId(e.target.value)}
-                className="bg-[#FBFBF9] dark:bg-zinc-900 border border-stone-200 dark:border-zinc-700 rounded-md px-2.5 py-1 text-sm focus:outline-none"
+                className="bg-[#FBFBF9] dark:bg-zinc-900 border border-stone-200 dark:border-zinc-700 rounded-md px-2.5 py-1 text-sm focus:outline-none max-w-[260px] sm:max-w-sm truncate"
               >
                 {exams.map((ex) => (
                   <option key={ex.id} value={ex.id}>
@@ -1919,29 +1990,41 @@
                   </option>
                 ))}
               </select>
+              {questions.length > 0 && (
+                <span className="text-xs font-mono px-2 py-0.5 rounded bg-stone-100 dark:bg-zinc-800 text-stone-500 dark:text-zinc-400">
+                  已作答 {answeredCount} / {questions.length}
+                </span>
+              )}
             </div>
 
-            {/* 自我測驗 vs 名師檢討切換 */}
-            <div className="inline-flex rounded-md border border-stone-200 dark:border-zinc-700 p-0.5 bg-stone-100/70 dark:bg-zinc-900">
+            {/* 全部顯示/隱藏解答 ＋ 清除全部作答 */}
+            <div className="flex items-center gap-2">
               <button
-                onClick={() => setExamMode("quiz")}
-                className={`px-3 py-1 text-xs font-medium rounded transition-colors ${
-                  examMode === "quiz"
-                    ? "bg-white dark:bg-zinc-800 text-stone-900 dark:text-zinc-100 shadow-sm"
-                    : "text-stone-500 dark:text-zinc-400"
+                type="button"
+                onClick={handleClearAll}
+                disabled={!hasAnyProgress}
+                className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-md border transition-colors ${
+                  hasAnyProgress
+                    ? "border-stone-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 hover:bg-stone-100 dark:hover:bg-zinc-800 text-stone-700 dark:text-zinc-200"
+                    : "border-stone-200/70 dark:border-zinc-800 text-stone-400 dark:text-zinc-600 cursor-not-allowed"
                 }`}
               >
-                自我測驗模式
+                <Icon name="RotateCcw" className="w-3.5 h-3.5" />
+                <span>清除全部作答</span>
               </button>
+
               <button
-                onClick={() => setExamMode("review")}
-                className={`px-3 py-1 text-xs font-medium rounded transition-colors ${
-                  examMode === "review"
-                    ? "bg-white dark:bg-zinc-800 text-stone-900 dark:text-zinc-100 shadow-sm"
-                    : "text-stone-500 dark:text-zinc-400"
+                type="button"
+                onClick={handleToggleAllReveal}
+                disabled={questions.length === 0}
+                className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-md border transition-colors ${
+                  allRevealed
+                    ? "border-stone-900 dark:border-zinc-100 bg-stone-900 dark:bg-zinc-100 text-white dark:text-zinc-900"
+                    : "border-stone-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 hover:bg-stone-100 dark:hover:bg-zinc-800 text-stone-700 dark:text-zinc-200"
                 }`}
               >
-                名師檢討模式
+                <Icon name={allRevealed ? "EyeOff" : "Eye"} className="w-3.5 h-3.5" />
+                <span>{allRevealed ? "全部隱藏解答" : "全部顯示解答"}</span>
               </button>
             </div>
           </div>
@@ -1952,8 +2035,11 @@
           ) : (
             <div className="space-y-4">
               {questions.map((q) => {
-                const chosen = userAnswers[q.id];
-                const isReview = examMode === "review";
+                const key = getQKey(q.id);
+                const chosen = userAnswers[key];
+                const noteValue = userNotes[key] || "";
+                const isRevealed = Boolean(revealedQuestions[key]);
+                const isMC = q.options && q.options.length > 0;
                 const ansLetter = (q.answer || "").trim().charAt(0).toUpperCase();
 
                 return (
@@ -1968,10 +2054,21 @@
                         </span>
                         {q.question}
                       </h3>
+                      {isMC && isRevealed && chosen && (
+                        <span
+                          className={`shrink-0 text-xs font-semibold px-2 py-0.5 rounded ${
+                            chosen === ansLetter
+                              ? "bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-200"
+                              : "bg-rose-100 dark:bg-rose-900/50 text-rose-800 dark:text-rose-200"
+                          }`}
+                        >
+                          {chosen === ansLetter ? "✓ 答對" : "✗ 答錯"}
+                        </span>
+                      )}
                     </div>
 
-                    {/* 選項 */}
-                    {q.options && q.options.length > 0 && (
+                    {/* 選擇題：可點擊選項卡片 */}
+                    {isMC ? (
                       <div className="space-y-2">
                         {q.options.map((opt, oIdx) => {
                           const letter = opt.trim().charAt(0).toUpperCase();
@@ -1980,13 +2077,16 @@
 
                           let styleClass =
                             "border-stone-200 dark:border-zinc-800 hover:bg-stone-50 dark:hover:bg-zinc-800/50";
-                          if (isReview) {
+                          if (isRevealed) {
                             if (isCorrect) {
                               styleClass =
-                                "border-emerald-500/70 bg-emerald-50/60 dark:bg-emerald-950/30 text-emerald-900 dark:text-emerald-200 font-medium";
+                                "border-emerald-500/80 bg-emerald-50/70 dark:bg-emerald-950/35 text-emerald-900 dark:text-emerald-200 font-medium";
                             } else if (isSelected && !isCorrect) {
                               styleClass =
-                                "border-rose-400/70 bg-rose-50/60 dark:bg-rose-950/30 text-rose-900 dark:text-rose-200";
+                                "border-rose-400/80 bg-rose-50/70 dark:bg-rose-950/35 text-rose-900 dark:text-rose-200";
+                            } else {
+                              styleClass =
+                                "border-stone-200/80 dark:border-zinc-800/80 opacity-75 hover:opacity-100";
                             }
                           } else if (isSelected) {
                             styleClass =
@@ -1996,24 +2096,81 @@
                           return (
                             <button
                               key={oIdx}
+                              type="button"
                               onClick={() => handleSelectOption(q.id, opt)}
-                              className={`w-full text-left px-3.5 py-2.5 rounded-md border text-sm transition-colors ${styleClass}`}
+                              className={`w-full flex items-center justify-between gap-3 text-left px-3.5 py-2.5 rounded-md border text-sm transition-colors ${styleClass}`}
                             >
-                              {opt}
+                              <span>{opt}</span>
+                              {isRevealed ? (
+                                isCorrect ? (
+                                  <span className="shrink-0 text-xs font-semibold text-emerald-700 dark:text-emerald-300">
+                                    {isSelected ? "✓ 你的選擇（正解）" : "✓ 正確答案"}
+                                  </span>
+                                ) : isSelected ? (
+                                  <span className="shrink-0 text-xs font-semibold text-rose-600 dark:text-rose-300">
+                                    ✗ 你的選擇
+                                  </span>
+                                ) : null
+                              ) : isSelected ? (
+                                <span className="shrink-0 text-xs font-medium text-stone-600 dark:text-zinc-300">
+                                  已選
+                                </span>
+                              ) : null}
                             </button>
                           );
                         })}
                       </div>
+                    ) : (
+                      /* 非選擇題：簡答／申論／計算題作答與筆記輸入框 */
+                      <div>
+                        <textarea
+                          rows={3}
+                          value={noteValue}
+                          onChange={(e) => handleNoteChange(q.id, e.target.value)}
+                          placeholder="在此輸入你的作答或筆記..."
+                          className="w-full rounded-md border border-stone-200 dark:border-zinc-700 bg-[#FBFBF9] dark:bg-[#191919] px-3.5 py-2.5 text-sm text-stone-800 dark:text-zinc-200 placeholder:text-stone-400 dark:placeholder:text-zinc-500 focus:outline-none focus:ring-1 focus:ring-stone-400 dark:focus:ring-zinc-500 resize-y min-h-[84px] leading-relaxed transition-colors"
+                        />
+                      </div>
                     )}
 
-                    {/* 名師檢討詳解區 */}
-                    {isReview && (
+                    {/* 單題獨立操作列：顯示/隱藏解答 ＋ 考點來源跳轉 */}
+                    <div className="pt-1 flex flex-wrap items-center justify-between gap-2">
+                      <button
+                        type="button"
+                        onClick={() => toggleQuestionReveal(q.id)}
+                        className={`inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-md border transition-colors ${
+                          isRevealed
+                            ? "border-stone-800 dark:border-zinc-200 bg-stone-900 dark:bg-zinc-100 text-white dark:text-zinc-900"
+                            : "border-stone-200 dark:border-zinc-700 bg-[#FBFBF9] dark:bg-zinc-900 hover:bg-stone-100 dark:hover:bg-zinc-800 text-stone-700 dark:text-zinc-200"
+                        }`}
+                      >
+                        <Icon name={isRevealed ? "EyeOff" : "Eye"} className="w-3.5 h-3.5" />
+                        <span>{isRevealed ? "隱藏解答" : "顯示解答"}</span>
+                      </button>
+
+                      {q.linked_chapter_id && (
+                        <button
+                          type="button"
+                          onClick={() =>
+                            onJumpToLecture(q.linked_chapter_id, q.linked_concept_id)
+                          }
+                          className="inline-flex items-center gap-1 text-xs font-medium px-2.5 py-1.5 rounded-md border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800 text-stone-600 dark:text-zinc-300 transition-colors"
+                        >
+                          <span>
+                            考點來源 {q.linked_page_ref ? `(${q.linked_page_ref})` : ""} ↗
+                          </span>
+                        </button>
+                      )}
+                    </div>
+
+                    {/* 單題展開：名師檢討詳解區 */}
+                    {isRevealed && (
                       <div className="border-t border-stone-100 dark:border-zinc-800 pt-4 space-y-3">
                         <div className="flex flex-wrap items-center gap-2 text-xs">
-                          <span className="px-2 py-0.5 rounded bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-200 font-semibold">
+                          <span className="px-2.5 py-1 rounded bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-200 font-semibold whitespace-pre-line leading-relaxed">
                             標準答案：{q.answer}
                           </span>
-                          {chosen && (
+                          {isMC && chosen && (
                             <span className="text-stone-500 dark:text-zinc-400">
                               （你的作答：{chosen} {chosen === ansLetter ? "✓ 正確" : "✗ 待加強"}）
                             </span>
@@ -2030,7 +2187,7 @@
                         )}
 
                         {q.explanation && (
-                          <div className="text-sm text-stone-700 dark:text-zinc-300 leading-relaxed">
+                          <div className="text-sm text-stone-700 dark:text-zinc-300 leading-relaxed whitespace-pre-line">
                             <span className="font-semibold text-stone-900 dark:text-zinc-100">
                               講義範圍內推導：
                             </span>
@@ -2055,22 +2212,6 @@
                             </ul>
                           </div>
                         )}
-                      </div>
-                    )}
-
-                    {/* 考點來源跳轉按鈕 */}
-                    {q.linked_chapter_id && (
-                      <div className="pt-1 flex justify-end">
-                        <button
-                          onClick={() =>
-                            onJumpToLecture(q.linked_chapter_id, q.linked_concept_id)
-                          }
-                          className="inline-flex items-center gap-1 text-xs font-medium px-2.5 py-1.5 rounded-md border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800 text-stone-600 dark:text-zinc-300 transition-colors"
-                        >
-                          <span>
-                            考點來源 {q.linked_page_ref ? `(${q.linked_page_ref})` : ""} ↗
-                          </span>
-                        </button>
                       </div>
                     )}
                   </article>
