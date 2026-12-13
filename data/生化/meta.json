@@ -1,6 +1,6 @@
 {
   "subject": "生化",
-  "updated_at": "2026-12-13T10:24:57",
+  "updated_at": "2026-12-13T10:28:48",
   "chapters": [
     {
       "id": "ch01",
@@ -96,6 +96,13 @@
       "source_file": "112-1 生物化學期末考HSU.pdf",
       "file": "exam09.json",
       "question_count": 28
+    },
+    {
+      "id": "exam10",
+      "title": "114-1 生物化學期末考（陳曄老師 35 題全問答／繪圖／限制圖譜膠片推導詳解）",
+      "source_file": "114-1生物化學期末考.pdf",
+      "file": "exam10.json",
+      "question_count": 35
     }
   ],
   "graph": {
