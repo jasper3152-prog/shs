@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:25:36",
+  "generated_at": "2026-12-13T15:27:18",
   "subjects": [
     {
       "id": "生化",
@@ -14,7 +14,7 @@
       "name": "細菌",
       "meta_path": "data/細菌/meta.json",
       "chapter_count": 5,
-      "exam_count": 3,
+      "exam_count": 4,
       "concept_count": 43
     }
   ]

@@ -1,0 +1,769 @@
+{
+  "id": "exam04",
+  "title": "114 學年度植物細菌學期末考與名師詳解",
+  "source_file": "114年植物細菌學期末考.pdf",
+  "questions": [
+    {
+      "id": "exam04_q01",
+      "number": 1,
+      "question": "[單選題 1 (3 pt.)] 下列何者是正確的？",
+      "options": [
+        "A. Xylella 屬目前只有一個物種",
+        "B. Xylella fastidiosa 能夠引起 Pierce's disease",
+        "C. Xylella 主要由木蝨 (psyllids) 媒介傳播",
+        "D. Xylella 在蟲體內常可擴散到唾腺"
+      ],
+      "answer": "B",
+      "key_trigger": "Xylella 家族考點四連掃：① 有 **fastidiosa 與 taiwanensis** 兩個種以上；② *X. fastidiosa* 造成 **葡萄皮爾斯病**；③ 由食木質部的 **尖頭葉蟬／沫蟬／蟬** 傳播（不是木蝨）；④ 只黏在 **前腸**，不到唾腺！",
+      "explanation": "依 Part 8（ch03_c04, ch03_c07）推導：葡萄皮爾斯病（Pierce's disease）是由 Xylella fastidiosa（特別是 subsp. fastidiosa）引起的木質部導管堵塞病害，故 (B) 正確。台灣另已命名獨立物種 Xylella taiwanensis（故 A 錯）；媒介為吸食木質部汁液的尖頭葉蟬、沫蟬與蟬而非吸食韌皮部的木蝨（故 C 錯）；屬非循環前腸定殖型，不穿透腸壁進入血淋巴或唾腺（故 D 錯）。",
+      "distractor_analysis": [
+        {
+          "option": "A",
+          "reason": "除了廣為人知的 Xylella fastidiosa 之外，還包含台灣命名的梨葉緣焦枯病菌 Xylella taiwanensis（Su et al., 2016）。"
+        },
+        {
+          "option": "C",
+          "reason": "木蝨（psyllids）主要吸食韌皮部，傳播 Candidatus Liberibacter；Xylella 是由食木質部的尖頭葉蟬與沫蟬傳播。"
+        },
+        {
+          "option": "D",
+          "reason": "Xylella 只定殖在蟲體前腸表面，無潛伏期亦不擴散進入血淋巴與唾腺。"
+        }
+      ],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c04",
+      "linked_page_ref": "第 8 頁"
+    },
+    {
+      "id": "exam04_q02",
+      "number": 2,
+      "question": "[單選題 2 (3 pt.)] Xylella taiwanensis 特徵不包括下列何者？",
+      "options": [
+        "A. 為 Gram-negative bacteria",
+        "B. 感染植物後主要分佈於木質部",
+        "C. 可透過昆蟲媒介傳播",
+        "D. 為引起 Pierce's disease of grape 之主要病原菌"
+      ],
+      "answer": "D",
+      "key_trigger": "看到 **Xylella taiwanensis** 立刻配對 **梨葉緣焦枯病（Pear leaf scorch, PLS）**！葡萄皮爾斯病（Pierce's disease）才是 *Xylella fastidiosa* subsp. *fastidiosa*！",
+      "explanation": "依 Part 8（ch03_c03, ch03_c04, ch03_c10）第 8、24–27 頁推導：Xylella taiwanensis 屬於革蘭氏陰性木質部專一性細菌，在台灣可透過木質部取食昆蟲（如白邊大葉蟬 Kolla paulula、嗜菊短頭脊沫蟬等媒介研究）傳播，但它引起的是「梨葉緣焦枯病（Pear leaf scorch）」，而非葡萄皮爾斯病。",
+      "distractor_analysis": [
+        {
+          "option": "A",
+          "reason": "Xylella 屬全體皆屬 γ-變形菌綱黃單胞菌科之革蘭氏陰性細菌。"
+        },
+        {
+          "option": "B",
+          "reason": "定殖並堵塞梨樹葉柄與枝條的木質部導管，造成葉緣焦枯。"
+        },
+        {
+          "option": "C",
+          "reason": "與其他 Xylella 相同，可藉由木質部取食之半翅目昆蟲媒介及嫁接傳播。"
+        }
+      ],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c10",
+      "linked_page_ref": "第 24-27 頁"
+    },
+    {
+      "id": "exam04_q03",
+      "number": 3,
+      "question": "[單選題 3 (3 pt.)] 在臺灣，引起柑橘黃龍病的細菌物種主要為",
+      "options": [
+        "A. ‘Candidatus Liberibacter africanus’",
+        "B. ‘Ca. Liberibacter solanacearum’",
+        "C. ‘Ca. Liberibacter americanus’",
+        "D. ‘Ca. Liberibacter asiaticus’"
+      ],
+      "answer": "D",
+      "key_trigger": "台灣屬於亞洲且媒介是 **亞洲柑橘木蝨 Diaphorina citri**，黃龍病主要病原當然就是亞洲種 **‘Ca. Liberibacter asiaticus’（CLas）**！",
+      "explanation": "依 Part 6（ch01_c04）第 9–11 頁推導：全球柑橘黃龍病主要由三個韌皮部桿菌物種引起，其中亞洲與臺灣（亦擴及美洲等地）最主要、耐熱性最高且由亞洲柑橘木蝨傳播的是 Candidatus Liberibacter asiaticus（CLas）。",
+      "distractor_analysis": [
+        {
+          "option": "A",
+          "reason": "非洲種（CLaf）主要分佈於非洲與阿拉伯半島，較耐涼，由非洲柑橘木蝨 Trioza erytreae 傳播。"
+        },
+        {
+          "option": "B",
+          "reason": "CLso（Lso）主要引起馬鈴薯斑馬紋病（Zebra chip）與胡蘿蔔等作物病害，目前尚未在台灣發生報導。"
+        },
+        {
+          "option": "C",
+          "reason": "美洲種（CLam）發現於巴西聖保羅，並非台灣主要黃龍病菌。"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c04",
+      "linked_page_ref": "第 8-11 頁"
+    },
+    {
+      "id": "exam04_q04",
+      "number": 4,
+      "question": "[單選題 4 (3 pt.)] 下列有關 Erwinia amylovora 的敘述何者是錯誤的？",
+      "options": [
+        "A. 為臺灣的常見病原細菌",
+        "B. 在感染植物後，無法引起嚴重軟腐病徵",
+        "C. 細胞呈桿狀",
+        "D. 可產生胞外多醣體",
+        "E. 可藉由授粉者媒介傳播"
+      ],
+      "answer": "A",
+      "key_trigger": "梨與蘋果火傷病菌 *Erwinia amylovora* 在台灣是 **重要檢疫病害（目前台灣並未發生，更非常見病菌）**！另外記住它「**是非軟腐型壞死性 Erwinia**、桿狀、產 **amylovoran/levan 多醣**、靠 **蜜蜂授粉昆蟲** 在花柱頭繁殖傳播」！",
+      "explanation": "依 Part 9（ch04_c06, ch04_c07）第 13–18 頁推導：Erwinia amylovora 是非軟腐型壞死性歐文氏菌（B 正確）、革蘭氏陰性桿菌（C 正確）、產生毒力胞外多醣 amylovoran 與 levan（D 正確）、春季於花柱頭增殖後由蜜蜂等授粉昆蟲傳播（E 正確）；在台灣屬於嚴格防範入侵的重大檢疫病原，並非台灣常見病原細菌（故 A 錯誤）。",
+      "distractor_analysis": [
+        {
+          "option": "B",
+          "reason": "講義第 13 頁明確定義 Erwinia amylovora 屬於 'Non-soft rot / necrogenic erwinias'，不會像 Pectobacterium 那樣造成嚴重組織軟腐。"
+        },
+        {
+          "option": "C",
+          "reason": "為具周生鞭毛的革蘭氏陰性桿菌（bacilli / rods）。"
+        },
+        {
+          "option": "D",
+          "reason": "胞外多醣 amylovoran 與 levan 是火傷病菌的重要致病因子並形成黏稠菌膿。"
+        },
+        {
+          "option": "E",
+          "reason": "花期主要由蜜蜂等傳粉昆蟲將菌從花傳到花。"
+        }
+      ],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c06",
+      "linked_page_ref": "第 13-15 頁"
+    },
+    {
+      "id": "exam04_q05",
+      "number": 5,
+      "question": "[單選題 5 (3 pt.)] 下列有關 Spiroplasma 的敘述何者是錯誤的？",
+      "options": [
+        "A. 感染植物後分佈於韌皮部中",
+        "B. 細胞呈短桿狀",
+        "C. 有許多 species 可以感染昆蟲",
+        "D. 該屬細菌有被人工純化培養之案例"
+      ],
+      "answer": "B",
+      "key_trigger": "看名字就破案：**Spiro-plasma ＝ 螺旋狀（helical / spiral）**！它跟菌質體一樣沒有細胞壁，靠細胞骨架維持**螺旋形態與開瓶器式旋轉運動**，不是「短桿狀」！",
+      "explanation": "依 Part 8（ch03_c01）第 1–2 頁推導：Spiroplasma 屬於無細胞壁的柔膜菌綱，細胞呈特徵性「螺旋狀（spiral / helical shape）」並能進行開瓶器旋轉運動，並非短桿狀（B 錯誤）；在植物中定殖於韌皮部篩管（A 正確）、物種總表中大量物種感染昆蟲或以昆蟲為主寄主（如蒼蠅、蚊子、蜜蜂、甲蟲，C 正確）、且可用 BSR 或 LD8 等培養基成功純培養（D 正確）。",
+      "distractor_analysis": [
+        {
+          "option": "A",
+          "reason": "如 S. citri、S. kunkelii、S. phoeniceum 在植物體內皆專一性分佈於韌皮部篩管。"
+        },
+        {
+          "option": "C",
+          "reason": "講義第 2 頁物種總表列出數十種感染果蠅、蜜蜂、蚊子與甲蟲等昆蟲的 Spiroplasma。"
+        },
+        {
+          "option": "D",
+          "reason": "不同於無法純培養的 Phytoplasma，Spiroplasma 可於 BSR / LD8 等富含營養之培養基純培養。"
+        }
+      ],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c01",
+      "linked_page_ref": "第 1-2 頁"
+    },
+    {
+      "id": "exam04_q06",
+      "number": 6,
+      "question": "[單選題 6 (3 pt.)] Zebra chip disease of potato 主要由何屬細菌造成？",
+      "options": [
+        "A. ‘Candidatus Phytoplasma’",
+        "B. Spiroplasma",
+        "C. Xylella",
+        "D. ‘Ca. Liberibacter’",
+        "E. Clavibacter"
+      ],
+      "answer": "D",
+      "key_trigger": "馬鈴薯斑馬紋病（Zebra chip）＝ **‘Ca. Liberibacter solanacearum’（Lso）** ＋ 馬鈴薯木蝨，澱粉變可溶性糖導致油炸焦黑條紋！",
+      "explanation": "依 Part 6（ch01_c09）第 22–24 頁推導：Zebra chip disease 由 Candidatus Liberibacter solanacearum（Lso）引起，經由馬鈴薯／番茄木蝨（Bactericerca cockerelli）傳播，塊莖切片油炸後會產生如斑馬般的焦黑條紋。",
+      "distractor_analysis": [
+        {
+          "option": "A",
+          "reason": "Phytoplasma 引起馬鈴薯紫頂病（purple top）等，不稱為斑馬紋病。"
+        },
+        {
+          "option": "B",
+          "reason": "Spiroplasma 主要引起柑橘頑固病與玉米矮化病。"
+        },
+        {
+          "option": "C",
+          "reason": "Xylella 定殖於木質部引起葉緣焦枯。"
+        },
+        {
+          "option": "E",
+          "reason": "Clavibacter sepedonicus 引起的是馬鈴薯環腐病（Bacterial ring rot）。"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c09",
+      "linked_page_ref": "第 22-24 頁"
+    },
+    {
+      "id": "exam04_q07",
+      "number": 7,
+      "question": "[單選題 7 (3 pt.)] 下列有關 Xanthomonas 之敘述，何者是錯誤的？",
+      "options": [
+        "A. 具有單極生鞭毛",
+        "B. 在 YDC (yeast dextrose calcium carbonate) agar 可產生大量 xanthan gum",
+        "C. 同一個 species 可能有多個 pathovar",
+        "D. 沒有 type 3 secretion system"
+      ],
+      "answer": "D",
+      "key_trigger": "Part 9 第一頁直接點名：**Xanthomonadaceae、Pseudomonadaceae、Erwiniaceae 這三大壞死性 γ-變形菌家族都「具有 Type III secretion system（T3SS）」** 把效應蛋白打進植物細胞！沒有 T3SS 的是同科住在木質部導管裡的 *Xylella fastidiosa*！",
+      "explanation": "依 Part 9（ch04_c01, ch04_c02, ch04_c03）第 1–8 頁推導：Xanthomonas 屬於壞死性 γ-變形菌綱黃單胞菌科，具有「第三型分泌系統（T3SS）」（D 說沒有故錯誤）；具備單一極生鞭毛（A 正確）、含糖培養基如 YDC 上因產生大量 xanthan gum 胞外多醣使菌落呈現黃色極黏稠狀（B 正確）、且高度專一導致同一物種下常劃分多個 pathovar（C 正確）。",
+      "distractor_analysis": [
+        {
+          "option": "A",
+          "reason": "Xanthomonas 特徵就是具單一極生鞭毛（single polar flagellum）。"
+        },
+        {
+          "option": "B",
+          "reason": "Xanthomonas（包含不產黃色素的芒果黑斑病菌）在含葡萄糖的 YDC 培養基上會產生大量黏稠 xanthan gum（EPS）。"
+        },
+        {
+          "option": "C",
+          "reason": "例如 Xanthomonas euvesicatoria 底下有 pv. euvesicatoria 與 pv. perforans；X. citri 下亦有多個致病型。"
+        }
+      ],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c01",
+      "linked_page_ref": "第 1-2 頁"
+    },
+    {
+      "id": "exam04_q08",
+      "number": 8,
+      "question": "[單選題 8 (3 pt.)] 下列何者是錯誤的？",
+      "options": [
+        "A. ‘Candidatus Phytoplasma’在一種植物上只能引起一種部位的病徵",
+        "B. ‘Ca. Phytoplama’具有 ribosome",
+        "C. ‘Ca. Phytoplasma’主要感染植物韌皮部",
+        "D. ‘Ca. Phytoplamas’ 能被許多不同科 (family) 的半翅目昆蟲媒介傳播"
+      ],
+      "answer": "A",
+      "key_trigger": "菌質體透過韌皮部系統性全身移動，還會把 TENGU 等效應蛋白丟出去全身亂搞荷爾蒙，因此 **同一株植物上常在花、葉、芽、枝條同時或相繼引發多種病徵（例如既花器綠化／葉化，又叢枝矮化＋大芽）**！",
+      "explanation": "依 Part 7（ch02_c01, ch02_c03, ch02_c04）第 1–9 頁推導：菌質體在篩管系統感染並系統性影響荷爾蒙，單一植物上經常同時出現多種器官／部位病徵（如花器綠化、葉化與枝梢叢枝同時並存），故 (A) 錯誤；菌質體雖縮減基因組但仍保有細胞質核糖體以進行蛋白質合成（B 正確）、主要感染植物韌皮部篩管（C 正確）、媒介涵蓋葉蟬科 Cicadellidae、飛蝨／蠟蟬類 Fulgoridae 與木蝨科 Psyllidae 等不同科之半翅目昆蟲（D 正確）。",
+      "distractor_analysis": [
+        {
+          "option": "B",
+          "reason": "Phytoplasma 為原核細胞生物（有 DNA、RNA 與核糖體進行自主轉錄轉譯），不可誤當成無核糖體的病毒。"
+        },
+        {
+          "option": "C",
+          "reason": "專一性定殖於植物韌皮部篩管細胞內。"
+        },
+        {
+          "option": "D",
+          "reason": "講義第 5 頁明確列出三大半翅目不同科別媒介：Cicadellidae、Fulgoridae 與 Psyllidae。"
+        }
+      ],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c04",
+      "linked_page_ref": "第 7-9 頁"
+    },
+    {
+      "id": "exam04_q09",
+      "number": 9,
+      "question": "[單選題 9 (3 pt.)] 下列何者在臺灣最為常見？",
+      "options": [
+        "A. Pantoea stewartii subsp. stewartii",
+        "B. Ralstonia pseudosolanacearum",
+        "C. Erwinia amylovora",
+        "D. Xanthomonas hortorum pv. gardneri"
+      ],
+      "answer": "B",
+      "key_trigger": "台灣平地高溫高濕瓜果蔬菜田的頭號細菌殺手：**青枯病複合種的第一系統型 Ralstonia pseudosolanacearum**！而玉米斯圖華特萎凋病（P. stewartii）、梨火傷病（E. amylovora）及嗜冷番茄斑點病菌（X. h. pv. gardneri）均非台灣普遍常見菌！",
+      "explanation": "（註：本題主要屬未上傳之青枯病／台灣常見細菌各論與檢疫章節考點；ch04_c02 亦列有 X. hortorum pv. gardneri、ch04_c06 列有 E. amylovora）在最新青枯病複合種分類中，過去台灣極度普遍危害番茄、茄子、辣椒、胡瓜、薑與觀賞作物的 Phylotype I 青枯病菌已正式命名為 *Ralstonia pseudosolanacearum*（B 正確）。相對地，*Pantoea stewartii* subsp. *stewartii* 與 *Erwinia amylovora* 皆為台灣防檢疫嚴防的檢疫病原，而台灣番茄細菌性斑點病則以 *X. euvesicatoria* pv. *euvesicatoria*／*perforans* 與 *X. vesicatoria* 為主而非好涼的 *X. hortorum* pv. *gardneri*。",
+      "distractor_analysis": [
+        {
+          "option": "A",
+          "reason": "玉米斯圖華特萎凋病菌為台灣重視之檢疫有害生物，並不常見於台灣田間。"
+        },
+        {
+          "option": "C",
+          "reason": "梨與蘋果火傷病菌（Erwinia amylovora）為台灣重大檢疫病原，尚未入侵台灣。"
+        },
+        {
+          "option": "D",
+          "reason": "X. hortorum pv. gardneri（原 X. gardneri）偏向溫冷地區（如北美、歐洲），並非台灣主流常見菌。"
+        }
+      ],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam04_q10",
+      "number": 10,
+      "question": "[單選題 10 (3 pt.)] 下列有關引起 bacterial crown gall 之病原細菌的敘述，何者是錯誤的？",
+      "options": [
+        "A. 病原細菌為 Gram-negative bacteria",
+        "B. 病原細菌細胞為桿狀",
+        "C. 病原細菌寄主範圍都很小，只能感染單一植物科別",
+        "D. 病原細菌能被應用於植物基因轉殖研究"
+      ],
+      "answer": "C",
+      "key_trigger": "送分題！Part 10 第 3 頁白紙黑字：**超過 93 個植物科** 都對冠癭病菌（*Agrobacterium tumefaciens*）具感受性，寄主範圍極為廣泛（實驗室裡連真菌與人類細胞都能轉殖！），絕非只能感染單一植物科！",
+      "explanation": "依 Part 10（ch05_c02, ch05_c04）第 3、7 頁推導：Agrobacterium 屬 α-變形菌綱革蘭氏陰性（A 正確）、1 × 3 µm 桿狀（B 正確）、能作為植物（乃至於酵母菌、絲狀真菌與人類細胞）基因轉殖工程載體工具（D 正確），但實驗接種顯示其可感染超過 93 科植物（大多數雙子葉、部分單子葉與裸子植物），故 (C) 稱「寄主範圍很小、只能感染單一科」明顯錯誤。",
+      "distractor_analysis": [
+        {
+          "option": "A",
+          "reason": "講義第 3 頁明確記載 Agrobacterium 為 α-Proteobacteria 之革蘭氏陰性菌。"
+        },
+        {
+          "option": "B",
+          "reason": "形態為 bacilliform rods（桿狀，約 1 × 3 µm）。"
+        },
+        {
+          "option": "D",
+          "reason": "A. tumefaciens 利用 T4SS 運送 T-DNA 的天然特性正是現代植物生技遺傳轉殖的核心工具。"
+        }
+      ],
+      "linked_chapter_id": "ch05",
+      "linked_concept_id": "ch05_c02",
+      "linked_page_ref": "第 3-4 頁"
+    },
+    {
+      "id": "exam04_q11",
+      "number": 11,
+      "question": "[是非題 1 (3 pt.)] 柑橘頑固病 (citrus stubborn disease) 主要由 ‘Candidatus Liberibacter spp.’ 引起。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "X",
+      "key_trigger": "柑橘頑固病（Citrus stubborn disease）＝ **Spiroplasma citri**（螺旋菌質體，可純培養）！‘Ca. Liberibacter’ 引起的才是 **柑橘黃龍病（HLB / Citrus greening）**！",
+      "explanation": "依 Part 8（ch03_c02）與 Part 6（ch01_c04）推導：柑橘頑固病由無細胞壁、可純培養之螺旋菌質體 Spiroplasma citri 引起（由甜菜葉蟬等傳播）；Candidatus Liberibacter 則引起柑橘黃龍病（HLB）。",
+      "distractor_analysis": [
+        {
+          "option": "O",
+          "reason": "兩者都害柑橘也都在韌皮部、都靠半翅目傳播，但病名與分類完全不同：頑固病是 Spiroplasma citri（柔膜菌綱），黃龍病是 Ca. Liberibacter（α-變形菌）。"
+        }
+      ],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c02",
+      "linked_page_ref": "第 3-5 頁"
+    },
+    {
+      "id": "exam04_q12",
+      "number": 12,
+      "question": "[是非題 2 (3 pt.)] Opine 的主要功能為誘導植物產生腫瘤。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "X",
+      "key_trigger": "抓出經典張冠李戴！誘導腫瘤的是 T-DNA 上的 **Auxin（tms）與 Cytokinin（tmr）** 植物荷爾蒙基因；**Opine（冠癭素）的功能是當作定殖農桿菌專屬的「碳源、能源（及氮/磷源）營養便當」**！",
+      "explanation": "依 Part 10（ch05_c03）第 5–6 頁推導：T-DNA 送進植物後做兩件事——① 過量合成 auxins 與 cytokinins「誘導腫瘤形成」；② 合成胺基酸／糖衍生物「Opines」，其功能並非誘發腫瘤，而是供給能夠利用該特定 opine（由 Ti 質體他處分解基因催化）的農桿菌作為專屬碳源、能源（部分情況亦供氮、磷源），藉此取得生態競爭優勢。",
+      "distractor_analysis": [
+        {
+          "option": "O",
+          "reason": "雖然冠癭素叫 Opine 且在冠癭（腫瘤）內大量產生，但它本身不是植物生長素或促腫瘤因子，而是病原菌讓腫瘤替自己製造的專用糧食！"
+        }
+      ],
+      "linked_chapter_id": "ch05",
+      "linked_concept_id": "ch05_c03",
+      "linked_page_ref": "第 5-6 頁"
+    },
+    {
+      "id": "exam04_q13",
+      "number": 13,
+      "question": "[是非題 3 (3 pt.)] Clavibacter 為 Gram-negative bacteria。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "X",
+      "key_trigger": "Clavibacter（放線菌門）是標準的 **Gram-positive（革蘭氏陽性）** 多形性短桿菌！",
+      "explanation": "（註：本題屬未上傳之前半學期革蘭氏陽性細菌章節考點）Clavibacter spp.（如馬鈴薯環腐病菌、番茄潰瘍病菌）皆為革蘭氏陽性（Gram-positive）植物病原細菌。",
+      "distractor_analysis": [
+        {
+          "option": "O",
+          "reason": "Clavibacter、Leifsonia、Streptomyces 與 Rhodococcus 是課程中最常考的革蘭氏陽性植物病原細菌，不可錯記為陰性。"
+        }
+      ],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam04_q14",
+      "number": 14,
+      "question": "[是非題 4 (3 pt.)] Streptomyces scabiei 的基因體 (genome) 較 ‘Candidatus Liberibacter spp.’ 的基因體大。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "O",
+      "key_trigger": "土壤自由生活鏈黴菌 *Streptomyces scabiei* 需要自己消化各種養分、長孢子產抗生素，基因體龐大（約 8–10 Mb）；而躲在篩管寄生吃現成的 *Ca. Liberibacter*（如 CLas）經歷 **基因組縮減僅約 1.23 Mb**！",
+      "explanation": "依 Part 6（ch01_c05）第 14–15 頁推導：CLas 基因體經縮減演化僅約 1.23 Mb（無法純培養）；反觀能夠在土壤自由腐生、形成菌絲與孢子且具複雜次級代謝（thaxtomin A 等）的放線菌 Streptomyces scabiei 基因體極為龐大（遠大於 Liberibacter）。",
+      "distractor_analysis": [
+        {
+          "option": "X",
+          "reason": "絕對共生／寄生的無法純培養難養菌（CLas 1.23 Mb、Phytoplasma OY 0.86 Mb）皆具植物病原細菌中最小的縮減基因組。"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c05",
+      "linked_page_ref": "第 12-15 頁"
+    },
+    {
+      "id": "exam04_q15",
+      "number": 15,
+      "question": "[是非題 5 (3 pt.)] Agrobacterium tumefaciens 能在植物地上部造成病徵。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "O",
+      "key_trigger": "別以為冠癭病（Crown gall）只長在地底下根冠！講義明確圖示 **葡萄藤蔓枝條上長癭、蘋果／榆樹地上幹部腫瘤、引起全株地上部「矮化表型 (dwarf phenotype)」，且實驗直接接種於曼陀羅「莖部」就會在地上莖長腫瘤**！",
+      "explanation": "依 Part 10（ch05_c01, ch05_c02）第 2 與第 4 頁推導：雖然 crown gall 常出現於根部與地際基部（crown），但講義第 2 頁清楚展示葡萄藤蔓、榆樹樹幹、杏樹與造成全株地上部「矮化表型（dwarf phenotype）」的病徵，第 4 頁亦展示於曼陀羅地上莖部（stem）接種 2–3 週即可直接產生冠癭腫瘤（或經地面修剪傷口感染地上部枝幹）。",
+      "distractor_analysis": [
+        {
+          "option": "X",
+          "reason": "千萬別被「crown（根冠）」字面限制！只要地上部枝蔓有修剪、蟲傷或嫁接傷口接觸病原，同樣能直接長癭並導致地上部矮化衰弱。"
+        }
+      ],
+      "linked_chapter_id": "ch05",
+      "linked_concept_id": "ch05_c01",
+      "linked_page_ref": "第 1-2 頁"
+    },
+    {
+      "id": "exam04_q16",
+      "number": 16,
+      "question": "[是非題 6 (3 pt.)] Streptomyces scabiei 較難在 pH < 5.2 的土壤中引起病害。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "O",
+      "key_trigger": "馬鈴薯瘡痂病（*S. scabiei*）田間防治關鍵：**酸性土壤（pH < 5.2）會大幅抑制 *S. scabiei* 發病**！",
+      "explanation": "（註：本題屬未上傳之前半學期放線菌瘡痂病章節考點）Streptomyces scabiei 偏好中性至偏鹼性土壤，當土壤 pH 降至 5.2 以下時生長與發病明顯受抑制（故田間可施用酸性肥料或硫磺粉降低發病率）。",
+      "distractor_analysis": [
+        {
+          "option": "X",
+          "reason": "對鹼性土壤（高 pH）才會助長 S. scabiei；維持偏酸 pH < 5.2 確實可有效降低傳統瘡痂病發生。"
+        }
+      ],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam04_q17",
+      "number": 17,
+      "question": "[是非題 7 (3 pt.)] 根據現有分類系統，能夠引起細菌性萎凋病的 Ralstonia 屬物種不只有一個。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "O",
+      "key_trigger": "現代青枯病複合種（*Ralstonia solanacearum* species complex）依基因組與演化分支已拆分為 **三個獨立物種：*R. solanacearum*、*R. pseudosolanacearum*、*R. syzygii***（看本考卷單選第 9 題 B 選項都直接考出 *R. pseudosolanacearum* 了！）。",
+      "explanation": "（註：本題屬未上傳之前半學期青枯病分類章節考點）依據 Safni et al. (2014) 等現代分類修訂，原本統稱 R. solanacearum species complex 的青枯病菌依不同 phylotype 分化為 R. solanacearum（Phylotype II）、R. pseudosolanacearum（Phylotype I & III，台灣最常見）與 R. syzygii（Phylotype IV）三個均能引起植物萎凋病害的物種。",
+      "distractor_analysis": [
+        {
+          "option": "X",
+          "reason": "若只記得傳統課本單一學名 R. solanacearum 就會答錯；本卷單選第 9 題亦已直接出現新拆分物種 Ralstonia pseudosolanacearum。"
+        }
+      ],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam04_q18",
+      "number": 18,
+      "question": "[是非題 8 (3 pt.)] Agrobacterium tumefaciens 在感染植物時會藉由 type 4 secretion system 把整個 Ti-plasmid 插入植物基因體 (genome)。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "X",
+      "key_trigger": "抓出關鍵陷阱字：**不是「整個」約 200 kb 的 Ti-plasmid**！！細菌是把 Ti 質體留在家裡，只切下並透過 T4SS 運送其中一小段 **「T-DNA（Transferred DNA）」** 插入植物染色體！",
+      "explanation": "依 Part 10（ch05_c01, ch05_c03）第 1、4–6 頁推導：Ti 質體約 200 kb，上面除了要轉移的 T-DNA 區（帶 auxin、cytokinin 與 opine 合成基因）外，還包含留在細菌自己體內運作的 vir regulon、質體複製起點（ori）與 opine 分解利用基因。被 T4SS 送入並整合至植物染色體的僅是「T-DNA 片段」，絕非整個 Ti 質體！",
+      "distractor_analysis": [
+        {
+          "option": "O",
+          "reason": "這是農桿菌考題第一大誤區！整合進植物基因體的是 Ti 質體上由左右邊界框出來的「T-DNA」，vir 基因與 opine catabolism 基因並不會跟著插進植物染色體。"
+        }
+      ],
+      "linked_chapter_id": "ch05",
+      "linked_concept_id": "ch05_c03",
+      "linked_page_ref": "第 5-6 頁"
+    },
+    {
+      "id": "exam04_q19",
+      "number": 19,
+      "question": "[是非題 9 (3 pt.)] ‘Candidatus Phytoplasma’ 具有細胞壁與鞭毛。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "X",
+      "key_trigger": "菌質體（Phytoplasma）屬柔膜菌綱 Mollicutes：**「無」細胞壁（不怕青黴素）、也「無」鞭毛**！",
+      "explanation": "依 Part 7（ch02_c01）第 1–2 頁推導：植物菌質體屬於軟壁菌門柔膜菌綱，缺乏真正的肽聚醣細胞壁且不具鞭毛（無法藉鞭毛游動）。",
+      "distractor_analysis": [
+        {
+          "option": "O",
+          "reason": "「軟壁（Mollicutes / Tenericutes）」的意思就是沒有堅硬細胞壁！且 Phytoplasma 也沒有鞭毛（無運動能力，完全依賴篩管流與蟲媒移動）。"
+        }
+      ],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c01",
+      "linked_page_ref": "第 1-2 頁"
+    },
+    {
+      "id": "exam04_q20",
+      "number": 20,
+      "question": "[是非題 10 (3 pt.)] ‘Candidatus Liberibacter’ 屬細菌通常藉由葉蟬或沫蟬進行傳播。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "X",
+      "key_trigger": "媒介大混戰千萬別暈：**Liberibacter（黃龍病／斑馬紋病）＝ 木蝨（Psyllids）傳播**；**Xylella ＝ 尖頭葉蟬／沫蟬**；**Phytoplasma ＝ 葉蟬／飛蝨／木蝨**！",
+      "explanation": "依 Part 6（ch01_c03, ch01_c04, ch01_c09）推導：Candidatus Liberibacter 屬細菌（CLas/CLaf/CLam/Lso）通常專一性藉由半翅目「木蝨（psyllids）」進行循環增殖型傳播，而非葉蟬或沫蟬。",
+      "distractor_analysis": [
+        {
+          "option": "O",
+          "reason": "葉蟬與沫蟬（sharpshooters / spittlebugs）是 Xylella 的主要媒介，葉蟬（leafhoppers）是 Phytoplasma 與 Spiroplasma 的主要媒介；Liberibacter 的本命媒介是木蝨（psyllids）。"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c04",
+      "linked_page_ref": "第 8-11 頁"
+    },
+    {
+      "id": "exam04_q21",
+      "number": 21,
+      "question": "[是非題 11 (3 pt.)] Syringomycin 的主要作用機制為抑制 amino acid 之生成。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "X",
+      "key_trigger": "假單胞菌毒素兩大家族對照：**Syringomycin ＝「成孔毒素（pore-forming toxin）」打穿植物質膜導致電解質滲漏壞死**；會「抑制胺基酸合成（glutamine / ornithine）」的是 **Tabtoxin 與 Phaseolotoxin**！",
+      "explanation": "依 Part 9（ch04_c10）第 26 頁推導：Syringomycin 屬於脂肽類成孔毒素，直接插入植物質膜破壞膜電位造成離子外流與組織壞死；真正以抗代謝物（antimetabolite）方式抑制宿主胺基酸生合成的毒素為 tabtoxin（抑 glutamine synthetase）與 phaseolotoxin（抑 ornithine transcarbamoylase）。",
+      "distractor_analysis": [
+        {
+          "option": "O",
+          "reason": "講義第 26 頁將毒素明顯分開：Syringomycin 歸在「pore-forming toxin」，而抗代謝抑制胺基酸合成的是 tabtoxin 與 phaseolotoxin。"
+        }
+      ],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c10",
+      "linked_page_ref": "第 26-27 頁"
+    },
+    {
+      "id": "exam04_q22",
+      "number": 22,
+      "question": "[是非題 12 (3 pt.)] 現有的 Xanthomonas euvesicatoria 中，不同 pathovar 的菌株可能感染同一科 (family) 的植物。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "O",
+      "key_trigger": "看 Part 9 第 4 頁番茄與辣椒細菌性斑點病病原列表：**X. euvesicatoria pv. euvesicatoria（番茄＋辣椒）** 與 **X. euvesicatoria pv. perforans（僅見於番茄）**——兩個同屬 *X. euvesicatoria* 的不同 pathovar，都感染 **茄科（Solanaceae）** 的番茄！",
+      "explanation": "依 Part 9（ch04_c02）第 3–4 頁推導：經分類重整後，造成番茄與辣椒斑點病的病原包括 X. euvesicatoria pv. euvesicatoria（同時感染番茄與辣椒）以及 X. euvesicatoria pv. perforans（僅見於番茄）；兩者為同種底下的不同 pathovar，卻共同感染「茄科」植物。",
+      "distractor_analysis": [
+        {
+          "option": "X",
+          "reason": "不同 pathovar 主要是「寄主範圍寬窄或致病譜」有所區隔（如 pv. euvesicatoria 害番茄＋辣椒，pv. perforans 專害番茄），完全可以共享同一個植物科甚至同一種寄主（番茄）。"
+        }
+      ],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c02",
+      "linked_page_ref": "第 3-5 頁"
+    },
+    {
+      "id": "exam04_q23",
+      "number": 23,
+      "question": "[是非題 13 (3 pt.)] 少數 Xanthomonas 屬內的病原細菌無法產生 xanthomonadin。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "O",
+      "key_trigger": "Part 9 第 6 頁直接點出白色菌落特例：**芒果細菌性黑斑病菌 *Xanthomonas citri* pv. *mangiferaeindicae*「不產生 xanthomonadin 黃色素」（但仍產生 xanthan gum）**！且第 3 頁亦謹慎寫著「*Many* species produce xanthomonadin」！",
+      "explanation": "依 Part 9（ch04_c02, ch04_c03）第 3、6 頁推導：雖然黃單胞菌因典型黃色色素 xanthomonadin 得名，但並非 100% 物種或致病型都能產生——講義明確記載芒果細菌性黑斑病菌（Xanthomonas citri pv. mangiferaeindicae）即不產生 xanthomonadin（形成乳白色菌落，但仍會產生 xanthan gum）。",
+      "distractor_analysis": [
+        {
+          "option": "X",
+          "reason": "千萬別被「黃」單胞菌字面騙了！芒果黑斑病菌是講義親口點名不產 xanthomonadin 的經典特例，所以講義第 3 頁刻意用 'Many species' 而不是 'All species'。"
+        }
+      ],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c03",
+      "linked_page_ref": "第 6-8 頁"
+    },
+    {
+      "id": "exam04_q24",
+      "number": 24,
+      "question": "[是非題 14 (3 pt.)] Paracidovorax citrulli（原卷拼作 Paracidovorce citrulli）主要引起茄科植物的萎凋病害。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "X",
+      "key_trigger": "從種小名與課堂圖片破案：**Paracidovorax citrulli（舊名 Acidovorax citrulli）** 的 *citrulli* 就是「西瓜 *Citrullus*」！它主要危害 **葫蘆科／瓜類（Cucurbits，如西瓜、甜瓜、香瓜）造成「幼苗猝倒、水浸果斑與果實開裂腐爛（瓜類細菌性果斑病 BFB）」**，完全不是茄科萎凋！",
+      "explanation": "依 Part 9（ch04_c09）第 23–25 頁推導：Paracidovorax citrulli 藉由帶菌種子做為初次接種源，主要危害西瓜、洋香瓜等「葫蘆科瓜類作物」，引起子葉水浸壞死、幼苗猝倒（damping off）及果實表面深綠色水浸狀大斑與裂果（Bacterial fruit blotch），並非茄科植物萎凋病害。",
+      "distractor_analysis": [
+        {
+          "option": "O",
+          "reason": "引起茄科植物萎凋病的是 Ralstonia；Paracidovorax citrulli 危害的是瓜類／葫蘆科的果斑病。"
+        }
+      ],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c09",
+      "linked_page_ref": "第 23-25 頁"
+    },
+    {
+      "id": "exam04_q25",
+      "number": 25,
+      "question": "[是非題 15 (3 pt.)] Pantoea stewartii subsp. stewartii 能藉由昆蟲媒介傳播。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "O",
+      "key_trigger": "玉米斯圖華特細菌性萎凋病（Stewart's wilt of corn）＝ **Pantoea stewartii subsp. stewartii** ＝ 靠 **玉米跳甲（Corn flea beetle, *Chaetocnema pulicaria*）** 蟲媒傳播與越冬！",
+      "explanation": "（註：本題屬未上傳之前半學期玉米細菌性萎凋病章節考點）Pantoea stewartii subsp. stewartii 引起的玉米斯圖華特萎凋病在自然田間主要依賴玉米跳甲（corn flea beetle）消化道越冬，於春季取食玉米幼苗時藉傷口排泄糞便傳播。",
+      "distractor_analysis": [
+        {
+          "option": "X",
+          "reason": "除了種子帶菌跨國傳播風險外，玉米跳甲媒介傳播正是玉米斯圖華特萎凋病在北美流行病學的核心環節。"
+        }
+      ],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam04_q26",
+      "number": 26,
+      "question": "[是非題 16 (3 pt.)] Phyllody 是花器綠化病徵。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "X",
+      "key_trigger": "連兩屆考一樣的字義對決！！**Phyllody ＝ 花器「葉化」（變成長葉子）**；**Virescence 才是花器「綠化」（花瓣變綠色）**！",
+      "explanation": "依 Part 7（ch02_c04）第 7–8 頁定義：Phyllody 指花部器官轉變成為「葉狀構造（花器葉化）」；Virescence 才是指花部器官因形成葉綠素與失去原本花色素而呈現綠色的「花器綠化」。",
+      "distractor_analysis": [
+        {
+          "option": "O",
+          "reason": "字根提示：Phyllo- 指「葉（leaf）」→ 葉化；Vir- 指「綠（green, viridis）」→ 綠化，以後絕對不會再看錯！"
+        }
+      ],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c04",
+      "linked_page_ref": "第 7-9 頁"
+    },
+    {
+      "id": "exam04_q27",
+      "number": 27,
+      "question": "[是非題 17 (3 pt.)] Pseudomonas syringae pv. syringae 培養於 King's B medium (KB) 時產生的 siderophore 在紫外線照射下可發出螢光。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "O",
+      "key_trigger": "*Pseudomonas syringae* 屬於「螢光假單胞菌群」，在低鐵的 **King's B 培養基（KB）** 上會大量分泌黃綠色螢光鐵載體 **pyoverdine（siderophore）**，照長波 UV 立刻發出亮藍綠色螢光！",
+      "explanation": "依 Part 9（ch04_c08, ch04_c09）對比推導：Pseudomonas syringae pv. syringae 等螢光假單胞菌於缺鐵型 King's B 培養基培養時會分泌具螯合鐵離子功能之螢光鐵載體（siderophore / pyoverdine），在紫外線（約 366 nm）照射下發出明顯螢光（正好與講義第 23 頁特別註明在 KB 上「不發螢光」的 Paracidovorax citrulli 相反）。",
+      "distractor_analysis": [
+        {
+          "option": "X",
+          "reason": "King's B medium 的設計目的正是藉低鐵環境誘導螢光假單胞菌分泌該發螢光的 siderophore 供快速鑑別。"
+        }
+      ],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c08",
+      "linked_page_ref": "第 19-22 頁"
+    },
+    {
+      "id": "exam04_q28",
+      "number": 28,
+      "question": "[是非題 18 (3 pt.)] Streptomyces scabiei 產生之孢子鏈呈螺旋狀。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "O",
+      "key_trigger": "再考一次形態重點：典型馬鈴薯瘡痂病菌 ***Streptomyces scabiei* 產生灰色孢子＋螺旋狀（spiral）孢子鏈**！",
+      "explanation": "（註：本題屬未上傳之前半學期革蘭氏陽性放線菌病害章節考點）S. scabiei 的氣生菌絲末端分化形成典型「螺旋形（spiral）」孢子鏈，是區別 S. turgidiscabies 或 S. acidiscabies（多呈 rectiflexible 直至波曲狀）的古典形態依據之一。",
+      "distractor_analysis": [
+        {
+          "option": "X",
+          "reason": "Spiral（螺旋狀）孢子鏈為 S. scabiei 鑑定特徵。"
+        }
+      ],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam04_q29",
+      "number": 29,
+      "question": "[是非題 19 (3 pt.)] Erwinia tracheiphila 主要感染茄科作物。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "X",
+      "key_trigger": "*Erwinia tracheiphila* 引起的是 **瓜類（葫蘆科 Cucurbits，如胡瓜、甜瓜、南瓜）細菌性萎凋病**，由 **條紋與斑點瓜葉甲蟲（cucumber beetles）** 在腸道越冬並咬傷葉片傳播，不是茄科！",
+      "explanation": "（註：本題屬未上傳之前半學期瓜類萎凋病／Erwinia tracheiphila 專章考點）Erwinia tracheiphila 定殖於「葫蘆科（Cucurbitaceae）」植物的導管（tracheids/xylem，故種小名取為 tracheiphila）引發急性枯萎，切開病莖壓擠會抽出長黏絲（sticky strands），與感染茄科的青枯菌不同。",
+      "distractor_analysis": [
+        {
+          "option": "O",
+          "reason": "主要感染茄科萎凋的是 Ralstonia；Erwinia tracheiphila（瓜類細菌性萎凋病）的標準寄主是葫蘆科瓜類！"
+        }
+      ],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam04_q30",
+      "number": 30,
+      "question": "[是非題 20 (3 pt.)] ‘Candidatus Phlomobacter fragariae’ 主要感染植物的木質部。",
+      "options": [
+        "O. 正確（對）",
+        "X. 錯誤（錯）"
+      ],
+      "answer": "X",
+      "key_trigger": "名字裡就藏著答案：**Phlomo-bacter ＝ Phloem（韌皮部）**！跟住在木質部的 *Xylella*／*Leifsonia* 剛好相反！",
+      "explanation": "依 Part 8（ch03_c11）第 28 頁推導：Candidatus Phlomobacter fragariae 是引起草莓邊緣黃化病（marginal chlorosis of strawberry）的「韌皮部限制型（phloem-restricted）」細菌，並非感染木質部。",
+      "distractor_analysis": [
+        {
+          "option": "O",
+          "reason": "記憶對照：xyli / Xylella → 木質部（xylem）；Phlomobacter / Liberibacter / Phytoplasma / Spiroplasma → 韌皮部（phloem）。"
+        }
+      ],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c11",
+      "linked_page_ref": "第 28-29 頁"
+    },
+    {
+      "id": "exam04_q31",
+      "number": 31,
+      "question": "[簡答題 (10 pt.)] 請寫出您本學期閱讀的期刊文章中：(1) 主要研究的植物病原性細菌為何（學名）？(2) 主要的研究目的或目標為何？(3) 使用的研究策略與方法為何（概要即可）？(4) 主要發現為何？",
+      "options": [],
+      "answer": "（本題為個人指定／報告期刊閱讀開放題，考場上請填寫自己本學期實際閱讀的文章。以下依課堂講義明確引用之代表性期刊研究整理滿分作答示範）\n\n【滿分作答範例（依 Part 6 第 16–17 頁所引 CLas 操控媒介與三營養級互動研究）】\n1. 主要研究細菌學名：Candidatus Liberibacter asiaticus（CLas，柑橘黃龍病病原菌；手寫請於斜體部分加註底線）。\n2. 主要研究目的與目標：探討無法純培養的 CLas 感染柑橘後，是否以及如何「改變寄主揮發性有機物與蟲媒生理/行為」，進而影響亞洲柑橘木蝨（Diaphorina citri）的寄主選擇傾向、繁殖適應度（fitness）與其天敵寄生蜂亮腹釉小蜂（Tamarixia radiata）之三營養級互動關係。\n3. 使用的研究策略與方法（概要）：\n• 以健康柑橘與 CLas 感染柑橘搭配帶菌／無帶菌亞洲柑橘木蝨。\n• 利用 Y 型嗅覺管（Y-tube olfactometer）與行為選擇試驗測定木蝨與寄生蜂對植株氣味的趨向反應。\n• 以氣相層析質譜儀（GC-MS）分析比較病株與健康株釋放之揮發性有機物成分（如水楊酸甲酯 Methyl salicylate, MeSA）。\n• 統計帶菌與健康木蝨之產卵數、若蟲發育存活率，並以 qPCR 定量確認樹體與蟲體之 CLas 感染量。\n4. 主要發現：\n• CLas 感染會促使柑橘釋放更多誘導性揮發物如水楊酸甲酯（MeSA），優先吸引健康／未帶菌木蝨前來取食獲毒；一旦木蝨飽吸帶毒後則轉為偏好定殖或飛向健康葉片，加速病害水平傳播。\n• CLas 同時顯著提升帶菌雌木蝨之產卵量並縮短世代發育，但感染植株散發之 MeSA 氣味亦會同時吸引木蝨專一性外寄生天敵亮腹釉小蜂（Tamarixia radiata）前來捕食與寄生若蟲，形成「植物—病原—媒介—天敵」間微妙的生態制衡。",
+      "key_trigger": "期刊閱讀四連問必拿滿分公式：① **完整學名（記得畫底線斜體）**；② **想解決的科學問題（Why / Hypothesis）**；③ **分生／生化學／行為生態工具（How：如 qPCR、GC-MS、RNA-seq、接種測定、突變株比對）**；④ **關鍵機制結論（What was discovered）**！",
+      "explanation": "依 Part 6（ch01_c06）第 16–17 頁與全課程文獻案例整理標準四段式作答模板。考試實戰時可換成自己該學期報告／閱讀的任何期刊論文（例如 Xylella taiwanensis 鑑定、Phytoplasma TENGU/SAP11 效應蛋白功能解析、或 Agrobacterium T-DNA 機制論文），務必四個小題標號完整回答。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱 1",
+          "reason": "書寫學名若忘記加底線（手寫）或種小名誤大寫，在動物／植物病原學考試很容易被扣分。"
+        },
+        {
+          "option": "易錯陷阱 2",
+          "reason": "第 (3) 點「研究策略與方法」要寫出具體技術名稱（如突變體構築、RNA-seq、Y 管嗅覺測定、GC-MS、qPCR 等），不可只空泛寫「做實驗觀察」。"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c06",
+      "linked_page_ref": "第 16-17 頁"
+    }
+  ]
+}
