@@ -1,0 +1,739 @@
+{
+  "id": "exam06",
+  "title": "107 學年度第 1 學期 生物化學期末考 (A)",
+  "source_file": "107-1生物化學期末考(A).pdf",
+  "questions": [
+    {
+      "id": "exam06_q01",
+      "number": 1,
+      "question": "[一、序列推導題 1-(產物 A~F)] 寫出以下序列之產物（標明 5' 3' / N 端 C 端）：\n3'-UUUCCAAAUAGGUACCGACCCACCUCAUCUGUAUGAUACAGUACUCCC-5'\n→ Reverse transcriptase 得單股 cDNA (A) 與雙股 DNA (B)\n→ RNA polymerase 分別以兩股為模板轉錄得 (C) 與 (D)\n→ in vitro translation 分別轉譯得 (E) 與 (F)",
+      "options": [],
+      "answer": "【先將題幹 RNA 轉正為標準 5'→3' 方向】\n5'-CCCUCAUGACAUAGUAUGUCUACUCCACCCAGCCAUGGAUAAACCUUU-3'（共 48 nt）\n\n【(A) 單股 cDNA（反轉錄產物）】\n5'-AAAGGTTTATCCATGGCTGGGTGGAGTAGACATACTATGTCATGAGGG-3'\n（或寫為 3'-GGGAGTACTGTATCATACAGATGAGGTGGGTCGGTACCTATTTGGAAA-5'）\n\n【(B) 雙股 DNA（dsDNA）】\n股 I（上方股）：5'-CCCTCATGACATAGTATGTCTACTCCACCCAGCCATGGATAAACCTTT-3'\n股 II（下方股）：3'-GGGAGTACTGTATCATACAGATGAGGTGGGTCGGTACCTATTTGGAAA-5'\n\n【(C) mRNA 產物一（以股 II 為模板股轉錄）】\n5'-CCCUCAUGACAUAGUAUGUCUACUCCACCCAGCCAUGGAUAAACCUUU-3'\n（主 ORF 位於第 16–42 位：5'-AUG-UCU-ACU-CCA-CCC-AGC-CAU-GGA-UAA-3'；註：第 6–14 位另有極短框 AUG-ACA-UAG）\n\n【(D) mRNA 產物二（以股 I 為模板股、股 II 為密碼股轉錄）】\n5'-AAAGGUUUAUCCAUGGCUGGGUGGAGUAGACAUACUAUGUCAUGAGGG-3'\n（主 ORF 位於第 13–45 位：5'-AUG-GCU-GGG-UGG-AGU-AGA-CAU-ACU-AUG-UCA-UGA-3'）\n\n【(E) 由 (C) 轉譯出之多胜肽鏈（8 肽）】\nN端-Met-Ser-Thr-Pro-Pro-Ser-His-Gly-C端（N-MSTPPSHG-C；若計第 6 位短框則為 N端-Met-Thr-C端）\n\n【(F) 由 (D) 轉譯出之多胜肽鏈（10 肽）】\nN端-Met-Ala-Gly-Trp-Ser-Arg-His-Thr-Met-Ser-C端（N-MAGWSRHTMS-C）",
+      "key_trigger": "第一眼先抓題幹最大陷阱——起始 RNA 左邊印的是 `3'-`、右邊印的是 `-5'`！一定要先整條倒過來寫成 `5'→3'` 再找 `AUG`，否則整題密碼子全反！",
+      "explanation": "依 Ch.27 中心法則（第 1–9 頁）與附表二密碼表推導：（1）題幹 RNA 為 `3'→5'` 倒寫，反轉為 `5'→3'` 得 `5'-CCCUCAUGACAUAGUAUGUCUACUCCACCCAGCCAUGGAUAAACCUUU-3'`；（2）反轉錄配對得單股 cDNA `(A)` 與雙股 DNA `(B)`；（3）以股 II 為模板轉錄得 `(C)`，自第 16 位 `AUG` 起三碼一組切出 `AUG(Met)-UCU(Ser)-ACU(Thr)-CCA(Pro)-CCC(Pro)-AGC(Ser)-CAU(His)-GGA(Gly)-UAA(Stop)`，翻出 8 肽 `(E)`；（4）以股 I 為模板轉錄得 `(D)`（直接將股 II `5'→3'` 的 T 換 U），自第 13 位 `AUG` 起切出 `AUG(Met)-GCU(Ala)-GGG(Gly)-UGG(Trp)-AGU(Ser)-AGA(Arg)-CAU(His)-ACU(Thr)-AUG(Met)-UCA(Ser)-UGA(Stop)`，翻出 10 肽 `(F)`。",
+      "distractor_analysis": [
+        {
+          "option": "頭號殺手陷阱",
+          "reason": "題幹故意給 `3'-UUUCCA...ACUCCC-5'`！若沒看端點直接從左邊當 5' 開始讀，反轉錄與轉譯會全盤寫反！"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c01",
+      "linked_page_ref": "第 1-4 頁"
+    },
+    {
+      "id": "exam06_q02",
+      "number": 2,
+      "question": "[一、序列推導題 1-(1)] 就 (A)(B)/(C)，(A)(B)/(D) 說明模版股(template strand)，密碼股(coding strand)及對應 mRNA（不考慮最短 ORF 之定義）之相關性。(Hint: 先找出 ORF)",
+      "options": [],
+      "answer": "① 通用相關性：RNA 聚合酶沿 3'→5' 讀取並互補配對的那一股為模板股（template / anti-sense strand）；對面不參與配對的那一股為密碼股（coding / sense strand），其 5'→3' 序列（含 ATG...TAA/TGA 之 ORF）與轉錄出的 5'→3' mRNA 完全一致（僅 T 換成 U）。\n② (A)(B)→(C)：雙股 DNA (B) 中與 cDNA (A) 同序列的下方股（3'-GGGAGT...TGGAAA-5'）作為「模板股」，上方股（5'-CCCTCA...ACCTTT-3'）作為「密碼股」，轉錄出與上方股同序列（T→U）的 mRNA (C)。\n③ (A)(B)→(D)：兩股角色對調！上方股改當「模板股」，cDNA (A) 那一股（5'-AAAGGT...TGAGGG-3'）改當「密碼股」，轉錄出與 cDNA 股同序列（T→U）的 mRNA (D)。證明雙股 DNA 任一股皆可攜帶獨立基因與 ORF。",
+      "key_trigger": "口訣：「下場配對的是 Template strand（3'→5'），長得跟 mRNA 一模一樣（T 換 U）的是 Coding strand（5'→3'），換股轉錄時兩股頭銜立刻互換！」",
+      "explanation": "依 Ch.27 講義第 7 頁與第 16–18 頁：轉錄 `(C)` 時 cDNA `(A)` 是模板股；轉錄 `(D)` 時 cDNA `(A)` 自己就變成了密碼股（把 `(A)` 的 T 換成 U 就是 `(D)` 的 `5'→3'` 序列）。",
+      "distractor_analysis": [
+        {
+          "option": "易錯迷思",
+          "reason": "切勿誤寫成「以密碼股為模板合成 mRNA」，密碼股是因為序列與 mRNA 密碼子一致才得名，並非聚合酶配對的模板。"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c06",
+      "linked_page_ref": "第 16-18 頁"
+    },
+    {
+      "id": "exam06_q03",
+      "number": 3,
+      "question": "[一、序列推導題 1-(2)] 請標出 (C)(D) 序列中 degenerate codons（Hint: Gly-tRNA^Gly、Pro-tRNA^Pro 及 Ser-tRNA^Ser 所對應之 codon），並以此三例說明在 tRNA 及 mRNA 上相對應的 wobble base 座落位置，說明 codon 簡併性(degenerate)。",
+      "options": [],
+      "answer": "① (C) 與 (D) 主 ORF 中的簡併（同義）密碼子標示：\n• Gly（Gly-tRNA^Gly）：(C) 第 8 碼為 5'-GGA-3'；(D) 第 3 碼為 5'-GGG-3'。\n• Pro（Pro-tRNA^Pro）：(C) 第 4 碼為 5'-CCA-3'、第 5 碼為 5'-CCC-3'。\n• Ser（Ser-tRNA^Ser）：橫跨兩大密碼子家族共 4 種——(C) 第 2 碼 5'-UCU-3'、第 6 碼 5'-AGC-3'；(D) 第 5 碼 5'-AGU-3'、第 10 碼 5'-UCA-3'。\n② Wobble base（擺盪鹼基）位置：因密碼子與反密碼子反向平行配對，wobble base 在 mRNA 上位於「密碼子第 3 碼（3' 端）」，在 tRNA 上則位於「反密碼子第 1 碼（5' 端）」。\n③ 密碼子簡併性：多種不同密碼子可指定同一種胺基酸（如 Pro 的 CC-、Gly 的 GG- 皆只差第 3 碼；Ser 更有 UC- 與 AG- 兩類共 6 組）。藉擺盪配對容許單一 tRNA 辨識多個第 3 碼不同的同義密碼子，並降低點突變改變蛋白質序列的風險。",
+      "key_trigger": "反向平行配對鐵律：mRNA `5'-(1)(2)[3]-3'` 對 tRNA anticodon `3'-(3)(2)[1]-5'` → Wobble base 在 mRNA 是「第 3 碼（3' 端）」、在 tRNA 反密碼子是「第 1 碼（5' 端）」！",
+      "explanation": "把剛才解出的 (C) 與 (D) 密碼子攤開，正好完美命中題目給的三個提示：Pro 出現 `CCA/CCC`、Gly 出現 `GGA/GGG`、Ser 更一次集滿 `UCU/UCA` 與 `AGC/AGU` 四種同義密碼子！",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱",
+          "reason": "千萬別把 tRNA 上的擺盪鹼基也寫成第 3 碼——反密碼子按 5'→3' 數，跟 mRNA 第 3 碼配對的是「第 1 碼（5' 端）」！"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c02",
+      "linked_page_ref": "第 5-6 頁"
+    },
+    {
+      "id": "exam06_q04",
+      "number": 4,
+      "question": "[一、序列推導題 1-(3)] 如果此二序列之 stop codon 為 nonsense mutation 所造成。當菌株有 tRNA 發生突變為 (a) Arg-tRNA_UGA 或 (b) His-tRNA_UAA 時，請標示出新轉譯之胺基酸序列不同處。並以之說明 nonsense suppression。",
+      "options": [],
+      "answer": "① 新轉譯多胜肽序列變化：\n• (a) Arg-tRNA_UGA（辨識 UGA 終止密碼子並填入 Arg）：影響以 UGA 結尾的 (D)→(F)！原第 43–45 位 UGA 不再終止而被填入 [Arg]，並繼續讀完末尾第 46–48 位 GGG(Gly)，使 (F) 延長為 12 肽：N端-Met-Ala-Gly-Trp-Ser-Arg-His-Thr-Met-Ser-[Arg-Gly]-C端（而以 UAA 結尾的 E 不受影響）。\n• (b) His-tRNA_UAA（辨識 UAA 終止密碼子並填入 His）：影響以 UAA 結尾的 (C)→(E)！原第 40–42 位 UAA 被填入 [His]，並繼續讀完末尾第 43–48 位 ACC(Thr)-UUU(Phe)，使 (E) 延長為 11 肽：N端-Met-Ser-Thr-Pro-Pro-Ser-His-Gly-[His-Thr-Phe]-C端（而以 UGA 結尾的 F 不受影響）。\n② Nonsense suppression（無義抑制）：原本基因因無義突變提前出現終止密碼子（UAA 或 UGA）導致蛋白質截斷；當 tRNA 反密碼子發生二次突變而能配對該終止密碼子並填入胺基酸（如 Arg 或 His），即可跨越終止訊號繼續轉譯出完整多胜肽鏈，恢復蛋白質功能。",
+      "key_trigger": "對準兩條鏈各自的煞車牌：(E) 停在 `UAA`（後接 `ACC-UUU`）→ 被 `His-tRNA_UAA` 救活加上 `His-Thr-Phe`；(F) 停在 `UGA`（後接 `GGG`）→ 被 `Arg-tRNA_UGA` 救活加上 `Arg-Gly`！",
+      "explanation": "這題也反過來幫我們驗算第一小題完全算對！因為 `(C)` 的主 ORF 剛好停在 `UAA`、`(D)` 的主 ORF 剛好停在 `UGA`，跟題目設計的 `His-tRNA_UAA` 與 `Arg-tRNA_UGA` 一對一精準扣合！",
+      "distractor_analysis": [
+        {
+          "option": "易錯細節",
+          "reason": "記得寫出跨越終止密碼子後「繼續往 3' 端讀完的尾巴胺基酸」（E 多出 His-Thr-Phe 共 3 顆；F 多出 Arg-Gly 共 2 顆），不能只寫補上 His 或 Arg 一顆而已！"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c02",
+      "linked_page_ref": "第 5-6 頁"
+    },
+    {
+      "id": "exam06_q05",
+      "number": 5,
+      "question": "[一、序列推導題 1-(4)] 如果本序列之原始 mRNA 序列 (一級轉錄產物，1° transcript) 來自真核細胞，較本序列長約 300 bp，簡要說明 (1) 什麼機制使 mRNA 序列縮短? (2) 在基因上游及下游多出了哪些片段? 參與那些分生機制?",
+      "options": [],
+      "answer": "① 使 mRNA 縮短的機制：真核初級轉錄本經「mRNA 剪接（splicing）」，由細胞核內的剪接體（Spliceosome，5 個 snRNAs＋上百種蛋白質）透過分支點 A 的 2'-OH 兩步轉酯套索反應，切除約 300 nt 的內含子（introns）並將外顯子（exons）拼接成較短的成熟 mRNA。\n② 上下游多出的片段與分生機制：\n• DNA 基因層級：上游有 Promoter（如 TATA box）與 Enhancer / Silencer，參與招募轉錄因子與 Pol II 調控轉錄起始；下游有 Poly-A 切割訊號區與終止區。\n• mRNA 轉錄本層級：上游有 5' m7GTP Cap（5'→5' 三磷酸鍵，防 5' 外切酶降解並協助核糖體啟動轉譯）與 5' UTR；下游有 3' UTR（含 AAUAAA 訊號與 miRNA 調控區）與 3' Poly-A tail（充當 3' 外切酶犧牲品以延長壽命並協助出核轉譯）。",
+      "key_trigger": "看到「真核初級轉錄本縮短」秒答「Spliceosome 剪除 Introns 拼接 Exons」；上下游分「DNA 啟動／強化調控區」與「mRNA 的 5' Cap + 5' UTR 及 3' UTR (AAUAAA) + 3' Poly-A tail」！",
+      "explanation": "依 Ch.27 講義第 60–67 頁真核 mRNA 三大轉錄後加工機制完整作答。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱",
+          "reason": "別把切除內含子的酵素寫成限制酶（restriction enzyme 切的是雙股 DNA）——切 pre-mRNA 內含子的是「Spliceosome（剪接體）」！"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c18",
+      "linked_page_ref": "第 64-67 頁"
+    },
+    {
+      "id": "exam06_q06",
+      "number": 6,
+      "question": "[一、序列推導題 1-(5)] 如果本序列之原始 mRNA 序列來自原核細胞，tRNA 發生突變為 (a) Asn-tRNA_AUG 或 (b) Gly-tRNA^fMet 對轉譯出之多胜肽序列有何影響?",
+      "options": [],
+      "answer": "① (a) Asn-tRNA_AUG（延伸型 tRNA 突變為辨識 AUG 並攜帶 Asn）：原核轉譯「起始」的第一個 AUG 專由起始型 fMet-tRNA^fMet（搭配 IF2 進入 P site）辨識，故 N 端第 1 顆胺基酸仍為 fMet（Met）；但在「延伸」階段（進入 A site），(D)→(F) 內部第 9 碼的同框 AUG 原本填入 Met，會被 Asn-tRNA_AUG 競爭替換為 [Asn]，產生 N端-fMet-Ala-Gly-Trp-Ser-Arg-His-Thr-[Asn]-Ser-C端（而 E 無內部同框 AUG，序列不變）。\n② (b) Gly-tRNA^fMet（起始專用 tRNA^fMet 被錯誤接上 Gly，或甲醯化為 fGly-tRNA^fMet）：因原核起始因子 IF2 與 30S 核糖體 P site 認的是「起始 tRNA^fMet 的骨架結構與反密碼子 CAU」，故轉譯起始時會直接把 [Gly（或 fGly）] 當成第一顆胺基酸放進 N 端第 1 位！導致 (E) 與 (F) 的「N 端第 1 顆胺基酸皆由 fMet 變為 Gly（或 fGly）」，而內部延伸的 AUG（如 F 的第 9 碼）因仍由正常延伸型 Met-tRNA^Met 負責，維持 Met 不變！",
+      "key_trigger": "超經典「起始 tRNA^fMet（進 P site 管開頭第 1 顆）vs. 延伸 tRNA（進 A site 管中間 AUG）」分工題！(a) 改到中間的 AUG（Met→Asn）；(b) 改到開頭 N 端第 1 顆（fMet→Gly）！",
+      "explanation": "原核細胞有兩種反密碼子都是配對 AUG 的 tRNA：一種是只負責開頭坐進 P site 的起始 `tRNA^fMet`，另一種是負責中間延伸坐進 A site 的 `tRNA^Met`。(a) 一般延伸型突變成的 `Asn-tRNA_AUG` 搶不贏 P site，只會去換掉 `(F)` 第 9 號位的內部 `AUG`；(b) `Gly-tRNA^fMet` 披著起始專用 `tRNA^fMet` 的通行證直接坐進開頭 P site，所以 `(E)` 和 `(F)` 的 N 端第一顆全部從 fMet 變成 Gly！",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱",
+          "reason": "千萬別回答「所有 AUG 通通一起變」！一定要區分「開頭起始 AUG（P site，由 tRNA^fMet 專責）」與「內部延伸 AUG（A site，由延伸 tRNA 專責）」！"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c02",
+      "linked_page_ref": "第 5-6 頁"
+    },
+    {
+      "id": "exam06_q07",
+      "number": 7,
+      "question": "[一、序列推導題 1-(6)] 說明原核細胞 antisense RNA 如何抑制轉譯機制。序列 `UAGGUACCGACCCACCUCAUCU` 可以作為 (C) 或 (D) 的 antisense RNA？標出結合位序列。",
+      "options": [],
+      "answer": "① 原核細胞 antisense RNA 抑制轉譯機制：反義 RNA 透過鹼基互補配對（A-U、G-C）以反向平行方式結合至目標 mRNA 的 5' 轉譯起始區（涵蓋 Shine-Dalgarno 核糖體結合位及／或起始密碼子 AUG）形成雙股 RNA，藉立體障礙直接阻斷 30S 核糖體與起始 fMet-tRNA 結合啟動轉譯，並常誘發雙股特異性 RNase（如 RNase III）將該 mRNA 降解。\n② 對應目標與結合位序列標示：題給片段 `UAGGUACCGACCCACCUCAUCU` 取自題幹開頭 `3'→5'` 原始序列第 9–30 位（即方向為 `3'-UAGGUACCGACCCACCUCAUCU-5'`，轉正為 `5'-UCUACUCCACCCAGCCAUGGAU-3'`），故可作為「(D) mRNA」的 antisense RNA！\n• 結合位標示（正好緊緊蓋住 (D) 第 13–15 位的起始密碼子 AUG！）：\n  (D) mRNA：5'-AAAGGUUU-[AUCCAUGGCUGGGUGGAGUAGA]-CAUACUAUGUCAUGAGGG-3'（結合區為第 9–30 位，內含起始密碼子 AUG）\n  Antisense：          3'-[UAGGUACCGACCCACCUCAUCU]-5'",
+      "key_trigger": "神級破案關鍵！題目給的 `UAGGUACCGACCCACCUCAUCU` 其實直接擷取自題頭那條 `3'→5'` 序列（所以它左邊是 `3'`、右邊是 `5'`！），拿去跟 `(D)` 的第 9–30 位 `5'-AUCC[AUG]GCUGGGUGGAGUAGA-3'` 一對，完美反向平行 22 顆全互補，而且正中紅心封死 `(D)` 的起始密碼子 `AUG`！",
+      "explanation": "許多考生預設沒標端點就是 5'→3' 結果找不到互補區！只要對照題頭 `3'-UUUCCAAA[UAGGUACCGACCCACCUCAUCU]...-5'`，馬上看出這段是 `3'→5'` 寫法，與反向轉錄出的 `(D)` mRNA 起始區 `5'-AUCCAUGGCUGGGUGGAGUAGA-3'` 100% 反向平行互補配對。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱",
+          "reason": "千萬別因為這段字母跟 (C) 倒過來寫一樣就誤答它是 (C) 的 antisense——跟 (C) 同序列代表同為 sense 股無法互補配對，它真正互補封鎖的對象是對面股轉錄出來的 `(D)`！"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c14",
+      "linked_page_ref": "第 48-52 頁"
+    },
+    {
+      "id": "exam06_q08",
+      "number": 8,
+      "question": "[二、選擇題 2-(1)（複選）] Thymine dimers can be repaired by ____ (multiple choice)\n(a) alkyltransferases  (b) Photolyase  (c) UvrABC excinuclease  (d) Uracil-DNA N-glycosylase (Ung)",
+      "options": [],
+      "answer": "b, c（複選：Photolyase 光復活酶 與 UvrABC excinuclease 核苷酸切除修復）",
+      "key_trigger": "修復 UV 胸腺嘧啶二聚體兩大王牌：照可見光直接拆環的「Photolyase」＋在黑暗中把整段受損寡核苷酸挖掉重補的「UvrABC（NER）」！",
+      "explanation": "アルキル轉移酶（a）修烷化損傷，Ung（d）修胞嘧啶脫胺變成的尿嘧啶（BER），皆不修 thymine dimer。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam06_q09",
+      "number": 9,
+      "question": "[二、選擇題 2-(2)] Which is NOT the principle of DNA replication?",
+      "options": [
+        "A. semiconservative",
+        "B. unidirectional",
+        "C. bidirectional",
+        "D. start from an ori"
+      ],
+      "answer": "B",
+      "key_trigger": "DNA 複製通則為半保留、從 ori 起跑、雙向（bidirectional）推進，故選 B unidirectional！",
+      "explanation": "依 Ch.4 第 16–17 頁半保留複製與複製通則，一般染色體複製為雙向進行。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c05",
+      "linked_page_ref": "第 15-17 頁"
+    },
+    {
+      "id": "exam06_q10",
+      "number": 10,
+      "question": "[二、選擇題 2-(3)] The main enzyme responsible for prokaryote replication is ____.",
+      "options": [
+        "A. DNA polymerase I",
+        "B. DNA polymerase III",
+        "C. DNA polymerase II",
+        "D. DNA polymerase ε"
+      ],
+      "answer": "B",
+      "key_trigger": "原核複製主鏈延伸主力＝「DNA polymerase III」！",
+      "explanation": "大腸桿菌由 DNA Pol III 全酶負責複製叉高速延伸，Pol I 負責移除引子補缺口，Pol ε 為真核聚合酶。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam06_q11",
+      "number": 11,
+      "question": "[二、選擇題 2-(4)] Which enzyme can alter the secondary structure of DNA?",
+      "options": [
+        "A. Helicase",
+        "B. Topoisomerase I",
+        "C. DNA gyrase",
+        "D. Topoisomerase II"
+      ],
+      "answer": "A",
+      "key_trigger": "改變二級雙螺旋結構選「Helicase」；改變三級超螺旋才選 Topoisomerase / DNA gyrase！",
+      "explanation": "依 Ch.4 結構分級：雙螺旋屬二級結構（由 Helicase 解旋），超螺旋屬三級結構。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c06",
+      "linked_page_ref": "第 18-20 頁"
+    },
+    {
+      "id": "exam06_q12",
+      "number": 12,
+      "question": "[二、選擇題 2-(5)] In eukaryote replication, the function of ____ is rather similar to prokaryote sliding clamp.",
+      "options": [
+        "A. DNA polymerase ε",
+        "B. replication factor A",
+        "C. PCNA",
+        "D. MCM protein"
+      ],
+      "answer": "C",
+      "key_trigger": "真核滑動夾（sliding clamp）＝「PCNA」！",
+      "explanation": "PCNA 為真核環狀滑動夾；RFA 對應 SSB，MCM 對應 DnaB 解旋酶。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam06_q13",
+      "number": 13,
+      "question": "[二、選擇題 2-(6)] Which lane of Figure 1 is the result of supercoiled/relaxed DNA treated by topoisomerase I?",
+      "options": [
+        "A. Lane 2",
+        "B. Lane 3",
+        "C. Lane 4",
+        "D. Lane 5"
+      ],
+      "answer": "A",
+      "key_trigger": "看附圖一電泳條帶：唯一出現 `+1, 0, -1, -2, -3...` 連續單階（ΔLk = ±1）完整階梯的就是「Lane 2（topoisomerase I）」！（Lane 3–5 只有偶數階梯是 DNA gyrase）",
+      "explanation": "附圖一底部標示明確寫出 Lane 2 為 topoisomerase 處理、Lane 3–5 為 gyrase 10s/20s/40s。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c06",
+      "linked_page_ref": "第 18-20 頁"
+    },
+    {
+      "id": "exam06_q14",
+      "number": 14,
+      "question": "[二、選擇題 2-(7)] Which enzyme has reverse transcriptase function?",
+      "options": [
+        "A. DNA polymerase",
+        "B. telomerase",
+        "C. primase",
+        "D. RNA polymerase"
+      ],
+      "answer": "B",
+      "key_trigger": "自備 RNA 模板反轉錄補端粒＝「telomerase」！",
+      "explanation": "Telomerase 具內源 RNA 模板與反轉錄酶催化活性。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c01",
+      "linked_page_ref": "第 1-4 頁"
+    },
+    {
+      "id": "exam06_q15",
+      "number": 15,
+      "question": "[二、選擇題 2-(8)] Which is the oxidative damage product of DNA?",
+      "options": [
+        "A. O6-alkylguanine (mG)",
+        "B. 6-4 photoproduct",
+        "C. thymine dimers",
+        "D. 8-oxo-dGTP (oG)"
+      ],
+      "answer": "D",
+      "key_trigger": "氧化損傷認 `oxo`＝「8-oxo-dGTP (oG)」！",
+      "explanation": "鳥糞嘌呤受活性氧氧化形成 8-oxoG / 8-oxo-dGTP。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam06_q16",
+      "number": 16,
+      "question": "[二、選擇題 2-(9)] The intermediate structure during DNA recombination is ____.",
+      "options": [
+        "A. holiday junction",
+        "B. transposase",
+        "C. single strand exchange",
+        "D. Homogeneously staining region"
+      ],
+      "answer": "A",
+      "key_trigger": "同源重組十字交叉中間結構＝「Holliday junction」！",
+      "explanation": "同源重組過程中兩雙股交叉相連的中間體稱為 Holliday junction。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam06_q17",
+      "number": 17,
+      "question": "[二、選擇題 2-(10)（複選）] Which are the products of over-exposed DNA under UV light? (multiple choice)\n(a) O6-alkylguanine (mG)  (b) 6-4 photoproduct  (c) thymine dimers  (d) 8-oxo-dGTP (oG)",
+      "options": [],
+      "answer": "b, c（複選：6-4 photoproduct 與 thymine dimers）",
+      "key_trigger": "UV 紫外線兩大光產物＝「thymine dimers（環丁烷嘧啶二聚體）＋ 6-4 photoproduct」！",
+      "explanation": "mG 為烷化損傷、oG 為氧化損傷；僅 b、c 為 UV 照射相鄰嘧啶產生之光損傷。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam06_q18",
+      "number": 18,
+      "question": "[二、選擇題 2-(11)（複選）] Which of the following are transversion mutations（顛換突變）? (multiple choice)\n(a) AG→TC  (b) AT→GC  (c) TG→AC  (d) GC→AT",
+      "options": [],
+      "answer": "a, c（複選：嘌呤與嘧啶互換為顛換 transversion；b AT→GC 與 d GC→AT 皆為同類互換之轉換 transition）",
+      "key_trigger": "突變名詞分清：「Transition（轉換）＝嘌呤換嘌呤（A↔G）、嘧啶換嘧啶（C↔T），所以 AT↔GC 鹼基對互轉（b, d）都是 Transition」；跨界嘌呤換嘧啶的（a, c）才是「Transversion（顛換）」！",
+      "explanation": "依 Ch.24 SNP／突變分類：(b) A:T → G:C 與 (d) G:C → A:T 均為嘌呤換嘌呤、嘧啶換嘧啶之轉換（transition）；(a) 與 (c) 涉及嘌呤與嘧啶跨類置換，屬於顛換（transversion）。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c18",
+      "linked_page_ref": "第 62-65 頁"
+    },
+    {
+      "id": "exam06_q19",
+      "number": 19,
+      "question": "[二、選擇題 2-(12)] In recombination mechanism, ____ joins the strand replacement process within double-stranded and single-stranded DNA.",
+      "options": [
+        "A. UvrABC",
+        "B. RecBCD",
+        "C. RecA",
+        "D. RecF"
+      ],
+      "answer": "C",
+      "key_trigger": "催化單股與雙股間股交換（strand replacement/exchange）＝「RecA」！",
+      "explanation": "RecA 為原核同源重組股入侵與交換之核心重組酶。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam06_q20",
+      "number": 20,
+      "question": "[二、選擇題 2-(13)] As RNA polymerase moves along the DNA, it creates a single-stranded region of about 18 base pairs called a ____.",
+      "options": [
+        "A. transcription bead",
+        "B. transcription bubble",
+        "C. transcription vesicle",
+        "D. transcription droplet",
+        "E. transcription single-stranded region"
+      ],
+      "answer": "B",
+      "key_trigger": "Ch.27 第 18 頁紅圈大字：約 18 bp 解旋圈＝「transcription bubble（轉錄泡泡）」！",
+      "explanation": "RNA 聚合酶局部解開約 18 bp 雙股 DNA 形成轉錄泡泡（transcription bubble）。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c06",
+      "linked_page_ref": "第 16-18 頁"
+    },
+    {
+      "id": "exam06_q21",
+      "number": 21,
+      "question": "[二、選擇題 2-(14)（複選）] In Table 2 (附表二), which restriction enzyme digestions result in blunt end products? (multiple choice)\n(a) EcoRI  (b) SalI  (c) SmaI  (d) BglII  (e) HaeIII",
+      "options": [],
+      "answer": "c, e（複選：SmaI [CCC↓GGG] 與 HaeIII [GG↓CC]）",
+      "key_trigger": "查附表二箭頭置中對齊者：`SmaI` 與 `HaeIII` 切出平端（blunt end）；`EcoRI`、`SalI`、`BglII (A↓GATCT)` 全是 5' 突出黏端！",
+      "explanation": "依附表二切位箭頭位置，僅 (c) SmaI 與 (e) HaeIII 對稱平切產生鈍端／平端。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c15",
+      "linked_page_ref": "第 51-54 頁"
+    },
+    {
+      "id": "exam06_q22",
+      "number": 22,
+      "question": "[二、選擇題 2-(15)] Which structure of RNA polymerase II guides the exit of RNA and contributes to high processivity?",
+      "options": [
+        "A. rudder and lid",
+        "B. Jaw",
+        "C. wall",
+        "D. bridge"
+      ],
+      "answer": "A",
+      "key_trigger": "引導新生 RNA 脫離雜合螺旋進入出口通道＝「rudder and lid（舵與蓋）」！",
+      "explanation": "Pol II 夾鉗上的 rudder 與 lid 結構負責分離 RNA-DNA 雜合鏈並導引 RNA 離開、維持高持續合成能力。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c06",
+      "linked_page_ref": "第 16-18 頁"
+    },
+    {
+      "id": "exam06_q23",
+      "number": 23,
+      "question": "[二、選擇題 2-(16)] Which subunit of E. coli RNA polymerase holoenzyme is responsible for promoter TATA box (-10 Pribnow box) DNA binding?",
+      "options": [
+        "A. α",
+        "B. β",
+        "C. σ",
+        "D. ω",
+        "E. ρ",
+        "F. β'"
+      ],
+      "answer": "C",
+      "key_trigger": "原核全酶專一辨識啟動子 -10（TATAAT）與 -35 區＝「σ (sigma) subunit」！",
+      "explanation": "依 Ch.27 第 12–15 頁與第 29 頁：σ 因子負責辨識原核啟動子共有序列。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c05",
+      "linked_page_ref": "第 14-15 頁"
+    },
+    {
+      "id": "exam06_q24",
+      "number": 24,
+      "question": "[二、選擇題 2-(17)] Phosphorylation of the Rpb1 subunit (CTD) of Pol II causes what to occur?",
+      "options": [
+        "A. binding to histone proteins",
+        "B. hydrogen bonding with guanine residues near start",
+        "C. dissociation from the promoter",
+        "D. transcription termination",
+        "E. none of the above"
+      ],
+      "answer": "C",
+      "key_trigger": "Ch.27 第 20 頁紅箭頭必考題：Pol II 的 CTD 被磷酸化 →「脫離啟動子（dissociation from the promoter）」進入延長模式！",
+      "explanation": "真核 Pol II 靠 CTD 磷酸化擺脫啟動子複合體展開延長（終止回收時則是 CTD 去磷酸化）。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c07",
+      "linked_page_ref": "第 19-20 頁"
+    },
+    {
+      "id": "exam06_q25",
+      "number": 25,
+      "question": "[二、選擇題 2-(18)] Which factor of E. coli reaches RNA polymerase and interacts to lead to termination of transcription?",
+      "options": [
+        "A. α",
+        "B. β",
+        "C. σ",
+        "D. ω",
+        "E. ρ",
+        "F. β'"
+      ],
+      "answer": "E",
+      "key_trigger": "追上 RNA 聚合酶促成因子依賴型轉錄終止＝「ρ (Rho) factor」！",
+      "explanation": "依 Ch.27 第 23 頁：Rho（ρ）protein 消耗 ATP 追上纏繞新生 RNA 並將其扯離聚合酶終止轉錄。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c08",
+      "linked_page_ref": "第 21-25 頁"
+    },
+    {
+      "id": "exam06_q26",
+      "number": 26,
+      "question": "[二、選擇題 2-(19)] What type of RNA is found in the spliceosome?",
+      "options": [
+        "A. snRNA",
+        "B. tRNA",
+        "C. rRNA",
+        "D. triple-stranded RNA",
+        "E. all of the above"
+      ],
+      "answer": "A",
+      "key_trigger": "Ch.27 第 66 頁：剪接體（Spliceosome）由 5 個「snRNA（small nuclear RNA）」與上百個蛋白質組成！",
+      "explanation": "snRNAs（U1, U2, U4, U5, U6）為構成真核 spliceosome 的核心催化與辨識 RNA。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c18",
+      "linked_page_ref": "第 64-67 頁"
+    },
+    {
+      "id": "exam06_q27",
+      "number": 27,
+      "question": "[二、選擇題 2-(20)] In an E. coli cell, which is the LAST item to be added to the 70S initiation complex?",
+      "options": [
+        "A. mRNA",
+        "B. tRNA carrying formylmethionine",
+        "C. 30S ribosomal subunit",
+        "D. 50S ribosomal subunit",
+        "E. initiation factors IF1, IF2 and IF3"
+      ],
+      "answer": "D",
+      "key_trigger": "30S 小次單元先接好 IF1/2/3、mRNA 跟 fMet-tRNA 組成 30S 起始複合體，最後壓軸蓋上去的當然是「50S ribosomal subunit」！",
+      "explanation": "50S 大次單元最後結合至 30S 起始複合體（同時促使 IFs 解離）才正式形成完整 70S 核糖體。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam06_q28",
+      "number": 28,
+      "question": "[二、選擇題 2-(21)] In eukaryotic cells, ____ transcribes most rRNA, ____ transcribes major structural genes (mRNA), and ____ transcribes tRNAs.\n選項：(a) RNA Pol I  (b) RNA Pol II  (c) RNA Pol III  (d) α  (e) ρ",
+      "options": [],
+      "answer": "依序為：(a) RNA polymerase I、(b) RNA polymerase II、(c) RNA polymerase III",
+      "key_trigger": "真核聚合酶黃金口訣：「1-2-3 對 r-m-t」（Pol I → 28S/18S/5.8S rRNA；Pol II → mRNA；Pol III → tRNA 與 5S rRNA）！",
+      "explanation": "依 Ch.27 第 20 與 59 頁真核三種 RNA 聚合酶標準分工。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c16",
+      "linked_page_ref": "第 57-59 頁"
+    },
+    {
+      "id": "exam06_q29",
+      "number": 29,
+      "question": "[二、選擇題 2-(22)] What enzyme attaches the correct amino acid to its tRNA?",
+      "options": [
+        "A. aminoacyl-tRNA synthase",
+        "B. aminoacyl-tRNA synthetase",
+        "C. aminoacyl-tRNA transferase",
+        "D. aminoacyl-tRNA ligase"
+      ],
+      "answer": "B",
+      "key_trigger": "注意選項順序！這題的「aminoacyl-tRNA synthetase（耗 ATP 有 t-a-s-e）」放在 **(B)**！千萬別背字母死選 A！",
+      "explanation": "專一催化胺基酸消耗 ATP 接上 tRNA 3'-CCA 的酵素是 aminoacyl-tRNA synthetase（本題為 B 選項）。",
+      "distractor_analysis": [
+        {
+          "option": "A",
+          "reason": "拼字陷阱（synthase 少寫了 et，應選 synthetase B）！"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c16",
+      "linked_page_ref": "第 57-59 頁"
+    },
+    {
+      "id": "exam06_q30",
+      "number": 30,
+      "question": "[二、選擇題 2-(23)] In an E. coli cell, what protein factor is responsible for attaching the initiator tRNA?",
+      "options": [
+        "A. IF2",
+        "B. eIF",
+        "C. eIF2",
+        "D. IF3",
+        "E. eIF5"
+      ],
+      "answer": "A",
+      "key_trigger": "大腸桿菌（原核無 e）攜帶起始 fMet-tRNA 入 P site 的起始因子＝「IF2」！",
+      "explanation": "原核 IF2-GTP 專一結合 fMet-tRNA^fMet 引導進入 30S 的 P site（IF3 負責防止 30S 與 50S 過早結合；eIF2 則是真核的）。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam06_q31",
+      "number": 31,
+      "question": "[二、選擇題 2-(24)] Which doesn't belong to the spliceosome family?",
+      "options": [
+        "A. snRNPs",
+        "B. U1",
+        "C. U2",
+        "D. RNA polymerase I"
+      ],
+      "answer": "D",
+      "key_trigger": "RNA polymerase I 負責核仁 rRNA 合成，不屬剪接體（spliceosome）成員！",
+      "explanation": "snRNPs、U1、U2 皆為剪接體核心組件。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c18",
+      "linked_page_ref": "第 64-67 頁"
+    },
+    {
+      "id": "exam06_q32",
+      "number": 32,
+      "question": "[二、選擇題 2-(25)] Which enzyme contains reverse transcriptase activity?",
+      "options": [
+        "A. DNA polymerase",
+        "B. telomerase",
+        "C. primase",
+        "D. RNA polymerase"
+      ],
+      "answer": "B",
+      "key_trigger": "與第 (7) 題重出送分題！具反轉錄酶活性＝「telomerase（端粒酶）」！",
+      "explanation": "Telomerase 內含 RNA 模板並具反轉錄酶催化活性。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c01",
+      "linked_page_ref": "第 1-4 頁"
+    },
+    {
+      "id": "exam06_q33",
+      "number": 33,
+      "question": "[二、選擇題 2-(26)（複選）] Which are subunit components of prokaryote translation platform?\n(a) 40S rRNA  (b) 50S rRNA  (c) 60S rRNA  (d) 30S rRNA",
+      "options": [],
+      "answer": "b, d（複選：50S 與 30S 次單元構成原核 70S 核糖體）",
+      "key_trigger": "Prokaryote（原核）選奇數組「30S + 50S」！",
+      "explanation": "原核 70S 核糖體由 30S 與 50S 兩次單元組成（40S 與 60S 為真核）。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c16",
+      "linked_page_ref": "第 57-59 頁"
+    },
+    {
+      "id": "exam06_q34",
+      "number": 34,
+      "question": "[二、選擇題 2-(27)] Which regulation mechanism is directly regulated by a metabolic end product (such as FAD / adenosylcobalamin) as effector?",
+      "options": [
+        "A. ribozyme",
+        "B. miRNA",
+        "C. riboswitch",
+        "D. regulatory RNA",
+        "E. none of the above"
+      ],
+      "answer": "C",
+      "key_trigger": "代謝小分子當 effector 直接結合 mRNA aptamer 開關表現＝「riboswitch」！",
+      "explanation": "依 Ch.27 第 47 頁 Riboswitch 核糖開關機制。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c13",
+      "linked_page_ref": "第 45-47 頁"
+    },
+    {
+      "id": "exam06_q35",
+      "number": 35,
+      "question": "[二、選擇題 2-(28)] The post-translation protein with ____ sequence will be translocated into nucleus by translocation machinery.",
+      "options": [
+        "A. Signal peptide (SP)",
+        "B. Nuclear localization signal (NLS)",
+        "C. Importin",
+        "D. signal recognition particle (SRP)"
+      ],
+      "answer": "B",
+      "key_trigger": "送進細胞核（into nucleus）的郵遞區號序列＝「Nuclear localization signal (NLS)」！",
+      "explanation": "NLS 為入核蛋白質攜帶的定位訊號序列，由 Importin 辨識運入細胞核。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam06_q36",
+      "number": 36,
+      "question": "[三、問答題 3-(1)] 簡要說明真核細胞與原核細胞的高耗能轉譯機制。說明消耗高能磷酸物質步驟之異同處。(6%)",
+      "options": [],
+      "answer": "【相同耗能步驟】① tRNA 胺基酸活化：aminoacyl-tRNA synthetase 消耗 ATP → AMP + PPi（等效 2 個高能磷酸鍵）；② 轉譯起始組裝：原核 IF2-GTP、真核 eIF2-GTP 與 eIF5B-GTP 水解；③ 轉譯延伸每接一顆胺基酸耗 2 GTP：進場校對（原核 EF-Tu-GTP；真核 eEF1A-GTP）與核糖體移位（原核 EF-G-GTP；真核 eEF2-GTP）；④ 轉譯終止釋放：原核 RF3-GTP、真核 eRF3-GTP 水解。\n【相異耗能步驟】真核 40S 自 5' Cap 滑動掃描（scanning）至起始 AUG 時，需由 eIF4A（RNA helicase）額外「消耗 ATP」解開 5' UTR 二級結構（原核靠 SD 序列直接定位不需此耗 ATP 掃描）；且終止後拆解核糖體在原核耗 GTP（EF-G + RRF），在真核則由 ABCE1 耗 ATP。",
+      "key_trigger": "四階段全列：「活化耗 2 高能鍵（ATP→AMP+PPi）＋起始耗 GTP（真核掃描多耗 eIF4A 的 ATP！）＋延伸每步耗 2 GTP（進場＋移位）＋終止回收耗 GTP/ATP」！",
+      "explanation": "同 105-1 第 2-(2) 題核心架構，分共通點與真核額外掃描耗 ATP 對比即可滿分。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam06_q37",
+      "number": 37,
+      "question": "[三、問答題 3-(2)] 簡要說明真核細胞與原核細胞的複製機制 (replication mechanism) 異同點。(6%)",
+      "options": [],
+      "answer": "【相同點】半保留複製、自 ori 雙向進行、5'→3' 聚合需 RNA primer、具連續領先股與不連續岡崎片段延遲股。\n【相異點】① 原核多為環狀單一起點（uni-ori），無端粒問題；真核為線性多起點（multiple ori），需端粒酶（telomerase）維持末端並限於 S 期進行；② 原核主力酶為 Pol III（Pol I 拆引子）、滑動夾 β-clamp、SSB、DnaB；真核由 Pol α/ε/δ 分工、滑動夾 PCNA、RPA（RFA）、MCM；③ 真核岡崎片段較短（~100–200 nt vs 原核 1000–2000 nt）且伴隨組蛋白核小體拆裝與新組蛋白合成。",
+      "key_trigger": "4 同（半保留、雙向、5'→3' 引子、領先延遲股）＋ 3 異（起點端粒、酵素滑動夾對照、岡崎長短與核小體）！",
+      "explanation": "結合 Ch.4 與 Ch.24 原核／真核基因組與複製重點。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c05",
+      "linked_page_ref": "第 15-17 頁"
+    },
+    {
+      "id": "exam06_q38",
+      "number": 38,
+      "question": "[三、問答題 3-(3)] 咚咚同學培養大腸桿菌 (E. coli)，分別在 (A) 含 glucose 及 lactose、(B) 當培養基 (A) 耗盡 glucose 時、(C) 只含有 glucose 之培養基。說明 (A)，(B)，(C) 個別條件下 lac operon 之基因表現調控機制 [包含活化(activation)及壓抑(repression)]。(6%)",
+      "options": [],
+      "answer": "注意本卷 (B) 與 (C) 的編號順序與 105-1 相反！\n• (A) 含 glucose 及 lactose（解除壓抑、無活化 → 極低量基礎表現）：allolactose 結合 lac repressor 使其脫離 operator；但高葡萄糖使 cAMP 低，CAP 未結合活化。\n• (B) 耗盡 glucose、剩 lactose（解除壓抑＋強力活化 → 大量轉錄表現 ON）：allolactose 持續拉走 repressor；同時缺葡萄糖使 cAMP 升高，cAMP-CAP 結合啟動子上游強力招募 RNA 聚合酶大量轉錄 lacZ/Y/A。\n• (C) 只含 glucose（強力壓抑、無活化 → 完全關閉 OFF）：無乳糖故 lac repressor 緊鎖 operator，且低 cAMP 無 CAP 活化，完全不轉錄。",
+      "key_trigger": "小心審題！107-1 把「耗盡 glucose」改成 `(B)`、「只含 glucose」改成 `(C)`，別背舊順序寫反！(A) 低表現、(B) 最高表現、(C) 完全關閉！",
+      "explanation": "依 Ch.27 第 42–44 頁壓抑子與活化子雙重調控作答。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c12",
+      "linked_page_ref": "第 40-44 頁"
+    },
+    {
+      "id": "exam06_q39",
+      "number": 39,
+      "question": "[三、問答題 3-(4)] 簡要說明以下八個名詞 (8%)：\n(A) Chromatin immunoprecipitation  (B) Southern blotting  (C) RNA interference  (D) Sanger method  (E) DNA footprinting  (F) RFLP  (G) PCR  (H) Epigenetic",
+      "options": [],
+      "answer": "• (A) Chromatin immunoprecipitation (ChIP)：以交聯劑固定活細胞內蛋白質與染色質 DNA，打碎後用專一抗體沉澱目標蛋白，鑑定該蛋白在全基因組 DNA 上的結合位點。\n• (B) Southern blotting（南方墨點法）：將限制酶切開並經電泳分離的 DNA 變性轉印至尼龍膜上，以放射性或螢光標記單股 DNA 探針雜交偵測特定目標 DNA 片段。\n• (C) RNA interference (RNAi)：由 dsRNA 觸發，經 Dicer 切成 21–25 nt 的 siRNA 或 miRNA 載入 RISC，專一降解互補 mRNA 或抑制其轉譯的轉錄後基因沉默機制。\n• (D) Sanger method：在 DNA 合成反應摻入缺 3'-OH 的雙去氧核苷酸（ddNTP）隨機終止延伸，藉毛細管電泳依片段長度與四色螢光讀出 DNA 序列。\n• (E) DNA footprinting（DNA 足跡法）：將末端標記 DNA 與結合蛋白混合後以限量 DNase I 隨機切割；被蛋白質蓋住的序列免受切割，在變性電泳階梯中留下一段空白保護區（「足跡」），可精準定出蛋白質結合序列。\n• (F) RFLP（限制性片段長度多態性）：個體間因 SNP 或插入缺失改變限制酶切位，導致酶切後（搭配南方墨點法，需 >25 ng DNA）產生不同長度條帶的多型性分析。\n• (G) PCR：利用耐熱 DNA 聚合酶（Taq/Pfu）、雙引子與 dNTP，經變性（94°C）→ 退火（55°C）→ 延伸（72°C）循環於體外指數放大特定 DNA 片段。\n• (H) Epigenetic（表觀遺傳）：不改變 DNA 鹼基序列，而透過 DNA 甲基化、組蛋白修飾／染色質重塑或 ncRNA 產生可遺傳的基因表現調控。",
+      "key_trigger": "8 個名詞各 1 分，每題寫出「核心工具＋關鍵動作＋偵測目的」一句話直擊紅心！（特別記熟新加的 E DNA footprinting＝蛋白質蓋住 DNA 擋掉 DNase I 切出電泳空白足跡！）",
+      "explanation": "涵蓋 Ch.24（Southern blotting、Sanger 定序、RFLP、PCR）與 Ch.27（RNAi、甲基化表觀遺傳）所有核心分生技術。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c16",
+      "linked_page_ref": "第 55-57 頁"
+    },
+    {
+      "id": "exam06_q40",
+      "number": 40,
+      "question": "[三、問答題 3-(5)] 簡要說明 DNA 及 RNA 之 1-4 級結構 (4%)",
+      "options": [],
+      "answer": "• 一級結構：核苷酸（DNA 為 dA/dG/dC/dT；RNA 為 A/G/C/U，多 2'-OH）以 3',5'-磷酸雙酯共價鍵連成之 5'→3' 線性序列。\n• 二級結構：DNA 主要由兩條反向平行鏈靠 A=T、G≡C 配對與鹼基堆疊凡德瓦力形成雙螺旋（A/B/Z-DNA）；RNA 多為單股，藉分子內局部互補（A=U、G≡C）折出髮夾莖環（stem-loop）或 tRNA 三葉草（cloverleaf）二級結構。\n• 三級結構：DNA 雙螺旋進一步扭轉成超螺旋（supercoil）；RNA 二級結構在三維空間進一步摺疊成特定立體構型（如 tRNA 的「倒 L 型」三級結構或核酶構型）。\n• 四級結構：核酸與蛋白質（或多條核酸）組裝之超分子複合體——DNA 與組蛋白組裝成核小體（10–11 nm）與 30 nm 染色質纖維；RNA 則與蛋白質組裝成「核糖體（ribosome）」或剪接體（spliceosome）。",
+      "key_trigger": "注意題幹多問了「及 RNA」！一定要把 Ch.4 第 21–24 頁老師強調的 RNA 對應結構一起寫出來：「RNA 二級＝髮夾莖環／tRNA 三葉草；RNA 三級＝tRNA 倒 L 型；RNA 四級＝核糖體（rRNA＋蛋白質）」！",
+      "explanation": "完全命中 Ch.4 講義第 21–24 頁（老師將核糖體列為 RNA 四級結構代表，tRNA 三葉草為二級、倒 L 型為三級）！",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c08",
+      "linked_page_ref": "第 23-24 頁"
+    },
+    {
+      "id": "exam06_q41",
+      "number": 41,
+      "question": "[三、問答題 3-(6)] 大腸桿菌在 trp operon 的調控機制上有兩種 tryptophan 濃度相關的調控機制，而枯草桿菌的 tyr 則利用 tRNA 結合時形成的 Riboswitch 機制。簡要說明這些機制。(4%)",
+      "options": [],
+      "answer": "① 大腸桿菌 trp operon 雙重調控：(1) 輔抑制子機制——高 Trp 結合活化 trp repressor 鎖住 operator 阻止轉錄起始；(2) 衰減子（Attenuation）機制——邊轉錄邊轉譯下，低 Trp 使核糖體卡在 trpL 的 Trp 密碼子促成 2-3 抗終止配對續行轉錄；高 Trp 使核糖體順暢通過促成 3-4 終止髮夾扯落 RNA 聚合酶。\n② 枯草桿菌 tyr 之 tRNA-Riboswitch（T-box）機制：mRNA 5' 前導區 aptamer 直接感測 tRNA^Tyr——缺 Tyr 時空載 tRNA^Tyr 結合穩定抗終止結構（AT）讓轉錄繼續；Tyr 充足時滿載 tRNA 無法穩定 AT，mRNA 折出終止髮夾（T）提前終止轉錄。",
+      "key_trigger": "大腸桿菌寫「Corepressor 鎖門 ＋ 核糖體停滯與否決定 2-3 / 3-4 轉錄衰減」；枯草桿菌寫「mRNA aptamer 直接抓空載 tRNA 穩定 AT 抗終止」！",
+      "explanation": "依 Ch.27 講義第 45–47 頁標準作答。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c13",
+      "linked_page_ref": "第 45-47 頁"
+    },
+    {
+      "id": "exam06_q42",
+      "number": 42,
+      "question": "[三、問答題 3-(7)] 說明大腸桿菌 (Escherichia coli) 之 SOS 調控（參考附圖二）(2%)。",
+      "options": [],
+      "answer": "1. 正常未受損狀態：SOS 抑制子「LexA」二聚體結合在染色體各處 SOS 修復基因群（如 recA, lexA, uvrA, uvrB, umuC,D, sulA, dinA/B/F）的操縱序列（SOS box）上，壓抑其轉錄。\n2. DNA 受損啟動 SOS 反應：當大量 DNA 損傷產生單股缺口（ssDNA）時，「RecA 蛋白」結合至 ssDNA 上活化成 RecA-ssDNA 核蛋白絲，作為共蛋白酶誘導「LexA 發生自我蛋白水解切割（activated autocleavage / proteolysis）」而失活脫落，一口氣解除全套 SOS 修復與跨損傷合成基因的轉錄壓抑以搶救受損染色體。",
+      "key_trigger": "看附圖二箭頭四字真言：「受損露單股 → RecA 綁 ssDNA 活化 → 誘導 LexA 自我切割失活 → 解鎖整圈 uvrA/B、umuCD 等 SOS 修復大軍」！",
+      "explanation": "注意精確措辭：RecA 本身不是直接拿刀切 LexA 的蛋白酶，而是作為協同活化因子（coprotease）刺激 LexA 啟動「自我蛋白水解切割（autocleavage）」。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam06_q43",
+      "number": 43,
+      "question": "[三、問答題 3-(8)] 簡要說明以下四種物質如何影響遺傳訊息表現 (genetic information flow) (4%)：\n(a) Azacytidine\n(b) Chloramphenicol\n(c) Puromycin\n(d) Cordycepin",
+      "options": [],
+      "answer": "• (a) Azacytidine（5-氮雜胞苷）：胞苷類似物（嘧啶環 5 號碳被 N 取代），摻入 DNA 後無法接受穩定的 C-5 甲基化並會共價困住耗盡 DNA 甲基轉移酶，導致「DNA 去甲基化（解除表觀遺傳基因封印）」，使原本沉默的基因重新開啟轉錄表現。\n• (b) Chloramphenicol（氯黴素）：競爭性結合並抑制原核（及粒線體）70S 核糖體 50S 大次單元的「肽醯轉移酶中心（peptidyltransferase）」，阻斷胜肽鍵形成，抑制原核蛋白質轉譯延長。\n• (c) Puromycin（嘌呤黴素）：結構模擬「胺醯-tRNA 的 3' 端（酪胺醯-腺苷類似物）」，直接進入核糖體 A site 接受 P site 轉移過來的生長中胜肽鏈，但因其連接為不可水解的醯胺鍵且無完整 tRNA 結構無法繼續移位，使「胜肽醯-puromycin」提早脫落，造成原核與真核「轉譯提前終止」！\n• (d) Cordycepin（蟲草素，3'-去氧腺苷）：五碳核糖 3' 位為 -H 而非 -OH（轉為 3'-dATP），被 RNA 聚合酶或 Poly-A polymerase 嵌入新生 RNA 後，因「缺乏 3'-OH」無法再與下一顆 NTP 的 5'-磷酸形成磷酸雙酯鍵，直接充當鏈終止劑阻斷「RNA 轉錄延長與 3' 多腺苷酸化（Poly-A 加尾）」！",
+      "key_trigger": "四藥精準打擊中心法則四關卡：(a) Azacytidine 破除 DNA 甲基化封印（開轉錄）；(d) Cordycepin 缺 3'-OH 像 RNA 版 ddATP（斷轉錄與加 Poly-A 尾）；(b) Chloramphenicol 卡死 50S 肽醯轉移酶（停原核轉譯）；(c) Puromycin 假扮胺醯-tRNA 進 A site 拐走胜肽鏈掉下來（提前斷轉譯）！",
+      "explanation": "題幹括號已貼心給出四種藥物的英文分子提示，只需將提示精準連回中心法則的「表觀甲基化轉錄調控、RNA 3'-OH 聚合延長、核糖體胜肽鍵催化與 A site 鏈提前釋放」即拿滿 4 分！",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c09",
+      "linked_page_ref": "第 26-30 頁"
+    },
+    {
+      "id": "exam06_q44",
+      "number": 44,
+      "question": "[四、自選題 4-(2-3)] Q：璽喜同學自溫泉及冰原分離出兩株菌，分別抽出染色體 (A)、染色體 (B)，卻不小心遺失了標籤，菌株也未妥善保存而死亡。現在需要以 PCR 選殖出一耐熱酵素基因，請問如何區別染色體 (A)、(B) 作為適當基因選殖來源？",
+      "options": [],
+      "answer": "1. 測定 DNA 熱變性融解溫度（Tm）：分別加熱染色體 (A)、(B) 並監測 260 nm 吸光度（A260）上升 S 型曲線中點（50% 雙股解旋溫度 Tm）。溫泉嗜熱菌為抵抗高溫變性，染色體具有較高的 G+C 含量（G≡C 三氫鍵與較強鹼基堆疊穩定力），故「Tm 顯著較高者即為溫泉菌染色體」，可選作耐熱酵素基因之 PCR 模板來源。\n2. 16S rRNA 通用引子 PCR 定序鑑定：以細菌 16S rRNA 保守引子進行 PCR 並做 Sanger 定序，比對基因資料庫（BLAST）確認哪一管屬於嗜熱菌屬，雙重驗證選殖來源。",
+      "key_trigger": "260 nm 熱變性曲線比 Tm（溫泉菌高 GC% → 高 Tm）＋ 16S rRNA PCR 定序比對資料庫！",
+      "explanation": "同 104-1 自選題，結合 Ch.4 第 25–27 頁（Tm 與減色效應）與 Ch.24（PCR 與 Sanger 定序）。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c09",
+      "linked_page_ref": "第 25-28 頁"
+    }
+  ]
+}
