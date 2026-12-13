@@ -1,6 +1,6 @@
 {
   "subject": "生化",
-  "updated_at": "2026-12-13T02:01:11",
+  "updated_at": "2026-12-13T09:39:13",
   "chapters": [
     {
       "id": "ch01",
@@ -33,7 +33,15 @@
       "summary_count": 8
     }
   ],
-  "exams": [],
+  "exams": [
+    {
+      "id": "exam01",
+      "title": "103-1 生物化學期末考（A卷）與名師詳解",
+      "source_file": "103-1生物化學期末考(A).pdf",
+      "file": "exam01.json",
+      "question_count": 50
+    }
+  ],
   "graph": {
     "nodes": [
       {
