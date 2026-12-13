@@ -1,6 +1,6 @@
 {
   "subject": "生化",
-  "updated_at": "2026-12-13T09:53:13",
+  "updated_at": "2026-12-13T10:08:27",
   "chapters": [
     {
       "id": "ch01",
@@ -61,6 +61,13 @@
       "source_file": "105-1生物化學期末考(A-2).docx",
       "file": "exam04.json",
       "question_count": 42
+    },
+    {
+      "id": "exam05",
+      "title": "107 學年度 生物化學期末小考題庫彙整（Quiz 4, 24–29 含流傳紅字勘誤）",
+      "source_file": "107 生物化學期末小考.pdf",
+      "file": "exam05.json",
+      "question_count": 16
     }
   ],
   "graph": {
