@@ -1,6 +1,6 @@
 {
   "subject": "細菌",
-  "updated_at": "2026-12-13T15:19:21",
+  "updated_at": "2026-12-13T15:21:55",
   "chapters": [
     {
       "id": "ch01",
@@ -53,7 +53,15 @@
       "summary_count": 2
     }
   ],
-  "exams": [],
+  "exams": [
+    {
+      "id": "exam01",
+      "title": "108 學年度植物細菌學期末考（2019）與名師詳解",
+      "source_file": "108年植物細菌學期末考.docx",
+      "file": "exam01.json",
+      "question_count": 16
+    }
+  ],
   "graph": {
     "nodes": [
       {

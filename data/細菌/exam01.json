@@ -1,0 +1,359 @@
+{
+  "id": "exam01",
+  "title": "108 學年度植物細菌學期末考（2019）與名師詳解",
+  "source_file": "108年植物細菌學期末考.docx",
+  "questions": [
+    {
+      "id": "exam01_q01",
+      "number": 1,
+      "question": "[I. 填充與說明題 1] 依據 ______ 基因序列分析與比對結果，將 Agrobacterium tumefaciens 學名變更為 Rhizobium tumefaciens。請說明此種分類方法是否合宜？是否有其他方法可以進一步區別 Rhizobium tumefaciens 與其他 Rhizobium spp. 間之差異？",
+      "options": [],
+      "answer": "① 空格答案：16S rDNA（16S rRNA 基因序列）。\n② 分類是否合宜：僅依 16S rDNA 單一基因序列進行屬階合併「並不完全合宜（解析度與表型／生態功能代表性不足）」。在 16S rDNA 演化樹上，Agrobacterium 與根瘤菌 Rhizobium 同屬 α-變形菌綱根瘤菌目且序列高度近似，但兩者在「質體（Ti/Ri 質體 vs. Sym 共生質體）」、「致病性 vs. 共生固氮功能」與多個看家基因（MLSA／全基因組 ANI）上存在截然不同的生物學意義與生態區位，因此後續學界多仍傾向保留 Agrobacterium（如 Atsc 複合種）與 Allorhizobium 等獨立屬名以免臨床與檢疫溝通混淆。\n③ 進一步區別 R. (A.) tumefaciens 與其他 Rhizobium spp. 的方法：\n(1) 分子標誌與基因組比對：多基因座序列分析（MLSA，如 recA、atpD、glnII、rpoB）或全基因組 ANI／dDDH；並以專一性 PCR 偵測「Ti 質體標誌基因」（如 vir 基因群 virD2/virC、T-DNA 上的 iaaM/ipt 或 opine 相關基因），而共生 Rhizobium 則帶 Sym plasmid（nod/nif 基因）。\n(2) 生物測定與寄主接種（Bioassay / Host pathogenicity）：接種於高感受性測定寄主如曼陀羅（Datura stramonium）或向日葵（Helianthus annuus）莖部傷口，觀察 2–3 週後是否形成冠癭腫瘤（crown gall）；並可比較對碳源利用（如 3-ketolactose 測試）等生理生化表型差異。",
+      "key_trigger": "看到「Agrobacterium 改名為 Rhizobium、用什麼基因比對」立刻鎖定「16S rDNA」解析度陷阱：只看 16S rDNA 兩者黏在一起，要抓真兇必須加看 **MLSA**、**Ti 質體（T-DNA / vir 基因）** 以及接種 **曼陀羅／向日葵** 看會不會長冠癭！",
+      "explanation": "依 Part 10（ch05）第 2–5 頁與 Part 9 鑑定概念（ch04_c05）推導：16S rDNA 雖然在細菌親緣門綱定位上非常有用，但屬內或近緣屬之間保守性過高，無法單憑它決定致病菌與共生菌的實用分類，也無法反映決定 Agrobacterium 致病性的關鍵外源元件——位於約 200 kb Ti 質體上的 T-DNA 與 vir regulon（T4SS）。因此必須結合多基因（MLSA）、質體毒力基因 PCR 與測定寄主（Datura stramonium / Helianthus annuus）致病性測試加以區別。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱 1",
+          "reason": "不要回答「此分類完全合宜」！在植物病理學與農企業檢疫實務上，把引起腫瘤的病原菌與益生固氮根瘤菌混為一屬會造成極大誤導，必須指出單用 16S rDNA 解析度與功能代表性不足。"
+        },
+        {
+          "option": "易錯陷阱 2",
+          "reason": "區別時別只寫生化學培養差異，一定要點出核心決定因子——「Ti 質體（含 vir regulon、T-DNA、opine 基因）」與「測定寄主（曼陀羅、向日葵）致病性接種測試」。"
+        }
+      ],
+      "linked_chapter_id": "ch05",
+      "linked_concept_id": "ch05_c02",
+      "linked_page_ref": "第 3-4 頁"
+    },
+    {
+      "id": "exam01_q02",
+      "number": 2,
+      "question": "[I. 填充與說明題 2] Erwinia amylovora 為 ______（請填入 Gram positive、Gram negative、Mollicutes）植物病原細菌，請說明該病原菌可造成的病害名稱及病害環，並說明田間病害發生之初始（primary inoculum）為何？",
+      "options": [],
+      "answer": "① 空格答案：Gram negative（革蘭氏陰性，屬 γ-變形菌綱歐文氏菌科，具周生鞭毛之兼性厭氧菌）。\n② 病害名稱：梨與蘋果火傷病（Fire blight，主要危害薔薇科 Rosaceae 約 32 屬 200 種植物）。\n③ 初始感染源（Primary inoculum）：於前一年感染形成的木質部／樹皮邊緣「越冬潰瘍（overwintering cankers）」中存活的細菌。春天氣溫回升與高濕時，潰瘍邊緣滲出含有大量細菌與胞外多醣的菌膿（bacterial ooze droplets）。\n④ 病害環（Disease cycle）：\n(1) 初次感染：春季花期時，菌膿藉由雨水飛濺、風或傳粉昆蟲（蜜蜂等）及雙翅目昆蟲攜帶至健康花朵的「花柱頭（stigmatic surfaces）」上大量增殖，再隨露水或雨水滑落經蜜腺（nectarthodes）侵入花器，引發花枯（blossom blight）。\n(2) 系統擴散與二次傳播：細菌進入枝梢維管束與皮層薄壁細胞間隙（產生胞外多醣 amylovoran 與 levan 及 T3SS 效應蛋白），使新梢尖端變黑並彎曲呈「牧羊人手杖（shepherd's crook）」狀，組織溢出菌膿後再由昆蟲、鳥類、風雨與受汙染的修剪刀具在生長季持續二次傳播至幼果、嫩枝與砧木。\n(3) 越冬存活：夏季末期至秋季病斑停止擴展並在枝幹形成邊緣明顯的潰瘍（cankers），少數細菌於潰瘍組織存活越冬，等待隔年春季再度滲出菌膿開啟循環（遠距離傳播則主要靠帶菌苗木與接穗移動）。",
+      "key_trigger": "看到「Erwinia amylovora」秒抓四關鍵字：**Gram negative（非軟腐型壞死性歐文氏菌）**、**梨蘋果火傷病（Fire blight）**、**越冬潰瘍（overwintering canker）滲菌膿為 primary inoculum**、**花柱頭（stigma）繁殖＋牧羊人手杖（shepherd's crook）**！",
+      "explanation": "依 Part 9（ch04）第 13–18 頁推導：Erwinia amylovora 是史上第一個被證實引起植物病害的細菌（1800 年代晚期），與造成軟腐病的 Pectobacterium 不同，屬於「非軟腐型壞死性歐文氏菌」。它不是典型表生菌，健康植物表面上「唯有花的柱頭」能讓它大量繁殖，因此花期溫濕氣候與授粉昆蟲活動是春季爆衝的關鍵。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱 1",
+          "reason": "千萬別寫「土壤或雜草」是火傷病主要的 primary inoculum！火傷病菌主要是在枝幹的「越冬潰瘍（holdover / overwintering cankers）」中存活過冬。"
+        },
+        {
+          "option": "易錯陷阱 2",
+          "reason": "注意它是周生鞭毛（peritrichous）、兼性厭氧、革蘭氏陰性，且重要致病 EPS 叫做 amylovoran 與 levan，不要與黃單胞菌的 xanthan gum 混寫。"
+        }
+      ],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c07",
+      "linked_page_ref": "第 16-18 頁"
+    },
+    {
+      "id": "exam01_q03",
+      "number": 3,
+      "question": "[I. 填充題 3] 馬鈴薯瘡痂病是由 ______（請寫出病原細菌學名）造成的病害，可感染塊莖，細菌屬於 ______（請填入 Gram positive、Gram negative、Mollicutes）植物病原細菌，可藉由 ______（請填入初始感染源）傳播，染病馬鈴薯地上部呈現 ______（有、無）明顯病徵。細菌經由 ______（水孔、皮孔、氣孔、傷口）入侵塊莖表皮，可產生 ______（請填入主要毒力因子）造成細胞死亡，形成木栓化、表面粗糙的病斑，田間病害管理可施用 ______（酸性、鹼性）肥料調整土壤酸鹼度降低病害發生。",
+      "options": [],
+      "answer": "依序填空標準答案：\n1. 病原細菌學名：Streptomyces scabiei（或寫 Streptomyces scabies；鏈黴菌屬，亦包含 S. acidiscabies、S. turgidiscabies 等致病鏈黴菌）。\n2. 細菌分類歸屬：Gram positive（革蘭氏陽性，放線菌門高 GC 含量絲狀細菌）。\n3. 初始感染源：帶菌種薯（infected seed tubers）或土壤中殘存之病殘體／孢子與菌絲（soil-borne / seed tubers）。\n4. 地上部是否有明顯病徵：無（病害僅危害地下塊莖／根部表皮，地上部通常不顯現特異病徵）。\n5. 入侵塊莖途徑：皮孔（lenticels）與傷口（wounds，尤以幼嫩塊莖尚未木栓化的皮孔為主）。\n6. 主要毒力因子：Thaxtomin A（雙酮哌嗪類植物毒素，抑制纖維素合成並誘發細胞死亡，導致木栓化瘡痂）。\n7. 調整土壤肥料類型：酸性（酸性肥料如硫磺粉／硫酸銨，將土壤 pH 降至約 5.2 以下可抑制 S. scabiei 生長；但需注意 S. acidiscabies 可耐酸性土壤）。",
+      "key_trigger": "看到「馬鈴薯瘡痂病」立刻召喚五大關鍵詞：**Streptomyces scabiei**、**Gram positive（放線菌）**、**地上部「無」病徵**、**幼嫩塊莖「皮孔／傷口」入侵**、毒力因子 **Thaxtomin A**、**施「酸性」肥料抑菌**！",
+      "explanation": "（註：本題屬未上傳之前半學期革蘭氏陽性放線菌病害章節考點）馬鈴薯常見瘡痂病由腐生能力強、能產生分生孢子的革蘭氏陽性絲狀細菌 Streptomyces scabiei 引起。由於該菌在鹼性至中性土壤（pH > 5.5）較活躍且好氧乾燥時更嚴重，田間除使用健康無病種薯與保持結薯期土壤適度濕潤外，常施用酸性肥料或硫磺降低土壤 pH 以減少發病；然而若田間存在耐酸種 Streptomyces acidiscabies，則酸化土壤效果會打折扣。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱 1",
+          "reason": "入侵途徑不要選「水孔」或「氣孔」！地下塊莖表面沒有葉片的氣孔或水孔，幼嫩發育中的塊莖是從未木栓化的「皮孔（lenticels）」或表皮「傷口」讓菌絲鑽入。"
+        },
+        {
+          "option": "易錯陷阱 2",
+          "reason": "土壤酸鹼調控容易記反：是施「酸性」肥料壓低 pH（< 5.2–5.5）來抑制病原，石灰等鹼性物質反而會誘發馬鈴薯瘡痂病大爆發！"
+        }
+      ],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam01_q04",
+      "number": 4,
+      "question": "[I. 填充與說明題 4] 十字花科黑腐病是由 ______（請寫出病原細菌學名）造成的病害，可由 ______（請填入氣孔、水孔、皮孔、傷口）入侵植物葉片維管束，形成此病害典型 V 字型病徵。該病原菌可表現 ______（請填入主要致病因子），屬於 ______（請填入 Gram positive、Gram negative、Mollicutes）植物病原細菌，可藉由 ______（請填入初始感染源）傳播造成重大經濟損失。為能有效判斷致病菌種類、擬定病害管理方法，請寫出此病原細菌之標準鑑定流程。",
+      "options": [],
+      "answer": "① 空格答案：\n1. 病原細菌學名：Xanthomonas campestris pv. campestris（Xcc）。\n2. 入侵途徑：水孔（hydathodes；吐水作用後水分倒吸將菌體帶入葉緣導管）。\n3. 主要致病因子：胞外多醣黃原膠（xanthan gum / EPS，堵塞維管束導管）與細胞壁降解酵素／第三型分泌系統（T3SS）效應蛋白。\n4. 細菌歸屬：Gram negative（革蘭氏陰性，γ-變形菌綱黃單胞菌科）。\n5. 初始感染源：帶菌種子（infected seeds，或病殘體與十字花科雜草）。\n\n② 標準鑑定流程：\n(1) 組織分離與選擇性純化：取葉緣 V 字型黃化壞死邊緣維管束組織表面消毒後切碎滲菌，於一般培養基或選擇性培養基（如 YDC、FS 或 mCS20ABN）培養，觀察典型「黃色（xanthomonadin 色素）、黏稠隆起（xanthan gum EPS）且具單一極生鞭毛」的革蘭氏陰性桿菌菌落。\n(2) 生理生化與表型特徵測試：檢測革蘭氏反應（陰性）、過氧化氫酶（＋）、氧化酶（－或弱）、澱粉水解、產黃色素與黃原膠等。\n(3) 分子鑑定：因 16S rDNA 在 Xanthomonas 屬內／致病型間解析度不足，必須改用「多基因座序列分析（MLSA，如 gyrB、rpoD、atpD 等管家基因）」進行親緣比對，並進一步以「種／致病型專一性引子（species/pathovar-specific primers）」進行 PCR 快速確診（亦可用 ELISA 或實時 PCR 檢測種子帶菌）。\n(4) 致病性與寄主專一性確認（柯霍氏法則）：將純培養菌液接種回十字花科原寄主（如甘藍）與非寄主植物，觀察是否重複出現經水孔入侵之葉緣 V 字型黃化與維管束黑變病徵，並重新分離確認。",
+      "key_trigger": "看到「十字花科黑腐病、V 字型病徵」立刻聯想：**Xanthomonas campestris pv. campestris**、**水孔（hydathodes）入侵維管束**、產 **xanthan gum（黃原膠）堵導管**、**種子帶菌**，且分子鑑定必補上一句「**16S rDNA 不夠分，要靠 MLSA＋pathovar 專一引子＋寄主專一性接種**」！",
+      "explanation": "依 Part 9（ch04）第 3–4 頁與第 11–13 頁黃單胞菌標準鑑定流程整合推導：Xanthomonas 共具 27 個種與高度寄主專一的 pathovar。鑑定時單靠看黃色素或 16S rDNA 無法分辨到 pathovar 層級，講義第 11–13 頁明確指出標準鑑定三支柱為：① 表型特徵（表型與產膠產色素特性）；② 多寄主接種測試（寄主專一性）；③ MLSA 與種／致病型專一性引子 PCR。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱 1",
+          "reason": "入侵構造千萬別填成「氣孔」！V 字型葉緣黑腐病是細菌利用葉緣「水孔（hydathodes）」的吐水珠回吸直接進入葉脈導管，這是十字花科黑腐病最經典的特徵。"
+        },
+        {
+          "option": "易錯陷阱 2",
+          "reason": "標準鑑定流程若只寫「抽 DNA 跑 16S rDNA 定序」會被扣分！講義強調 16S rDNA 無法區分 Xanthomonas 近緣種與 pathovar，一定要寫出 **MLSA**、**pathovar 專一性引子 PCR** 與 **寄主專一性接種測試**。"
+        }
+      ],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c05",
+      "linked_page_ref": "第 11-13 頁"
+    },
+    {
+      "id": "exam01_q05",
+      "number": 5,
+      "question": "[II. 名詞解釋 (1)] Witches' broom",
+      "options": [],
+      "answer": "叢枝病（Witches' broom，日文稱「天狗巢 Tengu-su」）：植物因頂芽優勢喪失、側芽或不定芽異常大量解除休眠並密集叢生，在單一部位長出大量細小、節間縮短的枝條，外觀宛如巫婆掃帚或鳥巢的病徵。常見於植物菌質體（Phytoplasma，例如藉由 TENGU 效應蛋白干擾生長素訊號）或部分細菌、病毒／真菌感染所誘發之荷爾蒙失調結果。",
+      "key_trigger": "Witches' broom＝「頂芽優勢喪失＋側芽狂發細枝像掃帚」＝菌質體（Phytoplasma）最經典病徵，分子開關是 **TENGU 效應蛋白**！",
+      "explanation": "依 Part 7（ch02）第 7–11 頁推導：菌質體定殖於植物韌皮部篩管，透過 SecA 系統分泌效應蛋白 TENGU，干擾植物內源植物激素（特別是生長素與細胞分裂素平衡），抑制頂芽優勢並誘發腋芽異常增生，形成叢枝與植株矮化。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱 1",
+          "reason": "不要把 Witches' broom（叢枝／天狗巢）與 Crown gall（冠癭腫瘤）或 Fasciation（扁平帶化莖）混淆；叢枝強調大量「細小密集分枝」，非無定形木質腫瘤。"
+        },
+        {
+          "option": "易錯陷阱 2",
+          "reason": "英文名詞解釋務必同時寫出中文病徵名稱（叢枝／天狗巢）、形態表現（頂芽優勢喪失、腋芽大量萌發細枝）以及典型相關病原（如 Phytoplasma）。"
+        }
+      ],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c04",
+      "linked_page_ref": "第 7-9 頁"
+    },
+    {
+      "id": "exam01_q06",
+      "number": 6,
+      "question": "[II. 名詞解釋 (2)] Frost injury",
+      "options": [],
+      "answer": "霜害（Frost injury）：指植物組織在低溫接近或略低於冰點（例如 -2 °C 至 -5 °C）時，細胞間隙或細胞內水分結冰，造成細胞膜機械性穿刺破裂、脫水與組織壞死的現象。植物細菌學上尤指具「冰核活性（Ice Nucleation Activity, INA+）」之表生細菌（如 Pseudomonas syringae pv. syringae 外膜表面之 INA 蛋白），能模仿冰晶結構提高水結冰的成核溫度，使植物在原本尚可耐受的輕微負溫下提前結冰發生霜害，進而破裂產生傷口供細菌侵入引發潰瘍或花枯病害。",
+      "key_trigger": "看到「Frost injury」不要只寫物理結冰！植物細菌學必加點出 **INA+ 冰核活性細菌（如 Pseudomonas syringae）**：外膜蛋白讓水在稍高負溫提早結冰刺破細胞，替自己開門入侵！",
+      "explanation": "依 Part 9（ch04）第 20–21 頁推導：P. syringae 外膜帶有冰核活性蛋白（INA protein），將水的成核冰晶溫度往上推高，導致果樹在早春倒春寒時發生嚴重霜害，並經由凍傷微傷口大量感染引發細菌性潰瘍或花芽枯萎。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱 1",
+          "reason": "純寫天氣太冷結冰只算普通氣象學定義，植物細菌學考試一定要點出「冰核活性（INA）細菌（P. syringae）促成提前成核結冰並製造侵入傷口」才能拿滿分！"
+        },
+        {
+          "option": "易錯陷阱 2",
+          "reason": "注意冰核活性蛋白改變的是「結冰發生的門檻溫度」，使水在原本應維持過冷液態（supercooling）的 -2 到 -5 °C 就提前結冰。"
+        }
+      ],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c08",
+      "linked_page_ref": "第 19-22 頁"
+    },
+    {
+      "id": "exam01_q07",
+      "number": 7,
+      "question": "[II. 名詞解釋 (3)] Pathogenicity",
+      "options": [],
+      "answer": "致病性（Pathogenicity）：指微生物或病原體（如植物病原細菌）「能夠干擾寄主正常生理機能並誘發植物產生病害（定殖、繁殖並造成可見病徵）」的「質（qualitative）」的固有能力或屬性，通常決定「能不能發病」（有或無）。相對地，Virulence（毒力／致病力）則常用來衡量特定菌株致病程度的「量（quantitative）」之強弱差異。",
+      "key_trigger": "區分「Pathogenicity（質：能不能造成病害）」vs.「Virulence（量：致病有多嚴重）」，兩者一質一量對比寫出來就拿滿分！",
+      "explanation": "（註：本題屬未上傳之前半學期植物病理／細菌致病性基礎定義章節考點）在植物細菌學名詞定義中，Pathogenicity 代表病原物引發特定植物病害的能力有無（例如攜帶 Ti 質體使 A. tumefaciens 具冠癭病致病性），而 Virulence 則用來描述致病程度之強弱或量級比較。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱 1",
+          "reason": "許多同學將 Pathogenicity 與 Virulence 混為一談！考試務必區分 Pathogenicity 是「質」的定義（能不能致病），Virulence 才是「量」的程度（致病有多強）。"
+        },
+        {
+          "option": "易錯陷阱 2",
+          "reason": "亦不可忽略寄主感受性與環境條件之交互前提（病害三角形），單獨稱某微生物具致病性係指其具備對特定感受性寄主誘發病害之基因／因子潛能。"
+        }
+      ],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam01_q08",
+      "number": 8,
+      "question": "[II. 名詞解釋 (4)] Biotroph",
+      "options": [],
+      "answer": "活體營養菌／絕對寄生菌（Biotroph）：指在自然環境中「必須依賴活的寄主植物細胞或活體組織」獲取養分、生存並繁殖的病原微生物。此類病原在感染初期或全程會盡量維持寄主細胞存活而不立即殺死組織，且在人工培養基上通常難以培養或完全無法培養（如植物菌質體 Phytoplasma 與韌皮部桿菌 Ca. Liberibacter）。相對於此，先以毒素或酵素殺死寄主組織再吸收養分者稱為死體營養菌（Necrotroph）。",
+      "key_trigger": "Biotroph＝「一定要靠活細胞吃飯、不急著殺死宿主」；和先殺細胞再吃的 Necrotroph 做對比，舉 Phytoplasma／Liberibacter 為例！",
+      "explanation": "（註：本題屬未上傳之植物病原營養類型基礎概念考點，可對照 Part 6/7 難養菌生態）住進活篩管內並與寄主形成精巧躲避／調控關係的 Phytoplasma、Liberibacter 屬於典型的活體營養生活史策略；相對地，快速殺死細胞造成軟腐的 Pectobacterium 則偏向死體營養（necrotroph）。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱 1",
+          "reason": "切勿把 Biotroph 與 Necrotroph 或 Hemibiotroph 搞混：Biotroph 靠活組織生存且避免早期大規模細胞死亡。"
+        },
+        {
+          "option": "易錯陷阱 2",
+          "reason": "雖然「絕對寄生（obligate parasite）」常為典型 Biotroph，但描述 Biotroph 本身時核心定義應放在「從活體寄主組織獲取營養」。"
+        }
+      ],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam01_q09",
+      "number": 9,
+      "question": "[II. 名詞解釋 (5)] SAR",
+      "options": [],
+      "answer": "系統獲得性抗性（Systemic Acquired Resistance, SAR）：植物在局部組織受到病原微生物（常引發過敏性反應 HR 或壞死病斑）或特定化學誘發物質刺激後，於感染部位產生移動性防衛訊號傳遞至全株未受感染的遠端健康組織，使全株伴隨水楊酸（Salicylic acid, SA）累積與病程相關蛋白（PR proteins）基因表現上升，進而產生廣譜且較持久的抗病防禦狀態。",
+      "key_trigger": "SAR＝「Systemic Acquired Resistance（系統獲得性抗性）」＝局部受傷／過敏性壞死後，全株透過 **水楊酸（SA）** 路徑拉起廣譜防禦警報並表現 **PR 蛋白**！",
+      "explanation": "（註：本題屬未上傳之植物免疫與抗病機制章節考點）在植物抗病免疫學中，SAR 常與水楊酸（SA）訊號及 NPR1 調控、PR 基因表現相連，對應活體營養／半活體營養菌防禦；與之對比的是由有益根圈微生物誘發、主要依賴茉莉酸（JA）與乙烯（ET）路徑的 ISR（Induced Systemic Resistance）。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱 1",
+          "reason": "SAR 靠的是「水楊酸（SA）與 PR 蛋白」，千萬別和根圈促生菌誘發、走 JA/ET 路徑的「ISR（系統誘導抗性）」寫混！"
+        },
+        {
+          "option": "易錯陷阱 2",
+          "reason": "記得寫出英文全名「Systemic Acquired Resistance」與中文「系統獲得性抗性」，並指出它是「局部誘發 → 全株系統性廣譜抗性」。"
+        }
+      ],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam01_q10",
+      "number": 10,
+      "question": "[III. 簡答題 1] 試問植物病原細菌會產生那些化學物質來危害植物，使植物罹病表現出病徵？請寫各化學物質引起的主要病徵？",
+      "options": [],
+      "answer": "植物病原細菌主要產生四大類化學／毒力物質危害植物並誘發對應病徵：\n1. 細菌毒素（Toxins）：包含非寄主專一性成孔毒素與抗代謝毒素（如 Pseudomonas syringae 產生的 syringomycin 破壞細胞膜電位導致電解質外流、水浸狀與細胞壞死；tabtoxin 與 phaseolotoxin 抑制植物麩醯胺酸／鳥胺酸合成，造成葉片失綠黃暈 chlorotic halo；Streptomyces 的 thaxtomin A 抑制纖維素合成造成木栓化瘡痂）。主要病徵：黃化暈圈（chlorosis）、水浸狀（water-soaking）及組織壞死（necrosis）。\n2. 植物荷爾蒙與生長調節物質（Plant hormones / Growth regulators）：細菌自身合成或透過質體／效應蛋白（如 Agrobacterium tumefaciens 的 T-DNA 攜帶 iaaH/iaaM 生合成 auxin 與 ipt 生合成 cytokinin；P. savastanoi 產 IAA 與細胞分裂素；Phytoplasma 分泌 TENGU 干擾荷爾蒙）改變寄主生長素與細胞分裂素比例。主要病徵：細胞異常膨大與分裂，造成腫瘤／冠癭（crown gall / knot）、毛根（hairy root）、帶化（fasciation）、叢枝（witches' broom）與葉片捲曲畸形。\n3. 細胞壁降解酵素（Cell wall-degrading enzymes, CWDEs）：如果膠質酶（pectinases / pectate lyase）、纖維素酶（cellulase）、半纖維素酶與蛋白酶（如 Pectobacterium 經 T2SS 分泌、或 Xylella 分泌 polygalacturonase 與 endo-1,4-β-glucanase 分解紋孔膜）。主要病徵：中膠層分解導致組織軟腐浸解（soft rot / maceration）並伴隨滲汁臭味，或協助突破導管紋孔膜。\n4. 胞外多醣（Exopolysaccharides, EPS）：如黃單胞菌的 xanthan gum、Xylella 的 fastidian gum、火傷病菌的 amylovoran 與 levan、青枯病菌的 EPS。主要病徵：在維管束導管或細胞間隙形成生物膜或黏稠凝膠，物理性阻塞水分運輸造成「萎凋（wilting）、葉緣焦枯（leaf scorch）與枝條回枯（dieback）」，並在患部滲出黏稠菌膿（ooze）。",
+      "key_trigger": "看到「細菌產生哪些化學物質危害植物」立刻切出四大類武器庫：① **毒素（壞死／黃暈／水浸）**；② **植物荷爾蒙（腫瘤／毛根／叢枝）**；③ **細胞壁降解酵素（軟腐浸解）**；④ **胞外多醣 EPS（堵塞導管致萎凋焦枯）**！",
+      "explanation": "依 Part 9（ch04_c01, ch04_c07, ch04_c10）、Part 8（ch03_c05）與 Part 10（ch05_c03）跨章節統合推導：不同生活方式的細菌各自偏重不同化學武器——軟腐菌靠 CWDEs 拆細胞壁、萎凋／葉焦菌靠 EPS 堵水、壞死斑點菌靠毒素與 T3SS 破壞膜完整性與抑制胺基酸合成、增生菌靠荷爾蒙改寫細胞分裂程式。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱 1",
+          "reason": "只記得寫「毒素」和「酵素」最容易漏掉分數！一定要寫齊四大類：毒素、植物荷爾蒙、細胞壁降解酵素、胞外多醣（EPS），並各自對應具體病徵與細菌實例。"
+        },
+        {
+          "option": "易錯陷阱 2",
+          "reason": "胞外多醣（EPS）造成的典型病徵是「阻塞導管引起萎凋或葉焦」與形成菌膿 ooze，不要寫成「把細胞壁溶解軟腐」。"
+        }
+      ],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c10",
+      "linked_page_ref": "第 26-27 頁"
+    },
+    {
+      "id": "exam01_q11",
+      "number": 11,
+      "question": "[III. 簡答題 2] 請說明 Ralstonia solanacearum 及 Pectobacterium carotovorum subsp. carotovorum 引起番茄病害之病徵與診斷要領；若採行有機栽培，應如何擬定該病害管理策略？",
+      "options": [],
+      "answer": "① 病害名稱與典型病徵比較：\n• Ralstonia solanacearum（番茄細菌性青枯病／Bacterial wilt）：病原定殖於「木質部維管束」並大量增殖產生胞外多醣（EPS）堵塞導管。特徵為植物從頂端嫩葉開始出現「白天萎凋、傍晚或清晨暫時恢復」的現象，幾天內急轉為「全株仍保持青綠色卻不可逆全面萎凋枯死（青枯）」，縱切或橫切莖基部可見維管束變褐色。\n• Pectobacterium carotovorum subsp. carotovorum（番茄細菌性軟腐病／Bacterial soft rot）：病原在細胞間隙藉 T2SS 大量分泌果膠酶等細胞壁降解酵素分解中膠層。特徵為多汁的莖部或果實（尤其蟲傷、整枝摘芽傷口或近土表處）出現水浸狀斑，迅速軟化、collapse 塌陷成糊狀軟腐，常散發惡臭味，莖髓部中空腐爛。\n\n② 簡易田間診斷要領：\n• 青枯病「菌泥流測試（Bacterial streaming / ooze test）」：剪取病株莖基部，清潔表面後懸垂浸泡於裝有清水的透明玻璃杯中，數分鐘內即可肉眼觀察到從維管束切口垂直流出一縷縷乳白色黏稠菌絲煙霧（bacterial ooze），此為青枯病最具特色的快速診斷法；切開組織內部無明顯軟腐化漿與強裂腐臭。\n• 軟腐病：組織外觀水浸軟化崩解、一壓即破且帶有典型腐臭，置於水杯中呈混濁組織散裂而非僅從維管束流出細線狀菌泥；分離於 CVP（Crystal Violet Pectate）半選擇性培養基上會產生典型「凹陷（pitting）」菌落（因分解果膠酸鈉）。\n\n③ 有機栽培綜合管理策略（禁用化學合成農藥與抗生素）：\n(1) 抗病嫁接與健康種苗：選用抗青枯病茄科砧木嫁接健康番茄種苗。\n(2) 輪作與土地淹水／土壤日曬：與水稻（水旱輪作淹水缺氧大幅壓低土壤青枯病菌）、禾本科或非寄主作物輪作，或利用夏季高溫塑膠布覆蓋行「土壤日曬消毒（solarization）」。\n(3) 土壤改良與生物防治：補充優質完全腐熟堆肥與有機質增加土壤拮抗微生物相，或施用合法微生物資材（如拮抗性 Bacillus spp.、Pseudomonas spp. 或生防微生物製劑）；調整土壤排水良好避免積水。\n(4) 田間衛生與減少傷口（關鍵）：整枝、打葉與採收時工具（剪刀）勤用酒精或次氯酸水／漂白水消毒、晴天乾爽時作業促進傷口癒合；嚴格防治夜蛾類、線蟲（根瘤線蟲傷口極易助長青枯菌侵入！）與雙翅目昆蟲；立即拔除早期青枯／軟腐病株並帶離園區銷毀，避免灌水與耕犁帶土傳播。",
+      "key_trigger": "青枯 vs. 軟腐秒辨法：**青枯＝EPS 堵木質部＋青綠萎凋＋切莖泡水出「白煙菌泥線」**；**軟腐＝T2SS 溶果膠＋糊狀臭水＋CVP 培養基凹洞**！有機栽培禁用合成農藥，切入 **抗病砧木嫁接、水旱輪作／日曬、有機質與拮抗微生物、治線蟲防傷口、整枝工具消毒**！",
+      "explanation": "（註：本題主要屬未上傳之前半學期青枯病與軟腐病專章考點；ch04_c01 僅總覽列舉 Pectobacterium 靠 T2SS 引起軟腐 maceration、Ralstonia solanacearum 靠 EPS 於導管引起番茄萎凋 wilting）答題時除清楚區分維管束萎凋（不腐爛）與薄壁組織軟腐（有臭味）兩大病理差異，有機栽培策略更應緊扣「不能用化學藥劑與抗生素」的條件，從種苗嫁接、物理（淹水／日曬）、生物（拮抗菌／堆肥）及減少機械與線蟲傷口四大面向完整論述。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱 1",
+          "reason": "診斷要領別只寫「拿去跑 PCR」！老師考的是「兩個病害如何鑑別診斷」，一定要寫出經典實用的「青枯病莖切口懸水流出乳白色菌泥流（bacterial streaming）」以及軟腐病的「惡臭化漿／CVP 果膠凹陷」。"
+        },
+        {
+          "option": "易錯陷阱 2",
+          "reason": "有機栽培題目絕對不能出現「灌注鏈黴素、銅劑（視有機規範限制）或化學殺線蟲劑」！重點要放在抗病砧木嫁接、水旱輪作、土壤日曬、防線蟲／昆蟲傷口與工具消毒。"
+        }
+      ],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam01_q12",
+      "number": 12,
+      "question": "[III. 簡答題 3] 試舉兩例由媒介昆蟲傳播的植物細菌性病害，描述其病原、寄主植物、病徵、媒介昆蟲，以及病原的感染途徑、傳播及存活方式。",
+      "options": [],
+      "answer": "以下舉課程核心兩大經典蟲媒植物細菌病害為例：\n\n【例一：柑橘黃龍病（Huanglongbing, HLB / Citrus greening）】\n1. 病原：Candidatus Liberibacter asiaticus（CLas，為主；另有非洲種 CLaf 與美洲種 CLam），屬 α-變形菌綱，有細胞壁但極度難養、至今無法純培養，僅存活於韌皮部篩管與媒介昆蟲體內。\n2. 寄主植物：所有柑橘屬（Citrus spp.）及近緣芸香科（如作為替代寄主與越冬棲所的月橘／七里香 Murraya paniculata / M. exotica）。\n3. 病徵：葉片呈不對稱「斑駁黃化（blotchy mottle）」、中肋黃化凸起或似缺鋅缺鐵症狀，細胞與韌皮部大量堆積異常澱粉（可做碘液／澱粉試紙檢測）；果實變小、畸形且兩半不對稱的「歪斜果（lopsided fruit）」，著色不良（果蒂仍綠、倒轉著色）且果汁酸苦、種子發育不良退化，最終樹勢衰弱黃化枯死。\n4. 媒介昆蟲：半翅目木蝨——亞洲柑橘木蝨（Diaphorina citri, ACP，傳播 CLas 與 CLam）及非洲柑橘木蝨（Trioza erytreae，傳播 CLaf）。\n5. 感染途徑、傳播與存活方式：為「循環、持續、增殖型（circulative, persistent, propagative）」傳播。木蝨以刺吸式口器刺入韌皮部獲毒後，細菌穿越腸道進入血淋巴並於木蝨體內增殖再到達唾液腺，吸食健康株時注入篩管（具經齡期傳播，CLas 亦有 2–6% 經卵垂直傳播）。除蟲媒外，人類經由嫁接帶病接穗與繁殖苗木遠距離傳播。細菌屬於專性寄生，僅存活於活體植物篩管與木蝨體內（無法在土壤腐生或純培養）。\n\n【例二：葡萄皮爾斯病（Pierce's disease of grapevine, PD）】\n1. 病原：Xylella fastidiosa subsp. fastidiosa，屬 γ-變形菌綱黃單胞菌科，革蘭氏陰性、無鞭毛不運動、嚴格好氧之木質部專一性難養菌（可用專一性強化培養基 PD2/BCYE/PW 純培養）。\n2. 寄主植物：葡萄（Vitis vinifera 等），該菌大類另具廣泛寄主（>300 種）與無病徵雜草保毒寄主。\n3. 病徵：果實開始轉色期時出現典型「葉緣焦枯（marginal leaf scorch）」（乾枯帶常帶黃或紅暈邊緣）、葉片提早脫落但「葉柄仍殘留於枝條上（petioles remain attached）」、枝條成熟不均出現「綠島（green islands）」與頂端回枯（dieback）、果粒萎縮提早乾燥。\n4. 媒介昆蟲：專食木質部汁液的半翅目刺吸式昆蟲，如玻璃翅尖頭葉蟬（Homalodisca vitripennis, GWSS）、藍綠尖頭葉蟬，台灣主要媒介包含白邊大葉蟬（Kolla paulula）與嗜菊短頭脊沫蟬等。\n5. 感染途徑、傳播與存活方式：為「非循環、持續型前腸附著傳播（noncirculative, foregut-borne）」。細菌只定殖於媒介昆蟲之前腸角質層表面，無須潛伏期即可立即傳毒，成蟲獲毒後可終生傳毒（但隨若蟲蛻皮脫落前腸內襯即失去帶菌能力，故無經齡期與經卵傳播）。昆蟲取食直接將菌送入植物木質部導管；菌體靠第四型菌毛抽動運動（twitching motility）逆蒸散流移動、分泌酵素穿過紋孔膜並形成生物膜／fastidian gum 堵塞導管。主要存活於多年生木本葡萄枝幹導管、果園周邊帶菌無病徵雜草木質部及成蟲媒介前腸內（另可藉帶菌插穗／苗木遠距離傳播）。",
+      "key_trigger": "選「黃龍病（韌皮部＋循環增殖型木蝨）」搭配「皮爾斯病（木質部＋非循環前腸附著尖頭葉蟬）」剛好形成極強對比：一個有潛伏增殖可經齡期、一個免潛伏一蛻皮就掉光，老師改考卷一定超愛！",
+      "explanation": "依 Part 6（ch01_c03, ch01_c04, ch01_c05）與 Part 8（ch03_c03, ch03_c05, ch03_c07, ch03_c10）完整統整推導（亦可選用番茄黃化病／翠菊黃化病等植物菌質體 Phytoplasma＋葉蟬／木蝨案例）。兩例把半翅目昆蟲「韌皮部循環增殖型」vs.「木質部前腸非循環型」兩大傳播模型差異講得最清楚。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱 1",
+          "reason": "千萬別寫反兩者的傳播模式：Xylella（皮爾斯病）只黏在前腸，所以「無潛伏期、無經齡期、無經卵」；而 Liberibacter（黃龍病）與 Phytoplasma 會進血淋巴繁殖，所以「有潛伏期、可經齡期（CLas 還可 2–6% 經卵）」！"
+        },
+        {
+          "option": "易錯陷阱 2",
+          "reason": "題目點名要寫五項：病原、寄主、病徵、媒介昆蟲，以及「感染途徑、傳播與存活方式」，最後的「如何在田間存活（如活體篩管、無病徵雜草、蟲體、種苗接穗）」常被漏寫而扣分。"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c03",
+      "linked_page_ref": "第 5-7 頁"
+    },
+    {
+      "id": "exam01_q13",
+      "number": 13,
+      "question": "[III. 簡答題 4] 革蘭氏陰性細菌能夠藉由釋出多種的分泌蛋白與植物細胞作用，甚至將分泌蛋白運送至植物細胞內以達到其感染寄主植物之目的。請敘述其分泌系統（bacterial protein secretion systems）的分泌機制，並各舉一例說明該分泌系統與病原細菌致病性之相關性。",
+      "options": [],
+      "answer": "革蘭氏陰性細菌具有內膜與外膜雙層膜構造，需依靠不同的蛋白質分泌系統（T1SS～T6SS 等）將蛋白送出胞外或直接注入宿主細胞，植物病原細菌最核心的系統包括：\n1. 第一型分泌系統（Type I Secretion System, T1SS）：由內膜 ABC 轉運蛋白、膜融合蛋白與外膜通道（如 TolC）組成連續跨雙膜隧道，直接從細胞質將「無 N 端訊息胜肽」的蛋白一步跨過內外膜分泌至胞外（Sec-independent）。\n• 致病實例：Erwinia / Dickeya 分泌某些金屬蛋白酶（proteases），或 Xanthomonas / Xylella（部分黏附素／溶血素類蛋白）幫助分解宿主成分或定殖。\n2. 第二型分泌系統（Type II Secretion System, T2SS）：採「兩步驟」分泌——蛋白先帶有 N 端訊息胜肽，經由細胞內膜的 Sec 或 Tat 路徑穿過內膜進入周質空間（periplasm）摺疊後，再由跨越外膜的多聚體分泌通道（pseudopilus 推動穿過 secretin）排出胞外（Sec-dependent）。\n• 致病實例：Pectobacterium spp.（舊名 Erwinia carotovora 等軟腐菌）靠 T2SS 大量分泌細胞壁降解酵素（如 pectate lyase、polygalacturonase、cellulase）至植物細胞間隙，分解中膠層造成馬鈴薯黑脛病（blackleg）或蔬菜軟腐與組織浸解（maceration）。\n3. 第三型分泌系統（Type III Secretion System, T3SS）：由 hrp（hypersensitive response and pathogenicity）基因簇編碼的「分子針筒（injectisome / hrp pilus）」，跨越細菌內外膜並穿透植物細胞壁與質膜，直接一步把細胞質內的效應蛋白（effectors）注入宿主植物細胞質內（Sec-independent）。\n• 致病實例：Pseudomonas syringae、Xanthomonas spp. 與 Ralstonia solanacearum 等壞死／斑點／萎凋菌，靠 T3SS 將數十種效應蛋白注入植物細胞，壓制寄主 PTI 基礎免疫防禦、誘使養分釋出或改變宿主生理；在抗病寄主中則會被 R 基因辨識而觸發過敏性反應（HR）。\n4. 第四型分泌系統（Type IV Secretion System, T4SS）：演化上與細菌接合生殖系統同源，由多蛋白複合體（如 VirB/D4）組成通道，不僅能輸送蛋白質，更是唯一能將「單股 DNA（T-DNA）與導引蛋白（如 VirD2、VirE2）結合的核蛋白複合體」穿膜跨界送進真核植物細胞並運至細胞核。\n• 致病實例：Agrobacterium tumefaciens 感應植物傷口酚類物質後誘導 Ti 質體上的 vir 基因群組裝 T4SS，將 T-DNA 送入植物細胞整合進植物染色體，誘發 auxin／cytokinin 過量合成形成冠癭腫瘤（crown gall）並合成 opines。\n5. 第五／六型分泌系統（T5SS / T6SS，補充加分）：T5SS（Autotransporter，兩步驟經 Sec 入周質後由自身 β-barrel 穿外膜），如 Xylella fastidiosa 表面黏附素（XadA 等）協助黏附導管與蟲體前腸形成生物膜；T6SS（類似倒置噬菌體尾管之接觸依賴型針筒一步注入），多種植物病原細菌（如 Agrobacterium、Pseudomonas、Xanthomonas）用以於生態位點殺滅競爭細菌或與宿主互動。",
+      "key_trigger": "看到「革蘭氏陰性菌分泌系統＋Mechanisms＋致病實例」立刻抓穩三步必寫架構：① **一步直通 vs. 兩步驟過周質（Sec 依賴與否）**；② **T2SS（Pectobacterium 軟腐酵素）**、**T3SS（Pseudomonas/Xanthomonas hrp 針筒打效應蛋白＋HR）**、**T4SS（Agrobacterium 送 Ti 質體 T-DNA＋蛋白進細胞核長冠癭）**，再補 T1SS 與 T5SS/T6SS 就無懈可擊！",
+      "explanation": "依 Part 9 首頁（ch04_c01）、Part 10 首頁（ch05_c01）的 Abramovitch et al. (2006) 四大細菌毒力分泌機制總表，並結合未上傳之細菌分泌系統前半學期章節推導：T2SS 為兩步驟（先入周質再出外膜）分泌細胞壁分解酶造成軟腐；T3SS 為 hrp 分子針筒一步把效應蛋白打入宿主胞內；T4SS 為 Agrobacterium 獨門把 T-DNA＋蛋白跨界送入真核染色體的武器；相對地，定殖於活細胞篩管與木質部的極端難養菌如 CLas 與 Xylella fastidiosa 則「缺乏 T3SS」，而 Phytoplasma 則改靠 SecA 系統分泌效應蛋白。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱 1",
+          "reason": "題目要求說明「分泌機制」，不能只寫誰造成什麼病！必須寫出 **是否經 Sec/Tat 進入周質空間（兩步驟：T2SS、T5SS）** 還是 **直接一步跨越雙膜或直接注入宿主胞內（一步式：T1SS、T3SS、T4SS、T6SS）**。"
+        },
+        {
+          "option": "易錯陷阱 2",
+          "reason": "T3SS 與 T4SS 的致病配對常被學生搞反：記住 **Pseudomonas / Xanthomonas＝T3SS（純送蛋白）**；**Agrobacterium＝T4SS（送 T-DNA 複合體長冠癭）**；**Pectobacterium / soft rot Erwinia＝T2SS（送降解酵素軟腐）**。"
+        }
+      ],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c01",
+      "linked_page_ref": "第 1-2 頁"
+    },
+    {
+      "id": "exam01_q14",
+      "number": 14,
+      "question": "[III. 簡答題 5] 如何區分 plant disease 與 plant injury？",
+      "options": [],
+      "answer": "植物病害（Plant disease）與植物傷害（Plant injury）的核心差別在於「是否具有生物性或持續演進之生理失調過程」：\n1. 發生過程與時間軸（漸進演變 vs. 瞬間／一次性發生）：\n• Plant disease 是由持續性刺激（生物性病原細菌／真菌／病毒等，或長期非生物逆境）所引發「持續進行、具漸進發展過程（continuous, progressive physiological dysfunction）」的異常反應，病徵通常會隨時間擴大、出現病灶擴散或傳染。\n• Plant injury 多是由突發性或短時間的非生物因子或機械／昆蟲咬傷（如冰雹、雷擊、農藥藥害一次性噴灑過量、機械割傷、突然霜凍或昆蟲咀嚼啃食）所致，通常為「單次／短暫刺激（single or transient event）」，致傷因子移除後損傷本身不會像傳染病一樣自行持續繁殖蔓延。\n2. 傳染性與病原分離（柯霍氏法則）：\n• 生物性植物病害常可從患部觀察到病徵演進或病原體（如細菌菌膿 ooze、維管束褐化），可傳染給鄰近健康植株，呈現田間「點狀擴散或沿水流／風向／農具路線蔓延」；透過組織分離可獲得病原並依柯霍氏法則重現病徵。\n• Plant injury 不具傳染性，無活體病原可被分離接種複製（但需留意：傷口如霜害或蟲傷常成為細菌如 Xanthomonas、Agrobacterium 或 P. syringae 入侵引發後續 plant disease 的入口！）。\n3. 田間分佈樣態：Plant injury 在田間常呈現整區同時出現、符合噴藥路線／地形積水或迎風面等規律幾何分佈，且多種不同植物物種同時受害；傳染性細菌病害則多具寄主專一性且呈零星聚集擴散。",
+      "key_trigger": "區分 Disease vs. Injury 三大關鍵詞：① **持續漸進式生理失調 vs. 一次性／短暫事件**；② **具傳染性與田間聚集擴散（有病原）vs. 不傳染常整片同時出現（多物種同時受災）**；③ **可否分離病原並完成柯霍氏法則**。",
+      "explanation": "（註：本題屬未上傳之前半學期植物病理學總論基本定義考點）在植物病理學定義上，「病害」強調病原與寄主之間連續性的生理交互干擾過程，會造成漸進惡化與傳播；「傷害」則源自非連續的一次性機械、化學或物理打擊，停止刺激後不會自我繁殖擴散。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱 1",
+          "reason": "千萬別只寫「Disease 是細菌害的、Injury 是沒細菌害的」就結束！例如環境缺乏養分導致長期生理機能持續失調也屬於非傳染性「disease（abiotic disease）」；核心判準在於「持續性生理失調過程（disease）」vs.「單次／短暫物理化學機械損害（injury）」。"
+        },
+        {
+          "option": "易錯陷阱 2",
+          "reason": "補充說明「Injury 常造成傷口（如冰雹、修剪傷、INA+ 菌協助造成的霜害），進而變成病原細菌侵入誘發 Disease 的幫兇」，會展現極佳的植病整合素養。"
+        }
+      ],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam01_q15",
+      "number": 15,
+      "question": "[III. 簡答題 6] 若國內水稻發生新病害，初步研究認為可能由細菌所引起，請詳細說明如何設計實驗分離並鑑定致病之病原細菌。",
+      "options": [],
+      "answer": "建立新興水稻細菌病害因果關係與鑑定應依「現場檢視 → 分離純化 → 柯霍氏法則（Koch's postulates）確認致病性 → 多相（表型＋分子）鑑定」四步驟嚴謹設計：\n\n1. 田間採樣與初步鏡檢（排除非細菌與篩選組織）：\n• 採集呈現「早期、正在擴展中的新病徵邊緣組織」（避免已完全枯死遭腐生菌二次佔領之部位），並與健康對照株一同採回。\n• 在光學顯微鏡下做切口水浸檢查，觀察病斑邊緣或維管束切口是否有大量「細菌湧出（bacterial streaming / ooze）」。\n\n2. 病原細菌分離與純化：\n• 將健病交界小塊組織進行適度表面消毒（如 70% 酒精／稀釋次氯酸鈉後以無菌水多次潤洗），於無菌水滴中切碎釋放細菌，將懸浮液劃線（streak plate）於多種基礎與半選擇性培養基（如 NA、King's B、YDC、PSA 等），置於適溫（如 25–30 °C）培養，篩選優勢一致的單一菌落多次純化（並保留甘油冷凍菌株；若懷疑屬難養菌無法長出，則同步萃取總 DNA 以 16S rDNA 擴增及電顯觀察）。\n\n3. 執行柯霍氏法則（確認致病性為關鍵！）：\n• 依可能入侵途徑設計人工接種方法（如噴霧模擬氣孔／水孔入侵、針刺／剪葉模擬機械傷口、或土壤灌注），將純培養細菌接種於健康無病的水稻品種上，同時設立「只接種無菌水／緩衝液」之陰性對照組與已知相近病原菌（若有）之陽性對照。\n• 確認接種組重現與田間完全一致的典型病徵（例如對比已知水稻白葉枯病 Xoo 沿葉脈水浸或條斑病 Xoc 等），而陰性對照組完全無病徵；隨後再次從接種發病組織中「重新分離」出菌落形態與分子特徵與原接種株完全一致的細菌。\n\n4. 多相分類鑑定（Polyphasic identification）：\n• 生理生化與表型測試：革蘭氏染色、鞭毛位置與數量、需氧性（O/F）、氧化酶、過氧化氫酶、產色素與 EPS 黏稠度、LOPAT 測試、Biolog 碳源利用圖譜等。\n• 分子親緣與專一性鑑定：先擴增定序 16S rDNA 鎖定屬（genus）階分類地位；因多數植物病原細菌（如 Xanthomonas、Pseudomonas）16S rDNA 無法分出種或致病型，必須接著執行「多基因座序列分析（MLSA，如 gyrB、rpoD、atpD 等看家基因）」或全基因組定序（WGS / ANI / dDDH 比對），以及致病型／種專一性引子 PCR 與多寄主專一性接種測試確認學名與寄主範圍。",
+      "key_trigger": "看到「發現新病害如何設計分離與鑑定」立刻套用黃金四部曲：① **採健病交界做切口湧菌鏡檢**；② **表面消毒劃盤拿優勢單菌落**；③ **柯霍氏法則回接健康水稻（含無菌水對照）＋重分離**；④ **16S rDNA 定屬 ＋ MLSA／WGS／表型／寄主專一性定種與致病型**！",
+      "explanation": "依 Part 9（ch04_c04, ch04_c05）黃單胞菌鑑定與水稻病原研究架構整合推導：確認「新」植物細菌病害絕對不能只看 16S rDNA 定序就宣稱破案（因為傷口可能沾滿腐生菌），一定要「分離優勢單菌落 → 柯霍氏法則回接確認病徵並設陰性對照 → 重分離 → 16S rDNA＋MLSA/WGS＋表型寄主鑑定」完整走完才具備科學嚴謹性。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱 1",
+          "reason": "切勿忘記寫「陰性對照組（接種無菌水或緩衝液）」與「柯霍氏法則最後一步：從發病株重新分離並驗證與原菌相同」！"
+        },
+        {
+          "option": "易錯陷阱 2",
+          "reason": "採樣位置要明確寫「採健病交界處的新鮮邊緣組織」，若取徹底枯黃爛掉的部位只會分離出一堆腐生雜菌；而且鑑定時要點出 16S rDNA 解析度有限、需輔以 MLSA 或全基因組比對。"
+        }
+      ],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c05",
+      "linked_page_ref": "第 11-13 頁"
+    },
+    {
+      "id": "exam01_q16",
+      "number": 16,
+      "question": "[IV. Bonus] 請說明本學期分組報告的病原菌學名、病害名稱、與重要鑑定方法。",
+      "options": [],
+      "answer": "（本題為個人分組報告開放題，作答時請務必填寫自己組別實際報告之病原菌。以下依課堂講義核心範例提供滿分作答架構參考）\n\n【範例回答架構（以台灣梨葉緣焦枯病菌為例）】\n1. 病原菌學名：Xylella taiwanensis（Su et al., 2016，分離自台灣梨樹 PLS229 等菌株，屬 γ-變形菌綱黃單胞菌科、木質部專一性難養細菌）。\n2. 病害名稱：梨葉緣焦枯病（Pear leaf scorch，俗稱梨衰弱病／梨葉緣焦枯）。\n3. 重要鑑定方法：\n(1) 病徵與木質部組織檢查：觀察葉緣乾枯焦萎與黃化邊緣，取木質化枝條或葉柄維管束進行電子顯微鏡觀察確認導管內典型皺褶／桿狀細菌。\n(2) 選擇性培養與培養特性：於專一性強化培養基（如 PD2、BCYE 或 PW）培養，生長極慢、無鞭毛、嚴格好氧、革蘭氏陰性短桿狀。\n(3) 分子與血清鑑定：使用種專一性引子（PLS-F / PLS-R）進行 PCR 擴增出約 416 bp 特異條帶確診；搭配 16S rDNA 與多基因座序列（MLSA）／全基因組親緣分析區分於歐美 Xylella fastidiosa 之外形成獨立演化支，或以 DAS-ELISA 套組進行血清偵測。\n（註：若貴組報告的是 Xanthomonas oryzae pv. oryzae 水稻白葉枯病、Agrobacterium tumefaciens 冠癭病、Ca. Liberibacter asiaticus 柑橘黃龍病或 Ralstonia solanacearum 青枯病，請依『學名＋斜體或底線標註 → 病害中英文名 → 培養／表型／專一 PCR／MLSA 或血清與致病性接種法』三段式書寫即可滿分！）",
+      "key_trigger": "加分題抓三要素不失分：**正確完整病原學名（記得畫底線表示斜體）＋病害名稱＋至少兩項具體鑑定方法（如專一性培養基＋專一性引子 PCR / MLSA / ELISA / 接種）**！",
+      "explanation": "依 Part 8（ch03_c08, ch03_c10）台灣本土重要植物細菌病害 Xylella taiwanensis（梨葉緣焦枯病）整理標準範例。考試實戰時請填入自己組別實際報告的病原，只要遵循「完整學名（屬名首字大寫、種小名小寫、手寫加底線）＋病害名＋形態培養＋分子/血清與致病性鑑定」架構即可穩拿 Bonus 分數。",
+      "distractor_analysis": [
+        {
+          "option": "易錯陷阱 1",
+          "reason": "考卷手寫植物病原菌學名時若忘記「畫底線代表斜體」，或把種小名第一個字母寫成大寫，在嚴格的植物細菌學老師手裡很容易被扣格式分！"
+        },
+        {
+          "option": "易錯陷阱 2",
+          "reason": "鑑定方法若只寫「看症狀」不夠嚴謹，務必搭配「培養基分離特性」、「分子 PCR 引子 / MLSA」或「血清（ELISA）／接種測定」。"
+        }
+      ],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c10",
+      "linked_page_ref": "第 24-27 頁"
+    }
+  ]
+}
