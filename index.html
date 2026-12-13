@@ -57,11 +57,15 @@
     const { useState, useEffect, useMemo, useRef, useCallback } = React;
 
     // -------------------------------------------------------------------------
-    // Lucide Icon React 包裝元件
+    // Lucide Icon React 包裝元件（相容新舊版 UMD 結構並加上防呆檢查）
     // -------------------------------------------------------------------------
     const Icon = ({ name, className = "w-4 h-4", strokeWidth = 1.75 }) => {
       const iconDef = window.lucide && window.lucide.icons && window.lucide.icons[name];
-      if (!iconDef) return null;
+      if (!Array.isArray(iconDef)) return null;
+      const childrenDef =
+        typeof iconDef[0] === "string" && Array.isArray(iconDef[2])
+          ? iconDef[2]
+          : iconDef;
       return React.createElement(
         "svg",
         {
@@ -74,7 +78,11 @@
           strokeLinejoin: "round",
           className,
         },
-        iconDef.map(([tag, attrs], idx) => React.createElement(tag, { ...attrs, key: idx }))
+        childrenDef
+          .filter((entry) => Array.isArray(entry) && typeof entry[0] === "string")
+          .map(([tag, attrs], idx) =>
+            React.createElement(tag, { ...(attrs || {}), key: idx })
+          )
       );
     };
 
@@ -474,7 +482,7 @@
         async function loadSubjectMeta() {
           setLoadingMeta(true);
           if (currentSubjectId === DEMO_SUBJECT_ID) {
-            setMeta(DEMO_DATA.meta);
+            setMeta({ ...DEMO_DATA.meta, _subjectId: DEMO_SUBJECT_ID });
             setSelectedChapterId(DEMO_DATA.meta.chapters[0]?.id || "");
             setSelectedExamId(DEMO_DATA.meta.exams[0]?.id || "");
             setGraphChapterFilter("ALL");
@@ -487,9 +495,10 @@
           if (!subj) return;
           try {
             const res = await fetch(encodeURI(subj.meta_path), { cache: "no-store" });
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
             const data = await res.json();
             if (!cancelled) {
-              setMeta(data);
+              setMeta({ ...data, _subjectId: currentSubjectId });
               setSelectedChapterId(data.chapters?.[0]?.id || "");
               setSelectedExamId(data.exams?.[0]?.id || "");
               setGraphChapterFilter("ALL");
@@ -505,9 +514,9 @@
         return () => { cancelled = true; };
       }, [currentSubjectId, catalog]);
 
-      // 按需載入章節 JSON
+      // 按需載入章節 JSON（確認 meta 已對齊當前科目，避免切換科目瞬間舊 ID 造成 404）
       const ensureChapterLoaded = useCallback(async (chapterId) => {
-        if (!meta || !chapterId) return null;
+        if (!meta || meta._subjectId !== currentSubjectId || !chapterId) return null;
         const cacheKey = `${currentSubjectId}::${chapterId}`;
         if (chapterCache[cacheKey]) return chapterCache[cacheKey];
 
@@ -524,6 +533,7 @@
         if (!chMeta) return null;
         const path = `data/${currentSubjectId}/${chMeta.file}`;
         const res = await fetch(encodeURI(path), { cache: "no-store" });
+        if (!res.ok) return null;
         const data = await res.json();
         setChapterCache((prev) => ({ ...prev, [cacheKey]: data }));
         return data;
@@ -531,21 +541,21 @@
 
       // 當選擇的章節改變時載入該章節
       useEffect(() => {
-        if (selectedChapterId && meta) {
+        if (selectedChapterId && meta && meta._subjectId === currentSubjectId) {
           ensureChapterLoaded(selectedChapterId);
         }
-      }, [selectedChapterId, meta, ensureChapterLoaded]);
+      }, [selectedChapterId, meta, currentSubjectId, ensureChapterLoaded]);
 
       // 當切換到「全範圍結構總拆解」時，確保所有章節都已載入
       useEffect(() => {
-        if (activeTab === "matrix" && meta?.chapters) {
+        if (activeTab === "matrix" && meta?.chapters && meta._subjectId === currentSubjectId) {
           meta.chapters.forEach((ch) => ensureChapterLoaded(ch.id));
         }
-      }, [activeTab, meta, ensureChapterLoaded]);
+      }, [activeTab, meta, currentSubjectId, ensureChapterLoaded]);
 
       // 當選擇的考卷改變時載入考卷 JSON
       useEffect(() => {
-        if (!selectedExamId || !meta) return;
+        if (!selectedExamId || !meta || meta._subjectId !== currentSubjectId) return;
         const cacheKey = `${currentSubjectId}::${selectedExamId}`;
         if (examCache[cacheKey]) return;
 
@@ -559,9 +569,9 @@
         if (!exMeta) return;
         const path = `data/${currentSubjectId}/${exMeta.file}`;
         fetch(encodeURI(path), { cache: "no-store" })
-          .then((r) => r.json())
+          .then((r) => (r.ok ? r.json() : null))
           .then((data) => {
-            setExamCache((prev) => ({ ...prev, [cacheKey]: data }));
+            if (data) setExamCache((prev) => ({ ...prev, [cacheKey]: data }));
           })
           .catch((err) => console.error("載入考卷失敗:", err));
       }, [selectedExamId, meta, currentSubjectId, examCache]);
@@ -1019,8 +1029,55 @@
     }
 
     // -------------------------------------------------------------------------
-    // 分頁二：互動概念連線圖譜（支援拖曳節點、章節篩選、點擊節點/連線解說）
+    // 分頁二：互動概念連線圖譜（整齊網狀排版、置中縮放 Fit-to-View、點擊/拖曳 5px 分離與防呆高亮）
     // -------------------------------------------------------------------------
+    const EMPTY_GRAPH_LIST = [];
+    const TOPO_CARD_W = 188;
+    const TOPO_CARD_H = 68;
+    const TOPO_COL_GAP = 284; // 水平中心距（卡片間保留 96px 淨空隙，絕不重疊）
+    const TOPO_ROW_GAP = 158; // 垂直中心距（卡片間保留 90px 淨空隙，連線清晰）
+    const CLICK_DRAG_THRESHOLD_PX = 5; // 移動小於 5px 視為點擊，大於等於 5px 視為拖曳
+
+    // 計算整齊錯落的網格／網狀座標（Grid / Mesh Layout），徹底消除初始重疊與物理晃動
+    function computeMeshGridPositions(nodes) {
+      const posMap = {};
+      const count = Array.isArray(nodes) ? nodes.length : 0;
+      if (count === 0) return posMap;
+
+      const cols = Math.max(1, Math.ceil(Math.sqrt(count * 1.3)));
+      const rows = Math.ceil(count / cols);
+
+      nodes.forEach((node, idx) => {
+        if (!node || !node.id) return;
+        const r = Math.floor(idx / cols);
+        const c = idx % cols;
+        // 奇數列與奇數欄微幅錯開形成網狀拓撲（仍保留 >70px 安全間距），避免跨格直線被中間卡片遮擋
+        const staggerX = r % 2 === 1 && cols > 1 ? 46 : 0;
+        const staggerY = c % 2 === 1 && rows > 1 ? 18 : 0;
+        posMap[node.id] = {
+          x: c * TOPO_COL_GAP + staggerX,
+          y: r * TOPO_ROW_GAP + staggerY,
+        };
+      });
+      return posMap;
+    }
+
+    // 計算矩形卡片邊緣交點，讓連線箭頭精準停在資料卡外框
+    function getCardBorderIntersection(fromPt, toPt, halfW, halfH) {
+      const dx = toPt.x - fromPt.x;
+      const dy = toPt.y - fromPt.y;
+      if (Math.abs(dx) < 0.001 && Math.abs(dy) < 0.001) {
+        return { x: fromPt.x, y: fromPt.y };
+      }
+      const sx = Math.abs(dx) > 0.001 ? halfW / Math.abs(dx) : Infinity;
+      const sy = Math.abs(dy) > 0.001 ? halfH / Math.abs(dy) : Infinity;
+      const t = Math.min(sx, sy);
+      return {
+        x: fromPt.x + dx * t,
+        y: fromPt.y + dy * t,
+      };
+    }
+
     function GraphTab({
       meta,
       chapterFilter,
@@ -1029,8 +1086,64 @@
       setSelectedItem,
       onJumpToLecture,
     }) {
-      const allNodes = meta.graph?.nodes || [];
-      const allEdges = meta.graph?.edges || [];
+      // 使用穩定空陣列參照，避免無資料時 useEffect 無窮重繪卡死
+      const rawNodes = Array.isArray(meta?.graph?.nodes) ? meta.graph.nodes : EMPTY_GRAPH_LIST;
+      const rawEdges = Array.isArray(meta?.graph?.edges) ? meta.graph.edges : EMPTY_GRAPH_LIST;
+
+      // 過濾異常節點並建立 O(1) 節點索引表（所有 Hooks 皆固定於最頂層執行，嚴守 React Hooks 規範）
+      const { allNodes, nodeMap } = useMemo(() => {
+        const list = [];
+        const map = {};
+        rawNodes.forEach((n) => {
+          if (!n || typeof n !== "object" || !n.id) return;
+          const id = String(n.id);
+          if (map[id]) return; // 防止重複 ID
+          const safeNode = {
+            ...n,
+            id,
+            title: String(n.title || id),
+            chapter_id: String(n.chapter_id || ""),
+            chapter_title: String(n.chapter_title || ""),
+            page_ref: String(n.page_ref || ""),
+            intuition: String(n.intuition || ""),
+          };
+          map[id] = safeNode;
+          list.push(safeNode);
+        });
+        return { allNodes: list, nodeMap: map };
+      }, [rawNodes]);
+
+      // 預先清洗連線並建立非遞迴 O(1) 鄰居查詢表（徹底杜絕 undefined 與循環參照無窮迴圈）
+      const { allValidEdges, neighborIdsByNode, incidentEdgesByNode } = useMemo(() => {
+        const edges = [];
+        const nMap = {};
+        const eMap = {};
+        rawEdges.forEach((e, idx) => {
+          if (!e || typeof e !== "object") return;
+          const fromId = String(e.from || "");
+          const toId = String(e.to || "");
+          if (!fromId || !toId || fromId === toId) return; // 排除空參照與自迴圈
+          if (!nodeMap[fromId] || !nodeMap[toId]) return;  // 排除指向不存在節點的斷頭連線
+          const safeEdge = {
+            ...e,
+            _uid: `${fromId}->${toId}#${idx}`,
+            from: fromId,
+            to: toId,
+            relation: String(e.relation || "概念關聯"),
+            teacher_note: String(e.teacher_note || "暫無連線解說。"),
+          };
+          edges.push(safeEdge);
+          if (!nMap[fromId]) nMap[fromId] = new Set();
+          if (!nMap[toId]) nMap[toId] = new Set();
+          nMap[fromId].add(toId);
+          nMap[toId].add(fromId);
+          if (!eMap[fromId]) eMap[fromId] = [];
+          if (!eMap[toId]) eMap[toId] = [];
+          eMap[fromId].push(safeEdge);
+          eMap[toId].push(safeEdge);
+        });
+        return { allValidEdges: edges, neighborIdsByNode: nMap, incidentEdgesByNode: eMap };
+      }, [rawEdges, nodeMap]);
 
       const visibleNodes = useMemo(() => {
         if (chapterFilter === "ALL") return allNodes;
@@ -1043,103 +1156,259 @@
       );
 
       const visibleEdges = useMemo(
-        () => allEdges.filter((e) => visibleNodeIds.has(e.from) && visibleNodeIds.has(e.to)),
-        [allEdges, visibleNodeIds]
+        () => allValidEdges.filter((e) => visibleNodeIds.has(e.from) && visibleNodeIds.has(e.to)),
+        [allValidEdges, visibleNodeIds]
       );
 
-      // 節點座標狀態（可拖曳）
+      // 節點座標與畫布視窗縮放平移狀態
       const [positions, setPositions] = useState({});
+      const [viewport, setViewport] = useState({ x: 0, y: 0, scale: 1 });
+      const containerRef = useRef(null);
       const svgRef = useRef(null);
-      const draggingRef = useRef(null);
+      const interactionRef = useRef(null);
+      const rafRef = useRef(null);
+      const positionsRef = useRef(positions);
+      positionsRef.current = positions;
 
-      // 初始化或篩選變更時計算乾淨的網格/環狀佈局
-      useEffect(() => {
-        const width = 820;
-        const height = 520;
-        const nextPos = {};
-        const count = visibleNodes.length;
-        if (count === 0) {
-          setPositions({});
+      // 置中縮放（Fit to View）：自動將所有可見資料卡完整收納得宜並置中於可視畫布內
+      const fitToView = useCallback((customPosMap, targetNodes) => {
+        const nodesToFit = targetNodes || visibleNodes;
+        const posSource = customPosMap || positionsRef.current;
+        const el = containerRef.current;
+        const canvasW = el ? el.clientWidth || 820 : 820;
+        const canvasH = el ? el.clientHeight || 540 : 540;
+
+        if (!nodesToFit || nodesToFit.length === 0) {
+          setViewport({ x: canvasW / 2, y: canvasH / 2, scale: 1 });
           return;
         }
-        const cols = Math.max(2, Math.ceil(Math.sqrt(count * 1.4)));
-        const rows = Math.ceil(count / cols);
-        const padX = 110;
-        const padY = 90;
-        const usableW = width - padX * 2;
-        const usableH = height - padY * 2;
 
-        visibleNodes.forEach((node, idx) => {
-          const r = Math.floor(idx / cols);
-          const c = idx % cols;
-          const x = cols === 1 ? width / 2 : padX + (c / (cols - 1)) * usableW;
-          const y = rows === 1 ? height / 2 : padY + (r / (rows - 1)) * usableH;
-          // 稍微錯開偶數列讓連線更清晰
-          const offset = r % 2 === 1 && cols > 2 ? 24 : 0;
-          nextPos[node.id] = { x: Math.min(width - 80, x + offset), y };
+        let minX = Infinity;
+        let maxX = -Infinity;
+        let minY = Infinity;
+        let maxY = -Infinity;
+        nodesToFit.forEach((n) => {
+          const p = posSource[n.id];
+          if (!p) return;
+          if (p.x < minX) minX = p.x;
+          if (p.x > maxX) maxX = p.x;
+          if (p.y < minY) minY = p.y;
+          if (p.y > maxY) maxY = p.y;
         });
-        setPositions(nextPos);
+
+        if (!Number.isFinite(minX)) {
+          setViewport({ x: 60, y: 60, scale: 1 });
+          return;
+        }
+
+        const halfW = TOPO_CARD_W / 2;
+        const halfH = TOPO_CARD_H / 2;
+        const contentW = Math.max(TOPO_CARD_W, maxX - minX + TOPO_CARD_W);
+        const contentH = Math.max(TOPO_CARD_H, maxY - minY + TOPO_CARD_H);
+        const padding = 44;
+
+        const scaleX = (canvasW - padding * 2) / contentW;
+        const scaleY = (canvasH - padding * 2) / contentH;
+        const nextScale = Math.min(1.08, Math.max(0.2, Math.min(scaleX, scaleY)));
+
+        const centerX = (minX - halfW + maxX + halfW) / 2;
+        const centerY = (minY - halfH + maxY + halfH) / 2;
+
+        setViewport({
+          x: canvasW / 2 - centerX * nextScale,
+          y: canvasH / 2 - centerY * nextScale,
+          scale: nextScale,
+        });
       }, [visibleNodes]);
 
-      const getSvgCoords = (e) => {
-        const svg = svgRef.current;
-        if (!svg) return { x: 0, y: 0 };
-        const rect = svg.getBoundingClientRect();
-        const scaleX = 820 / rect.width;
-        const scaleY = 520 / rect.height;
-        return {
-          x: (e.clientX - rect.left) * scaleX,
-          y: (e.clientY - rect.top) * scaleY,
+      // 載入與章節篩選變更時：計算整齊網狀排版並自動執行一次置中縮放（無持續物理晃動）
+      useEffect(() => {
+        const nextPos = computeMeshGridPositions(visibleNodes);
+        positionsRef.current = nextPos;
+        setPositions(nextPos);
+        // 等待容器實際寬高就緒後自動置中縮放
+        const frameId = requestAnimationFrame(() => {
+          fitToView(nextPos, visibleNodes);
+        });
+        return () => cancelAnimationFrame(frameId);
+      }, [visibleNodes, fitToView]);
+
+      // 清理未完成的動畫幀
+      useEffect(() => {
+        return () => {
+          if (rafRef.current) cancelAnimationFrame(rafRef.current);
+        };
+      }, []);
+
+      // 支援滑鼠滾輪平順縮放（阻擋畫布內滾輪捲動整頁）
+      useEffect(() => {
+        const svgEl = svgRef.current;
+        if (!svgEl) return;
+        const onWheel = (e) => {
+          e.preventDefault();
+          const rect = svgEl.getBoundingClientRect();
+          const cursorX = e.clientX - rect.left;
+          const cursorY = e.clientY - rect.top;
+          const zoomFactor = e.deltaY < 0 ? 1.12 : 0.89;
+          setViewport((prev) => {
+            const nextScale = Math.min(2.2, Math.max(0.18, prev.scale * zoomFactor));
+            const ratio = nextScale / prev.scale;
+            return {
+              scale: nextScale,
+              x: cursorX - (cursorX - prev.x) * ratio,
+              y: cursorY - (cursorY - prev.y) * ratio,
+            };
+          });
+        };
+        svgEl.addEventListener("wheel", onWheel, { passive: false });
+        return () => svgEl.removeEventListener("wheel", onWheel);
+      }, [allNodes.length]);
+
+      const handleResetLayout = () => {
+        const nextPos = computeMeshGridPositions(visibleNodes);
+        positionsRef.current = nextPos;
+        setPositions(nextPos);
+        fitToView(nextPos, visibleNodes);
+      };
+
+      const handleZoomStep = (factor) => {
+        const el = containerRef.current;
+        const cx = (el ? el.clientWidth : 820) / 2;
+        const cy = (el ? el.clientHeight : 540) / 2;
+        setViewport((prev) => {
+          const nextScale = Math.min(2.2, Math.max(0.18, prev.scale * factor));
+          const ratio = nextScale / prev.scale;
+          return {
+            scale: nextScale,
+            x: cx - (cx - prev.x) * ratio,
+            y: cy - (cy - prev.y) * ratio,
+          };
+        });
+      };
+
+      // 點擊與拖曳明確分離：按下節點時僅記錄起點，移動 >= 5px 才啟動局部拖曳重繪
+      const handlePointerDownNode = (e, node) => {
+        if (e.button !== undefined && e.button !== 0) return;
+        e.stopPropagation();
+        if (!node || !node.id) return;
+        try {
+          svgRef.current?.setPointerCapture(e.pointerId);
+        } catch (_) {}
+        const curr = positionsRef.current[node.id] || { x: 0, y: 0 };
+        interactionRef.current = {
+          mode: "node",
+          pointerId: e.pointerId,
+          nodeId: node.id,
+          startClientX: e.clientX,
+          startClientY: e.clientY,
+          originX: curr.x,
+          originY: curr.y,
+          scale: viewport.scale || 1,
+          dragged: false,
         };
       };
 
-      const handlePointerDownNode = (e, node) => {
-        e.stopPropagation();
-        const coords = getSvgCoords(e);
-        const curr = positions[node.id] || { x: 100, y: 100 };
-        draggingRef.current = {
-          id: node.id,
-          offsetX: coords.x - curr.x,
-          offsetY: coords.y - curr.y,
-          moved: false,
+      // 按下空白畫布：平移視窗（移動 < 5px 視為點擊空白處取消選取）
+      const handlePointerDownCanvas = (e) => {
+        if (e.button !== undefined && e.button !== 0) return;
+        try {
+          svgRef.current?.setPointerCapture(e.pointerId);
+        } catch (_) {}
+        interactionRef.current = {
+          mode: "pan",
+          pointerId: e.pointerId,
+          startClientX: e.clientX,
+          startClientY: e.clientY,
+          originX: viewport.x,
+          originY: viewport.y,
+          dragged: false,
         };
       };
 
       const handlePointerMove = (e) => {
-        if (!draggingRef.current) return;
-        const coords = getSvgCoords(e);
-        draggingRef.current.moved = true;
-        const newX = Math.max(70, Math.min(750, coords.x - draggingRef.current.offsetX));
-        const newY = Math.max(40, Math.min(480, coords.y - draggingRef.current.offsetY));
-        setPositions((prev) => ({
-          ...prev,
-          [draggingRef.current.id]: { x: newX, y: newY },
-        }));
+        const st = interactionRef.current;
+        if (!st || st.pointerId !== e.pointerId) return;
+
+        const dx = e.clientX - st.startClientX;
+        const dy = e.clientY - st.startClientY;
+
+        if (!st.dragged) {
+          if (Math.hypot(dx, dy) < CLICK_DRAG_THRESHOLD_PX) return;
+          st.dragged = true;
+        }
+
+        if (rafRef.current) cancelAnimationFrame(rafRef.current);
+        rafRef.current = requestAnimationFrame(() => {
+          if (st.mode === "node") {
+            const nextX = st.originX + dx / st.scale;
+            const nextY = st.originY + dy / st.scale;
+            setPositions((prev) => ({
+              ...prev,
+              [st.nodeId]: { x: nextX, y: nextY },
+            }));
+          } else if (st.mode === "pan") {
+            setViewport((prev) => ({
+              ...prev,
+              x: st.originX + dx,
+              y: st.originY + dy,
+            }));
+          }
+        });
       };
 
-      const handlePointerUp = () => {
-        if (draggingRef.current && !draggingRef.current.moved) {
-          const node = visibleNodes.find((n) => n.id === draggingRef.current.id);
-          if (node) setSelectedItem({ kind: "node", data: node });
+      const finishPointerInteraction = (e, isCancel = false) => {
+        const st = interactionRef.current;
+        if (!st || (e && st.pointerId !== e.pointerId)) return;
+
+        if (rafRef.current) {
+          cancelAnimationFrame(rafRef.current);
+          rafRef.current = null;
         }
-        draggingRef.current = null;
+        try {
+          if (e && svgRef.current?.hasPointerCapture?.(e.pointerId)) {
+            svgRef.current.releasePointerCapture(e.pointerId);
+          }
+        } catch (_) {}
+
+        interactionRef.current = null;
+
+        // 移動距離小於 5px 且非取消事件 → 明確判定為「點擊」
+        if (!isCancel && !st.dragged) {
+          if (st.mode === "node") {
+            const targetNode = nodeMap[st.nodeId];
+            if (targetNode) {
+              setSelectedItem({ kind: "node", data: targetNode });
+            }
+          } else if (st.mode === "pan") {
+            setSelectedItem(null);
+          }
+        }
       };
+
+      // 當前選中節點與關聯高亮集合（O(1) 集合查詢，無任何遞迴風險）
+      const selectedNodeId =
+        selectedItem?.kind === "node" && selectedItem?.data?.id
+          ? String(selectedItem.data.id)
+          : null;
+      const selectedNodeData = selectedNodeId ? nodeMap[selectedNodeId] || selectedItem.data : null;
+      const activeNeighborSet = selectedNodeId
+        ? neighborIdsByNode[selectedNodeId] || null
+        : null;
+      const selectedEdgeData =
+        selectedItem?.kind === "edge" && selectedItem?.data ? selectedItem.data : null;
+      const sidebarIncidentEdges = selectedNodeId
+        ? incidentEdgesByNode[selectedNodeId] || EMPTY_GRAPH_LIST
+        : EMPTY_GRAPH_LIST;
 
       if (allNodes.length === 0) {
         return <EmptyState icon="Network" message="此科目尚未建立概念連線圖譜。" />;
       }
 
-      const nodeMap = useMemo(() => {
-        const m = {};
-        allNodes.forEach((n) => { m[n.id] = n; });
-        return m;
-      }, [allNodes]);
-
       return (
         <div className="space-y-4">
           {/* 控制列 */}
           <div className="flex flex-wrap items-center justify-between gap-3 border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] px-4 py-3">
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center gap-3">
               <span className="text-xs font-semibold text-stone-500 dark:text-zinc-400">範圍篩選：</span>
               <select
                 value={chapterFilter}
@@ -1147,9 +1416,9 @@
                   setChapterFilter(e.target.value);
                   setSelectedItem(null);
                 }}
-                className="bg-[#FBFBF9] dark:bg-zinc-900 border border-stone-200 dark:border-zinc-700 rounded-md px-2.5 py-1 text-sm focus:outline-none"
+                className="bg-[#FBFBF9] dark:bg-zinc-900 border border-stone-200 dark:border-zinc-700 rounded-md px-2.5 py-1 text-sm focus:outline-none max-w-xs sm:max-w-md truncate"
               >
-                <option value="ALL">全科目知識圖譜（{allNodes.length} 節點）</option>
+                <option value="ALL">全科目知識圖譜（{allNodes.length} 節點・{allValidEdges.length} 連線）</option>
                 {(meta.chapters || []).map((ch) => (
                   <option key={ch.id} value={ch.id}>
                     {ch.title}
@@ -1157,24 +1426,65 @@
                 ))}
               </select>
             </div>
-            <div className="text-xs text-stone-400 dark:text-zinc-500 flex items-center gap-1.5">
-              <Icon name="MousePointerClick" className="w-3.5 h-3.5" />
-              <span>可拖曳節點位置，點擊節點或連線查看老師白話解說</span>
+
+            {/* 視角控制與網狀重排工具列 */}
+            <div className="flex flex-wrap items-center gap-1.5">
+              <button
+                type="button"
+                onClick={() => handleZoomStep(0.85)}
+                title="縮小檢視"
+                className="px-2 py-1 text-xs rounded border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800 font-mono"
+              >
+                −
+              </button>
+              <span className="text-xs font-mono text-stone-500 dark:text-zinc-400 min-w-[44px] text-center">
+                {Math.round(viewport.scale * 100)}%
+              </span>
+              <button
+                type="button"
+                onClick={() => handleZoomStep(1.18)}
+                title="放大檢視"
+                className="px-2 py-1 text-xs rounded border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800 font-mono"
+              >
+                +
+              </button>
+              <button
+                type="button"
+                onClick={() => fitToView()}
+                className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-medium rounded border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800 text-stone-700 dark:text-zinc-200 transition-colors"
+              >
+                <Icon name="Maximize2" className="w-3.5 h-3.5" />
+                <span>置中縮放</span>
+              </button>
+              <button
+                type="button"
+                onClick={handleResetLayout}
+                className="inline-flex items-center gap-1 px-2.5 py-1 text-xs font-medium rounded border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800 text-stone-700 dark:text-zinc-200 transition-colors"
+              >
+                <Icon name="LayoutGrid" className="w-3.5 h-3.5" />
+                <span>重排網格</span>
+              </button>
             </div>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
             {/* 互動式 SVG 圖譜畫布 */}
-            <div className="lg:col-span-8 border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] overflow-hidden">
+            <div
+              ref={containerRef}
+              className="lg:col-span-8 border border-stone-200 dark:border-zinc-800 rounded-lg bg-[#FBFBF9] dark:bg-[#1E1E1E] overflow-hidden relative"
+            >
               <svg
                 ref={svgRef}
-                viewBox="0 0 820 520"
-                className="w-full h-[460px] sm:h-[520px] select-none cursor-grab active:cursor-grabbing"
+                className="w-full h-[500px] sm:h-[580px] select-none touch-none cursor-grab active:cursor-grabbing block"
+                onPointerDown={handlePointerDownCanvas}
                 onPointerMove={handlePointerMove}
-                onPointerUp={handlePointerUp}
-                onPointerLeave={handlePointerUp}
+                onPointerUp={(e) => finishPointerInteraction(e, false)}
+                onPointerCancel={(e) => finishPointerInteraction(e, true)}
               >
                 <defs>
+                  <pattern id="topo-dot-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+                    <circle cx="2" cy="2" r="1" className="fill-stone-300/70 dark:fill-zinc-700/70" />
+                  </pattern>
                   <marker
                     id="arrow-default"
                     viewBox="0 0 10 10"
@@ -1199,214 +1509,282 @@
                   </marker>
                 </defs>
 
-                {/* 連線 Edges */}
-                {visibleEdges.map((edge, idx) => {
-                  const p1 = positions[edge.from];
-                  const p2 = positions[edge.to];
-                  if (!p1 || !p2) return null;
+                {/* 微點陣學術背景 */}
+                <rect width="100%" height="100%" fill="url(#topo-dot-grid)" pointerEvents="none" />
 
-                  const dx = p2.x - p1.x;
-                  const dy = p2.y - p1.y;
-                  const dist = Math.hypot(dx, dy) || 1;
-                  // 縮短端點讓箭頭剛好停在節點邊緣
-                  const offset = 34;
-                  const x1 = p1.x + (dx / dist) * offset;
-                  const y1 = p1.y + (dy / dist) * offset;
-                  const x2 = p2.x - (dx / dist) * offset;
-                  const y2 = p2.y - (dy / dist) * offset;
-                  const midX = (x1 + x2) / 2;
-                  const midY = (y1 + y2) / 2;
+                <g transform={`translate(${viewport.x}, ${viewport.y}) scale(${viewport.scale})`}>
+                  {/* 連線 Edges */}
+                  {visibleEdges.map((edge) => {
+                    const p1 = positions[edge.from];
+                    const p2 = positions[edge.to];
+                    if (!p1 || !p2) return null;
 
-                  const isEdgeSelected =
-                    selectedItem?.kind === "edge" &&
-                    selectedItem.data.from === edge.from &&
-                    selectedItem.data.to === edge.to;
+                    const startPt = getCardBorderIntersection(
+                      p1,
+                      p2,
+                      TOPO_CARD_W / 2 + 4,
+                      TOPO_CARD_H / 2 + 4
+                    );
+                    const endPt = getCardBorderIntersection(
+                      p2,
+                      p1,
+                      TOPO_CARD_W / 2 + 6,
+                      TOPO_CARD_H / 2 + 6
+                    );
+                    const midX = (startPt.x + endPt.x) / 2;
+                    const midY = (startPt.y + endPt.y) / 2;
 
-                  return (
-                    <g
-                      key={`${edge.from}-${edge.to}-${idx}`}
-                      className="cursor-pointer"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        setSelectedItem({ kind: "edge", data: edge });
-                      }}
-                    >
-                      {/* 隱形加粗點擊區 */}
-                      <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="transparent" strokeWidth="16" />
-                      <line
-                        x1={x1}
-                        y1={y1}
-                        x2={x2}
-                        y2={y2}
-                        className={
-                          isEdgeSelected
-                            ? "stroke-stone-900 dark:stroke-zinc-100"
-                            : "stroke-stone-300 dark:stroke-zinc-600"
-                        }
-                        strokeWidth={isEdgeSelected ? 2.5 : 1.75}
-                        markerEnd={isEdgeSelected ? "url(#arrow-active)" : "url(#arrow-default)"}
-                      />
-                      {edge.relation && (
-                        <g transform={`translate(${midX}, ${midY})`}>
-                          <rect
-                            x="-46"
-                            y="-10"
-                            width="92"
-                            height="20"
-                            rx="4"
-                            className={
-                              isEdgeSelected
-                                ? "fill-stone-800 dark:fill-zinc-100"
-                                : "fill-[#FBFBF9] dark:fill-[#1C1C1C] stroke-stone-200 dark:stroke-zinc-700"
-                            }
-                            strokeWidth="1"
-                          />
+                    const isEdgeSelected =
+                      Boolean(selectedEdgeData) &&
+                      selectedEdgeData.from === edge.from &&
+                      selectedEdgeData.to === edge.to;
+
+                    const isConnectedToSelectedNode =
+                      Boolean(selectedNodeId) &&
+                      (edge.from === selectedNodeId || edge.to === selectedNodeId);
+
+                    const isHighlighted = isEdgeSelected || isConnectedToSelectedNode;
+                    const isDimmed =
+                      (Boolean(selectedNodeId) && !isConnectedToSelectedNode) ||
+                      (Boolean(selectedEdgeData) && !isEdgeSelected);
+
+                    const labelText =
+                      edge.relation.length > 10 ? edge.relation.slice(0, 9) + "…" : edge.relation;
+
+                    return (
+                      <g
+                        key={edge._uid}
+                        className="cursor-pointer"
+                        opacity={isDimmed ? 0.22 : 1}
+                        onPointerDown={(e) => e.stopPropagation()}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          setSelectedItem({ kind: "edge", data: edge });
+                        }}
+                      >
+                        {/* 隱形加寬點擊感應區 */}
+                        <line
+                          x1={startPt.x}
+                          y1={startPt.y}
+                          x2={endPt.x}
+                          y2={endPt.y}
+                          stroke="transparent"
+                          strokeWidth="16"
+                        />
+                        <line
+                          x1={startPt.x}
+                          y1={startPt.y}
+                          x2={endPt.x}
+                          y2={endPt.y}
+                          className={
+                            isHighlighted
+                              ? "stroke-stone-900 dark:stroke-zinc-100"
+                              : "stroke-stone-300 dark:stroke-zinc-600"
+                          }
+                          strokeWidth={isHighlighted ? 2.4 : 1.6}
+                          markerEnd={isHighlighted ? "url(#arrow-active)" : "url(#arrow-default)"}
+                        />
+                        {labelText && (
+                          <g transform={`translate(${midX}, ${midY})`}>
+                            <rect
+                              x="-52"
+                              y="-11"
+                              width="104"
+                              height="22"
+                              rx="5"
+                              className={
+                                isEdgeSelected
+                                  ? "fill-stone-900 dark:fill-zinc-100 stroke-stone-900 dark:stroke-zinc-100"
+                                  : isConnectedToSelectedNode
+                                  ? "fill-stone-100 dark:fill-zinc-800 stroke-stone-500 dark:stroke-zinc-400"
+                                  : "fill-white/95 dark:fill-[#222222]/95 stroke-stone-200 dark:stroke-zinc-700"
+                              }
+                              strokeWidth="1"
+                            />
+                            <text
+                              textAnchor="middle"
+                              dominantBaseline="central"
+                              className={`text-[10px] font-medium ${
+                                isEdgeSelected
+                                  ? "fill-white dark:fill-zinc-900"
+                                  : "fill-stone-700 dark:fill-zinc-200"
+                              }`}
+                            >
+                              {labelText}
+                            </text>
+                          </g>
+                        )}
+                      </g>
+                    );
+                  })}
+
+                  {/* 資料卡節點 Nodes */}
+                  {visibleNodes.map((node) => {
+                    const pos = positions[node.id];
+                    if (!pos) return null;
+
+                    const isSelected = selectedNodeId === node.id;
+                    const isNeighbor = Boolean(activeNeighborSet && activeNeighborSet.has(node.id));
+                    const isEdgeEndpoint =
+                      Boolean(selectedEdgeData) &&
+                      (selectedEdgeData.from === node.id || selectedEdgeData.to === node.id);
+
+                    const isDimmed =
+                      (Boolean(selectedNodeId) && !isSelected && !isNeighbor) ||
+                      (Boolean(selectedEdgeData) && !isEdgeEndpoint);
+
+                    const rawTitle = node.title || node.id;
+                    const line1 = rawTitle.slice(0, 13);
+                    const line2 =
+                      rawTitle.length > 13
+                        ? rawTitle.length > 25
+                          ? rawTitle.slice(13, 24) + "…"
+                          : rawTitle.slice(13)
+                        : "";
+
+                    return (
+                      <g
+                        key={node.id}
+                        data-node-id={node.id}
+                        transform={`translate(${pos.x}, ${pos.y})`}
+                        opacity={isDimmed ? 0.32 : 1}
+                        onPointerDown={(e) => handlePointerDownNode(e, node)}
+                        className="cursor-pointer"
+                      >
+                        <rect
+                          x={-TOPO_CARD_W / 2}
+                          y={-TOPO_CARD_H / 2}
+                          width={TOPO_CARD_W}
+                          height={TOPO_CARD_H}
+                          rx="10"
+                          className={
+                            isSelected
+                              ? "fill-stone-900 dark:fill-zinc-100 stroke-stone-900 dark:stroke-zinc-100"
+                              : isNeighbor || isEdgeEndpoint
+                              ? "fill-white dark:fill-zinc-900 stroke-stone-700 dark:stroke-zinc-300"
+                              : "fill-white dark:fill-zinc-900 stroke-stone-300 dark:stroke-zinc-700 hover:stroke-stone-500 dark:hover:stroke-zinc-400"
+                          }
+                          strokeWidth={isSelected ? 2.4 : isNeighbor || isEdgeEndpoint ? 2 : 1.25}
+                        />
+                        <text
+                          y={line2 ? -11 : -4}
+                          textAnchor="middle"
+                          className={`text-[11.5px] font-semibold pointer-events-none ${
+                            isSelected
+                              ? "fill-white dark:fill-zinc-900"
+                              : "fill-stone-800 dark:fill-zinc-100"
+                          }`}
+                        >
+                          {line1}
+                        </text>
+                        {line2 && (
                           <text
+                            y="5"
                             textAnchor="middle"
-                            dominantBaseline="central"
-                            className={`text-[10px] font-medium ${
-                              isEdgeSelected
+                            className={`text-[11px] font-semibold pointer-events-none ${
+                              isSelected
                                 ? "fill-white dark:fill-zinc-900"
-                                : "fill-stone-600 dark:fill-zinc-300"
+                                : "fill-stone-800 dark:fill-zinc-100"
                             }`}
                           >
-                            {edge.relation.length > 9 ? edge.relation.slice(0, 8) + "…" : edge.relation}
+                            {line2}
                           </text>
-                        </g>
-                      )}
-                    </g>
-                  );
-                })}
-
-                {/* 節點 Nodes */}
-                {visibleNodes.map((node) => {
-                  const pos = positions[node.id];
-                  if (!pos) return null;
-                  const isSelected =
-                    selectedItem?.kind === "node" && selectedItem.data.id === node.id;
-                  const shortTitle =
-                    node.title.length > 14 ? node.title.slice(0, 13) + "…" : node.title;
-
-                  return (
-                    <g
-                      key={node.id}
-                      transform={`translate(${pos.x}, ${pos.y})`}
-                      onPointerDown={(e) => handlePointerDownNode(e, node)}
-                      className="cursor-pointer"
-                    >
-                      <rect
-                        x="-68"
-                        y="-26"
-                        width="136"
-                        height="52"
-                        rx="8"
-                        className={
-                          isSelected
-                            ? "fill-stone-900 dark:fill-zinc-100 stroke-stone-900 dark:stroke-zinc-100"
-                            : "fill-white dark:fill-zinc-900 stroke-stone-300 dark:stroke-zinc-700 hover:stroke-stone-500"
-                        }
-                        strokeWidth={isSelected ? 2 : 1.25}
-                      />
-                      <text
-                        y="-5"
-                        textAnchor="middle"
-                        className={`text-[11px] font-semibold ${
-                          isSelected
-                            ? "fill-white dark:fill-zinc-900"
-                            : "fill-stone-800 dark:fill-zinc-100"
-                        }`}
-                      >
-                        {shortTitle}
-                      </text>
-                      <text
-                        y="13"
-                        textAnchor="middle"
-                        className={`text-[10px] font-mono ${
-                          isSelected
-                            ? "fill-stone-300 dark:fill-zinc-600"
-                            : "fill-stone-400 dark:fill-zinc-500"
-                        }`}
-                      >
-                        {node.page_ref || node.chapter_id}
-                      </text>
-                    </g>
-                  );
-                })}
+                        )}
+                        <text
+                          y="23"
+                          textAnchor="middle"
+                          className={`text-[10px] font-mono pointer-events-none ${
+                            isSelected
+                              ? "fill-stone-300 dark:fill-zinc-600"
+                              : "fill-stone-400 dark:fill-zinc-500"
+                          }`}
+                        >
+                          {node.chapter_id ? `${node.chapter_id.toUpperCase()}・` : ""}
+                          {node.page_ref || node.id}
+                        </text>
+                      </g>
+                    );
+                  })}
+                </g>
               </svg>
+
+              {/* 左下角操作提示浮標 */}
+              <div className="pointer-events-none absolute bottom-2.5 left-3 text-[11px] text-stone-500 dark:text-zinc-400 bg-white/85 dark:bg-zinc-900/85 backdrop-blur px-2.5 py-1 rounded border border-stone-200/80 dark:border-zinc-800">
+                點擊資料卡查看關聯解說・拖曳卡片微調位置・滾輪或拖曳空白處縮放平移
+              </div>
             </div>
 
             {/* 右側：老師白話解說側邊欄 */}
             <aside className="lg:col-span-4 border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] p-5 space-y-4">
-              {!selectedItem ? (
+              {!selectedNodeData && !selectedEdgeData ? (
                 <div className="py-12 text-center space-y-2 text-stone-400 dark:text-zinc-500">
-                  <Icon name="Pointer" className="w-7 h-7 mx-auto opacity-60" />
-                  <p className="text-sm">點擊左側任一「概念節點」或「連線標籤」，這裡會顯示老師的白話因果解說。</p>
+                  <Icon name="MousePointerClick" className="w-7 h-7 mx-auto opacity-60" />
+                  <p className="text-sm">點擊左側任一「概念資料卡」或「連線標籤」，這裡會顯示老師的白話因果解說。</p>
                 </div>
-              ) : selectedItem.kind === "node" ? (
+              ) : selectedNodeData ? (
                 <>
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-xs font-mono px-2 py-0.5 rounded border border-stone-200 dark:border-zinc-700 text-stone-500 dark:text-zinc-400">
-                      {selectedItem.data.page_ref || "知識點"}
+                      {selectedNodeData.page_ref || "知識點"}
                     </span>
-                    <button
-                      onClick={() =>
-                        onJumpToLecture(selectedItem.data.chapter_id, selectedItem.data.id)
-                      }
-                      className="text-xs font-medium px-2.5 py-1 rounded border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800 transition-colors"
-                    >
-                      跳回講義精讀 ↗
-                    </button>
+                    {selectedNodeData.chapter_id && (
+                      <button
+                        type="button"
+                        onClick={() =>
+                          onJumpToLecture(selectedNodeData.chapter_id, selectedNodeData.id)
+                        }
+                        className="text-xs font-medium px-2.5 py-1 rounded border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800 transition-colors"
+                      >
+                        跳回講義精讀 ↗
+                      </button>
+                    )}
                   </div>
 
                   <div>
                     <div className="text-xs text-stone-400 dark:text-zinc-500 mb-1">
-                      {selectedItem.data.chapter_title}
+                      {selectedNodeData.chapter_title}
                     </div>
-                    <h3 className="text-base font-bold">{selectedItem.data.title}</h3>
+                    <h3 className="text-base font-bold">{selectedNodeData.title}</h3>
                   </div>
 
-                  {selectedItem.data.intuition && (
+                  {selectedNodeData.intuition && (
                     <div className="text-sm bg-[#FBFBF9] dark:bg-[#1C1C1C] border border-stone-200/80 dark:border-zinc-800 rounded-md p-3 leading-relaxed">
                       <span className="font-semibold block text-xs text-stone-500 dark:text-zinc-400 mb-1">
                         一句話破題
                       </span>
-                      {selectedItem.data.intuition}
+                      {selectedNodeData.intuition}
                     </div>
                   )}
 
                   {/* 相關連線列表 */}
-                  <div className="space-y-2 pt-2 border-t border-stone-100 dark:border-zinc-800">
+                  <div className="space-y-2 pt-2 border-t border-stone-100 dark:border-zinc-800 max-h-[300px] overflow-y-auto">
                     <div className="text-xs font-semibold text-stone-500 dark:text-zinc-400">
-                      相關因果連線
+                      相關因果連線（{sidebarIncidentEdges.length}）
                     </div>
-                    {allEdges.filter(
-                      (e) => e.from === selectedItem.data.id || e.to === selectedItem.data.id
-                    ).length === 0 ? (
+                    {sidebarIncidentEdges.length === 0 ? (
                       <p className="text-xs text-stone-400">暫無直接連線。</p>
                     ) : (
-                      allEdges
-                        .filter(
-                          (e) => e.from === selectedItem.data.id || e.to === selectedItem.data.id
-                        )
-                        .map((e, i) => {
-                          const isOut = e.from === selectedItem.data.id;
-                          const other = nodeMap[isOut ? e.to : e.from];
-                          return (
-                            <button
-                              key={i}
-                              onClick={() => setSelectedItem({ kind: "edge", data: e })}
-                              className="w-full text-left p-2.5 rounded border border-stone-200/80 dark:border-zinc-800 hover:bg-stone-50 dark:hover:bg-zinc-800/50 text-xs space-y-1 transition-colors"
-                            >
-                              <div className="font-semibold flex items-center gap-1.5">
-                                <span>{isOut ? "連向 →" : "來自 ←"}</span>
-                                <span className="truncate">{other?.title || (isOut ? e.to : e.from)}</span>
-                              </div>
-                              <div className="text-stone-500 dark:text-zinc-400">
-                                關係：{e.relation}
-                              </div>
-                            </button>
-                          );
-                        })
+                      sidebarIncidentEdges.map((e) => {
+                        const isOut = e.from === selectedNodeData.id;
+                        const otherId = isOut ? e.to : e.from;
+                        const other = nodeMap[otherId];
+                        return (
+                          <button
+                            type="button"
+                            key={e._uid}
+                            onClick={() => setSelectedItem({ kind: "edge", data: e })}
+                            className="w-full text-left p-2.5 rounded border border-stone-200/80 dark:border-zinc-800 hover:bg-stone-50 dark:hover:bg-zinc-800/50 text-xs space-y-1 transition-colors"
+                          >
+                            <div className="font-semibold flex items-center gap-1.5">
+                              <span>{isOut ? "連向 →" : "來自 ←"}</span>
+                              <span className="truncate">{other ? other.title : otherId}</span>
+                            </div>
+                            <div className="text-stone-500 dark:text-zinc-400">
+                              關係：{e.relation}
+                            </div>
+                          </button>
+                        );
+                      })
                     )}
                   </div>
                 </>
@@ -1415,25 +1793,39 @@
                 <>
                   <div className="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded bg-stone-100 dark:bg-zinc-800">
                     <Icon name="GitCompareArrows" className="w-3.5 h-3.5" />
-                    <span>{selectedItem.data.relation}</span>
+                    <span>{selectedEdgeData.relation || "概念關聯"}</span>
                   </div>
 
                   <div className="space-y-2 text-sm">
-                    <div className="p-2.5 rounded border border-stone-200 dark:border-zinc-800">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const n = nodeMap[selectedEdgeData.from];
+                        if (n) setSelectedItem({ kind: "node", data: n });
+                      }}
+                      className="w-full text-left p-2.5 rounded border border-stone-200 dark:border-zinc-800 hover:bg-stone-50 dark:hover:bg-zinc-800/50 transition-colors"
+                    >
                       <div className="text-[11px] text-stone-400">起點概念</div>
                       <div className="font-semibold">
-                        {nodeMap[selectedItem.data.from]?.title || selectedItem.data.from}
+                        {nodeMap[selectedEdgeData.from]?.title || selectedEdgeData.from}
                       </div>
-                    </div>
+                    </button>
                     <div className="flex justify-center text-stone-400">
                       <Icon name="ArrowDown" className="w-4 h-4" />
                     </div>
-                    <div className="p-2.5 rounded border border-stone-200 dark:border-zinc-800">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const n = nodeMap[selectedEdgeData.to];
+                        if (n) setSelectedItem({ kind: "node", data: n });
+                      }}
+                      className="w-full text-left p-2.5 rounded border border-stone-200 dark:border-zinc-800 hover:bg-stone-50 dark:hover:bg-zinc-800/50 transition-colors"
+                    >
                       <div className="text-[11px] text-stone-400">終點概念</div>
                       <div className="font-semibold">
-                        {nodeMap[selectedItem.data.to]?.title || selectedItem.data.to}
+                        {nodeMap[selectedEdgeData.to]?.title || selectedEdgeData.to}
                       </div>
-                    </div>
+                    </button>
                   </div>
 
                   <div className="bg-[#FBFBF9] dark:bg-[#1C1C1C] border border-stone-200 dark:border-zinc-800 rounded-md p-3.5 space-y-1">
@@ -1441,17 +1833,18 @@
                       老師白話連線解說
                     </div>
                     <p className="text-sm leading-relaxed text-stone-800 dark:text-zinc-200">
-                      {selectedItem.data.teacher_note}
+                      {selectedEdgeData.teacher_note}
                     </p>
                   </div>
 
                   <div className="flex gap-2 pt-1">
-                    {nodeMap[selectedItem.data.from] && (
+                    {nodeMap[selectedEdgeData.from] && (
                       <button
+                        type="button"
                         onClick={() =>
                           onJumpToLecture(
-                            nodeMap[selectedItem.data.from].chapter_id,
-                            selectedItem.data.from
+                            nodeMap[selectedEdgeData.from].chapter_id,
+                            selectedEdgeData.from
                           )
                         }
                         className="flex-1 text-xs py-1.5 px-2 rounded border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800"
@@ -1459,12 +1852,13 @@
                         看起點講義 ↗
                       </button>
                     )}
-                    {nodeMap[selectedItem.data.to] && (
+                    {nodeMap[selectedEdgeData.to] && (
                       <button
+                        type="button"
                         onClick={() =>
                           onJumpToLecture(
-                            nodeMap[selectedItem.data.to].chapter_id,
-                            selectedItem.data.to
+                            nodeMap[selectedEdgeData.to].chapter_id,
+                            selectedEdgeData.to
                           )
                         }
                         className="flex-1 text-xs py-1.5 px-2 rounded border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800"
