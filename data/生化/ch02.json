@@ -8,218 +8,434 @@
     {
       "id": "ch02_c01",
       "type": "concept",
-      "title": "核酸組裝四層次與嘧啶／嘌呤鹼基的官能基修飾",
+      "title": "核酸結構四層次與嘧啶／嘌呤含氮鹼基修飾",
       "slide_range": "p.1-p.4",
       "page_ref": "第 1-4 頁",
-      "intuition": "像疊樂高一樣「鹼基 → 加醣變核苷 → 加磷酸變核苷酸 → 串成核酸」；記鹼基只要抓準「嘧啶單環、嘌呤雙環」，再看幾號位掛了甲基、胺基或脫胺變成羰基氧！",
+      "intuition": "核酸依「**共價序列 ➔ 局部配對 ➔ 三維摺疊 ➔ 蛋白複合體**」分四層結構；含氮鹼基分**單環嘧啶（C/U/T）**與**雙環嘌呤（A/G）**，**T 即為 5-甲基化的 U**。",
       "logic_chain": [
-        "步驟一（組裝四層階梯）：最頂層為攜帶遺傳訊息的含氮鹼基（Bases）；鹼基接上五碳醣（Sugar）構成核苷（Nucleosides）；五碳醣旁再接上磷酸基團（Phosphate）即成核酸基本單體核苷酸（Nucleotides）；無數單體以磷酸與五碳醣交替排列延伸成長鏈骨架，即為巨分子核酸（Nucleic Acids）。",
-        "步驟二（單環六員環——嘧啶類 Pyrimidines）：以六員芳香單環為骨架，包含胞嘧啶 Cytosine（2-Oxo-4-aminopyrimidine，4 號位為胺基）、尿嘧啶 Uracil（2,4-Dioxopyrimidine，4 號位轉為羰基氧）與胸腺嘧啶 Thymine（2,4-Dioxo-5-methylpyrimidine，4 號位為羰基氧且 5 號位具特有的甲基 -CH3 修飾）。",
-        "步驟三（六員併五員雙環——嘌呤類 Purines）：由六員環併合五員環構成雙環骨架，包含腺嘌呤 Adenine（6-Aminopurine，6 號位為胺基）、次黃嘌呤單核苷酸 IMP（Inosine 5'-monophosphate，6 號位由胺基脫胺轉為羰基氧）以及鳥嘌呤 Guanine（2-Amino-6-oxopurine，6 號位為羰基氧且 2 號位額外導入胺基）。"
+        "**四層構造定義**：`Primary`（共價核苷酸序列）➔ `Secondary`（局部氫鍵配對如雙股螺旋／髮夾）➔ `Tertiary`（3D 立體空間摺疊／超螺旋）➔ `Quaternary`（與蛋白質組裝如核醣體、核小體）。",
+        "**嘧啶（Pyrimidines，六元單環）**：包含 **Cytosine (C)**、**Uracil (U)**（RNA 專屬）、**Thymine (T)**（DNA 專屬，即 `5-methyluracil`）。",
+        "**嘌呤（Purines，九元雙環）**：包含 **Adenine (A)**、**Guanine (G)**，以及代謝中間產物 **Hypoxanthine / Inosine monophosphate (IMP)**。",
+        "**微量修飾鹼基**：多由**甲基化（methylation）**、**脫胺基（deamination）**或**氧化（oxidation）**產生，常見於成熟 tRNA 與表觀遺傳調控。"
       ],
-      "exam_trap": "兩大必考陷阱：① 千萬別把名字長短跟環數搞反——名字長的 Pyrimidine（嘧啶：C、U、T）反而是「單環（六員環）」，名字短的 Purine（嘌呤：A、G、IMP）才是「雙環（六員併五員環）」；② 畫結構式時先掌握「脫胺（胺基變羰基氧）」與「氧化」概念（如 C 的 4 號位脫胺即變 U，A 的 6 號位脫胺即對應 IMP 的鹼基骨架；T 則比 U 在 5 號位多一顆甲基），再依價數於適當位置補上雙鍵！",
-      "key_terms": ["Nucleoside (核苷)", "Nucleotide (核苷酸)", "Pyrimidines (嘧啶)", "Purines (嘌呤)", "IMP (次黃嘌呤單核苷酸)"]
+      "comparison_table": {
+        "headers": ["鹼基類別", "環狀骨架", "主要成員", "關鍵結構差異與考點"],
+        "rows": [
+          ["**嘧啶 (Pyrimidines)**", "**單環**（六元含氮雜環）", "**C, U, T**", "**T ＝ 5-methyluracil**（C5 紅圈多一個甲基）；DNA 用 T、RNA 用 U"],
+          ["**嘌呤 (Purines)**", "**雙環**（六元＋五元融合）", "**A, G**（＋代謝物 **IMP**）", "體積較嘧啶大，靠 **嘌呤配嘧啶** 維持螺旋等寬"]
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/images/生化/ch02_p03.jpg",
+          "page": "p.3",
+          "caption": "核酸一級至四級結構層次架構總覽（Primary 序列到 Quaternary 核酸-蛋白複合體）。"
+        },
+        {
+          "src": "assets/images/生化/ch02_p04.jpg",
+          "page": "p.4",
+          "caption": "五大主要含氮鹼基與 IMP 結構對照：紅圈標示 Thymine 相較 Uracil 多出的 5-甲基，及常見脫胺／氧化修飾概念。"
+        }
+      ],
+      "exam_trap": "⚠️ 考點／防雷：**Thymine (T)** 與 **Uracil (U)** 的唯一差別就在 **5 號碳多一個甲基（5-methyluracil）**；另外 **IMP（次黃嘌呤核苷酸）** 雖非 DNA/RNA 四大主力，但常以關鍵**嘌呤代謝中間體**出現於投影片中。",
+      "key_terms": ["Primary-Quaternary structure", "Pyrimidine (C/U/T)", "Purine (A/G/IMP)", "5-methyluracil", "Deamination & Oxidation"]
     },
     {
       "id": "ch02_c02",
       "type": "concept",
-      "title": "鹼基互變異構化、260 nm 紫外光吸收與核苷酸 β-N-醣苷鍵構型",
+      "title": "鹼基互變異構化、260 nm 吸光與 β-N-醣苷鍵結",
       "slide_range": "p.5-p.6",
       "page_ref": "第 5-6 頁",
-      "intuition": "鹼基裡的雙鍵跟質子偶爾會「搬家」產生罕見異構物，而滿滿的共軛雙鍵讓它在 260 nm 狂吸紫外光；接上五碳醣時，醣的碳要加撇號（'）免得跟鹼基撞號，而且大塊頭嘌呤環要轉到核糖對面才不會卡住！",
+      "intuition": "鹼基偶爾發生 **Amino/Imino 或 Keto/Enol 互變異構化**引發錯配突變；共軛雙鍵賦予 **260 nm 紫外光吸收**；五碳醣 **C-1'** 以 **β-N-醣苷鍵**接嘧啶 **N-1** 或嘌呤 **N-9**。",
       "logic_chain": [
-        "步驟一（鹼基互變異構化與 260 nm 吸光峰）：分子內部雙鍵換位置會連帶使質子轉移，引發互變異構化（Tautomerization）——A 與 C 在主流「胺基式（Amino）」與罕見「亞胺基式（Imino）」間平衡；G 與 T 在主流「酮式（Keto）」與罕見「烯醇式（Enol）」間平衡，常態下皆以 Amino 與 Keto 為優勢形態。此外，環內豐富的共軛雙鍵使鹼基強烈吸收紫外光，在 260 nm 波長處呈現最大吸收峰。",
-        "步驟二（撇號編號與 β-N-醣苷鍵位置）：五碳醣（Pentose）環上碳原子統一加註撇號（1' 至 5'）以與鹼基編號區隔；左側 5' 碳接磷酸（接鄰近核苷酸則連至對方的 3' 碳），右側 1' 碳透過 β-N-glycosidic bond（β-N-醣苷鍵）連接鹼基——單環嘧啶由「1 號氮（N-1）」相連，雙環嘌呤則由「9 號氮（N-9）」接合。",
-        "步驟三（立體旋轉安定方位與核糖／去氧核糖差異）：真實世界中連結鹼基與五碳醣的單鍵可旋轉，大型基團彼此離越遠越安定，故雙環嘌呤的六角環應轉向五碳醣的「相對邊」（部分教科書為省空間畫在同邊其實不太正確）。五碳醣本身則依 2' 碳官能基區分：RNA 為核糖（Ribose, β-D-Ribofuranose，2' 碳接 -OH），DNA 為去氧核糖（Deoxyribose, 2-Deoxy-β-D-ribofuranose，2' 碳接 -H）。"
+        "**互變異構化（Tautomerization）**：生理條件下以 **Amino 胺基型**與 **Keto 酮基型**為主 ⇄ 極少數會短暫轉為 **Imino 亞胺型**或 **Enol 烯醇型**，改變氫鍵供受體位置造成鹼基錯配。",
+        "**260 nm UV 吸光**：含氮鹼基共軛雙鍵芳香環在 **`260 nm`** 出現特徵吸收峰，是生化定量核酸濃度與監測變性的光譜基礎。",
+        "**五碳醣編號與鍵結**：醣環碳編為 **`1'–5'`（加 prime）** 以區別鹼基編號；**β-N-醣苷鍵（β-N-glycosidic bond）** 連接五碳醣 `C-1'` 與 **嘧啶 `N-1`** 或 **嘌呤 `N-9`**。",
+        "**核糖 vs. 去氧核糖**：`C-2'` 帶 **`2'-OH`** 為 RNA（**Ribose**，較活潑不穩定），為 **`2'-H`** 則為 DNA（**Deoxyribose**，穩定適合儲存遺傳訊息）。"
       ],
-      "exam_trap": "數字與構型三大考點：① 核酸特徵紫外光最大吸收波長是「260 nm」（源自鹼基共軛雙鍵）；② β-N-醣苷鍵接在五碳醣 1' 碳上，對象是「嘧啶 N-1、嘌呤 N-9」（口訣：小單環接 1、大雙環接 9）；③ 生理主流異構態是「Amino（A、C）與 Keto（G、T）」，別誤選成罕見的 Imino 或 Enol！",
-      "key_terms": ["Tautomerization (互變異構化)", "Amino/Imino 與 Keto/Enol", "260 nm 最大吸收峰", "β-N-glycosidic bond", "Ribose vs. Deoxyribose"]
+      "comparison_table": {
+        "headers": ["比較項目", "嘧啶核苷 (Pyrimidine)", "嘌呤核苷 (Purine)", "考點補充"],
+        "rows": [
+          ["**β-N-醣苷鍵連接點**", "五碳醣 `C-1'` 接鹼基 **`N-1`**", "五碳醣 `C-1'` 接鹼基 **`N-9`**", "具單鍵可旋轉，實際立體構形鹼基朝向與課本平面簡圖相反"],
+          ["**互變異構型態**", "**C（Amino⇄Imino）**、**T/U（Keto⇄Enol）**", "**A（Amino⇄Imino）**、**G（Keto⇄Enol）**", "稀少型（Imino / Enol）是自發性點突變來源"],
+          ["**C-2' 取代基差異**", "**RNA：`2'-OH`（Ribose）**", "**DNA：`2'-H`（2'-Deoxyribose）**", "`2'-OH` 使 RNA 易在鹼性下水解，DNA 缺之故較穩定"]
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/images/生化/ch02_p05.jpg",
+          "page": "p.5",
+          "caption": "鹼基 Amino/Imino 與 Keto/Enol 互變異構平衡，以及共軛環在 260 nm 的 UV 吸收光譜峰值。"
+        },
+        {
+          "src": "assets/images/生化/ch02_p06.jpg",
+          "page": "p.6",
+          "caption": "β-N-醣苷鍵連接五碳醣 1'-C 與嘧啶 N-1／嘌呤 N-9（含實際旋轉方向差異與 2'-OH vs. 2'-H 對照）。"
+        }
+      ],
+      "exam_trap": "⚠️ 考點／防雷：醣苷鍵接點極易考反！務必死記：**嘧啶接 `N-1`、嘌呤接 `N-9`**；且 **DNA/RNA 測濃度的 UV 黃金波長是 `260 nm`**（蛋白質才是 `280 nm`），醣苷鍵在立體結構上可旋轉、課本平面畫法常與實際朝向相反。",
+      "key_terms": ["Tautomerization (Amino/Imino/Keto/Enol)", "260 nm UV absorption", "β-N-glycosidic bond (N-1 / N-9)", "2'-OH vs. 2'-H"]
     },
     {
       "id": "ch02_c03",
       "type": "concept",
-      "title": "核酸一級序列縮寫規範與確立 DNA 為遺傳物質的兩大經典實驗",
+      "title": "核酸序列縮寫規範與遺傳物質關鍵驗證實驗",
       "slide_range": "p.7-p.10",
       "page_ref": "第 7-10 頁",
-      "intuition": "寫核酸序列預設「左 5' 有磷酸、右 3' 沒磷酸」才能偷懶簡寫成 ACGTT；而科學家靠「用 DNase 毀掉 DNA 就無法讓肺炎雙球菌轉型」跟「只有標記放射性的噬菌體 DNA 鑽得進細菌」，鐵證如山抓出 DNA 才是遺傳真身！",
+      "intuition": "序列書寫預設為 **5' 磷酸在左、3'-OH 在右**（尾端有 p 才需標）；**肺炎雙球菌轉形酵素破壞實驗**與**噬菌體標記實驗**聯手證明「**DNA 才是遺傳物質**」。",
       "logic_chain": [
-        "步驟一（一級結構與序列縮寫鐵律）：核苷酸排列序列即為核酸的一級結構（Primary Structure），書寫慣例將五碳醣 5' 端置於左邊、3' 端置於右邊。一般預設 5' 端帶磷酸、3' 端無磷酸（如 pApCpGpTpT），此時可進一步縮寫為簡式 ACGTT；但若遇到 5' 端沒磷酸、3' 端反而有磷酸的特殊狀況（如 ApCpGpTpTp），則必須完整標示清楚。",
-        "步驟二（肺炎雙球菌轉型實驗 Assay for Transformation）：以加熱殺死的致病性 S 型菌殘骸濾液（IIIS filtrate）分別經不同水解酶處理後，加入無致病性 IIR 活菌培養。未處理控制組、加蛋白酶（Protease）組、加核糖核酸酶（RNase）組皆成功轉型出 IIIS 活菌（排除蛋白質與 RNA）；唯獨加入去氧核糖核酸酶（deoxyribonuclease, DNAase）破壞 DNA 後完全不發生轉型（僅剩 IIR 細胞），證明 S 死菌的 DNA 才是進入 R 活菌傳遞遺傳特徵的活性因子。",
-        "步驟三（噬菌體感染細菌同位素追蹤實驗）：實驗一將噬菌體「外殼蛋白質」標上放射性同位素後感染宿主細菌，結果細菌內部完全無放射性進入（外殼留在胞外）；實驗二改將噬菌體內部「DNA 核心」標上放射性同位素後感染細菌，成功於宿主細胞內測得放射性訊號，證明唯有噬菌體 DNA 能進入宿主延續後代，確立遺傳密碼蘊藏於 DNA 中。"
+        "**序列標準縮寫**：`pApCpGpTpT` 代表 **`5'-磷酸` 在左、`3'-OH` 在右**，可簡寫為 **`ACGTT`**；若為 **`ApCpGpTpTp`**，表示左端為 `5'-OH`、右端反常帶有 **`3'-磷酸基`**（不可隨意省略該 `p`）。",
+        "**Avery 等人轉形實驗（1944）**：有毒光滑型 **IIIS** 濾液加入無毒粗糙型 **IIR** 菌 ➔ 經 **Protease（去蛋白）** 或 **RNase（去 RNA）** 處理後**仍可成功轉形**長出 IIIS ➔ 唯有加入 **DNase（分解 DNA）** 後**完全失去轉形能力** ➔ 證明 DNA 為轉形因子。",
+        "**Hershey-Chase 噬菌體實驗（1952）**：分別標記噬菌體**外殼蛋白質**與**內部 DNA** 感染細菌 ➔ 果汁機攪拌離心分離空殼與菌體 ➔ **只有標記的 DNA 進入細菌體內**並主導合成完整子代噬菌體。"
       ],
-      "exam_trap": "序列表示法陷阱：`ACGTT` 這個簡寫預設代表的是 `pApCpGpTpT`（5' 端有磷酸、3' 端游離 -OH），絕對不等於 `ApCpGpTpTp`！若考題問磷酸接在 3' 端的非典型寡核苷酸能否直接簡寫成五個字母，答案是不行，特殊端點磷酸位置一定要標明 `p`！",
-      "key_terms": ["一級結構 (Primary Structure)", "pApCpGpTpT 序列縮寫", "肺炎雙球菌轉型實驗", "Deoxyribonuclease (DNAase)", "噬菌體放射性標示實驗"]
+      "comparison_table": {
+        "headers": ["經典實驗／縮寫", "實驗處理／寫法", "關鍵結果", "核心結論"],
+        "rows": [
+          ["**標準縮寫 `pApCpGpTpT`**", "磷酸全在 `5'` 左端", "簡寫為 **`ACGTT`**", "預設左 `5'-P`、右 `3'-OH`"],
+          ["**特殊縮寫 `ApCpGpTpTp`**", "尾端出現磷酸", "保留右端 **`3'-p`** 標記", "暗示非典型游離 **`3'-phosphate`**"],
+          ["**肺炎雙球菌 IIIS+IIR**", "濾液分別加 Protease / RNase / **DNase**", "僅 **DNase** 阻斷 IIIS 出現", "遺傳物質是 **DNA**，非蛋白質或 RNA"],
+          ["**噬菌體標記追蹤**", "分別標記蛋白質外殼 vs. **DNA 核心**", "僅 **DNA 進入宿主管控複製**", "DNA 獨立攜帶完整遺傳指令"]
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/images/生化/ch02_p08.jpg",
+          "page": "p.8",
+          "caption": "核酸鏈縮寫對照：一般 5'→3' 鏈簡寫 pApCpGpTpT → ACGTT 與帶有 3'-磷酸基特例 ApCpGpTpTp。"
+        },
+        {
+          "src": "assets/images/生化/ch02_p09.jpg",
+          "page": "p.9",
+          "caption": "肺炎雙球菌（S. pneumoniae）IIIS 萃取液經蛋白酶、RNase 與 DNase 分別處理後對 IIR 的轉形結果。"
+        },
+        {
+          "src": "assets/images/生化/ch02_p10.jpg",
+          "page": "p.10",
+          "caption": "噬菌體感染實驗：標記蛋白外殼留在胞外，唯獨標記 DNA 注入細菌並產生子代。"
+        }
+      ],
+      "exam_trap": "⚠️ 考點／防雷：Avery 實驗題幹若問「**加入何種酵素後，IIR 菌無法轉形為 IIIS？**」，答案必選 **DNase**（加 Protease 或 RNase 依然會轉形！）；縮寫看到 **`p` 出現在最右邊（如 `ApCpGpTpTp`）** 要立刻警覺那是 **`3'-phosphate`**！",
+      "key_terms": ["pApCpGpTpT vs. ApCpGpTpTp", "S. pneumoniae IIIS/IIR", "DNase 阻斷轉形", "噬菌體 DNA 注入"]
     },
     {
       "id": "ch02_s01",
       "type": "summary",
-      "title": "階段小歸納：核酸化學組件、鍵結編號與遺傳物質驗證實驗對照",
+      "title": "階段小歸納：核酸化學單元與遺傳實證",
       "slide_range": "p.1-p.10",
       "page_ref": "第 1-10 頁",
-      "takeaway": "先搞懂鹼基單雙環修飾、互變異構與 1'/2'/3'/5' 碳的連接分工，再掌握兩大經典實驗如何排除蛋白質與 RNA、鎖定 DNA 為遺傳物質。",
+      "takeaway": "確認遺傳物質為 **DNA** 後，掌握 **β-N-醣苷鍵（N-1/N-9）**、**2'-OH vs 2'-H** 與 **260 nm UV** 等基本理化參數。",
       "comparison_table": {
-        "headers": ["比較維度", "類型／實驗組 A", "類型／實驗組 B", "名師必考關鍵"],
+        "headers": ["基礎元件／概念", "DNA 特徵", "RNA 特徵", "高頻考點"],
         "rows": [
-          ["含氮鹼基家族", "嘧啶 Pyrimidines（C、U、T）：單環六員環，以 N-1 接 1' 碳", "嘌呤 Purines（A、G、IMP）：六員併五員雙環，以 N-9 接 1' 碳", "T 比 U 在 5 號位多甲基；Purine 六角環應轉向核糖相對邊最安定"],
-          ["互變異構與吸光", "A、C：主流 Amino（胺基式）⇄ 罕見 Imino", "G、T：主流 Keto（酮式）⇄ 罕見 Enol", "常態皆以左側（Amino/Keto）為主；共軛雙鍵在 260 nm 有最大紫外吸收"],
-          ["五碳醣與端點縮寫", "RNA 核糖（Ribose）：2' 碳接 -OH", "DNA 去氧核糖（Deoxyribose）：2' 碳接 -H", "預設 5' 左有磷酸、3' 右無磷酸（pApCpGpTpT → ACGTT），反之須特標"],
-          ["遺傳物質兩大實驗", "肺炎雙球菌轉型：加 Protease/RNase 仍轉型，加 DNAase 不轉型", "噬菌體感染追蹤：標記蛋白質外殼不進細胞，標記 DNA 進入宿主細胞", "雙重證據一致排除蛋白質與 RNA，確立 DNA 為真正遺傳物質"]
+          ["**五碳醣 `2'` 位置**", "`2'-H`（2'-Deoxyribose）", "`2'-OH`（Ribose）", "去氧使 DNA 抗鹼穩定；RNA 具 `2'-OH` 易降解／可催化"],
+          ["**特色嘧啶**", "**Thymine (`5-methyl-U`)**", "**Uracil**", "A/G/C 為兩者共有，僅 T 與 U 互換"],
+          ["**醣苷鍵結位置**", "均為 **`β-N-glycosidic bond`**", "均為 **`β-N-glycosidic bond`**", "`C-1'` 接 **嘧啶 `N-1`** 或 **嘌呤 `N-9`**"],
+          ["**遺傳物質實證**", "**DNase** 破壞轉形；DNA 入宿主", "僅部分病毒為基因組（如逆轉錄／RNA 病毒）", "Protein 實驗加 Protease 無法阻止細菌轉形"]
         ]
       }
     },
     {
       "id": "ch02_c04",
       "type": "concept",
-      "title": "雙螺旋 X 光繞射幾何、查戈夫配對、鹼基堆疊穩定力與病毒 Z:T 鹼基",
+      "title": "X 光繞射幾何參數、堆疊穩定主力與病毒 Z 鹼基",
       "slide_range": "p.11-p.14",
       "page_ref": "第 11-14 頁",
-      "intuition": "雙螺旋直徑能一樣寬，是因為 A-T 跟 G-C 撐開的 C-1' 距離都剛好 1.08 nm；但千萬別被騙了——撐住雙股 DNA 安定的最大功臣不是氫鍵，而是上下層鹼基貼在一起的「凡德瓦堆疊力」！",
+      "intuition": "X 光繞射 **X 字叉**與 **`0.34 nm / 1.08 nm / 36°`** 勾勒 B-DNA 骨架；雙股真正最主要的穩定力是「**鹼基堆疊力**」而非氫鍵；部分病毒甚至用帶 **3 條氫鍵的 `Z` 鹼基**取代 A。",
       "logic_chain": [
-        "步驟一（X 射線繞射與雙螺旋空間尺度）：光照到螺旋規律排列的原子會產生散射波，投影出具特徵交叉暗斑與層線（Layer line -8 至 8）的 X 光繞射圖，Watson & Crick 據此斷定 DNA 必為雙螺旋（double helix）。兩條反向平行（5'→3' 與 3'→5'）的去氧核糖-磷酸骨架在外側帶強負電（O-），內部相鄰鹼基對垂直堆疊距離為 0.34 nm，旋轉夾角為 36°，每 10 對鹼基完成一圈 360°。",
-        "步驟二（等寬配對幾何與查戈夫法則）：A 與 T 形成 2 個氫鍵、G 與 C 形成 3 個氫鍵，符合 A/T 與 C/G 比例皆接近 1 的查戈夫法則；且 A:T 與 G:C 兩種配對中，兩側去氧核糖 C-1' 碳原子間的距離皆精準維持在 1.08 nm，造就雙螺旋均一的直徑。",
-        "步驟三（雙股安定性真相與非典型病毒 Z:T 三氫鍵）：雙股 DNA 安定性的主要關鍵「不在於配對鹼基間的氫鍵」（因鹼基拆開後也能與周圍水分子形成相當的氫鍵），而在於上下鹼基平面緊密排列的「堆疊作用力（stacking interaction，主要為凡德瓦力）」——氫鍵負責配對專一性，堆疊力負責結構穩定性。此外，噬菌體等非典型病毒會合成 2 號位多一個胺基的 Z 鹼基（2-aminoadenine / 2,6-diaminopurine），與 T 的 2 號羰基氧多連出第 3 個氫鍵（Z:T 三氫鍵），藉此提升基因組熱力學穩定性並逃避宿主防禦。"
+        "**X 光纖維繞射（Franklin）**：影像呈經典 **X 字交叉**（確認螺旋構造），層線（Layer lines `-8` 至 `+8`）反映 **Repeat `c`、螺距 Pitch `p`、垂直上升距 `h`**（第 4 層線缺席透露大小溝不對稱）。",
+        "**B-DNA 黃金幾何與 Chargaff 法則**：相鄰鹼基對垂直間距 **`0.34 nm`**、旋轉 **`36°`**（每圈 `10 bp = 3.4 nm`）；左右兩股 `C-1'` 橫跨寬度固定為 **`1.08 nm`**（A-T 與 G-C 等寬 ➔ **Purine 配 Pyrimidine**），且 **`A/T ≈ 1`、`C/G ≈ 1`**。",
+        "**穩定雙螺旋的主力（必考！）**：**Base stacking interaction（鹼基堆疊力／凡德瓦力與疏水效應）** 才是撐起雙股穩定度的**最大貢獻者**；**氫鍵主要貢獻配對專一性（specificity）**，且外圍帶負電磷酸基須靠陽離子／極性溶劑屏蔽斥力。",
+        "**病毒 Z 鹼基（2-Aminoadenine / 2,6-diaminopurine）**：在 A 的 `C-2` 多接一個 **`2-amino` 胺基**，可與 T 形成 **3 條氫鍵（Z:T）**，大幅提升病毒 DNA 熱穩定性並抵抗宿主限制酶。"
       ],
-      "exam_trap": "全章第一號觀念大陷阱！考題若問「維持雙股 DNA 雙螺旋結構安定性的最主要作用力為何？」千萬不能選氫鍵（Hydrogen bond）！老師在講義特別紅藍字警告這是常見觀念謬誤——真正的主力是鹼基間的「堆疊作用力（Stacking interaction，本質為凡德瓦力）」；另外也要記熟幾何三數字：`0.34 nm`（垂直間距）、`1.08 nm`（C-1' 跨距）、`36°`（每圈 10 bp）以及病毒 `Z:T` 是「3 個氫鍵」！",
-      "key_terms": ["X光繞射交叉圖樣", "0.34 nm / 1.08 nm / 36°", "Stacking interaction (鹼基堆疊力)", "凡德瓦力", "2-aminoadenine (Z:T 三氫鍵)"]
+      "comparison_table": {
+        "headers": ["配對組合", "參與氫鍵數", "C-1' 橫跨距離", "考點／功能意義"],
+        "rows": [
+          ["**A : T**（DNA 標準）", "**2 條**氫鍵", "**`1.08 nm`**", "AT-rich 區較易解旋（如 `-10 TATAAT` 啟動子）"],
+          ["**G : C**（DNA/RNA 標準）", "**3 條**氫鍵", "**`1.08 nm`**", "GC-rich 區 **Tm 值較高**，更難加熱變性"],
+          ["**Z : T**（部分病毒專屬）", "**3 條**氫鍵", "**`~1.08 nm`**", "**Z = 2-Aminoadenine**，多一組 `2-NH2` 強化耐熱與抗切割"]
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/images/生化/ch02_p11.jpg",
+          "page": "p.11",
+          "caption": "Rosalind Franklin DNA X 光繞射 X 型交叉影像及層線（Repeat c、Pitch p、Rise h）幾何對應。"
+        },
+        {
+          "src": "assets/images/生化/ch02_p12.jpg",
+          "page": "p.12",
+          "caption": "Watson-Crick 模型：0.34 nm 鹼基對堆疊距、36° 夾角（10 bp/圈）、1.08 nm 糖苷鍵等寬與 Chargaff 比值。"
+        },
+        {
+          "src": "assets/images/生化/ch02_p13.jpg",
+          "page": "p.13",
+          "caption": "反平行雙螺旋的疏水內部鹼基堆疊（主要穩定力）與外部帶負電親水磷酸骨架。"
+        },
+        {
+          "src": "assets/images/生化/ch02_p14.jpg",
+          "page": "p.14",
+          "caption": "病毒特殊鹼基 Z（2-aminoadenine）多出 2 號位胺基，與 T 形成三條氫鍵（Z:T）。"
+        }
+      ],
+      "exam_trap": "⚠️ 考點／防雷：選擇題問「**維持 DNA 雙螺旋穩定最主要的力量為何？**」，千萬別直覺選氫鍵！標準答案是 **鹼基堆疊交互作用（Base stacking interaction / hydrophobic & van der Waals）**，氫鍵只負責**配對專一性**！另外病毒 **Z 鹼基（2-aminoadenine）配 T 是 3 條氫鍵**，別被 A-T 只有 2 條誤導。",
+      "key_terms": ["0.34 nm / 1.08 nm / 36°", "Chargaff 法則", "Base stacking 為主力", "2-Aminoadenine (Z base)"]
     },
     {
       "id": "ch02_c05",
       "type": "concept",
-      "title": "雙螺旋大小溝（Major/Minor Groove）序列辨識與半保留複製離心驗證",
+      "title": "大小溝形成原因與半保留複製密度離心驗證",
       "slide_range": "p.15-p.17",
       "page_ref": "第 15-17 頁",
-      "intuition": "鹼基接骨架的兩根醣苷鍵不是 180° 平平對稱，才會在雙螺旋表面歪出「一寬（大溝）一窄（小溝）」讓蛋白質不用拆股就能偷看序列；而 ¹⁵N 換到 ¹⁴N 養兩代的離心色帶，完美淘汰全保留與分散式假說！",
+      "intuition": "兩側醣苷鍵**夾角不對稱（非 180° 相對）**造就 **Major/Minor groove** 讓蛋白「**免解旋讀序列**」；**`15N→14N` 密度梯度離心**兩代即鐵證 DNA 為**半保留複製**。",
       "logic_chain": [
-        "步驟一（醣苷鍵不對稱造就大小溝與蛋白質辨識）：俯視雙螺旋圓形截面可見，核苷酸本身並非對稱分子，配對鹼基連接糖-磷酸骨架的兩處醣苷鍵（Glycosidic bond）不呈 180° 直線對稱，而是呈不對稱夾角；隨螺旋堆疊旋轉，外表面便交替浮現開口寬廣的大溝（Major groove）與緊縮狹窄的小溝（Minor groove）。兩者暴露的化學基團與立體形貌不同，正是調控蛋白質（酵素）無需解開雙螺旋、直接從外觀辨識特定 DNA 序列的依據。",
-        "步驟二（三種 DNA 複製假說模型）：針對親代雙股 DNA 複製「兩條變四條」提出三種可能——① 分散式（Dispersive）：子代每股皆由新舊片段破碎交替鑲嵌；② 半保留（Semi-conservative）：每個子代雙螺旋各保留一股親代舊鏈並配對一股全新互補鏈；③ 全保留（Conservative）：親代兩股舊鏈維持結合，另產生一組全由新鏈構成的雙螺旋。",
-        "步驟三（¹⁵N / ¹⁴N 密度離心兩代淘汰法）：將原本在重同位素 ¹⁵N 生長（單一 ¹⁵N/¹⁵N 重帶）的細菌移至輕同位素 ¹⁴N 培養基。第一代（Generation I）離心僅出現居中的單一雜交帶（¹⁵N/¹⁴N），直接排除「全保留複製」；第二代（Generation II）產生兩組 ¹⁴N/¹⁴N 與兩組 ¹⁵N/¹⁴N，離心清晰分離出「輕帶」與「中間帶」兩條色帶，徹底否定「分散式複製」。後續再藉由改變 pH 值將雙股解離拆開，即可確認各單股鏈的分子量與新舊組成，嚴謹證實半保留複製。"
+        "**不對稱 ➔ 大小溝**：因兩條 β-N-醣苷鍵在鹼基對同一側（夾角小於 180°），使螺旋表面凹陷出寬敞的 **大溝（Major groove）** 與狹窄的 **小溝（Minor groove）**。",
+        "**大溝功能**：大溝底部暴露最多鹼基邊緣的氫鍵供受體訊號，使轉錄因子等 DNA 結合蛋白**無需解開雙股即可直接辨識特定序列**。",
+        "**半保留複製驗證（Meselson-Stahl）**：`15N`（重）大腸桿菌轉入 `14N`（輕）培養基後進行 CsCl 密度梯度離心 ➔ **第一代（Gen I）全為單一混合中帶（Hybrid）**，直接淘汰**保守型（Conservative）** ➔ **第二代（Gen II）出現 1:1 的混合中帶＋輕帶（Light）**，淘汰**分散型（Dispersive）**。",
+        "**鹼性變性輔助確認（pH denaturation）**：將第一代 Hybrid DNA 調高 **pH** 破壞氫鍵拆股後離心，會分裂回「**一條純重股＋一條純輕股**」，徹底坐實**半保留複製**。"
       ],
-      "exam_trap": "離心實驗推理必考「哪一代排除哪一個假說」！請記死：① 第一代（只看到 1 條 ¹⁵N/¹⁴N 中間帶）只能排除「全保留複製」，此時還無法排除分散式；② 必須養到「第二代」（看到 ¹⁴N/¹⁴N 輕帶與 ¹⁵N/¹⁴N 中間帶 1:1 兩條色帶）才能徹底否定「分散式複製」！此外，實驗中把雙股拆開驗證單股分子量的方法是「改變 pH 值」。",
-      "key_terms": ["Major groove (大溝)", "Minor groove (小溝)", "醣苷鍵不對稱夾角", "Semi-conservative (半保留複製)", "15N/14N 離心與 pH 解離"]
+      "comparison_table": {
+        "headers": ["複製模型", "Gen I（`15N→14N` 一代）離心帶", "Gen II（`14N` 二代）離心帶", "實驗判定結果"],
+        "rows": [
+          ["**Conservative（保守型）**", "1 重帶 ＋ 1 輕帶（無中帶）", "1 重帶 ＋ 3 輕帶", "**第一代即淘汰**（沒看到重帶）"],
+          ["**Dispersive（分散型）**", "1 條雜合中帶", "全部變成更輕的單一中間帶", "**第二代被淘汰**（應分出純輕帶）"],
+          ["**Semi-conservative（半保留）**", "**1 條雜合中帶（`15N/14N`）**", "**1 條中帶 ＋ 1 條純輕帶（1:1）**", "**唯一符合**（升 **pH 解離**中帶可拆出重/輕單股）"]
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/images/生化/ch02_p15.jpg",
+          "page": "p.15",
+          "caption": "俯視圖顯示兩條醣苷鍵呈不對稱夾角，從而在雙螺旋表面形成大溝（Major）與小溝（Minor）。"
+        },
+        {
+          "src": "assets/images/生化/ch02_p16.jpg",
+          "page": "p.16",
+          "caption": "三種假說複製模式（分散型 Dispersive、半保留型 Semi-conservative、保守型 Conservative）預測比較。"
+        },
+        {
+          "src": "assets/images/生化/ch02_p17.jpg",
+          "page": "p.17",
+          "caption": "Meselson-Stahl 15N→14N CsCl 密度梯度離心實測結果，及 pH 調控解離混合雙股之驗證。"
+        }
+      ],
+      "exam_trap": "⚠️ 考點／防雷：大溝／小溝考題常設陷阱問「**為何會形成 Major/Minor grooves？**」正解是因為**兩股糖苷鍵連在鹼基對上不是 180° 正對（不對稱）**，而不是因為嘌呤比嘧啶大（嘌呤＋嘧啶永遠保持 `1.08 nm` 等寬！）；**蛋白質認大溝是免解開雙股（without unwinding）**。",
+      "key_terms": ["Major & Minor grooves", "不對稱醣苷鍵夾角", "Meselson-Stahl 15N→14N", "pH denaturation"]
     },
     {
       "id": "ch02_c06",
       "type": "concept",
-      "title": "DNA 三級螺旋構型比較（A-DNA、B-DNA、Z-DNA）與超螺旋空間打包",
+      "title": "A-DNA、B-DNA、Z-DNA 三型構形與超螺旋壓縮",
       "slide_range": "p.18-p.20",
       "page_ref": "第 18-20 頁",
-      "intuition": "同一條 DNA 序列遇到脫水會縮成粗短右旋 A-DNA，在正常細胞是標準右旋 B-DNA，在富含 G/C 區竟會反轉成細長鋸齒左旋 Z-DNA；再像老式電話聽筒線一樣把彈簧線扭到自己纏自己，就是幫細胞省空間的超螺旋！",
+      "intuition": "醣苷鍵與骨架**扭轉角（`φ`/`ψ`）**塑形出 **A/B/Z 三型螺旋**（唯 **Z-DNA 為左旋且偏愛 GC 交替**）；雙螺旋自身再扭繞如電話線圈即為 **Supercoil 超螺旋**。",
       "logic_chain": [
-        "步驟一（一至三級結構遞進）：具 5'→3' 方向性的核苷酸序列為「一級結構」；鹼基互補配對形成的規律局部構造（如 DNA 雙螺旋、tRNA 十字形）為「二級結構」；雙鏈受鹼基對交互作用與堆疊力在三維空間的扭轉方向與鬆緊度（具不同 φ 角與 ψ 角特徵）則構成「三級結構」。相同的一級與二級結構，可因環境與序列差異呈現不同三級構型。",
-        "步驟二（A-DNA、B-DNA 與 Z-DNA 三大構型對比）：① B-DNA 為正常細胞生理環境（in normal cell）最經典構型，採右旋（Right hand），每圈平均含 10.4 bp；② A-DNA 好發於脫水環境（in dehydrated condition），外觀較粗短緊密，同採右旋，每圈約含 11 bp；③ Z-DNA 常出現於特定富含 G/C 的序列區域（in certain G/C rich region），外觀更細長且骨架呈鋸齒狀，為少見的「左旋螺旋（Left hand）」。",
-        "步驟三（超螺旋 Supercoiled DNA 的物理本質與打包意義）：如同復古電話聽筒的彈簧捲線——電話線原本規律的螺旋捲曲對應雙螺旋（Coil），當鬆弛環狀 DNA 受到額外扭轉張力使雙螺旋自身再度相互盤繞交疊，即形成超螺旋（Supercoil）。超螺旋能將龐大 DNA 高效壓縮打包（efficiently packing）進細菌細胞或真核細胞核的微小空間內。"
+        "**扭轉角塑型（Torsion angles `φ`/`ψ`）**：鹼基繞醣苷鍵轉角與糖環摺疊改變螺旋寬窄與鹼基傾角，衍生出 **A、B、Z** 三種二／三級立體構形。",
+        "**三型雙螺旋性格**：**B-DNA** 是生理水溶液標準型（**右旋、`10.4 bp/turn`**）；**A-DNA** 較矮胖（**右旋、`11 bp/turn`**，見於脫水 DNA、**dsRNA 與 DNA-RNA 雜合螺旋**）；**Z-DNA** 最瘦長呈鋸齒狀（**左旋、`12 bp/turn`**，富 **交替嘌呤-嘧啶如 `GCGCGC`**）。",
+        "**超螺旋（Supercoiling）**：如同老式電話捲線再自我纏繞打結，將長鏈環狀／受限 DNA 緊密壓縮收納並調控局部解旋張力（可由電子顯微鏡觀察緻密團塊）。"
       ],
-      "exam_trap": "A / B / Z 三型 DNA 對照必考三件事：① 旋向只有「Z-DNA 是左旋（Left-handed）」，A-DNA 與 B-DNA 都是右旋！② 每圈鹼基對數：脫水粗短的 A-DNA 是 `11 bp/turn`，正常細胞內的 B-DNA 是 `10.4 bp/turn`（注意前面幾何理想模型算 36° 是以 10 bp 近似，但真實細胞 B-DNA 實測表列值為 `10.4 bp per turn`）；③ Z-DNA 好發條件是「特定富含 G/C 區域」！",
-      "key_terms": ["A-DNA (脫水右旋 11 bp)", "B-DNA (正常細胞右旋 10.4 bp)", "Z-DNA (富含G/C左旋)", "Supercoiled DNA (超螺旋)", "Coil vs. Supercoil"]
+      "comparison_table": {
+        "headers": ["螺旋構形", "旋轉方向", "每圈鹼基對數", "出現條件與特色"],
+        "rows": [
+          ["**A-DNA**", "**右旋** (Right-handed)", "**`~11 bp/turn`**", "低濕度／脫水 DNA、**dsRNA** 及轉錄泡泡內 **RNA-DNA 雜合體**（鹼基對明顯傾斜）"],
+          ["**B-DNA**", "**右旋** (Right-handed)", "**`10.4 bp/turn`**（水溶液）", "**正常細胞生理狀態主力**（纖維 X 光繞射約 `10.0 bp/turn`）"],
+          ["**Z-DNA**", "**左旋** (Left-handed)", "**`12 bp/turn`**", "磷酸骨架呈 **Zigzag 鋸齒狀**；常見於 **G/C 交替序列（如 `d(GC)n`）**、負超螺旋誘導"]
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/images/生化/ch02_p18.jpg",
+          "page": "p.18",
+          "caption": "核酸一二三級構造遞進與五碳醣／磷酸骨架扭轉角（φ, ψ）決定螺旋幾何構形。"
+        },
+        {
+          "src": "assets/images/生化/ch02_p19.jpg",
+          "page": "p.19",
+          "caption": "A-DNA（脫水右旋 11 bp/圈）、B-DNA（生理右旋 10.4 bp/圈）與 Z-DNA（左旋鋸齒狀）立體結構並列對比。"
+        },
+        {
+          "src": "assets/images/生化/ch02_p20.jpg",
+          "page": "p.20",
+          "caption": "以電話線圈比喻一級纏繞（Coil）與高階壓縮超螺旋（Supercoil），並附真實環狀 DNA 電顯圖。"
+        }
+      ],
+      "exam_trap": "⚠️ 考點／防雷：考題最愛考誰是**左旋**——唯有 **Z-DNA（Zigzag）是左旋**，A 與 B 皆為右旋！另外注意 **B-DNA 在溶液中的生理實測值為 `10.4 bp/turn`**（課本簡化纖維模型才是 `10`），而 **轉錄或 RNA 雙股則傾向呈現 A-form（`11 bp/turn`）**。",
+      "key_terms": ["A-DNA (11 bp)", "B-DNA (10.4 bp)", "Z-DNA (左旋 Zigzag)", "Supercoiling"]
     },
     {
       "id": "ch02_s02",
       "type": "summary",
-      "title": "階段小歸納：雙螺旋物理參數、三種複製假說與 A/B/Z-DNA 立體構型總表",
+      "title": "階段小歸納：雙螺旋幾何參數與三型構形對照",
       "slide_range": "p.11-p.20",
       "page_ref": "第 11-20 頁",
-      "takeaway": "從 0.34 nm / 1.08 nm 的配對幾何與凡德瓦堆疊穩定力出發，串聯大小溝序列辨識、¹⁵N/¹⁴N 半保留複製驗證，直到 A/B/Z 三種螺旋與超螺旋打包。",
+      "takeaway": "雙螺旋穩定度「**堆疊力＞氫鍵**」，表面「**不對稱造就大溝免解旋辨識**」，生理為右旋 **B 型（`10.4`）**、左旋唯 **Z 型**。",
       "comparison_table": {
-        "headers": ["比較主題", "核心項目／構型", "關鍵數據與條件", "老師考前叮嚀"],
+        "headers": ["物理／結構機制", "核心機制或數值", "代表驗證／案例", "防雷要點"],
         "rows": [
-          ["雙螺旋安定與配對", "A:T（2 氫鍵）、G:C（3 氫鍵）、病毒 Z:T（3 氫鍵）", "垂直堆疊 0.34 nm；C-1' 跨距皆 1.08 nm；理想夾角 36°", "氫鍵給配對專一性；雙股安定主力是「鹼基堆疊力（凡德瓦力）」"],
-          ["大小溝形成與功能", "大溝（Major groove）vs. 小溝（Minor groove）", "兩側醣苷鍵不呈 180° 對稱，旋轉堆疊出寬窄溝槽", "蛋白質／酵素免解開雙螺旋，直接由溝槽外觀辨識鹼基序列"],
-          ["半保留複製離心", "親代 ¹⁵N/¹⁵N → 移入 ¹⁴N 培養一代與二代", "第一代：單一中間帶；第二代：輕帶＋中間帶兩條", "第一代排除「全保留」；第二代才排除「分散式」；改 pH 可拆單股"],
-          ["A / B / Z 三級構型", "A-DNA / B-DNA（右旋）vs. Z-DNA（左旋）", "A：脫水、11 bp/圈；B：正常細胞、10.4 bp/圈；Z：富含 G/C 區", "相同一、二級結構可扭出不同三級結構；超螺旋負責壓縮打包空間"]
+          ["**螺旋穩定力**", "**Base stacking** 為主；氫鍵司專一性", "A-T 2 鍵 / G-C 3 鍵 / 病毒 **Z:T 3 鍵**", "別把穩定主力誤答成氫鍵"],
+          ["**大小溝辨識**", "糖苷鍵非 180° 對稱所生", "轉錄因子直接結合 **Major groove**", "**不需解旋**即可讀取鹼基序列"],
+          ["**半保留複製**", "`15N → 14N` CsCl 密度離心", "Gen I 全中帶；Gen II 中＋輕 1:1", "**pH 變性**將中帶拆為 1 重 1 輕單股"],
+          ["**A / B / Z 螺旋**", "右 `11` / 右 `10.4` / **左 `12`**", "Z 型常見於高 **GC 交替區**", "**只有 Z-DNA 是左旋**"]
         ]
       }
     },
     {
       "id": "ch02_c07",
       "type": "concept",
-      "title": "真核核酸四級結構定義、染色體多尺度壓縮（2 nm → 1 μm）與原核／真核比較",
+      "title": "核酸四級結構嚴格定義、染色質壓縮尺度與原真核通則",
       "slide_range": "p.21-p.22",
       "page_ref": "第 21-22 頁",
-      "intuition": "2 nm 的細長 DNA 要塞進真核細胞核，得先繞在組蛋白球上變 10 nm 串珠、捲成 30 nm 繩索、再縮成 1 μm 染色體；記住跟別的分子抱團（包含核糖體！）就叫四級結構，但考題寫「絕對沒例外」一定要打叉！",
+      "intuition": "★ **核醣體與核小體皆屬「四級結構」**；真核靠組蛋白把 **`2 nm` DNA 一路壓縮 500 倍以上成為 `1 μm` 染色體**；生化物種型態永遠「**通則之外必有例外**」。",
       "logic_chain": [
-        "步驟一（核酸一至四級結構嚴格定義）：① 一級結構：核苷酸線性序列；② 二級結構：具特徵配對造成的局部結構（如 DNA 雙股結構、單股 RNA 的 loop 結構）；③ 三級結構：規則雙螺旋在空間中因轉向、轉角、直徑、高度不同所形成的幾何構型；④ 四級結構（quaternary structure）：雙股 DNA 鏈在空間中與其他分子共同堆疊成的複合巨結構（各式 RNA 與蛋白質組裝成的核糖體 ribosome 也屬四級結構）。",
-        "步驟二（真核染色體四階壓縮尺度）：由直徑 2 nm 的 DNA 雙螺旋（DNA double helix）出發 → 纏繞於球狀組蛋白（Histones）上形成直徑 10 nm 的核小體（Nucleosome）串珠結構 → 進一步盤繞摺疊成 30 nm 染色質纖維（30-nm fiber） → 最終層層緻密迴旋凝縮為尺度約 1 μm 的完全凝縮染色體（Fully condensed chromosome）。",
-        "步驟三（原核 vs. 真核 DNA 典型特徵與例外原則）：大多數情況下 DNA 為反向平行雙螺旋並採半保留複製；其中原核（細菌）DNA「通常」為雙股環狀結構（circular）並捲曲成超螺旋（supercoil），真核 DNA「通常」為雙股線性結構（linear）並纏繞組蛋白摺疊成染色體（此差異對疾病預防與治療極重要）。但上述通則皆存在生物學例外（exceptions），科學研究與應試須特別留意例外情形。"
+        "**四級結構嚴格定義（p.21 紅星必考）**：核酸單獨摺疊再複雜都只算二／三級；一旦與其他**蛋白質（如組蛋白 Histones、核醣體蛋白）或另一條聚合物組裝成多亞基複合體**，才進入 **Quaternary structure**（例如 **Ribosome、Nucleosome**）。",
+        "**真核染色質壓縮階梯**：**`2 nm` 裸露 DNA 雙螺旋** ➔ 纏繞 **Histone 八聚體**成 **`10 nm` Nucleosome 核小體（串珠狀）** ➔ 進一步盤繞成 **`30-nm` chromatin fiber** ➔ 再摺疊支架壓縮為 **`~1 μm` 分裂期濃縮染色體**。",
+        "**原核 vs. 真核通則與疾病意義**：原核 DNA **通常（usually）**為**無組蛋白包裹的環狀超螺旋**；真核 **通常（usually）**為**線性＋組蛋白包裝**，染色質結構正常與否直接牽動基因表現與**疾病預防**（但務必記住：**expect exceptions！** 實務上存在線性細菌染色體與環狀胞器 DNA）。"
       ],
-      "exam_trap": "這頁被老師打上大紅星號（★）！必考三個細節：① 尺寸順序不能背錯：`2 nm（雙螺旋）→ 10 nm（核小體 Nucleosome）→ 30 nm（染色質纖維）→ 1 μm（完全凝縮染色體）`；② 「核糖體（ribosome，由各式 RNA 與蛋白質組成）」在講義中被明確歸類為核酸的「四級結構」！③ 若是非選擇題斷言「所有原核 DNA 100% 都是環狀、所有真核 DNA 100% 都是線性毫無例外」，該選項必錯，因為老師第 22 頁特別提醒 `usually` 僅代表多數情況，必定存在例外！",
-      "key_terms": ["四級結構 (Quaternary structure)", "Nucleosome (10 nm 核小體)", "Histones (組蛋白)", "30-nm fiber 與 1 μm 染色體", "原核環狀 vs. 真核線性與例外"]
+      "comparison_table": {
+        "headers": ["物種／壓縮層次", "典型形態與直徑", "核心蛋白／特徵", "老師提醒與例外"],
+        "rows": [
+          ["**真核 `2 nm → 10 nm`**", "裸 DNA (`2 nm`) ➔ **Nucleosome (`10 nm`)**", "**Histones（組蛋白）**形成串珠結構", "**Nucleosome / Ribosome 皆屬四級結構**"],
+          ["**真核 `30 nm → 1 μm`**", "`30-nm fiber` ➔ **Condensed chromosome (`~1 μm`)**", "高階染色質摺疊與支架蛋白", "維持正常包裝對**疾病預防**極為重要"],
+          ["**原核（通常）**", "**環狀超螺旋（Circular supercoil）**", "無典型真核組蛋白（靠擬核蛋白）", "**Usually circular，但存在線性例外**"],
+          ["**真核（通常）**", "**線性（Linear）＋ Histones**", "多條線性染色體位於細胞核內", "**Expect exceptions！**（如粒線體／葉綠體呈環狀）"]
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/images/生化/ch02_p21.jpg",
+          "page": "p.21",
+          "caption": "★ 核酸一至四級結構嚴格定義（含核醣體為四級結構）與真核染色質 2 nm → 10 nm → 30 nm → 1 μm 壓縮尺標。"
+        }
+      ],
+      "exam_trap": "⚠️ 考點／防雷：老師在第 21 頁打紅星！**核醣體（Ribosome）屬於四級結構（Quaternary structure）**；第 22 頁特別強調 **usually** 與 **expect exceptions**——考題若出現絕對敘述「所有原核 DNA 必定為環狀、所有真核 DNA 必定為線性」，一律判錯！",
+      "key_terms": ["Quaternary structure (Ribosome/Nucleosome)", "2 nm ➔ 10 nm ➔ 30 nm ➔ 1 μm", "Histones", "Expect exceptions"]
     },
     {
       "id": "ch02_c08",
       "type": "concept",
-      "title": "單股多核苷酸三種立體構型與 tRNA 二級三葉草／三級倒 L 型摺疊",
+      "title": "單股核酸三大構型與 tRNA 二級三葉草／三級倒 L 型",
       "slide_range": "p.23-p.24",
       "page_ref": "第 23-24 頁",
-      "intuition": "單股核酸才不是只會軟趴趴亂飄！它能靠凡德瓦力疊成單股螺旋，遇到互補序列還能對折出「髮夾莖環」；最精采的 tRNA 先在平面折出四葉「三葉草」，再於立體空間彎成一把「倒 L 型」轉譯神兵！",
+      "intuition": "單股核酸依分子內堆疊與折返分為「**隨機線圈、單股螺旋、髮夾莖環**」；**tRNA 的平面三葉草為「二級構造」**，進一步立體摺成 **「倒 L 型」才是「三級構造」**！",
       "logic_chain": [
-        "步驟一（單股多核苷酸的三種典型構型）：① 無規捲曲（Random coil）：自由彎曲無固定幾何形態，鹼基隨機朝外缺乏穩定交互作用；② 鹼基堆疊結構（Stacked-base structure，又稱單股螺旋 single-strand helix）：單股骨架盤旋向上，相鄰鹼基平行緊密排列，主要仰賴凡德瓦堆疊力維持螺旋；③ 自我互補髮夾結構（Hairpin / Self-complementary stem-loop）：同一單鏈內部具互補序列時自身回折，藉氫鍵配對形成局部雙螺旋莖部（stem）並搭配未配對迴環（loop）。",
-        "步驟二（tRNA 二級「三葉草 cloverleaf」結構）：單股 tRNA 藉由分子內局部鹼基氫鍵配對與未配對環區，組裝出平面三葉草二級模型——包含左側 D 環、右側 T 環、下方反密碼子環，以及頂端突出未配對 CCA 序列的胺基酸接合臂（5' 端以 pG 起始，鏈中並含多處特殊修飾鹼基 X）。",
-        "步驟三（tRNA 三級「倒 L 型」立體結構）：在真實三維空間中，三葉草的各臂會進一步靠攏纏繞，摺疊成精確的倒「L」型三級立體構型——右上端延伸為負責結合活化胺基酸的接受臂（Acceptor stem，含 5' 與 3' 端），垂直向下的一端則為反密碼子臂（Anticodon stem，底部環暴露三個反密碼子鹼基，如圖例 A、A、G），用於轉譯時精準辨識 mRNA 密碼子。"
+        "**單股核酸三大構型（p.23）**：(1) **Random coil（隨機線圈）**—高溫或低鹽下無規則延伸；(2) **Stacked-base single-strand helix**—單股鹼基藉疏水堆疊呈局部單股螺旋；(3) **Hairpin stem-loop（髮夾莖環）**—同股互補段折回配對形成局部雙股 **Stem（莖）** 與未配對 **Loop（環）**。",
+        "**tRNA 二級構造＝三葉草（Cloverleaf）**：分子內局部互補折出四大臂/環：**`3'-CCA` 胺基酸接收臂（含 `5'-pG` 起始端）**、**D-loop**、**Anticodon loop（反密碼子環）**、**TψC loop**，及散佈環上的多種**修飾鹼基（X）**。",
+        "**tRNA 三級構造＝倒 L 型（Inverted-L）**：D-loop 與 T-loop 等非標準三級氫鍵把原本十字平攤的三葉草進一步立體折彎，使**接收臂與反密碼子臂呈約 90° 垂直**成緊湊「**倒 L 型**」以塞入核醣體槽位。"
       ],
-      "exam_trap": "極易混淆的層級陷阱！考題問 tRNA 的「三葉草（cloverleaf）結構」跟「倒 L 型（inverted L）結構」分別屬於幾級結構？請秒答：平面攤開看局部氫鍵配對與 D 環／T 環／反密碼子環的「三葉草」是 **二級結構（Secondary structure）**；各臂在三維空間進一步靠攏摺疊出的「倒 L 型」才是 **三級結構（Tertiary structure）**！",
-      "key_terms": ["Random coil (無規捲曲)", "Single-strand helix (單股螺旋)", "Self-complementary stem-loop (髮夾莖環)", "tRNA 三葉草二級結構", "tRNA 倒 L 型三級結構"]
+      "comparison_table": {
+        "headers": ["結構分類", "典型立體形貌", "關鍵分子特徵", "層級歸屬（必考區分）"],
+        "rows": [
+          ["**Random coil**", "無序糾纏線圈", "失去鹼基堆疊與分子內配對", "變性單股狀態"],
+          ["**Single-strand helix**", "單股螺旋", "僅靠**鹼基垂直堆疊**維持短程有序", "單股二級局部有序"],
+          ["**Hairpin (Stem-loop)**", "髮夾狀莖＋環", "分子內局部反平行配對（**常見於終止子/tRNA**）", "**二級構造**（Secondary）"],
+          ["**tRNA Cloverleaf**", "平面四葉／三葉草", "`5'-pG`、`3'-CCA`、D/T/Anticodon 環、修飾鹼基 X", "**二級構造**（Secondary）"],
+          ["**tRNA Inverted-L**", "立體垂直**倒 L 型**", "D/T 環遠距離交互作用折出 3D 結構", "**三級構造**（Tertiary）"]
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/images/生化/ch02_p23.jpg",
+          "page": "p.23",
+          "caption": "單股多核苷酸三種典型構型：隨機線圈（Random coil）、單股堆疊螺旋與髮夾莖環（Hairpin）。"
+        },
+        {
+          "src": "assets/images/生化/ch02_p24.jpg",
+          "page": "p.24",
+          "caption": "tRNA 結構層級對照：左側 2D 三葉草（二級構造，含 CCA/pG/修飾 X）摺疊為右側 3D 倒 L 型（三級構造）。"
+        }
+      ],
+      "exam_trap": "⚠️ 考點／防雷：極易混淆 **tRNA 二級 vs. 三級構造**！題目問 **「三葉草（Cloverleaf）」屬於哪一級結構**，只能選 **二級構造（Secondary）**；唯有立體折成 **「倒 L 型（Inverted-L）」** 才屬於 **三級構造（Tertiary）**！",
+      "key_terms": ["Random coil / Stacked helix / Hairpin", "Cloverleaf (Secondary)", "Inverted-L (Tertiary)", "3'-CCA & 5'-pG"]
     },
     {
       "id": "ch02_s03",
       "type": "summary",
-      "title": "階段小歸納：核酸一至四級結構層次與單股 RNA／tRNA 空間摺疊對照",
+      "title": "階段小歸納：四級結構界線與單股／tRNA 分級",
       "slide_range": "p.21-p.24",
       "page_ref": "第 21-24 頁",
-      "takeaway": "清楚區分核酸一至四級結構的判準（特別是二級局部配對 vs. 三級空間摺疊 vs. 四級跨分子複合體），並熟記真核染色體壓縮尺度與 tRNA 兩階段構型。",
+      "takeaway": "判斷結構層級口訣：**局部配對／三葉草 ＝ 二級**；**立體超螺旋／倒 L ＝ 三級**；**牽涉蛋白結合（核醣體、核小體）＝ 四級**。",
       "comparison_table": {
-        "headers": ["結構層級／主題", "DNA 代表實例與尺度", "單股核酸／RNA 代表實例", "考場秒殺重點"],
+        "headers": ["結構層級", "代表例子", "核心判斷關鍵字"],
         "rows": [
-          ["一級結構 (Primary)", "5'→3' 去氧核糖核苷酸線性序列", "5'→3' 核糖核苷酸線性序列（無交互作用時呈 Random coil）", "僅看共價串聯的鹼基排列順序與方向性"],
-          ["二級結構 (Secondary)", "局部鹼基互補配對形成的雙股螺旋區段", "自我互補髮夾莖環（stem-loop）、tRNA「三葉草」模型", "tRNA 三葉草含 D 環、T 環、反密碼子環、頂端未配對 CCA 臂與修飾鹼基 X"],
-          ["三級結構 (Tertiary)", "A/B/Z-DNA 幾何螺旋、環狀超螺旋（Supercoil，原核常見）", "單股鹼基堆疊螺旋、tRNA 三維「倒 L 型」立體構型", "tRNA 倒 L 型兩端分別為右上接受臂（Acceptor）與下方反密碼子臂"],
-          ["四級結構 (Quaternary)", "2 nm 雙螺旋 → 10 nm 核小體（組蛋白）→ 30 nm 纖維 → 1 μm 染色體", "各式 RNA 與蛋白質共同組裝成的核糖體（Ribosome）", "原核多為環狀超螺旋、真核多為線性纏組蛋白，但兩者皆有生物例外"]
+          ["**二級構造 (Secondary)**", "A/B/Z 雙螺旋、**Hairpin 髮夾**、**tRNA 三葉草**", "局部鹼基氫鍵配對（平面折返）"],
+          ["**三級構造 (Tertiary)**", "**Supercoiled DNA**、**tRNA 倒 L 型（3D）**", "遠距離立體空間摺疊與拓樸扭繞"],
+          ["**四級構造 (Quaternary)**", "**Nucleosome (`10 nm`)**、**Ribosome**", "核酸＋蛋白質多亞基共同組裝"]
         ]
       }
     },
     {
       "id": "ch02_c09",
       "type": "concept",
-      "title": "DNA 熱變性與復性（Tm 融解溫度、260 nm 減色效應與探針）及核苷組分複習",
+      "title": "DNA 熱變性 Tm、減色效應與退火探針雜交",
       "slide_range": "p.25-p.28",
       "page_ref": "第 25-28 頁",
-      "intuition": "雙股 DNA 平常把鹼基藏在裡面吸光比較低（減色效應），一加熱拆成單股，260 nm 吸光度就會像坐雲霄飛車衝出 S 型曲線——剛好拆開一半的那個溫度就叫 Tm，降溫還能自動找回另一半拿來做基因探針！",
+      "intuition": "雙股 DNA 鹼基藏於內部吸收較低稱「**減色效應**」；加熱拆股至 **50% 解旋的溫度即 `Tm`**，緩慢冷卻至 **`Tm - 20~25°C`** 可讓標記**探針（Probe）**精準互補退火。",
       "logic_chain": [
-        "步驟一（高溫變性 Melting、降溫復性 Annealing 與核酸探針）：給予高溫（High heat）會破壞配對鹼基間的氫鍵，使雙螺旋解離為兩條單股（melting / denaturation）；若將溫度冷卻至「低於融解溫度（Tm）約 20–25°C」，單股鏈便會藉氫鍵重新配對回復原雙螺旋（renaturation）。利用此高溫拆股、降溫自動配對特性，可設計已知序列作為核酸探針（probe）以探索未知鹼基序列。",
-        "步驟二（260 nm 減色效應與 S 型熱變性曲線求 Tm）：天然雙股 DNA（Native）因鹼基規則堆疊限制了紫外光吸收，相較於變性單股 DNA（Denatured）在 260 nm 波長處吸光值明顯較低（稱為減色效應 hypochromic effect）。實驗追蹤 260 nm 相對吸光度隨溫度上升的變化，會呈現從開始解離（Melting begins）到完全解離（Melting ends）的 S 型熱變性曲線，其中「雙螺旋結構打開 50% 時的溫度」即精確定義為融解溫度（Tm）。",
-        "步驟三（多核苷酸與核苷／核苷酸化學組分複習）：回顧整條多核苷酸鏈（Polynucleotide），由糖-磷酸骨架構成（頂端 5' end、底端游離 -OH 為 3' end）；公式上「核苷（Nucleoside）＝含氮鹼基＋五碳醣」、「核苷酸（Nucleotide）＝核苷＋磷酸基團」，其中嘧啶為單一六員環（C、DNA 的 T、RNA 的 U），嘌呤為六員併五員雙環（A、G），五碳醣在 DNA 為去氧核糖（2'-H）、在 RNA 為核糖（2'-OH）。"
+        "**減色／增色效應（Hypochromic vs. Hyperchromic effect）**：雙股 DNA 因鹼基緊密垂直堆疊互相遮蔽，在 `260 nm` 的吸光度比同組成單股**低約 30–40%（減色效應）** ➔ 加熱變性拆成單股時，鹼基暴露使 `A260` 急劇飆升（**增色效應**）。",
+        "**融解溫度 `Tm`（Melting temperature）**：雙股 DNA **剛好解開 50%（呈 S 型曲線轉折中點）** 所需的溫度；**G-C 含量越高（3 條氫鍵＋強堆疊）** 與 **溶液鹽離子強度越高**，**`Tm` 越高**。",
+        "**退火與探針雜交（Annealing / Probe）**：熱變性（Heat）解開雙股後，將溫度調降至 **比 `Tm` 低 `20–25°C`** 並緩慢冷卻 ➔ 互補單股或人工標記的 **Probe（探針）** 即可專一性雜交配對；若驟冷（Quench）則鎖在單股／亂配對。",
+        "**核苷與核苷酸組分快速複習（p.27–28）**：`Base + Pentose = Nucleoside`（核苷），再接 `1–3 個磷酸基 = Nucleotide`（核苷酸，`NMP/NDP/NTP`）。"
       ],
-      "exam_trap": "光譜與溫度三大必考陷阱：① 雙股變性成單股時，260 nm 吸光度是「上升」而非下降（雙股吸光較低、單股吸光較高，講義標註利用此 260 nm 吸光差異觀察區分，並稱雙股壓低吸光的現象為 `hypochromic effect`）；② `Tm` 的定義是「雙股結構打開 50% 時的溫度」（S 型曲線轉折中點），不是開始打開也不是 100% 全開的溫度；③ 復性（renaturation）的最佳冷卻條件是「低於 Tm 約 20–25°C」！",
-      "key_terms": ["DNA Melting & Annealing", "融解溫度 (Tm)", "Hypochromic effect (減色效應)", "Probe (核酸探針)", "20–25°C below Tm"]
+      "comparison_table": {
+        "headers": ["狀態／操作條件", "`A260` 紫外光表現", "分子內部狀態", "實驗／臨床應用"],
+        "rows": [
+          ["**完整雙股 dsDNA**", "**吸光度較低（減色效應 Hypochromic）**", "鹼基堆疊屏蔽紫外光電子躍遷", "結構最穩定，可用 `A260` 判斷雙股純度"],
+          ["**高溫變性 ssDNA**", "**吸光度飆升（增色效應 Hyperchromic）**", "氫鍵與堆疊全斷裂（不破壞共價磷酸酯鍵）", "測量 S 型曲線轉折點求 **`Tm` 與估算 GC%**"],
+          ["**退火 `Tm - 20~25°C`**", "吸光度隨重新配對而下降", "緩冷讓互補序列重新形成雙螺旋", "設計 PCR 引子與 **Probe 雜交檢測**"]
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/images/生化/ch02_p26.jpg",
+          "page": "p.26",
+          "caption": "DNA 熱變性 S 型曲線（Tm 為 50% 解離中點）、260 nm 減色/增色效應，及低於 Tm 20–25°C 的探針退火。"
+        }
+      ],
+      "exam_trap": "⚠️ 考點／防雷：看清楚問的是 **dsDNA 還是變性過程**！雙股比單股低叫 **Hypochromic effect（減色效應）**，拆成單股上升叫 **Hyperchromic effect（增色效應）**；**熱變性不會打斷共價磷酸二酯鍵（無斷鏈）**！探針雜交最佳條件記熟：**低於 `Tm` 約 `20–25°C` 緩慢冷卻**。",
+      "key_terms": ["Tm (50% unwound)", "Hypochromic effect (260 nm)", "Annealing (20–25°C below Tm)", "Probe", "Nucleoside vs. Nucleotide"]
     },
     {
       "id": "ch02_c10",
       "type": "concept",
-      "title": "多核苷酸 3'→5' 共價聚合骨架與 DNA／RNA（含 tRNA）分子內外互補配對總整",
+      "title": "3'→5' 共價磷酸二酯骨架、投影片筆誤訂正與 RNA 配對摺疊",
       "slide_range": "p.29-p.32",
       "page_ref": "第 29-32 頁",
-      "intuition": "核苷酸牽手永遠是「上一個的 3'-OH 抓下一個的 5'-磷酸」打成共價鐵鍊骨架；DNA 是兩條反向平行長鏈一路 A-T、G-C 配到底，單股 RNA 則能自己折回來用 U-A 跟 G-C 局部配對變出立體工具！",
+      "intuition": "核苷酸藉 **`3'-OH` 與 `5'-P` 共價鍵結**築成方向性骨架（★ **第 30 頁 `polypeptide` 必訂正為 `polynucleotide`**）；不同於雙股 DNA，**單股 RNA** 主要藉**分子內 `A-U / G-C` 互補**自摺成 3D 功能構造。",
       "logic_chain": [
-        "步驟一（3'-OH 與 5'-磷酸共價聚合骨架）：多個核苷酸聚合成多核苷酸（polynucleotide）時，相鄰單體間由「前一個核苷酸 3' 碳上的羥基（-OH）」與「下一個核苷酸 5' 碳上的磷酸基（phosphate）」形成共價鍵（covalent bonds）。此連接築起重複的糖-磷酸骨架（sugar-phosphate backbone），含氮鹼基則如側邊附屬物（appendages）向外延伸，且每個基因在 DNA 或 mRNA 上的鹼基序列皆獨一無二。",
-        "步驟二（DNA 雙股反向平行與多基因載體 vs. RNA 單股特性）：DNA 分子由兩條多核苷酸鏈圍繞假想軸盤旋成雙螺旋（double helix），兩條糖-磷酸骨架以彼此相反的 5'→3' 方向延伸，稱為反向平行（antiparallel），且單一 DNA 分子上即可包含許多基因（many genes）；相對地，RNA 分子通常以單股多核苷酸鏈形式存在。",
-        "步驟三（DNA 與 RNA 分子間／分子內互補配對比較）：DNA 雙螺旋內部恆由氫鍵進行 A-T 與 G-C 互補鹼基配對（complementary base pairing），形成均勻規律的雙鏈螺旋；而在 RNA 中胸腺嘧啶（T）被尿嘧啶（U）取代，改由 A 與 U 配對（及 G 與 C 配對），且互補配對不僅能發生在「兩個 RNA 分子之間」，也能發生在「同一個 RNA 分子內部的不同區段之間」——如單股 tRNA 正是靠分子內局部 G-C 與 U-A 氫鍵配對，回折纏繞出精密的三維功能結構。"
+        "**方向性共價骨架（p.29）**：前一個核苷酸的 **`3'-OH`** 攻向後一個核苷酸的 `5'-磷酸` 形成 **3',5'-磷酸二酯鍵（phosphodiester bond）**，賦予核酸明確的 **`5' → 3'` 極性**。",
+        "**投影片筆誤訂正（p.30 必記）**：第 30 頁原文誤植為 `\"single polypeptide chains\"`，此處討論的是**單股核酸鏈**，應訂正為 **`single polynucleotide chains`**！",
+        "**RNA 的分子內 vs. 分子間配對（p.31–32）**：RNA 雖大多以單股存在，但可透過 **`A-U` 與 `G-C`（及部分 `G-U`）** 進行**分子內折返配對（intramolecular）** 形成莖環與 tRNA/rRNA 立體構造，亦可在轉錄／轉譯時與他鏈進行**分子間配對（intermolecular）**。"
       ],
-      "exam_trap": "兩處細節排雷：① 原文簡報第 30 頁第一行寫出 `RNA molecules usually exist as single polypeptide chains`，請注意這是 Pearson 原版投影片著名的英文筆誤（polypeptide 多胜肽是蛋白質！RNA 實為單股多核苷酸鏈 `polynucleotide`），考試千萬別誤以為 RNA 是多胜肽；② 連接相鄰核苷酸成為骨架的是「前一個 3'-OH 與下一個 5'-磷酸之間的共價鍵」，而連接兩股（或 tRNA 分子內回折區段）鹼基的則是「氫鍵（DNA 為 A-T/G-C；RNA 為 A-U/G-C）」，共價鍵與氫鍵的位置絕不可混為一談！",
-      "key_terms": ["3'-OH 與 5'-磷酸共價鍵", "Sugar-phosphate backbone", "Antiparallel (反向平行)", "Complementary base pairing", "RNA 分子內 U-A / G-C 配對"]
+      "comparison_table": {
+        "headers": ["比較維度", "DNA（雙股體系為主）", "RNA（單股自摺為主）", "關鍵差異"],
+        "rows": [
+          ["**鹼基互補配對**", "`A-T`（2 鍵）、`G-C`（3 鍵）", "**`A-U`（2 鍵）、`G-C`（3 鍵）**（常見分子內折返）", "RNA 以 **U** 取代 T 參與互補"],
+          ["**配對主要形式**", "長距離**分子間（Intermolecular）**反平行雙螺旋", "強烈的**分子內（Intramolecular）**局部莖環＋ 3D 摺疊", "使 RNA 可兼任結構骨架（rRNA）與催化（Ribozyme）"],
+          ["**主鏈名詞陷阱**", "**Polynucleotide**（由 `3'-OH` 接 `5'-P`）", "**Polynucleotide**（由 `3'-OH` 接 `5'-P`）", "★ p.30 投影片誤寫 `polypeptide`，考試切勿照抄錯字"]
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/images/生化/ch02_p32.jpg",
+          "page": "p.32",
+          "caption": "長鏈分子間互補的 DNA 雙螺旋（左）vs. 靠分子內 G-C 與 U-A 配對摺疊成複雜構形的 tRNA（右）。"
+        }
+      ],
+      "exam_trap": "⚠️ 考點／防雷：老師上課常抓投影片錯誤！第 30 頁出現的 **`\"single polypeptide chains\"` 屬於排版筆誤**，描述核酸單鏈正確用詞應為 **`polynucleotide`**（胜肽鏈是胺基酸，核苷酸鏈才是多核苷酸）；另外注意 RNA 可同時行**分子內自我摺疊**與**分子間雜交（如密碼子-反密碼子）**。",
+      "key_terms": ["3'-OH to 5'-P 磷酸二酯鍵", "p.30 polypeptide ➔ polynucleotide 訂正", "Intramolecular vs. Intermolecular pairing", "RNA G-C / U-A 摺疊"]
     },
     {
       "id": "ch02_s04",
       "type": "summary",
-      "title": "階段小歸納：DNA 熱變性光譜指標與 DNA vs. RNA（tRNA）結構配對終極對照",
+      "title": "階段小歸納：熱變性參數、骨架鍵結與 DNA/RNA 總比較",
       "slide_range": "p.25-p.32",
       "page_ref": "第 25-32 頁",
-      "takeaway": "掌握 260 nm 吸光變化與 Tm 熱變性／復性原理，並將 DNA 與 RNA 從五碳醣、鹼基種類、單雙股骨幹到分子內外互補配對一次貫通。",
+      "takeaway": "全章最終收斂：**`Tm`＋`260 nm` 減色**掌管變性與雜交定量；**`3'→5'` 多核苷酸骨幹**搭配 **分子內摺疊** 成就 RNA 多樣功能。",
       "comparison_table": {
-        "headers": ["比較項目", "DNA（去氧核糖核酸）", "RNA（核糖核酸，以 tRNA 為例）", "實驗與考題關鍵提示"],
+        "headers": ["總複習維度", "DNA 核心規範", "RNA 核心規範", "考場快檢要點"],
         "rows": [
-          ["單體五碳醣與鹼基", "去氧核糖（2'-H）；鹼基為 A、G、C、T", "核糖（2'-OH）；鹼基為 A、G、C、U（以 U 代 T）", "核苷＝鹼基＋醣；核苷酸＝核苷＋磷酸；骨架皆由 3'-OH 接下一個 5'-磷酸共價串聯"],
-          ["股數與整體構型", "通常為兩條反向平行（5'→3' 相反）長鏈組成均勻雙螺旋", "通常為單股多核苷酸鏈（可藉分子內回折纏繞成複雜三維構型）", "一條 DNA 分子包含許多基因；注意第 30 頁英文原文 polypeptide 為原書筆誤"],
-          ["氫鍵互補配對模式", "雙股間全程規律 A-T（2 氫鍵）、G-C（3 氫鍵）互補配對", "可發生於兩 RNA 分子間或同一分子內局部區段（A-U、G-C 配對）", "tRNA 內部局部區段即靠 G-C 與 RNA 特有的 U-A 氫鍵折出三葉草與倒 L 型"],
-          ["熱變性與復性行為", "高溫破氫鍵變單股（260 nm 吸光攀升）；冷卻至 Tm 以下 20–25°C 復性", "可與互補單股 DNA 或 RNA 進行雜交配對", "雙股具減色效應（260 nm 吸光較低）；結構打開 50% 的溫度即為 Tm，可應用於設計探針（probe）"]
+          ["**化學本質**", "`2'-H` 去氧核糖 ＋ **T**（5-methyl-U）", "`2'-OH` 核糖 ＋ **U**", "骨架共價鏈為 **polynucleotide**（非 polypeptide）"],
+          ["**立體與層級**", "**B-DNA (`10.4 bp`)** 反平行雙螺旋為主", "單股自摺（Hairpin、**tRNA 2° 三葉草 / 3° 倒 L**）", "與蛋白組裝（Nucleosome / **Ribosome**）屬四級"],
+          ["**熱變性與光譜**", "dsDNA **`260 nm` 減色**；拆股半數點為 **`Tm`**", "退火／雜交需低於 **`Tm` 約 `20–25°C`** 緩冷", "變性僅斷氫鍵與堆疊力，不斷磷酸二酯鍵"]
         ]
       }
     }
@@ -229,85 +445,85 @@
       "from": "ch02_c01",
       "to": "ch02_c02",
       "relation": "共軛吸光與醣苷鍵結",
-      "teacher_note": "嘧啶單環與嘌呤雙環上的共軛雙鍵與胺基／羰基氧官能基，不僅引發互變異構化與 260 nm 紫外光吸收峰，也決定了分別以 N-1 與 N-9 透過 β-N-醣苷鍵接上五碳醣 1' 碳。"
+      "teacher_note": "認識嘧啶（C/U/T）與嘌呤（A/G）環狀結構後，其共軛雙鍵造就 **`260 nm` 吸光**，並分別由 **嘧啶 `N-1`** 與 **嘌呤 `N-9`** 接五碳醣 `C-1'`。"
     },
     {
       "from": "ch02_c02",
       "to": "ch02_c03",
       "relation": "單體串聯成遺傳序列",
-      "teacher_note": "單一核苷酸藉 5' 碳磷酸與相鄰 3' 碳方向性串聯成一級序列（5' 左、3' 右），而肺炎雙球菌轉型與噬菌體追蹤兩大實驗進一步證實這段 DNA 序列正是遺傳訊息的載體。"
+      "teacher_note": "核苷酸單元依左 `5'-P` 至右 `3'-OH` 串成標準縮寫 **`ACGTT`**，實驗室再靠 **DNase 破轉形**與**噬菌體注入實驗**鎖定 DNA 為主謀。"
     },
     {
       "from": "ch02_c01",
       "to": "ch02_c04",
       "relation": "2號胺基升級三氫鍵",
-      "teacher_note": "標準腺嘌呤（A）僅在 6 號位有胺基（與 T 配出雙氫鍵），非典型病毒將其置換為 2 號位額外多一個胺基的 Z 鹼基（2-aminoadenine），便能與 T 的 2 號羰基氧多連出第 3 個氫鍵（Z:T）。"
+      "teacher_note": "在腺嘌呤 `C-2` 額外加上胺基變成病毒 **Z 鹼基（2-aminoadenine）**，即可將 `A:T` 的 2 條氫鍵升級為 **Z:T 的 3 條氫鍵**。"
     },
     {
       "from": "ch02_c04",
       "to": "ch02_c05",
       "relation": "不對稱配對與拆股複製",
-      "teacher_note": "雙螺旋內 A:T 與 G:C 配對雖維持 1.08 nm 等寬直徑，但兩側醣苷鍵夾角不呈 180° 對稱而造就大小溝供蛋白質辨識序列；同時嚴格的互補配對規則也使雙股拆開後能精準執行半保留複製。"
+      "teacher_note": "維持 `1.08 nm` 等寬的配對因糖苷鍵夾角不對稱劃出**大溝免解旋辨識**；互補兩股即為 **`15N→14N` 半保留複製**拆股合成的物理基礎。"
     },
     {
       "from": "ch02_c04",
       "to": "ch02_c06",
       "relation": "堆疊扭轉塑形三級螺旋",
-      "teacher_note": "鹼基平面間的凡德瓦堆疊力與骨架扭轉鬆緊變化，使雙股 DNA 在脫水、正常生理或富含 G/C 序列區分別呈現右旋 A/B-DNA 或左旋 Z-DNA，甚至在扭轉張力下盤繞成超螺旋。"
+      "teacher_note": "靠**鹼基堆疊**穩固雙股後，醣苷與骨架扭轉角微調即可拉出 **A（右 11）、B（右 10.4）、Z（左 12）** 雙螺旋及高階 **Supercoil**。"
     },
     {
       "from": "ch02_c06",
       "to": "ch02_c07",
       "relation": "從超螺旋到染色體包裝",
-      "teacher_note": "原核細胞主要仰賴環狀雙螺旋扭轉成三級超螺旋來壓縮空間；真核細胞則在 2 nm 雙螺旋之上再纏繞組蛋白（Histones）踏入四級結構，依序壓縮為 10 nm 核小體、30 nm 纖維與 1 μm 染色體。"
+      "teacher_note": "雙股超螺旋單獨摺疊仍屬三級；一旦結合 **Histones** 進入 **`2 nm ➔ 10 nm 核小體 ➔ 30 nm ➔ 1 μm`**（與核醣體）即正式跨入**四級結構**。"
     },
     {
       "from": "ch02_c07",
       "to": "ch02_c08",
       "relation": "二三級定義套用於單股",
-      "teacher_note": "四級結構定義指出單股 RNA 的局部配對 loop 屬二級結構；單股 tRNA 正是先靠自我互補折出平面「三葉草」二級結構，再於三維空間進一步纏繞成「倒 L 型」三級立體構型。"
+      "teacher_note": "嚴格的四級定義同樣精準切割單股 RNA：摺回配對成 **髮夾／tRNA 三葉草是二級**，立體彎折成 **倒 L 型才是三級**。"
     },
     {
       "from": "ch02_c02",
       "to": "ch02_c09",
       "relation": "260 nm 光譜監測變性",
-      "teacher_note": "正因為含氮鹼基共軛雙鍵在 260 nm 有最大紫外光吸收峰，且雙股堆疊具減色效應（hypochromic effect），實驗才能透過升溫時 260 nm 吸光值攀升的 S 型曲線測定融解溫度 Tm。"
+      "teacher_note": "鹼基賦予核酸 **`260 nm` UV 吸光**，因此加熱破壞雙股堆疊解除**減色效應**時，直接追蹤 `A260` 上升幅度即可精算 **`Tm`**。"
     },
     {
       "from": "ch02_c04",
       "to": "ch02_c09",
       "relation": "氫鍵拆合與探針雜交",
-      "teacher_note": "高溫熱變性會打斷雙螺旋配對鹼基間的氫鍵使兩股解離，降溫至低於 Tm 20–25°C 時又能依互補配對重新形成氫鍵復性，成為設計核酸探針（probe）搜尋未知序列的基礎。"
+      "teacher_note": "加熱可逆拆開氫鍵與鹼基堆疊（不斷共價鏈），再降溫至 **`Tm - 20~25°C` 緩冷**便能驅動標記 **Probe** 重新雜交。"
     },
     {
       "from": "ch02_c08",
       "to": "ch02_c10",
       "relation": "分子內 U-A/G-C 摺疊",
-      "teacher_note": "單股 RNA（如 tRNA）雖不像 DNA 由兩條反向平行長鏈組成均勻雙螺旋，卻能利用同一分子內自我互補區段的 G-C 與 RNA 特有 U-A 氫鍵配對，回折出髮夾莖環與精密三維構型。"
+      "teacher_note": "從單股莖環與 tRNA 延伸歸納：RNA 憑藉 **`3'→5'` polynucleotide 骨幹**進行高密度**分子內 `U-A / G-C` 摺疊**展現立體功能。"
     },
     {
       "from": "ch02_c05",
       "to": "ch01_c05",
       "relation": "免解旋辨識啟動子序列",
-      "teacher_note": "雙螺旋大小溝暴露的不對稱化學特徵讓調控蛋白質無需拆開雙股就能從外觀辨認序列，原核 RNA 聚合酶全酶在閉合啟動子階段正是藉此認出 -35（TTGACA）與 -10（TATAAT）路標。"
+      "teacher_note": "B-DNA 不對稱糖苷鍵暴露的**大溝（Major groove）**，讓原核 **σ 因子**不必先解旋即可讀取 `-35 / -10` 啟動子序列並對準下錨。"
     },
     {
       "from": "ch02_c06",
       "to": "ch01_c06",
       "relation": "轉錄推進誘發超螺旋張力",
-      "teacher_note": "理解環狀或受限雙股 DNA 受扭轉張力會盤繞成超螺旋（Supercoil）後，就能秒懂為何 RNA 聚合酶撐開 18 bp 轉錄泡泡往前推進時，會在前方擠出正超螺旋、後方留下負超螺旋。"
+      "teacher_note": "RNA Pol 沿螺旋前進強制拆開 **18 bp 泡泡**時，物理上必然迫使前方累積正超螺旋、後方產生負超螺旋（**DNA topology**）。"
     },
     {
       "from": "ch02_c08",
       "to": "ch01_c08",
       "relation": "單股髮夾莖環促成終止",
-      "teacher_note": "單股核酸在自我互補區回折形成雙螺旋髮夾莖環（stem-loop / hairpin）的物理特性，在原核轉錄終止時被直接用來折出高強度 GC-rich 髮夾，把新生 RNA 從轉錄泡泡扯下來煞車。"
+      "teacher_note": "單股 RNA 自折形成高 GC **髮夾莖環（Hairpin）**的二級構造特性，正是原核**非依賴 Rho 終止**與 **`trp` 衰減煞車**的核心開關。"
     },
     {
       "from": "ch02_c08",
       "to": "ch01_c16",
       "relation": "tRNA 加工補齊 CCA 與修飾",
-      "teacher_note": "成熟 tRNA 三葉草模型頂端突出的未配對 CCA 胺基酸接合臂與環上多處特殊修飾鹼基（X），正是由初級 tRNA 轉錄本經過轉錄後修剪、3' 端換接 CCA 與鹼基化學改裝四部曲打造而成。"
+      "teacher_note": "成熟 tRNA 三葉草頂端未配對 **`3'-CCA` 接合臂**與環上修飾鹼基 **`X`**，須經轉錄後修剪、換接 CCA 及酵素改裝而成。"
     }
   ]
 }
