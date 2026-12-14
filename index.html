@@ -271,28 +271,29 @@
     function FigureGallery({ images, onZoom }) {
       if (!Array.isArray(images) || images.length === 0) return null;
       return (
-        <div className="space-y-2 pt-1">
+        <div className="space-y-2.5 pt-1">
           <div className="text-xs font-semibold text-stone-500 dark:text-zinc-400 flex items-center gap-1.5">
             <Icon name="Image" className="w-3.5 h-3.5" />
-            原講義核心圖表（點擊可放大）
+            原講義核心圖表（點擊可放大與自由縮放）
           </div>
-          <div className={images.length === 1 ? "grid grid-cols-1 max-w-xl gap-3" : "grid grid-cols-1 sm:grid-cols-2 gap-3"}>
+          <div className="grid grid-cols-1 gap-4">
             {images.map((img, idx) => (
               <figure
                 key={`${img.src}-${idx}`}
-                className="border border-stone-200 dark:border-zinc-800 rounded-md bg-[#FBFBF9] dark:bg-[#1C1C1C] overflow-hidden flex flex-col"
+                className="w-full border border-stone-200 dark:border-zinc-800 rounded-md bg-[#FBFBF9] dark:bg-[#1C1C1C] overflow-hidden flex flex-col"
               >
                 <button
                   type="button"
                   onClick={() => onZoom(img)}
-                  className="group relative bg-white p-1.5 border-b border-stone-200 dark:border-zinc-800 text-left focus:outline-none"
-                  title="點擊放大檢視原圖"
+                  className="group relative w-full bg-white p-2 border-b border-stone-200 dark:border-zinc-800 flex items-center justify-center focus:outline-none focus-visible:ring-2 focus-visible:ring-stone-400"
+                  title="點擊放大並使用滾輪／雙擊／拖曳檢視細節"
                 >
                   <img
                     src={img.src}
                     alt={img.caption || `講義圖表 ${img.page || ""}`}
                     loading="lazy"
-                    className="w-full max-h-60 object-contain mx-auto rounded-sm transition-transform duration-200 group-hover:scale-[1.01]"
+                    style={{ width: "100%", maxHeight: "500px", objectFit: "contain" }}
+                    className="w-full max-h-[500px] object-contain mx-auto rounded-sm transition-transform duration-200 group-hover:scale-[1.005]"
                   />
                   <span className="absolute top-2.5 right-2.5 inline-flex items-center gap-1 text-[11px] font-medium px-2 py-0.5 rounded bg-stone-900/75 text-white opacity-85 group-hover:opacity-100">
                     <Icon name="ZoomIn" className="w-3 h-3" />
@@ -300,7 +301,7 @@
                   </span>
                 </button>
                 {img.caption && (
-                  <figcaption className="px-3 py-2 text-xs text-stone-600 dark:text-zinc-300 leading-relaxed">
+                  <figcaption className="px-4 py-2.5 text-sm text-stone-700 dark:text-zinc-200 leading-relaxed">
                     <InlineMarkdown text={img.caption} />
                   </figcaption>
                 )}
@@ -312,26 +313,158 @@
     }
 
     function ImageLightbox({ image, onClose }) {
+      const MIN_SCALE = 1;
+      const MAX_SCALE = 3.5;
+      const [scale, setScale] = useState(1);
+      const [offset, setOffset] = useState({ x: 0, y: 0 });
+      const [isDragging, setIsDragging] = useState(false);
+
+      const viewportRef = useRef(null);
+      const scaleRef = useRef(1);
+      const offsetRef = useRef({ x: 0, y: 0 });
+      const dragRef = useRef({ active: false, startX: 0, startY: 0, origX: 0, origY: 0 });
+
+      useEffect(() => {
+        scaleRef.current = scale;
+      }, [scale]);
+
+      useEffect(() => {
+        offsetRef.current = offset;
+      }, [offset]);
+
+      const clampScale = (val) => Math.min(MAX_SCALE, Math.max(MIN_SCALE, val));
+
+      const resetZoom = useCallback(() => {
+        setScale(1);
+        setOffset({ x: 0, y: 0 });
+        setIsDragging(false);
+        dragRef.current.active = false;
+      }, []);
+
+      const applyZoom = useCallback((nextScaleInput, focalClient = null) => {
+        const prevScale = scaleRef.current;
+        const rawNext = clampScale(nextScaleInput);
+        const nextScale = rawNext < 1.03 ? 1 : Number(rawNext.toFixed(3));
+
+        if (nextScale <= 1) {
+          setScale(1);
+          setOffset({ x: 0, y: 0 });
+          return;
+        }
+
+        if (focalClient && viewportRef.current && prevScale !== nextScale) {
+          const rect = viewportRef.current.getBoundingClientRect();
+          const cx = focalClient.x - (rect.left + rect.width / 2);
+          const cy = focalClient.y - (rect.top + rect.height / 2);
+          const ratio = nextScale / prevScale;
+          const prevOff = offsetRef.current;
+          setOffset({
+            x: cx - (cx - prevOff.x) * ratio,
+            y: cy - (cy - prevOff.y) * ratio,
+          });
+        } else if (nextScale < prevScale && prevScale > 1) {
+          const ratio = (nextScale - 1) / (prevScale - 1);
+          setOffset((prev) => ({
+            x: prev.x * ratio,
+            y: prev.y * ratio,
+          }));
+        }
+
+        setScale(nextScale);
+      }, []);
+
+      // 每次開啟新圖時重設縮放與位移
+      useEffect(() => {
+        resetZoom();
+      }, [image, resetZoom]);
+
+      // 鍵盤快捷鍵（Esc 關閉、+ / - 縮放、0 重設）
       useEffect(() => {
         if (!image) return;
         const onKeyDown = (e) => {
           if (e.key === "Escape") onClose();
+          else if (e.key === "+" || e.key === "=") applyZoom(scaleRef.current + 0.35);
+          else if (e.key === "-" || e.key === "_") applyZoom(scaleRef.current - 0.35);
+          else if (e.key === "0") resetZoom();
         };
         window.addEventListener("keydown", onKeyDown);
         return () => window.removeEventListener("keydown", onKeyDown);
-      }, [image, onClose]);
+      }, [image, onClose, applyZoom, resetZoom]);
+
+      // 滑鼠滾輪無段縮放（1x ~ 3.5x，passive: false 防止捲動背景）
+      useEffect(() => {
+        const el = viewportRef.current;
+        if (!image || !el) return;
+        const onWheel = (e) => {
+          e.preventDefault();
+          const factor = e.deltaY < 0 ? 1.14 : 1 / 1.14;
+          applyZoom(scaleRef.current * factor, { x: e.clientX, y: e.clientY });
+        };
+        el.addEventListener("wheel", onWheel, { passive: false });
+        return () => el.removeEventListener("wheel", onWheel);
+      }, [image, applyZoom]);
+
+      // 放大後拖曳平移監聽
+      useEffect(() => {
+        if (!image) return;
+        const onMouseMove = (e) => {
+          if (!dragRef.current.active) return;
+          const dx = e.clientX - dragRef.current.startX;
+          const dy = e.clientY - dragRef.current.startY;
+          setOffset({
+            x: dragRef.current.origX + dx,
+            y: dragRef.current.origY + dy,
+          });
+        };
+        const onMouseUp = () => {
+          if (dragRef.current.active) {
+            dragRef.current.active = false;
+            setIsDragging(false);
+          }
+        };
+        window.addEventListener("mousemove", onMouseMove);
+        window.addEventListener("mouseup", onMouseUp);
+        return () => {
+          window.removeEventListener("mousemove", onMouseMove);
+          window.removeEventListener("mouseup", onMouseUp);
+        };
+      }, [image]);
+
+      const handleMouseDown = (e) => {
+        if (e.button !== 0 || scaleRef.current <= 1) return;
+        e.preventDefault();
+        dragRef.current = {
+          active: true,
+          startX: e.clientX,
+          startY: e.clientY,
+          origX: offsetRef.current.x,
+          origY: offsetRef.current.y,
+        };
+        setIsDragging(true);
+      };
+
+      const handleDoubleClick = (e) => {
+        e.preventDefault();
+        if (scaleRef.current > 1.05) {
+          resetZoom();
+        } else {
+          applyZoom(2, { x: e.clientX, y: e.clientY });
+        }
+      };
 
       if (!image) return null;
+      const isZoomed = scale > 1.01;
+
       return (
         <div
           role="dialog"
           aria-modal="true"
           onClick={onClose}
-          className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4"
+          className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5"
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative max-w-5xl w-full bg-white dark:bg-[#222222] border border-stone-200 dark:border-zinc-700 rounded-lg shadow-2xl overflow-hidden flex flex-col max-h-[92vh]"
+            className="relative max-w-6xl w-full bg-white dark:bg-[#222222] border border-stone-200 dark:border-zinc-700 rounded-lg shadow-2xl overflow-hidden flex flex-col h-[92vh]"
           >
             <div className="flex items-center justify-between gap-3 px-4 py-2.5 border-b border-stone-200 dark:border-zinc-800 bg-[#FBFBF9] dark:bg-[#1C1C1C]">
               <div className="flex items-center gap-2 min-w-0">
@@ -343,6 +476,9 @@
                 <span className="text-xs text-stone-500 dark:text-zinc-400 truncate">
                   {image.src}
                 </span>
+                <span className="hidden md:inline-block text-[11px] text-stone-400 dark:text-zinc-500 shrink-0">
+                  · 滾輪無段縮放 / 雙擊切換 2x / 放大後按住拖曳平移
+                </span>
               </div>
               <button
                 type="button"
@@ -353,15 +489,72 @@
                 <Icon name="X" className="w-4 h-4" />
               </button>
             </div>
-            <div className="p-3 bg-white overflow-auto flex-1 flex items-center justify-center">
+
+            <div
+              ref={viewportRef}
+              onMouseDown={handleMouseDown}
+              onDoubleClick={handleDoubleClick}
+              className={`relative flex-1 bg-stone-100 dark:bg-zinc-900 overflow-hidden select-none flex items-center justify-center p-3 ${
+                isZoomed ? (isDragging ? "cursor-grabbing" : "cursor-grab") : "cursor-zoom-in"
+              }`}
+            >
               <img
                 src={image.src}
                 alt={image.caption || "講義原圖放大"}
-                className="max-w-full max-h-[74vh] object-contain"
+                draggable={false}
+                style={{
+                  transform: `translate(${offset.x}px, ${offset.y}px) scale(${scale})`,
+                  transformOrigin: "center center",
+                  transition: isDragging ? "none" : "transform 140ms ease-out",
+                }}
+                className="max-w-full max-h-full object-contain bg-white rounded shadow-sm pointer-events-none"
               />
+
+              {/* 右下角縮放控制按鈕 (+ / - / 重設) */}
+              <div
+                onClick={(e) => e.stopPropagation()}
+                onMouseDown={(e) => e.stopPropagation()}
+                onDoubleClick={(e) => e.stopPropagation()}
+                className="absolute bottom-3 right-3 z-10 inline-flex items-center gap-1 px-2 py-1 rounded-md border border-stone-200 dark:border-zinc-700 bg-white/95 dark:bg-zinc-800/95 shadow-md text-xs text-stone-700 dark:text-zinc-200 backdrop-blur-sm"
+              >
+                <button
+                  type="button"
+                  onClick={() => applyZoom(scale - 0.5)}
+                  disabled={scale <= MIN_SCALE}
+                  title="縮小 (-)"
+                  aria-label="縮小"
+                  className="w-7 h-7 inline-flex items-center justify-center rounded hover:bg-stone-100 dark:hover:bg-zinc-700 disabled:opacity-40 disabled:cursor-not-allowed font-mono text-sm font-semibold"
+                >
+                  −
+                </button>
+                <span className="min-w-[3.2rem] text-center font-mono text-[11px] font-medium">
+                  {Math.round(scale * 100)}%
+                </span>
+                <button
+                  type="button"
+                  onClick={() => applyZoom(scale + 0.5)}
+                  disabled={scale >= MAX_SCALE}
+                  title="放大 (+)"
+                  aria-label="放大"
+                  className="w-7 h-7 inline-flex items-center justify-center rounded hover:bg-stone-100 dark:hover:bg-zinc-700 disabled:opacity-40 disabled:cursor-not-allowed font-mono text-sm font-semibold"
+                >
+                  +
+                </button>
+                <div className="w-px h-4 bg-stone-200 dark:bg-zinc-700 mx-0.5" />
+                <button
+                  type="button"
+                  onClick={resetZoom}
+                  disabled={!isZoomed && offset.x === 0 && offset.y === 0}
+                  title="重設縮放 (0)"
+                  className="px-2 h-7 inline-flex items-center justify-center rounded hover:bg-stone-100 dark:hover:bg-zinc-700 disabled:opacity-40 disabled:cursor-not-allowed text-[11px] font-medium"
+                >
+                  重設
+                </button>
+              </div>
             </div>
+
             {image.caption && (
-              <div className="px-4 py-3 border-t border-stone-200 dark:border-zinc-800 text-sm text-stone-700 dark:text-zinc-200 leading-relaxed">
+              <div className="px-4 py-3 border-t border-stone-200 dark:border-zinc-800 bg-white dark:bg-[#222222] text-sm text-stone-700 dark:text-zinc-200 leading-relaxed">
                 <InlineMarkdown text={image.caption} />
               </div>
             )}
