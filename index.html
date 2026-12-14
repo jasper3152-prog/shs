@@ -87,6 +87,290 @@
     };
 
     // -------------------------------------------------------------------------
+    // High-Yield Markdown（**粗體**、`行內碼`、表格）、圖表畫廊與燈箱元件
+    // -------------------------------------------------------------------------
+    function renderInlineCodeSegments(text, keyPrefix) {
+      const parts = String(text).split(/(`[^`\n]+?`)/g);
+      return parts.map((part, idx) => {
+        if (part.startsWith("`") && part.endsWith("`") && part.length >= 2) {
+          return (
+            <code
+              key={`${keyPrefix}-c-${idx}`}
+              className="font-mono text-[0.88em] px-1 py-0.5 rounded bg-stone-100 dark:bg-zinc-800 text-stone-800 dark:text-zinc-200"
+            >
+              {part.slice(1, -1)}
+            </code>
+          );
+        }
+        return <React.Fragment key={`${keyPrefix}-t-${idx}`}>{part}</React.Fragment>;
+      });
+    }
+
+    function InlineMarkdown({ text }) {
+      if (text == null || text === "") return null;
+      const parts = String(text).split(/(\*\*[^*\n]+?\*\*)/g);
+      return (
+        <>
+          {parts.map((part, idx) => {
+            if (part.startsWith("**") && part.endsWith("**") && part.length >= 4) {
+              return (
+                <strong key={`b-${idx}`} className="font-semibold text-stone-900 dark:text-zinc-100">
+                  {renderInlineCodeSegments(part.slice(2, -2), `b-${idx}`)}
+                </strong>
+              );
+            }
+            return <React.Fragment key={`p-${idx}`}>{renderInlineCodeSegments(part, `p-${idx}`)}</React.Fragment>;
+          })}
+        </>
+      );
+    }
+
+    function parsePipeRow(line) {
+      const trimmed = line.trim().replace(/^\|/, "").replace(/\|$/, "");
+      return trimmed.split("|").map((cell) => cell.trim());
+    }
+
+    function isPipeSeparator(line) {
+      return /^\|?[\s:]*-{2,}[\s:]*(?:\|[\s:]*-{2,}[\s:]*)+\|?\s*$/.test(line.trim()) ||
+        /^\|[\s:]*-{2,}[\s:]*\|?\s*$/.test(line.trim());
+    }
+
+    function ComparisonTable({ table }) {
+      if (!table || (!Array.isArray(table.headers) && !Array.isArray(table.rows))) return null;
+      const headers = table.headers || [];
+      const rows = table.rows || [];
+      if (headers.length === 0 && rows.length === 0) return null;
+      return (
+        <div className="overflow-x-auto border border-stone-200 dark:border-zinc-800 rounded-md bg-white dark:bg-[#222222] my-1">
+          <table className="w-full text-sm text-left border-collapse">
+            {headers.length > 0 && (
+              <thead>
+                <tr className="border-b border-stone-200 dark:border-zinc-800 bg-stone-100/70 dark:bg-zinc-800/60">
+                  {headers.map((h, i) => (
+                    <th key={i} className="px-3.5 py-2.5 font-semibold text-stone-700 dark:text-zinc-200 whitespace-nowrap">
+                      <InlineMarkdown text={h} />
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+            )}
+            <tbody className="divide-y divide-stone-100 dark:divide-zinc-800">
+              {rows.map((row, rIdx) => (
+                <tr key={rIdx} className="hover:bg-stone-50/70 dark:hover:bg-zinc-800/30 align-top">
+                  {(Array.isArray(row) ? row : [row]).map((cell, cIdx) => (
+                    <td
+                      key={cIdx}
+                      className={`px-3.5 py-2.5 text-stone-700 dark:text-zinc-300 leading-relaxed ${
+                        cIdx === 0 ? "font-medium text-stone-900 dark:text-zinc-100" : ""
+                      }`}
+                    >
+                      <InlineMarkdown text={cell} />
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
+    }
+
+    function RichContent({ text }) {
+      if (text == null || text === "") return null;
+      const str = String(text);
+      if (!str.includes("\n")) {
+        return <InlineMarkdown text={str} />;
+      }
+
+      const lines = str.split(/\r?\n/);
+      const blocks = [];
+      let textBuf = [];
+      let i = 0;
+
+      const flushText = () => {
+        if (textBuf.length > 0) {
+          blocks.push({ kind: "text", lines: textBuf });
+          textBuf = [];
+        }
+      };
+
+      while (i < lines.length) {
+        const line = lines[i];
+        const nextLine = i + 1 < lines.length ? lines[i + 1] : "";
+        if (line.trim().startsWith("|") && isPipeSeparator(nextLine)) {
+          flushText();
+          const headers = parsePipeRow(line);
+          i += 2;
+          const rows = [];
+          while (i < lines.length && lines[i].trim().startsWith("|")) {
+            rows.push(parsePipeRow(lines[i]));
+            i += 1;
+          }
+          blocks.push({ kind: "table", table: { headers, rows } });
+          continue;
+        }
+        textBuf.push(line);
+        i += 1;
+      }
+      flushText();
+
+      return (
+        <div className="space-y-2">
+          {blocks.map((blk, bIdx) => {
+            if (blk.kind === "table") {
+              return <ComparisonTable key={`tbl-${bIdx}`} table={blk.table} />;
+            }
+            const nonEmpty = blk.lines.filter((l) => l.trim() !== "");
+            if (nonEmpty.length === 0) return null;
+            return (
+              <div key={`txt-${bIdx}`} className="space-y-1">
+                {nonEmpty.map((l, lIdx) => (
+                  <p key={lIdx} className="leading-relaxed">
+                    <InlineMarkdown text={l} />
+                  </p>
+                ))}
+              </div>
+            );
+          })}
+        </div>
+      );
+    }
+
+    function ConceptTrapBox({ text }) {
+      if (!text) return null;
+      const raw = String(text).trim();
+      const isHighYieldTrap = /^⚠️/.test(raw) || raw.startsWith("考點／防雷");
+      if (isHighYieldTrap) {
+        const cleaned = raw
+          .replace(/^⚠️\s*(?:考點[／/]防雷\s*[：:]\s*)?/, "")
+          .replace(/^考點[／/]防雷\s*[：:]\s*/, "");
+        return (
+          <div className="rounded-md border border-amber-300/70 dark:border-amber-700/50 bg-amber-50/70 dark:bg-amber-950/25 px-3.5 py-2.5 flex items-start gap-2.5 text-sm">
+            <span className="shrink-0 inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded bg-amber-200/70 dark:bg-amber-900/60 text-amber-900 dark:text-amber-200 mt-0.5">
+              ⚠️ 考點／防雷
+            </span>
+            <div className="text-stone-800 dark:text-zinc-200 leading-relaxed min-w-0 flex-1">
+              <RichContent text={cleaned} />
+            </div>
+          </div>
+        );
+      }
+      return (
+        <div className="border-t border-stone-100 dark:border-zinc-800 pt-3 flex items-start gap-2 text-sm">
+          <Icon name="AlertTriangle" className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
+          <div className="text-stone-700 dark:text-zinc-300 leading-relaxed min-w-0 flex-1">
+            <span className="font-semibold text-stone-900 dark:text-zinc-100 mr-1">
+              老師劃重點與陷阱：
+            </span>
+            <RichContent text={raw} />
+          </div>
+        </div>
+      );
+    }
+
+    function FigureGallery({ images, onZoom }) {
+      if (!Array.isArray(images) || images.length === 0) return null;
+      return (
+        <div className="space-y-2 pt-1">
+          <div className="text-xs font-semibold text-stone-500 dark:text-zinc-400 flex items-center gap-1.5">
+            <Icon name="Image" className="w-3.5 h-3.5" />
+            原講義核心圖表（點擊可放大）
+          </div>
+          <div className={images.length === 1 ? "grid grid-cols-1 max-w-xl gap-3" : "grid grid-cols-1 sm:grid-cols-2 gap-3"}>
+            {images.map((img, idx) => (
+              <figure
+                key={`${img.src}-${idx}`}
+                className="border border-stone-200 dark:border-zinc-800 rounded-md bg-[#FBFBF9] dark:bg-[#1C1C1C] overflow-hidden flex flex-col"
+              >
+                <button
+                  type="button"
+                  onClick={() => onZoom(img)}
+                  className="group relative bg-white p-1.5 border-b border-stone-200 dark:border-zinc-800 text-left focus:outline-none"
+                  title="點擊放大檢視原圖"
+                >
+                  <img
+                    src={img.src}
+                    alt={img.caption || `講義圖表 ${img.page || ""}`}
+                    loading="lazy"
+                    className="w-full max-h-60 object-contain mx-auto rounded-sm transition-transform duration-200 group-hover:scale-[1.01]"
+                  />
+                  <span className="absolute top-2.5 right-2.5 inline-flex items-center gap-1 text-[11px] font-medium px-2 py-0.5 rounded bg-stone-900/75 text-white opacity-85 group-hover:opacity-100">
+                    <Icon name="ZoomIn" className="w-3 h-3" />
+                    {img.page || "放大"}
+                  </span>
+                </button>
+                {img.caption && (
+                  <figcaption className="px-3 py-2 text-xs text-stone-600 dark:text-zinc-300 leading-relaxed">
+                    <InlineMarkdown text={img.caption} />
+                  </figcaption>
+                )}
+              </figure>
+            ))}
+          </div>
+        </div>
+      );
+    }
+
+    function ImageLightbox({ image, onClose }) {
+      useEffect(() => {
+        if (!image) return;
+        const onKeyDown = (e) => {
+          if (e.key === "Escape") onClose();
+        };
+        window.addEventListener("keydown", onKeyDown);
+        return () => window.removeEventListener("keydown", onKeyDown);
+      }, [image, onClose]);
+
+      if (!image) return null;
+      return (
+        <div
+          role="dialog"
+          aria-modal="true"
+          onClick={onClose}
+          className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="relative max-w-5xl w-full bg-white dark:bg-[#222222] border border-stone-200 dark:border-zinc-700 rounded-lg shadow-2xl overflow-hidden flex flex-col max-h-[92vh]"
+          >
+            <div className="flex items-center justify-between gap-3 px-4 py-2.5 border-b border-stone-200 dark:border-zinc-800 bg-[#FBFBF9] dark:bg-[#1C1C1C]">
+              <div className="flex items-center gap-2 min-w-0">
+                {image.page && (
+                  <span className="shrink-0 text-xs font-mono px-2 py-0.5 rounded border border-stone-200 dark:border-zinc-700 text-stone-600 dark:text-zinc-300">
+                    {image.page}
+                  </span>
+                )}
+                <span className="text-xs text-stone-500 dark:text-zinc-400 truncate">
+                  {image.src}
+                </span>
+              </div>
+              <button
+                type="button"
+                onClick={onClose}
+                className="shrink-0 p-1 rounded hover:bg-stone-200/70 dark:hover:bg-zinc-700 text-stone-600 dark:text-zinc-300"
+                aria-label="關閉預覽"
+              >
+                <Icon name="X" className="w-4 h-4" />
+              </button>
+            </div>
+            <div className="p-3 bg-white overflow-auto flex-1 flex items-center justify-center">
+              <img
+                src={image.src}
+                alt={image.caption || "講義原圖放大"}
+                className="max-w-full max-h-[74vh] object-contain"
+              />
+            </div>
+            {image.caption && (
+              <div className="px-4 py-3 border-t border-stone-200 dark:border-zinc-800 text-sm text-stone-700 dark:text-zinc-200 leading-relaxed">
+                <InlineMarkdown text={image.caption} />
+              </div>
+            )}
+          </div>
+        </div>
+      );
+    }
+
+    // -------------------------------------------------------------------------
     // 內建範例科目資料（當尚未生成 data/catalog.json 時即時預覽使用）
     // -------------------------------------------------------------------------
     const DEMO_SUBJECT_ID = "__demo_biochem__";
@@ -776,6 +1060,7 @@
         return <EmptyState icon="FileX" message="此科目尚未建立任何講義資料。" />;
       }
 
+      const [lightboxImg, setLightboxImg] = useState(null);
       const items = chapterData?.items || [];
 
       const scrollToItem = (id) => {
@@ -891,37 +1176,18 @@
                         <h2 className="text-lg font-bold">{item.title}</h2>
 
                         {item.takeaway && (
-                          <p className="text-sm text-stone-700 dark:text-zinc-300 leading-relaxed bg-white dark:bg-[#262626] border border-stone-200/80 dark:border-zinc-800 rounded-md px-3.5 py-2.5">
+                          <div className="text-sm text-stone-700 dark:text-zinc-300 leading-relaxed bg-white dark:bg-[#262626] border border-stone-200/80 dark:border-zinc-800 rounded-md px-3.5 py-2.5">
                             <span className="font-semibold mr-1.5">核心脈絡：</span>
-                            {item.takeaway}
-                          </p>
+                            <RichContent text={item.takeaway} />
+                          </div>
                         )}
 
                         {item.comparison_table && (
-                          <div className="overflow-x-auto border border-stone-200 dark:border-zinc-800 rounded-md bg-white dark:bg-[#222222]">
-                            <table className="w-full text-sm text-left border-collapse">
-                              <thead>
-                                <tr className="border-b border-stone-200 dark:border-zinc-800 bg-stone-100/70 dark:bg-zinc-800/60">
-                                  {(item.comparison_table.headers || []).map((h, i) => (
-                                    <th key={i} className="px-3.5 py-2.5 font-semibold text-stone-700 dark:text-zinc-200 whitespace-nowrap">
-                                      {h}
-                                    </th>
-                                  ))}
-                                </tr>
-                              </thead>
-                              <tbody className="divide-y divide-stone-100 dark:divide-zinc-800">
-                                {(item.comparison_table.rows || []).map((row, rIdx) => (
-                                  <tr key={rIdx} className="hover:bg-stone-50/70 dark:hover:bg-zinc-800/30">
-                                    {row.map((cell, cIdx) => (
-                                      <td key={cIdx} className={`px-3.5 py-2.5 text-stone-700 dark:text-zinc-300 ${cIdx === 0 ? "font-medium" : ""}`}>
-                                        {cell}
-                                      </td>
-                                    ))}
-                                  </tr>
-                                ))}
-                              </tbody>
-                            </table>
-                          </div>
+                          <ComparisonTable table={item.comparison_table} />
+                        )}
+
+                        {item.images && item.images.length > 0 && (
+                          <FigureGallery images={item.images} onZoom={setLightboxImg} />
                         )}
                       </article>
                     );
@@ -970,9 +1236,9 @@
                             <Icon name="Lightbulb" className="w-3.5 h-3.5" />
                             一句話白話破題
                           </div>
-                          <p className="text-sm font-medium text-stone-800 dark:text-zinc-100 leading-relaxed">
-                            {item.intuition}
-                          </p>
+                          <div className="text-sm font-medium text-stone-800 dark:text-zinc-100 leading-relaxed">
+                            <RichContent text={item.intuition} />
+                          </div>
                         </div>
                       )}
 
@@ -989,25 +1255,27 @@
                                 <span className="shrink-0 w-5 h-5 rounded-full border border-stone-300 dark:border-zinc-700 text-[11px] font-mono flex items-center justify-center mt-0.5 text-stone-500 dark:text-zinc-400">
                                   {sIdx + 1}
                                 </span>
-                                <span>{step}</span>
+                                <div className="min-w-0 flex-1">
+                                  <RichContent text={step} />
+                                </div>
                               </li>
                             ))}
                           </ol>
                         </div>
                       )}
 
-                      {/* 老師劃重點與陷阱 */}
-                      {item.exam_trap && (
-                        <div className="border-t border-stone-100 dark:border-zinc-800 pt-3 flex items-start gap-2 text-sm">
-                          <Icon name="AlertTriangle" className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
-                          <div className="text-stone-700 dark:text-zinc-300 leading-relaxed">
-                            <span className="font-semibold text-stone-900 dark:text-zinc-100 mr-1">
-                              老師劃重點與陷阱：
-                            </span>
-                            {item.exam_trap}
-                          </div>
-                        </div>
+                      {/* 比較表格（若知識點內含結構化對照表） */}
+                      {item.comparison_table && (
+                        <ComparisonTable table={item.comparison_table} />
                       )}
+
+                      {/* 原講義圖表錨定 */}
+                      {item.images && item.images.length > 0 && (
+                        <FigureGallery images={item.images} onZoom={setLightboxImg} />
+                      )}
+
+                      {/* 考點／防雷 */}
+                      {item.exam_trap && <ConceptTrapBox text={item.exam_trap} />}
 
                       {/* 關鍵詞標籤 */}
                       {item.key_terms && item.key_terms.length > 0 && (
@@ -1028,6 +1296,7 @@
               </>
             )}
           </section>
+          <ImageLightbox image={lightboxImg} onClose={() => setLightboxImg(null)} />
         </div>
       );
     }
@@ -1756,7 +2025,7 @@
                       <span className="font-semibold block text-xs text-stone-500 dark:text-zinc-400 mb-1">
                         一句話破題
                       </span>
-                      {selectedNodeData.intuition}
+                      <RichContent text={selectedNodeData.intuition} />
                     </div>
                   )}
 
@@ -1836,9 +2105,9 @@
                     <div className="text-xs font-semibold text-stone-500 dark:text-zinc-400">
                       老師白話連線解說
                     </div>
-                    <p className="text-sm leading-relaxed text-stone-800 dark:text-zinc-200">
-                      {selectedEdgeData.teacher_note}
-                    </p>
+                    <div className="text-sm leading-relaxed text-stone-800 dark:text-zinc-200">
+                      <RichContent text={selectedEdgeData.teacher_note} />
+                    </div>
                   </div>
 
                   <div className="flex gap-2 pt-1">
@@ -2355,10 +2624,10 @@
                         {concept.title}
                       </td>
                       <td className="px-4 py-3 text-stone-600 dark:text-zinc-300 leading-relaxed">
-                        {concept.intuition}
+                        <RichContent text={concept.intuition} />
                       </td>
                       <td className="px-4 py-3 text-stone-600 dark:text-zinc-400 leading-relaxed">
-                        {concept.exam_trap || "—"}
+                        {concept.exam_trap ? <RichContent text={concept.exam_trap} /> : "—"}
                       </td>
                       <td className="px-4 py-3 text-right whitespace-nowrap">
                         <div className="inline-flex items-center gap-1.5">
