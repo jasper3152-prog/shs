@@ -1,6 +1,6 @@
 {
   "subject": "生化",
-  "updated_at": "2026-12-13T10:35:19",
+  "updated_at": "2026-12-14T23:00:33",
   "chapters": [
     {
       "id": "ch01",
@@ -121,160 +121,160 @@
         "title": "分子生物學中心法則與三大類遺傳訊息流向",
         "slide_range": "p.1-p.4",
         "page_ref": "第 1-4 頁",
-        "intuition": "中心法則看的不是「能不能推想出序列」，而是細胞或病毒能不能拿現有模板「親手做出」下一個分子；而且訊息一旦變成蛋白質就再也回不去了。"
+        "intuition": "**中心法則（Central Dogma, Crick 1958）**定義序列資訊如何在殘基間**實際「合成」下一個聚合物**，且訊息**一旦流入蛋白質便無法逆回**。"
       },
       {
         "id": "ch01_c02",
         "chapter_id": "ch01",
         "chapter_title": "Ch.27 轉錄作用、基因表現調控與轉錄後加工 (Transcription)",
-        "title": "遺傳密碼分子解碼與真核序列的層層濃縮",
+        "title": "遺傳密碼分子解碼與真核序列濃縮",
         "slide_range": "p.5-p.6",
         "page_ref": "第 5-6 頁",
-        "intuition": "mRNA 就像把 DNA 上方股的 T 換成 U 的工作影本；而在真核生物中，25 萬個鹼基對的龐大原稿經過剪接與起終點篩選，最後真正翻成蛋白質的只有精華中的一小段。"
+        "intuition": "以 **3'→5' 模板股**抄出 **5'→3' mRNA**（序列等同 Coding 股但 **T→U**），真核生物經剪接與起終點篩選將 25 萬 bp DNA 濃縮為 1,480 aa 蛋白。"
       },
       {
         "id": "ch01_c03",
         "chapter_id": "ch01",
         "chapter_title": "Ch.27 轉錄作用、基因表現調控與轉錄後加工 (Transcription)",
-        "title": "基因的廣義定義、ORF 預測盲點與原核／真核基因組密度",
+        "title": "基因廣義定義、ORF 預測盲點與基因組密度",
         "slide_range": "p.7-p.9",
         "page_ref": "第 7-9 頁",
-        "intuition": "基因不一定會做成蛋白質（做 tRNA、rRNA 也算基因！），而且雙股 DNA 兩邊都能住基因、同方向還能重疊共用密碼；原核基因像擠捷運一樣緊湊，真核基因則像荒野裡零星分布的小鎮。"
+        "intuition": "**基因**＝任何「**可被轉錄**的訊息區段」（含 **tRNA、rRNA**），雙股兩側與重疊閱讀框皆可編碼；**原核極緊湊、真核極離散**。"
       },
       {
         "id": "ch01_c04",
         "chapter_id": "ch01",
         "chapter_title": "Ch.27 轉錄作用、基因表現調控與轉錄後加工 (Transcription)",
-        "title": "原核轉錄起始四步驟、流產性起始與 5' 端三磷酸電量感測器",
+        "title": "原核轉錄起始四步、流產性起始與 5'-ppp 電量開關",
         "slide_range": "p.10-p.13",
         "page_ref": "第 10-13 頁",
-        "intuition": "RNA 聚合酶不用引子就能「白手起家」，但也因為第一顆核苷酸前面沒人切它，最開頭會完整保留三個磷酸（ppp），還順便把高濃度 ATP/GTP 當成細胞有電才開工的節能開關！"
+        "intuition": "**RNA Pol 免引子（primer）白手起家**，首顆必為高濃度（**>100 μM**）嘌呤三磷酸 **pppPu** 且不切焦磷酸，兼作細菌「細胞電量感測器」。"
       },
       {
         "id": "ch01_c05",
         "chapter_id": "ch01",
         "chapter_title": "Ch.27 轉錄作用、基因表現調控與轉錄後加工 (Transcription)",
-        "title": "原核啟動子編號規則與 -35 / -10 (Pribnow box) 共有序列",
+        "title": "原核啟動子編號與 -35 / -10 (Pribnow box) 共有序列",
         "slide_range": "p.14-p.15",
         "page_ref": "第 14-15 頁",
-        "intuition": "轉錄起跑線叫 +1，往回退一步直接叫 -1（中間沒有 0！）；RNA 聚合酶全酶就是靠認得起跑線前方的 -35「TTGACA」與 -10「TATAAT」這兩塊路標來精準降落。"
+        "intuition": "轉錄起點訂為 **+1**、往前一步直接跳 **-1**（**沒有 0**）；RNA Pol 靠上游 **-35 `TTGACA`** 與 **-10 Pribnow box `TATAAT`** 雙路標精準降落。"
       },
       {
         "id": "ch01_c06",
         "chapter_id": "ch01",
         "chapter_title": "Ch.27 轉錄作用、基因表現調控與轉錄後加工 (Transcription)",
-        "title": "轉錄延長的超螺旋張力與 18 bp 轉錄泡泡（Transcription Bubble）",
+        "title": "轉錄超螺旋張力、18 bp 轉錄泡泡與雙股命名",
         "slide_range": "p.16-p.18",
         "page_ref": "第 16-18 頁",
-        "intuition": "RNA 聚合酶往前鑽開雙股 DNA 時，前面會被擠得更緊（正超螺旋）、後面變得更鬆（負超螺旋），中間撐開一個約 18 bp 的「轉錄泡泡」來抄寫 mRNA。"
+        "intuition": "聚合酶往前鑽開 **~18 bp 轉錄泡泡**時前方生**正超螺旋**、後方留**負超螺旋**；真正配對的模板是下方 **Template 股**，但寫題直接抄上方 **Coding 股（T→U）**最快！"
       },
       {
         "id": "ch01_c07",
         "chapter_id": "ch01",
         "chapter_title": "Ch.27 轉錄作用、基因表現調控與轉錄後加工 (Transcription)",
-        "title": "原核與真核轉錄循環：脫離啟動子進入延長的關鍵開關",
+        "title": "原核 vs. 真核轉錄循環與脫離啟動子開關",
         "slide_range": "p.19-p.20",
         "page_ref": "第 19-20 頁",
-        "intuition": "起跑後要怎麼鬆開起跑架往前衝？原核生物靠「丟掉 σ 因子、換 NusA 上車」；真核生物則靠「在 Pol II 尾巴（CTD）貼滿磷酸標籤」來彈射出發！"
+        "intuition": "離開啟動子進入延長的分子開關：原核靠「**σ 離場、NusA 上車**」，真核靠「**Pol II 尾巴 CTD 磷酸化**（promoter escape）」！"
       },
       {
         "id": "ch01_c08",
         "chapter_id": "ch01",
         "chapter_title": "Ch.27 轉錄作用、基因表現調控與轉錄後加工 (Transcription)",
-        "title": "原核兩大轉錄終止機制與真核魚雷（Torpedo）終止模型",
+        "title": "原核兩大轉錄終止與真核魚雷（Torpedo）模型",
         "slide_range": "p.21-p.25",
         "page_ref": "第 21-25 頁",
-        "intuition": "原核煞車有兩招：要嘛 RNA 自己折出超硬的 GC 髮夾把脆弱的 AU 尾巴扯斷，要嘛請 Rho 蛋白燒 ATP 硬扯下來；真核則是先在 AAUAAA 後面剪斷放走 mRNA，再派「魚雷核酸酶」追上去把殘餘尾巴啃光！"
+        "intuition": "原核兩招煞車：**硬 GC 髮夾扯斷弱 AU 尾**，或派 **Rho 蛋白耗 ATP** 硬拉；真核則在 **`AAUAAA`** 後剪斷放走 mRNA，再派 **Torpedo RNase** 追殺殘餘尾並**去磷酸化 CTD**。"
       },
       {
         "id": "ch01_c09",
         "chapter_id": "ch01",
         "chapter_title": "Ch.27 轉錄作用、基因表現調控與轉錄後加工 (Transcription)",
-        "title": "DNA 甲基化基因封印、操縱子架構與強／弱啟動子",
+        "title": "DNA 甲基化封印、操縱子與強／弱啟動子",
         "slide_range": "p.26-p.30",
         "page_ref": "第 26-30 頁",
-        "intuition": "DNA 甲基化就像《神鬼傳奇》沒插鑰匙的封印魔法書，解封後還要看啟動子長得像不像標準答案（共有序列）：越像就是「強啟動子」狂印猛印，不像就是「弱啟動子」偶爾才印一張。"
+        "intuition": "**DNA 甲基化**把基因鎖成封印魔法書；細菌常以單一啟動子控多個基因（**Operon**），而啟動子與 **共有序列越吻合＝轉錄越強**。"
       },
       {
         "id": "ch01_c10",
         "chapter_id": "ch01",
         "chapter_title": "Ch.27 轉錄作用、基因表現調控與轉錄後加工 (Transcription)",
-        "title": "基因表現三大分類與「控酵素活性 vs. 控酵素數量」雙軌比較",
+        "title": "控酵素活性 vs. 控酵素數量＆三大基因表現型",
         "slide_range": "p.31-p.34",
         "page_ref": "第 31-34 頁",
-        "intuition": "突然吃到色胺酸時，直接踩煞車關掉現成酵素活性最快（救急）；長期不缺色胺酸時，從源頭關掉基因不再蓋新酵素最省成本（節流），但反應比較慢！"
+        "intuition": "調控最常發生於**轉錄層級**；直接抑制既存酵素「**反應極快**」，關基因減產新酵素「**慢但省資源**」；基因依調控型態分 **Constitutive / Inducible / Repressible**。"
       },
       {
         "id": "ch01_c11",
         "chapter_id": "ch01",
         "chapter_title": "Ch.27 轉錄作用、基因表現調控與轉錄後加工 (Transcription)",
-        "title": "強化子／沉默子、Mediator 彎曲橋樑與 -er / -or 命名特例",
+        "title": "強化子／沉默子、Mediator 彎折橋樑與 -er/-or 特例",
         "slide_range": "p.35-p.39",
         "page_ref": "第 35-39 頁",
-        "intuition": "DNA 像一條軟電線可以彎折過來，讓遠處強化子上的活化蛋白透過 Mediator「搭橋」扶住啟動子上的 RNA 聚合酶精準降落；記名字時 `-er` 是跑道序列、`-or` 是飛行員蛋白，唯獨 operator 跟 attenuator 是披著 `-or` 外皮的 DNA 序列！"
+        "intuition": "**DNA 彎折**讓遠端 **Enhancer 上的 Activator** 經 **Mediator 搭橋**抓穩啟動子 **GTFs + RNA Pol II**；口訣 **`-er` 是 DNA 序列、`-or` 是蛋白質**，唯獨 **operator / attenuator 是披著 `-or` 外皮的 DNA 序列**！"
       },
       {
         "id": "ch01_c12",
         "chapter_id": "ch01",
         "chapter_title": "Ch.27 轉錄作用、基因表現調控與轉錄後加工 (Transcription)",
-        "title": "配體開關四大策略與 lac Operon 乳糖操縱子解鎖機制",
+        "title": "配體開關四大組合與 lac Operon 誘導機制",
         "slide_range": "p.40-p.44",
         "page_ref": "第 40-44 頁",
-        "intuition": "小分子配體可以當「開門鑰匙（誘導子 Inducer）」把擋路的抑制子拉走，也能當「上鎖插銷（輔抑制子 Corepressor）」幫抑制子卡死跑道；大腸桿菌的 lac 操縱子就是靠乳糖異構物或 IPTG 把鎖拔掉，一口氣印出三種吃乳糖的工具！"
+        "intuition": "小分子配體透過切換 Activator/Repressor 的結合狀態決定轉錄 ON/OFF；**lac Operon** 由 **Allolactose（`β1→6`）／IPTG** 當誘導子扯開壓在 **`O1`/`O2`** 上的 Repressor，一口氣印出三酵素。"
       },
       {
         "id": "ch01_c13",
         "chapter_id": "ch01",
         "chapter_title": "Ch.27 轉錄作用、基因表現調控與轉錄後加工 (Transcription)",
-        "title": "trp Operon 雙重煞車（輔抑制子＋衰減子配對）與 Riboswitch 核糖開關",
+        "title": "trp Operon 雙重煞車（輔抑制＋衰減）與核糖開關",
         "slide_range": "p.45-p.47",
         "page_ref": "第 45-47 頁",
-        "intuition": "色胺酸（trp）操縱子有兩道防線：大門靠高濃度 Trp 當輔抑制子鎖門，進門後還利用原核「邊轉錄邊轉譯」讓核糖體當路況偵測車決定要不要折出 3-4 終止髮夾；而 Riboswitch 更狠，連蛋白質都不靠，mRNA 自己用 aptamer 抓小分子變形踩煞車！"
+        "intuition": "**trp Operon** 先靠高 Trp 當 Corepressor 關大門，再藉原核「**邊轉錄邊轉譯**」決定形成 `2-3 續行` 或 `3-4 終止`；**Riboswitch** 則免蛋白質，mRNA 自己藉 **Aptamer** 抓小分子變形終止！"
       },
       {
         "id": "ch01_c14",
         "chapter_id": "ch01",
         "chapter_title": "Ch.27 轉錄作用、基因表現調控與轉錄後加工 (Transcription)",
-        "title": "RNAi 基因沉默機制：精準導彈 siRNA 與調控旋鈕 miRNA",
+        "title": "RNAi 基因沉默：精準導彈 siRNA vs. 調控旋鈕 miRNA",
         "slide_range": "p.48-p.52",
         "page_ref": "第 48-52 頁",
-        "intuition": "轉錄出 mRNA 還不一定能做成蛋白質！細胞會派出 Dicer 剪刀跟 RISC 沉默載具：siRNA 像「精準導彈」100% 吻合直接把目標 mRNA 砍成兩半；miRNA 像「調控旋鈕」部分配對同時壓住好幾個基因的轉譯！"
+        "intuition": "**RNAi（Fire & Mello, 1998 線蟲）**是真核 dsRNA 觸發的轉錄後沉默；**siRNA**「雙股進 RISC 再拆」**100% 吻合直接砍斷**；**miRNA**「先用 helicase 拆單股再進 RISC」**部分吻合壓轉譯**。"
       },
       {
         "id": "ch01_c15",
         "chapter_id": "ch01",
         "chapter_title": "Ch.27 轉錄作用、基因表現調控與轉錄後加工 (Transcription)",
-        "title": "真核核質分離兩大優勢與 RNA 轉錄後加工三大基本型態",
+        "title": "真核核質時空分離兩優勢與 RNA 加工三大化學型態",
         "slide_range": "p.53-p.56",
         "page_ref": "第 53-56 頁",
-        "intuition": "原核沒核膜所以 mRNA 一做出來馬上被核糖體抓去翻譯；真核有細胞核把轉錄跟轉譯隔開，雖然多一道加工與運送手續，卻換來「一稿多變」與「多重把關」兩大超強進化優勢！"
+        "intuition": "真核以核膜區隔「**核內轉錄加工 ➔ 運輸 ➔ 細胞質轉譯**」，雖多手續卻換來「**基因產物多樣性**」與「**額外調控關卡**」兩大演化利器。"
       },
       {
         "id": "ch01_c16",
         "chapter_id": "ch01",
         "chapter_title": "Ch.27 轉錄作用、基因表現調控與轉錄後加工 (Transcription)",
-        "title": "原核與真核 rRNA 切割修短及 tRNA 成熟四部曲",
+        "title": "原／真核 rRNA 切割修短與 Pre-tRNA 成熟四步",
         "slide_range": "p.57-p.59",
         "page_ref": "第 57-59 頁",
-        "intuition": "rRNA 就像一條長吐司「先抹醬修飾、再大刀切塊、最後修邊」變成不同尺寸的核糖體零件（唯獨真核 5S 是另外開小灶做的）；tRNA 則是剪頭、挖內含子、尾巴換上 CCA 掛鉤再加鹼基改裝！"
+        "intuition": "rRNA 採「**先修飾 ➔ 切斷 ➔ 修邊**」（唯真核 **5S rRNA** 獨立由 **Pol III** 製造）；Pre-tRNA 則是「**RNase P 切 5' ➔ 挖 intron ➔ 3' 換 `CCA` ➔ 鹼基改裝**」。"
       },
       {
         "id": "ch01_c17",
         "chapter_id": "ch01",
         "chapter_title": "Ch.27 轉錄作用、基因表現調控與轉錄後加工 (Transcription)",
-        "title": "真核 mRNA 兩端防護罩（5' m7GTP 帽、3' Poly-A 尾）與降解倒數機制",
+        "title": "真核 mRNA 5' m7GTP 帽、3' Poly-A 尾與降解倒數",
         "slide_range": "p.60-p.63",
         "page_ref": "第 60-63 頁",
-        "intuition": "真核 mRNA 壽命最短不到一小時、最長不超過一天！為了不在細胞質瞬間被外切酶啃光，它頭戴「5'→5' 反接的 m7GTP 鋼盔」擋前門，尾掛「一長串 Poly-A 替死鬼尾巴」給後門外切酶慢慢咬！"
+        "intuition": "真核 mRNA 壽命 **<1 小時至 1 天**：前門戴 **`5'→5'` 反接 m7GTP 鋼盔**、後門掛 **Poly-A 替死尾巴**；降解時先由 **Deadenylase** 削尾再拆帽夾殺。"
       },
       {
         "id": "ch01_c18",
         "chapter_id": "ch01",
         "chapter_title": "Ch.27 轉錄作用、基因表現調控與轉錄後加工 (Transcription)",
-        "title": "真核 mRNA 剪接體（Spliceosome）兩步套索反應與選擇性剪接",
+        "title": "真核 mRNA 剪接體兩步套索與選擇性剪接",
         "slide_range": "p.64-p.67",
         "page_ref": "第 64-67 頁",
-        "intuition": "內含子（intron）雖然最後被剪掉但有被轉錄，所以照樣算基因的一部分！剪接體抓著內含子中間 A 的 2'-OH 像甩牛仔套索一樣兩步把外顯子（exon）接起來；還能靠「選擇性剪接」把同一個基因在不同器官拼出不同功能的蛋白質！"
+        "intuition": "**Intron 有轉錄故仍屬基因的一部分**；**Spliceosome（5 snRNAs + ~100 蛋白）**借 **A 的 `2'-OH`** 甩套索接合 **Exon**，並藉**選擇性剪接**一基因造多蛋白。"
       },
       {
         "id": "ch02_c01",
@@ -561,97 +561,97 @@
         "from": "ch01_c01",
         "to": "ch01_c02",
         "relation": "分子解碼實踐",
-        "teacher_note": "中心法則確立了 DNA → RNA → Protein 的單向製造原則，接下來就看模板股鹼基如何實際配對轉錄成 mRNA 並按三碼一組解碼為胺基酸鏈。"
+        "teacher_note": "中心法則確立 **DNA ➔ RNA ➔ Protein** 的單向製造原則，接下來展示 **3'→5' 模板股**如何互補轉錄並三碼一組轉譯成多胜肽。"
       },
       {
         "from": "ch01_c02",
         "to": "ch01_c03",
         "relation": "序列與基因定義",
-        "teacher_note": "看懂真核 25 萬 bp 只有一小段翻成蛋白質後，才能理解為什麼廣義基因涵蓋所有可轉錄片段（含 tRNA/rRNA），以及原核與真核基因組排列密度為何差這麼多。"
+        "teacher_note": "了解 **250,000 bp DNA 濃縮成 6,129 bases mRNA** 後，更能掌握「可轉錄即算基因（含 tRNA/rRNA）」及原核/真核緊湊度差異。"
       },
       {
         "from": "ch01_c04",
         "to": "ch01_c05",
         "relation": "啟動子專一辨識",
-        "teacher_note": "含 σ 因子的原核 RNA 聚合酶全酶在 DNA 上滑動掃描時，正是靠辨認 -35（TTGACA）與 -10（TATAAT）這兩段共有序列才能停在正確位置打開雙股。"
+        "teacher_note": "**Holoenzyme（Core + σ）**沿 DNA 掃描時，靠辨認 **`-35 TTGACA`** 與 **`-10 Pribnow box TATAAT`** 精準停靠並開股。"
       },
       {
         "from": "ch01_c04",
         "to": "ch01_c07",
         "relation": "起始轉入延長",
-        "teacher_note": "全酶在啟動子完成 >100 μM pppPu 起始合成後，必須讓 σ 因子脫離並換 NusA 接手（promoter clearance），才能擺脫原地流產性起始、正式邁入延長階段。"
+        "teacher_note": "完成 **`>100 μM pppPu`** 起始後，必須丟棄 **σ subunit** 並由 **NusA** 接手（promoter clearance），方能脫離流產循環邁入延長。"
       },
       {
         "from": "ch01_c06",
         "to": "ch01_c08",
         "relation": "雜合力決定終止",
-        "teacher_note": "轉錄泡泡內靠短暫的 RNA-DNA 雜合螺旋維持延長，一旦遇到更強的 GC-rich 髮夾配對（搭配弱 AU）或耗能的 Rho 蛋白纏繞拉扯，就會把新生 RNA 扯離泡泡而終止轉錄。"
+        "teacher_note": "18 bp 泡泡內的短暫 RNA-DNA 雜合，會在遭遇**強 GC 髮夾＋弱 AU** 或 **Rho 耗 ATP 拉扯**時被拆離而終止轉錄。"
       },
       {
         "from": "ch01_c07",
         "to": "ch01_c08",
         "relation": "CTD 磷酸化循環",
-        "teacher_note": "真核 Pol II 出發延長時必須先把尾巴 CTD「磷酸化」，等到遇見 AAUAAA 切割與魚雷核酸酶終止任務後，CTD 就必須「去磷酸化」才能歸零投入下一輪轉錄。"
+        "teacher_note": "真核 **Pol II** 起跑靠 **CTD 磷酸化**，遇 **`AAUAAA`** 切割與 **Torpedo RNase** 結束後靠 **CTD 去磷酸化**歸零回收。"
       },
       {
         "from": "ch01_c05",
         "to": "ch01_c09",
         "relation": "吻合度決定強弱",
-        "teacher_note": "原核啟動子與 -35/-10 共有序列越相似就是轉錄率高的「強啟動子」，越不匹配就是「弱啟動子」，直接決定基因平時的基礎產量。"
+        "teacher_note": "啟動子越接近 `-35/-10` 共有序列即 **Strong promoter**（轉錄強），偏離即 **Weak promoter**。"
       },
       {
         "from": "ch01_c09",
         "to": "ch01_c10",
-        "relation": "啟動子強度與管家基因",
-        "teacher_note": "像 PGK-1 這類需要全天候運作的持續表現型（Constitutive）管家基因，正是配備了高效率的強啟動子才能連續穩定地轉錄。"
+        "relation": "啟動子與管家基因",
+        "teacher_note": "配備強啟動子的連續轉錄單元，正是 **Constitutive** 管家基因（如 **`PGK-1`**）全天候運作的基礎。"
       },
       {
         "from": "ch01_c10",
         "to": "ch01_c12",
-        "relation": "分解代謝誘導實例",
-        "teacher_note": "分類表提到的「分解代謝酵素屬於可誘導基因（Inducible，有需要才開）」，最經典的代表就是有乳糖受質才解鎖開啟的 lac Operon。"
+        "relation": "分解誘導實例",
+        "teacher_note": "**分解代謝 ＝ Inducible 可誘導**（有受質才開），最經典範例即靠 **Allolactose / IPTG** 解鎖的 **lac Operon**。"
       },
       {
         "from": "ch01_c10",
         "to": "ch01_c13",
-        "relation": "合成代謝抑制實例",
-        "teacher_note": "分類表提到的「合成代謝酵素屬於可抑制基因（Repressible，產物夠了就關）」，最經典的代表就是色胺酸充足時透過輔抑制子與衰減子雙重煞車的 trp Operon。"
+        "relation": "合成抑制實例",
+        "teacher_note": "**合成代謝 ＝ Repressible 可抑制**（產物足就關），代表即具 Corepressor ＋ 衰減雙重煞車的 **trp Operon**。"
       },
       {
         "from": "ch01_c11",
         "to": "ch01_c12",
-        "relation": "配體控制蛋白開關",
-        "teacher_note": "Activator 與 Repressor 黏上 DNA 序列的能力並非一成不變，加上小分子配體（如誘導子 Allolactose/IPTG 或輔抑制子 Trp）就能精準切換它們的結合狀態。"
+        "relation": "配體控制開關",
+        "teacher_note": "調控蛋白（`-or`）結合 DNA（`-er`／`operator`）的能力由小分子配體開關（**Inducer** 拉走抑制子；**Corepressor** 鎖上抑制子）。"
       },
       {
         "from": "ch01_c08",
         "to": "ch01_c13",
         "relation": "髮夾終止應用於衰減",
-        "teacher_note": "原核轉錄終止的「髮夾結構＋U-rich 脫落機制」，被巧妙運用在 trp Operon 的衰減子（3-4 terminator）與 Riboswitch 的終止結構（T）上作為即時煞車。"
+        "teacher_note": "原核「髮夾＋U-rich 終止」機構被巧妙嵌入 **`trp` 衰減（3–4 terminator）** 與 **Riboswitch（T 構型）** 作即時煞車。"
       },
       {
         "from": "ch01_c14",
         "to": "ch01_c17",
-        "relation": "轉錄後壽命與沉默控制",
-        "teacher_note": "真核 mRNA 除了本身受 5' 帽與 3' Poly-A 尾巴長度控制半衰期降解外，還可由 siRNA 與 miRNA 主動介入切割或壓抑轉譯，達成雙重轉錄後調控。"
+        "relation": "轉錄後壽命與沉默",
+        "teacher_note": "真核 mRNA 壽命同時受 **5' 帽／3' Poly-A 與 Deadenylase 降解**，以及 **siRNA / miRNA 轉錄後沉默**雙重精控。"
       },
       {
         "from": "ch01_c08",
         "to": "ch01_c17",
-        "relation": "AAUAAA 切割銜接加尾",
-        "teacher_note": "真核轉錄終止時 Endonuclease 辨認 AAUAAA 切斷放走的初級轉錄本 3'-OH 切口，緊接著就由 Poly A polymerase 接上一長串 Poly-A 保護尾巴。"
+        "relation": "AAUAAA 銜接加尾",
+        "teacher_note": "終止時 **Endonuclease** 依 **`AAUAAA`** 剪開 3'-OH 釋出前 mRNA，緊接由 **CPSF + Poly-A Pol** 接上 Poly-A 犧牲尾。"
       },
       {
         "from": "ch01_c15",
         "to": "ch01_c18",
-        "relation": "核質分離造就選擇性剪接",
-        "teacher_note": "正因為真核細胞把轉錄留在細胞核、轉譯放在細胞質，初級 mRNA 才有充裕時間由 Spliceosome 進行選擇性剪接，兌現「單一基因產出更多種類蛋白質」的進化優勢。"
+        "relation": "核質分離造就剪接",
+        "teacher_note": "轉錄與轉譯的核質時空隔離，讓 **Spliceosome** 得以從容執行**選擇性剪接**，兌現「一基因產多蛋白」優勢。"
       },
       {
         "from": "ch01_c02",
         "to": "ch01_c18",
-        "relation": "序列濃縮的分子真相",
-        "teacher_note": "前面看到真核 25 萬 bp 基因轉錄後為何會大幅濃縮成 6,129 bases 的成熟 mRNA，背後的操刀手正是 Spliceosome 把佔據大篇幅的 introns 套索剪除並拼接 exons！"
+        "relation": "序列濃縮真相",
+        "teacher_note": "真核 250,000 bp DNA 濃縮成 6,129 b 成熟 mRNA，幕後推手即是 **Spliceosome** 藉由兩步套索剃除 introns 並拼接 exons。"
       },
       {
         "from": "ch02_c01",
