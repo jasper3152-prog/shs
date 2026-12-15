@@ -1,0 +1,201 @@
+{
+  "id": "review_03",
+  "title": "03. 中心法則、轉錄流程與啟動子調控（Ch.27 期中範圍）",
+  "source_file": "Mathews Biochem 27_2026.11.23.pdf",
+  "anchor_pages": "p.3, 4, 8, 23, 24, 26, 29, 30, 31（嚴格止於 p.31）",
+  "scope_note": "**嚴格止於 `p.31`（第 30 張投影片）**，完全排除 `p.32` 之後基因調控操縱組與轉錄後加工段落。",
+  "items": [
+    {
+      "id": "r03_01",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "【核心觀念群 1】中心法則（General/Special/Unknown）、正負股病毒、Prion 與 ORF 編碼縮減",
+      "page_ref": "p.3–9（錨點 p.3, 4, 8）",
+      "intuition": "中心法則的靈魂在於**「依據現有序列實際『做出』下一個產物」**（並非單純猜出序列）；因此一旦訊息流向蛋白質便**不可逆轉（蛋白質無法回傳成核酸或另一條蛋白序列）**，而原核基因密集排列、真核則高度離散且由 **`250,000 bp` DNA 層層精煉縮成僅 `1,480` 個胺基酸**！",
+      "images": [
+        {
+          "src": "assets/images/生化/review/r03_p03.webp",
+          "page": "p.3",
+          "caption": "Crick 1958 中心法則全圖：黃色實線為細胞一般流向、綠色虛線為病毒／實驗室特殊流向（含正股／負股 RNA 病毒代表實例）。"
+        },
+        {
+          "src": "assets/images/生化/review/r03_p04.webp",
+          "page": "p.4",
+          "caption": "三類資訊傳遞矩陣（General / Special / Unknown）與底部 Prion 蛋白質構形傳遞排除說明。"
+        },
+        {
+          "src": "assets/images/生化/review/r03_p06.webp",
+          "page": "p.6",
+          "caption": "真核資訊傳遞長度層層縮減：`250,000 bp` DNA ➔ `6,129 nt` 剪接後 mRNA ➔ `4,440 nt` 編碼區（`1,480 aa` 蛋白質）。"
+        },
+        {
+          "src": "assets/images/生化/review/r03_p08.webp",
+          "page": "p.8",
+          "caption": "基因鑑定兩大策略比較：電腦掃描 ORF（Open reading frame，易高估）vs. 已知資料庫比對（易低估）。"
+        },
+        {
+          "src": "assets/images/生化/review/r03_p09.webp",
+          "page": "p.9",
+          "caption": "基因組分布密度與重疊基因：(a) 大腸桿菌 `10 kb` 緊湊分布 vs. (b) 老鼠 `2,500 kb` 離散分布與同向重疊箭頭共享序列。"
+        }
+      ],
+      "transcription_notes": [
+        "**p.3 紅黑字重點轉錄**：Crick (1958) 原文定義「cannot be transferred back from protein to either protein or nucleic acid」；旁註「**重點在於可以由這個訊息『做出』下一個產品，而不是『推想出』下一個產品**」；底註「黃色箭頭表示常見訊息傳遞方式，綠色虛線箭頭表示少見（多是病毒）或僅在實驗室人工環境下出現的情形」；**`(+) Sense RNA` 病毒例**：**反轉錄病毒、冠狀病毒（武漢肺炎病毒）**；**`(-) Sense RNA` 病毒例**：**伊波拉病毒、流感病毒、狂犬病毒、漢他病毒**（靠 RNA Dependent RNA Polymerase 複製）。",
+        "**p.4 表格與 Prion 註記**：**General**：`DNA→DNA`（replication）、`DNA→RNA`（transcription）、`RNA→protein`（translation）；**Special**：`RNA→DNA`（reverse transcriptase）、`RNA→RNA`（some viruses）、`DNA→protein`（in artificial system）；**Unknown（不存在）**：`protein→DNA`、`protein→RNA`、`protein→protein`；底註「**prion 的確改變蛋白質的 conformation，但是並未傳遞蛋白質內含的胺基酸序列訊息，因此不在 central dogma 的討論範圍**」。",
+        "**p.5–6 序列與長度縮減實例**：`5'-CTCAGTGCC-3'`（上股）/`3'-GAGTCACGG-5'`（下模板股） ➔ mRNA `5'-CUCAGUGCC-3'` ➔ 三密碼子依序配 tRNA 反密碼子 `GAG/UCA/CGG` ➔ `Leu—Ser—Ala`（N→C 端）；真核長度縮減：`250,000 bp` 區域 ➔ 未剪接 mRNA（僅深紫區被轉錄） ➔ 剪接後 **`6,129` 鹼基**成熟 mRNA ➔ 中央 **`4,440` 鹼基（`1,480` 密碼子）**轉譯為 **`1,480` 胺基酸蛋白質**（尚須修飾折叠），故由蛋白質無法唯一回推完整原 DNA。",
+        "**p.8–9 基因辨識與重疊基因註記**：方法 1 電腦掃描起終點 **open reading frame (ORF)**（**容易高估**，因為可能只是剛好湊出起終點）；方法 2 已知基因資料庫比對（**容易低估**，可能有未收錄新基因）。圖 (b) 老鼠 `2500 kb` 中**同向箭頭重疊**代表不同基因共享相同原始序列，因後續裁切組合（splicing）或三碼閱讀框起點不同，可做出不同 RNA 與胺基酸產物。"
+      ],
+      "comparison_table": {
+        "headers": ["分類／方法", "代表路徑／策略", "關鍵範例或數據", "偏差／考點判準"],
+        "rows": [
+          ["**General 資訊流**", "`DNA→DNA`, `DNA→RNA`, `RNA→Protein`", "DNA/RNA Pol、Ribosomes（細胞生物共通）", "實質依模板合成下一個產物（含 `(+)` Sense mRNA）"],
+          ["**Special 資訊流**", "`RNA→DNA`, `RNA→RNA`, `DNA→Protein`", "反轉錄／冠狀病毒（`+`）、流感／伊波拉（`-`）、人工系統", "病毒特例（RdRp / RT）或無細胞人工轉譯系統"],
+          ["**Unknown & Prion**", "`Protein→DNA / RNA / Protein`（不存在）", "**Prion 傳染異常構形（conformation）**", "**Prion 不傳遞胺基酸序列訊息** ➔ **不在中心法則討論範圍**"],
+          ["**基因鑑定 2 法**", "電腦掃描 **ORF** vs. **資料庫比對**", "真核長度：`250,000 bp` ➔ `6,129 nt` ➔ `4,440 nt`（`1,480 aa`）", "ORF **容易高估**（假陽性巧合）；資料庫比對 **容易低估**"]
+        ]
+      },
+      "traps": [
+        "⚠️ 考點／防雷：**Prion（普利昂蛋白）算不算違反或屬於 `Protein → Protein` 中心法則？**講義 p.4 明確否定：**Prion 只改變空間構形（conformation），並未依現有蛋白「照著序列複製合成」另一條新胺基酸鏈，故不在中心法則範圍內！**",
+        "⚠️ 考點／防雷：判斷 **SARS-CoV-2（冠狀／武漢肺炎病毒）與反轉錄病毒**屬於 **`(+) Sense RNA` 病毒**；**伊波拉、流感、狂犬、漢他病毒**則屬 **`(-) Sense RNA` 病毒**！",
+        "⚠️ 考點／防雷：**ORF 電腦掃描會「高估」**基因數量（隨機序列可能剛好出現起／終止碼），而**資料庫比對會「低估」**（尚未發現或收錄的新基因會漏抓）！"
+      ],
+      "key_terms": [
+        "Central Dogma (General / Special / Unknown)",
+        "(+) vs. (-) Sense RNA 病毒實例",
+        "Prion (僅構形傳遞／不在中心法則內)",
+        "250,000 bp ➔ 6,129 nt ➔ 1,480 aa",
+        "ORF (高估) vs. 資料庫比對 (低估)"
+      ]
+    },
+    {
+      "id": "r03_02",
+      "type": "concept",
+      "is_anchor": false,
+      "title": "【核心觀念群 2A】細菌轉錄起始（`5' pppPu` 電量感測）、啟動子（`-35/-10`）、泡泡與超螺旋",
+      "page_ref": "p.12–15, 17–19",
+      "intuition": "RNA 聚合酶「**免引子從零啟動**」，因此第一位進場的 **ATP／GTP 會把整串三個磷酸（`5'-pppPu`）留在 RNA 頭頂**，並順便當成細胞**`>100 μM` 高電量開關**；它靠自己單槍匹馬打開 **`~18 bp` 轉錄泡泡**（免解旋酶與引子酶），往 **`5'→3'`（downstream）**推進時**前方堆正超螺旋、後方留負超螺旋**！",
+      "images": [
+        {
+          "src": "assets/images/生化/review/r03_p12.webp",
+          "page": "p.12",
+          "caption": "細菌轉錄起始四步驟：掃描 ➔ 閉合複合物 ➔ 開放複合物 ➔ 以 `>100 μM pppPu` 起始（常發生 2–9 nt 流產性起始）。"
+        },
+        {
+          "src": "assets/images/生化/review/r03_p14.webp",
+          "page": "p.14",
+          "caption": "原核啟動子共有序列（Consensus）與編號規則（無 0 號位點）：`-35` 區 `TTGACA` 與 `-10` 區 `TATAAT`。"
+        },
+        {
+          "src": "assets/images/生化/review/r03_p17.webp",
+          "page": "p.17",
+          "caption": "RNA 聚合酶行進超螺旋效應：Direction of transcription 前方累積 Positive supercoils、後方產生 Negative supercoils。"
+        },
+        {
+          "src": "assets/images/生化/review/r03_p18.webp",
+          "page": "p.18",
+          "caption": "約 18 bp Transcription bubble：Coding (sense) strand 在上、Template (anti-sense) strand 在下，形成短暫 RNA-DNA 雜合雙螺旋。"
+        },
+        {
+          "src": "assets/images/生化/review/r03_p19.webp",
+          "page": "p.19",
+          "caption": "E. coli 轉錄完整循環：`σ` 辨識啟動子 ➔ Promoter clearance（`σ` 離去）➔ `NusA` 接手延長 ➔ 終止釋放回收（紅字比較 DNA 複製）。"
+        }
+      ],
+      "transcription_notes": [
+        "**p.12–13 圖與電量感測重點轉錄**：① 全酶接 DNA 後「以掃描的方式前進」➔ ② 形成 **closed-promoter complex** ➔ ③ 辨認 promoter 後打開雙股成 **open-promoter complex** ➔ ④ 需 **`>100 μM pppPu`**（**第一個幾乎必用 ATP 或 GTP 接上 A 或 G**），切離後端進來 NTP 之焦磷酸（`P-P`）供能；因聚合酶起初原地催化有限範圍，常釋放僅 **`2 to 9 residues long`** 短鏈即放棄（**abortive initiation 流產性起始**）。",
+        "**p.14–15 編號與距離規則**：轉錄起點記 **`+1`**，緊鄰上游直接記 **`-1`（沒有 `0` 號！）**；`-35 Sequence`（**`TTGACA`**）往右間隔 **`~19 base pairs`** 為 `-10` **Pribnow box**（**`TATAAT`**），再往右 **`~7 base pairs`** 至 `+1` Start of transcription（圖中藍字點明「RNA polymerase 主要認識這兩個區域」）。",
+        "**p.18–19 紅黑字轉錄**：沿 `5'→3'` 移動稱作 **downstream**；習慣上寫在上面的為 **Coding strand（sense strand）**，寫在下面的為 **Template strand（anti-sense strand）**；**mRNA 除了 U 取代 T 之外，與 Coding strand 相同**，開頭保留 `5' ppp`、尾端有 `OH 3'`，這個圈圈稱作 **transcription bubble，約 `18 bp` 長**。p.19 底紅字：「**注意這些步驟都由 RNA polymerase 獨立完成，和 DNA replication 過程有 helicase 和 primase 參與不同**」。"
+      ],
+      "bullets": [
+        "**為何保有 `5' pppPu` 頭飾及 `>100 μM` 門檻**：因 RNA Pol 免引子從零合成，第一顆標準原料 `ATP/GTP`（帶三磷酸）無法被上游核苷酸切離焦磷酸 ➔ 三磷酸完整留在 `5'` 端定位活性中心；又因酵素抓第一顆 `pppPu` 結合力較弱，需 **`>100 μM`** 高濃度才啟動，自動充當細胞**能量電量開關**。",
+        "**細菌核心切換鍵（`σ` ➔ `NusA`）**：全酶（Core enzyme + **`σ` subunit**）結合並打開啟動子 ➔ 合成一小段 RNA 後 **`σ` 脫離（Promoter clearance）** ➔ 換 **`NusA` 蛋白加入**推動穩定延長，與 DNA 複製依賴 helicase／primase 截然不同。"
+      ],
+      "traps": [
+        "⚠️ 考點／防雷：**原核啟動子與位置編號三大陷阱**：① 序列編號**沒有 `0` 號位點**（`+1` 上一個就是 `-1`）；② 原核 `-10` 區叫 **Pribnow box（`TATAAT`）**、`-35` 區 **`TTGACA`**，兩者間隔 **`~19 bp`**；③ **RNA 聚合酶轉錄時「不需要」helicase 與 primase**（自己就能解雙股並從零起始，形成 **`~18 bp`** 轉錄泡泡）！",
+        "⚠️ 考點／防雷：**超螺旋方向勿背反**：轉錄前進**前方**擠壓產生 **Positive supercoils（正超螺旋）**，**後方**拉鬆留下 **Negative supercoils（負超螺旋）**！"
+      ],
+      "key_terms": [
+        "Closed ➔ Open-promoter complex",
+        "5' pppPu (>100 μM 電量感測)",
+        "Abortive initiation (2–9 nt)",
+        "-35 TTGACA / -10 Pribnow TATAAT (無 0 號)",
+        "Transcription bubble (~18 bp) / 正負超螺旋 / σ ➔ NusA"
+      ]
+    },
+    {
+      "id": "r03_03",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "【核心觀念群 2B】原核／真核終止機制對照、DNA 甲基化封印與強弱啟動子速率",
+      "page_ref": "p.20, 22–25, 27–31（錨點 p.23, 24, 26, 29, 30, 31）",
+      "intuition": "細菌靠「**GC 髮夾配對＋弱 AU 尾巴滑脫**（Rho 非依賴）」或「**Rho 蛋白耗 ATP 硬扯**」收工；真核 Pol II 則靠 **CTD 磷酸化出發、切斷 `AAUAAA` 後再派 `Torpedo RNase` 追殺殘留 RNA＋CTD 去磷酸化**回收！而**甲基化**就像魔法書封印把基因徹底關機，**啟動子愈貼近共有序列就愈強、轉錄率愈高**（如管家基因）！",
+      "images": [
+        {
+          "src": "assets/images/生化/review/r03_p20.webp",
+          "page": "p.20",
+          "caption": "真核 Pol II 轉錄全週期：眾多 TF（TBP/TFIIA/B/E/F/H）聚合成閉合複合物 ➔ 開放泡泡 ➔ **CTD 磷酸化**離開啟動子延長 ➔ 終止後 **CTD 去磷酸化**回收。"
+        },
+        {
+          "src": "assets/images/生化/review/r03_p22.webp",
+          "page": "p.22",
+          "caption": "細菌 Rho 非依賴型終止（Hairpin + poly-U）：兩段 GC-rich 黃色互補序列捲成 Stem-loop 髮夾，配合末端 A-U 弱配對將 RNA 扯離催化區。"
+        },
+        {
+          "src": "assets/images/生化/review/r03_p23.webp",
+          "page": "p.23",
+          "caption": "細菌 Rho 依賴型終止：Rho (ρ) 蛋白消耗 `ATP → ADP + Pi` 沿新做 RNA 纏繞追擊，力量大過 RNA-DNA 作用力時扯離聚合酶。"
+        },
+        {
+          "src": "assets/images/生化/review/r03_p24.webp",
+          "page": "p.24",
+          "caption": "真核轉錄終止（AAUAAA + Torpedo RNase）：Endonuclease 辨認 `AAUAAA` 切斷釋放 Primary mRNA ➔ Torpedo RNase 吃掉殘留無帽短 RNA ➔ CTD 去磷酸化使 Pol II 分離。"
+        },
+        {
+          "src": "assets/images/生化/review/r03_p25.webp",
+          "page": "p.25",
+          "caption": "原核與真核轉錄三大階段關鍵差異對照（結合啟動子、離開起始進入延長、終止與酵素回收）。"
+        },
+        {
+          "src": "assets/images/生化/review/r03_p27.webp",
+          "page": "p.27",
+          "caption": "DNA 甲基化「魔法書封印」比喻：特定序列帶甲基標誌則基因被封印無法表現；須先移除甲基化標誌破除封印才得開啟轉錄調控。"
+        },
+        {
+          "src": "assets/images/生化/review/r03_p29.webp",
+          "page": "p.29",
+          "caption": "Strong vs. Weak Promoter₁：藍字補充即使不同啟動子於 `-35/-10` 最常出現 T（不必全相同），且 `-10` 常被稱作 TATA box（少有完全吻合共有序列者）。"
+        },
+        {
+          "src": "assets/images/生化/review/r03_p30.webp",
+          "page": "p.30",
+          "caption": "Strong vs. Weak Promoter₂：弱啟動子偏離共有序列、基因轉錄極少；強啟動子高度相似共有序列、呈現極高效率轉錄。"
+        }
+      ],
+      "transcription_notes": [
+        "**p.20 真核 Pol II 標註**：上游 **`TATA`（`-30`）** 與 **`Inr`（`+1`）** 由 **TBP/TFIIA/TFIIB/TFIIE/TFIIF/TFIIH** 徵召 Pol II（Step 1）➔ 解雙股成泡泡（Step 2）➔ **C-terminal domain (CTD) 被磷酸化**才能逃離啟動子開始延長（Step 3）➔ TFIIE/TFIIH 離去換 elongation factors（Step 4）➔ 加 termination factors 並使 **CTD 去磷酸化**回收（Step 5）。",
+        "**p.22–24 終止文字框轉錄**：p.22 註記 RNA 尾端有兩段 **GC-rich 互補黃色序列** ➔ 離開聚合酶後形成 **髮夾結構（Stem-loop structure）** ➔ 當髮夾內部配對力強於後段 **`U-A` 弱配對**時即可扯離 RNA。p.23 註記藉 **`ATP → ADP + Pi`** 能量，**Rho (ρ)** 纏繞新做 RNA 把它扯離聚合酶催化位。p.24 步驟 1～4：「① **Endonuclease 辨識 `AAUAAA` 序列**並在稍後位置切斷（`3' cleavage`） ➔ ② 被切斷的 primary mRNA 離開去加工成 mature mRNA（`5' Cap + AAAA`） ➔ ③ **Torpedo RNase** 把殘餘無帽（Uncapped end）短 RNA 片段分解清空 ➔ ④ Pol II 離開且 **CTD 去磷酸化**回到初始狀態進行下一輪」。",
+        "**p.27–31 調控與啟動子重點**：p.27「特定序列上若有甲基標誌則基因被封印（有基因但無從表現）➔ 須移除甲基化標誌才可表現，破除封印後才進一步調控加速或減速（Ch.27-2, Ch.29）」；p.28 細菌單一啟動子常控制多個蛋白質之轉錄單元＝**操縱組（Operon）**，真核通常一基因配自己啟動子；p.29–31 總結 **Consensus sequence** 僅代表「各位置最常見核苷酸」；**Strong / active promoters** 高度類似共有序列、用於需大量連續表現的**管家基因（Housekeeping genes, constitutive 構成表達）**；**Weak / inactive promoters** 偏離共有序列、用於**低需求且極少轉錄**的基因。"
+      ],
+      "comparison_table": {
+        "headers": ["比較階段／機制", "原核生物（E. coli）", "真核生物（Pol II）", "關鍵酵素／序列訊號"],
+        "rows": [
+          ["**啟動子辨識與構造**", "`-35` (`TTGACA`) ＋ `-10` Pribnow (`TATAAT`)；單啟動子常成 **Operon**", "`-30` (`TATA`) ＋ `+1` (`Inr`)；大量通用轉錄因子（`TBP/TFIIH` 等）組裝", "Consensus 越吻合＝啟動子越強（管家基因 **constitutive** 高表現）"],
+          ["**離開啟動子進入延長**", "**`σ` subunit 離開，換 `NusA` 加入**", "**Pol II 尾巴 `CTD` 被磷酸化**（TFIIE/H 離去）", "原核換輔助因子；真核靠磷酸化修飾尾巴"],
+          ["**轉錄終止機制**", "**① Rho 非依賴**：GC-rich 髮夾＋poly-U\n**② Rho 依賴**：Rho 蛋白**耗 `ATP`** 硬扯", "Endonuclease 切 **`AAUAAA`** ➔ **`Torpedo RNase`** 追殺殘留 RNA ➔ **CTD 去磷酸化**", "真核須靠 **CTD 去磷酸化**才能讓 Pol II 回收再啟動"]
+        ]
+      },
+      "traps": [
+        "⚠️ 考點／防雷：**原核「離開啟動子 vs. 真核離開啟動子」必對照表（p.25）**：細菌是「**`σ` 離開、`NusA` 加入**」；真核則是「**Pol II 的 `CTD` 被磷酸化**」（終止回收時才 **CTD 去磷酸化**）！",
+        "⚠️ 考點／防雷：**細菌兩種終止耗能差別**：**Rho 非依賴（Stem-loop + poly-U）不耗額外 ATP**，靠髮夾張力＋微弱 `A-U` 氫鍵脫落；**Rho 依賴型才必須消耗 `ATP → ADP + Pi`**！",
+        "⚠️ 考點／防雷：**DNA 甲基化 ≠ 刪除基因**！甲基化是「把這頁魔法書**封印**起來讓人讀不到」，基因本體還在，須移除甲基標誌破除封印後才能轉錄。"
+      ],
+      "key_terms": [
+        "σ ➔ NusA vs. CTD 磷酸化／去磷酸化",
+        "Rho-independent (GC hairpin + poly-U) vs. Rho-dependent (ATP)",
+        "AAUAAA & Torpedo RNase",
+        "Operon vs. Housekeeping constitutive genes",
+        "DNA 甲基化封印 & Strong vs. Weak promoter"
+      ]
+    }
+  ]
+}
