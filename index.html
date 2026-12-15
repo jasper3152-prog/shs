@@ -903,13 +903,16 @@
       const [meta, setMeta] = useState(null);
       const [loadingMeta, setLoadingMeta] = useState(true);
 
-      // 章節與考卷快取 (key: `${subjectId}/${file}`)
+      // 章節、考卷與考前複習快取 (key: `${subjectId}/${file}`)
       const [chapterCache, setChapterCache] = useState({});
       const [examCache, setExamCache] = useState({});
+      const [reviewCache, setReviewCache] = useState({});
+      const [reviewStatus, setReviewStatus] = useState({}); // { [cacheKey]: 'loading' | 'ready' | 'missing' }
 
       // 分頁與導覽狀態
-      const [activeTab, setActiveTab] = useState("lecture"); // lecture | graph | exam | matrix
+      const [activeTab, setActiveTab] = useState("lecture"); // lecture | graph | exam | matrix | review
       const [selectedChapterId, setSelectedChapterId] = useState("");
+      const [selectedReviewId, setSelectedReviewId] = useState("");
       const [highlightItemId, setHighlightItemId] = useState(null);
 
       // 圖譜互動狀態
@@ -963,6 +966,7 @@
             setMeta({ ...DEMO_DATA.meta, _subjectId: DEMO_SUBJECT_ID });
             setSelectedChapterId(DEMO_DATA.meta.chapters[0]?.id || "");
             setSelectedExamId(DEMO_DATA.meta.exams[0]?.id || "");
+            setSelectedReviewId("");
             setGraphChapterFilter("ALL");
             setSelectedGraphItem(null);
             setLoadingMeta(false);
@@ -979,6 +983,7 @@
               setMeta({ ...data, _subjectId: currentSubjectId });
               setSelectedChapterId(data.chapters?.[0]?.id || "");
               setSelectedExamId(data.exams?.[0]?.id || "");
+              setSelectedReviewId(data.review?.[0]?.id || "");
               setGraphChapterFilter("ALL");
               setSelectedGraphItem(null);
             }
@@ -1054,6 +1059,36 @@
           .catch((err) => console.error("載入考卷失敗:", err));
       }, [selectedExamId, meta, currentSubjectId, examCache]);
 
+      // 當切換到「考前複習專區」或變更選擇複習主題時，按需載入複習 JSON
+      useEffect(() => {
+        if (activeTab !== "review" || !selectedReviewId || !meta || meta._subjectId !== currentSubjectId) return;
+        const cacheKey = `${currentSubjectId}::${selectedReviewId}`;
+        if (reviewCache[cacheKey]) return;
+
+        const rvMeta = meta.review?.find((r) => r.id === selectedReviewId);
+        if (!rvMeta) return;
+        let cancelled = false;
+        setReviewStatus((prev) => ({ ...prev, [cacheKey]: "loading" }));
+        const path = `data/${currentSubjectId}/${rvMeta.file}`;
+        fetch(encodeURI(path), { cache: "no-store" })
+          .then((r) => {
+            if (!r.ok) throw new Error(`HTTP ${r.status}`);
+            return r.json();
+          })
+          .then((data) => {
+            if (!cancelled && data) {
+              setReviewCache((prev) => ({ ...prev, [cacheKey]: data }));
+              setReviewStatus((prev) => ({ ...prev, [cacheKey]: "ready" }));
+            }
+          })
+          .catch(() => {
+            if (!cancelled) {
+              setReviewStatus((prev) => ({ ...prev, [cacheKey]: "missing" }));
+            }
+          });
+        return () => { cancelled = true; };
+      }, [activeTab, selectedReviewId, meta, currentSubjectId, reviewCache]);
+
       // 跨分頁跳轉輔助函式
       const jumpToConceptInLecture = useCallback(async (chapterId, conceptId) => {
         if (!chapterId) return;
@@ -1085,6 +1120,9 @@
 
       const currentChapterData = chapterCache[`${currentSubjectId}::${selectedChapterId}`] || null;
       const currentExamData = examCache[`${currentSubjectId}::${selectedExamId}`] || null;
+      const currentReviewKey = `${currentSubjectId}::${selectedReviewId}`;
+      const currentReviewData = reviewCache[currentReviewKey] || null;
+      const currentReviewState = reviewStatus[currentReviewKey] || "idle";
 
       return (
         <div className="min-h-screen flex flex-col">
@@ -1146,13 +1184,14 @@
               </div>
             </div>
 
-            {/* 四大互通功能分頁列 */}
+            {/* 功能分頁列 */}
             <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center gap-1 overflow-x-auto border-t border-stone-100 dark:border-zinc-800/80">
               {[
                 { id: "lecture", label: "講義精讀與小總結", icon: "BookText" },
                 { id: "graph", label: "互動概念連線圖譜", icon: "Network" },
                 { id: "exam", label: "考卷與標準答案釋出", icon: "ClipboardCheck" },
                 { id: "matrix", label: "全範圍結構總拆解", icon: "Table2" },
+                { id: "review", label: "🔥 考前複習專區", icon: "Flame" },
               ].map((tab) => {
                 const active = activeTab === tab.id;
                 return (
@@ -1228,6 +1267,15 @@
                     setChapterFilter={setMatrixChapterFilter}
                     onJumpToLecture={jumpToConceptInLecture}
                     onJumpToGraph={jumpToConceptInGraph}
+                  />
+                )}
+                {activeTab === "review" && (
+                  <ReviewTab
+                    meta={meta}
+                    selectedReviewId={selectedReviewId}
+                    setSelectedReviewId={setSelectedReviewId}
+                    reviewData={currentReviewData}
+                    reviewState={currentReviewState}
                   />
                 )}
               </>
@@ -2845,6 +2893,255 @@
               </tbody>
             </table>
           </div>
+        </div>
+      );
+    }
+
+    // -------------------------------------------------------------------------
+    // 分頁五：🔥 考前複習專區（錨點＋強相關觀念群 High-Yield 總整理）
+    // -------------------------------------------------------------------------
+    function ReviewTab({
+      meta,
+      selectedReviewId,
+      setSelectedReviewId,
+      reviewData,
+      reviewState,
+    }) {
+      const reviews = meta.review || [];
+      if (reviews.length === 0) {
+        return <EmptyState icon="Flame" message="此科目尚未建立考前複習專區。" />;
+      }
+
+      const [lightboxImg, setLightboxImg] = useState(null);
+      const items = reviewData?.items || [];
+      const activeMeta = reviews.find((r) => r.id === selectedReviewId) || reviews[0];
+
+      const scrollToReviewItem = (id) => {
+        const el = document.getElementById(`review-item-${id}`);
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+      };
+
+      const normalizeTrapText = (raw) => {
+        const txt = String(raw || "").trim();
+        if (!txt) return "";
+        return /^⚠️/.test(txt) || txt.startsWith("考點／防雷") ? txt : `⚠️ 考點／防雷：${txt}`;
+      };
+
+      return (
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          {/* 左側：考前複習單元與微目錄 */}
+          <aside className="lg:col-span-4 xl:col-span-3 lg:sticky lg:top-28 space-y-4">
+            <div className="border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] p-3">
+              <div className="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-zinc-400 px-2 mb-2 flex items-center gap-1.5">
+                <Icon name="Flame" className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
+                考前複習模組 ({reviews.length})
+              </div>
+              <div className="space-y-1.5">
+                {reviews.map((rv) => {
+                  const active = rv.id === selectedReviewId;
+                  return (
+                    <button
+                      key={rv.id}
+                      onClick={() => setSelectedReviewId(rv.id)}
+                      className={`w-full text-left px-2.5 py-2 rounded-md text-sm transition-colors ${
+                        active
+                          ? "bg-stone-100 dark:bg-zinc-800 font-semibold text-stone-900 dark:text-zinc-100"
+                          : "text-stone-600 dark:text-zinc-400 hover:bg-stone-50 dark:hover:bg-zinc-800/50"
+                      }`}
+                    >
+                      <div className="leading-snug">{rv.title}</div>
+                      {rv.anchor_pages && (
+                        <div className="text-[11px] font-mono text-stone-400 dark:text-zinc-500 mt-1 truncate">
+                          錨點：{rv.anchor_pages}
+                        </div>
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            {items.length > 0 && (
+              <div className="border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] p-3 max-h-[50vh] overflow-y-auto">
+                <div className="text-xs font-semibold uppercase tracking-wider text-stone-400 dark:text-zinc-500 px-2 mb-2">
+                  觀念群快速跳轉
+                </div>
+                <div className="space-y-1">
+                  {items.map((item) => (
+                    <button
+                      key={item.id}
+                      onClick={() => scrollToReviewItem(item.id)}
+                      className="w-full text-left px-2 py-1.5 rounded text-xs hover:bg-stone-50 dark:hover:bg-zinc-800/60 flex items-start gap-2 transition-colors"
+                    >
+                      <span
+                        className={`shrink-0 mt-0.5 px-1.5 py-0.5 rounded text-[10px] font-mono border ${
+                          item.type === "summary"
+                            ? "border-amber-300/70 dark:border-amber-700/60 text-amber-700 dark:text-amber-300"
+                            : item.is_anchor
+                            ? "border-rose-300/80 dark:border-rose-700/60 text-rose-700 dark:text-rose-300"
+                            : "border-stone-200 dark:border-zinc-700 text-stone-500 dark:text-zinc-400"
+                        }`}
+                      >
+                        {item.type === "summary" ? "總表" : item.page_ref || "重點"}
+                      </span>
+                      <span className="text-stone-700 dark:text-zinc-300 line-clamp-2 leading-relaxed">
+                        {item.title}
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+          </aside>
+
+          {/* 右側：高密度複習卡片區 */}
+          <section className="lg:col-span-8 xl:col-span-9 space-y-5">
+            {reviewState === "missing" ? (
+              <EmptyState
+                icon="Clock"
+                message={`《${activeMeta?.title || selectedReviewId}》尚未產出複習 JSON，完成匯入後即可顯示。`}
+              />
+            ) : !reviewData ? (
+              <div className="py-16 text-center text-sm text-stone-400">載入考前複習內容中...</div>
+            ) : (
+              <>
+                <div className="border-b border-stone-200 dark:border-zinc-800 pb-4 space-y-1.5">
+                  <div className="flex flex-wrap items-center gap-2 text-xs text-stone-500 dark:text-zinc-400">
+                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-amber-100/80 dark:bg-amber-900/40 text-amber-800 dark:text-amber-200 font-semibold">
+                      🔥 考前複習專區
+                    </span>
+                    {reviewData.source_file && <span>來源：{reviewData.source_file}</span>}
+                    {reviewData.anchor_pages && (
+                      <span className="font-mono">・核心錨點：{reviewData.anchor_pages}</span>
+                    )}
+                  </div>
+                  <h1 className="text-xl sm:text-2xl font-bold tracking-tight">
+                    {reviewData.title}
+                  </h1>
+                  {reviewData.scope_note && (
+                    <p className="text-xs text-stone-500 dark:text-zinc-400">
+                      <InlineMarkdown text={reviewData.scope_note} />
+                    </p>
+                  )}
+                </div>
+
+                {items.map((item) => {
+                  const bullets = Array.isArray(item.bullets)
+                    ? item.bullets
+                    : Array.isArray(item.logic_chain)
+                    ? item.logic_chain
+                    : [];
+                  const notes = Array.isArray(item.transcription_notes) ? item.transcription_notes : [];
+                  const rawTraps = [];
+                  if (Array.isArray(item.traps)) rawTraps.push(...item.traps);
+                  else if (item.traps) rawTraps.push(item.traps);
+                  if (Array.isArray(item.exam_trap)) rawTraps.push(...item.exam_trap);
+                  else if (item.exam_trap) rawTraps.push(item.exam_trap);
+                  const traps = rawTraps.map(normalizeTrapText).filter(Boolean);
+
+                  return (
+                    <article
+                      id={`review-item-${item.id}`}
+                      key={item.id}
+                      className={`border border-stone-200 dark:border-zinc-800 rounded-lg p-5 space-y-4 ${
+                        item.type === "summary"
+                          ? "border-l-4 border-l-stone-700 dark:border-l-zinc-300 bg-stone-50/70 dark:bg-[#202020]"
+                          : "bg-white dark:bg-[#222222]"
+                      }`}
+                    >
+                      <div className="space-y-1">
+                        <div className="flex flex-wrap items-center gap-2">
+                          {item.is_anchor && (
+                            <span className="text-[11px] font-semibold px-2 py-0.5 rounded border border-rose-300/80 dark:border-rose-700/60 bg-rose-50 dark:bg-rose-950/40 text-rose-700 dark:text-rose-300">
+                              核心錨點
+                            </span>
+                          )}
+                          {item.type === "summary" && (
+                            <span className="inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded bg-stone-200/80 dark:bg-zinc-800 text-stone-800 dark:text-zinc-200">
+                              <Icon name="Layers" className="w-3.5 h-3.5" />
+                              階段總對比
+                            </span>
+                          )}
+                          {item.page_ref && (
+                            <span className="text-xs font-mono px-2 py-0.5 rounded border border-stone-200 dark:border-zinc-700 text-stone-500 dark:text-zinc-400">
+                              {item.page_ref}
+                            </span>
+                          )}
+                        </div>
+                        <h2 className="text-lg font-bold leading-snug">{item.title}</h2>
+                      </div>
+
+                      {(item.intuition || item.takeaway) && (
+                        <div className="border border-stone-200/80 dark:border-zinc-800 rounded-md bg-[#FBFBF9] dark:bg-[#1C1C1C] px-3.5 py-2.5 text-sm font-medium text-stone-800 dark:text-zinc-100 leading-relaxed">
+                          <span className="text-xs font-semibold text-stone-500 dark:text-zinc-400 mr-2">
+                            一句話結論：
+                          </span>
+                          <RichContent text={item.intuition || item.takeaway} />
+                        </div>
+                      )}
+
+                      {item.images && item.images.length > 0 && (
+                        <FigureGallery images={item.images} onZoom={setLightboxImg} />
+                      )}
+
+                      {notes.length > 0 && (
+                        <div className="border border-stone-200 dark:border-zinc-800 rounded-md bg-[#FBFBF9] dark:bg-[#1B1B1B] px-3.5 py-3 space-y-1.5">
+                          <div className="text-xs font-semibold text-stone-600 dark:text-zinc-300 flex items-center gap-1.5">
+                            <Icon name="FileText" className="w-3.5 h-3.5" />
+                            圖片小字／老師紅藍字完整轉錄
+                          </div>
+                          <ul className="space-y-1.5 pl-4 list-disc text-sm text-stone-700 dark:text-zinc-300 leading-relaxed">
+                            {notes.map((n, nIdx) => (
+                              <li key={nIdx}>
+                                <RichContent text={n} />
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
+
+                      {bullets.length > 0 && (
+                        <ul className="space-y-2 pl-4 list-disc text-sm text-stone-700 dark:text-zinc-300 leading-relaxed">
+                          {bullets.map((pt, bIdx) => (
+                            <li key={bIdx}>
+                              <RichContent text={pt} />
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+
+                      {item.comparison_table && (
+                        <ComparisonTable table={item.comparison_table} />
+                      )}
+
+                      {traps.length > 0 && (
+                        <div className="space-y-2">
+                          {traps.map((t, tIdx) => (
+                            <ConceptTrapBox key={tIdx} text={t} />
+                          ))}
+                        </div>
+                      )}
+
+                      {item.key_terms && item.key_terms.length > 0 && (
+                        <div className="flex flex-wrap gap-1.5 pt-1">
+                          {item.key_terms.map((kw, kIdx) => (
+                            <span
+                              key={kIdx}
+                              className="text-[11px] px-2 py-0.5 rounded bg-stone-100 dark:bg-zinc-800 text-stone-600 dark:text-zinc-400"
+                            >
+                              {kw}
+                            </span>
+                          ))}
+                        </div>
+                      )}
+                    </article>
+                  );
+                })}
+              </>
+            )}
+          </section>
+
+          <ImageLightbox image={lightboxImg} onClose={() => setLightboxImg(null)} />
         </div>
       );
     }

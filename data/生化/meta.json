@@ -1,6 +1,44 @@
 {
   "subject": "生化",
-  "updated_at": "2026-12-14T23:40:12",
+  "updated_at": "2026-12-15T21:05:00",
+  "review": [
+    {
+      "id": "review_01",
+      "title": "01. 核酸基礎結構與 DNA vs. RNA 對比（Ch.4）",
+      "subtitle": "核苷 vs. 核苷酸・2'-OH・磷酸雙酯鍵方向・雙螺旋 vs. tRNA 摺疊",
+      "source_file": "Mathews Biochem 4 -2026.10.19.pdf",
+      "file": "review_01_nucleic_acids.json",
+      "anchor_pages": "p.31–32（強相關 p.27–32）",
+      "badge": "核酸基礎"
+    },
+    {
+      "id": "review_02",
+      "title": "02. 基因組、衛星 DNA、PCR／qPCR 與定序圖譜（Ch.24）",
+      "subtitle": "衛星 DNA・CODIS STR・PCR/qPCR Ct 值・限制酶・Sanger/NGS・圖譜實戰・RFLP",
+      "source_file": "Mathews Biochem 4_2026.11.9 (1).pdf",
+      "file": "review_02_genome_tech.json",
+      "anchor_pages": "p.16, 26, 32, 39, 40, 56, 60, 61, 71–72",
+      "badge": "基因組與技術"
+    },
+    {
+      "id": "review_03",
+      "title": "03. 中心法則、轉錄流程與啟動子調控（Ch.27 期中範圍）",
+      "subtitle": "中心法則資訊流・長度縮減與 ORF・-35/-10 啟動子・轉錄泡泡・終止與強弱啟動子（嚴格止於 p.31）",
+      "source_file": "Mathews Biochem 27_2026.11.23.pdf",
+      "file": "review_03_transcription.json",
+      "anchor_pages": "p.3, 4, 8, 23, 24, 26, 29, 30, 31（止於 p.31）",
+      "badge": "轉錄 Ch.27"
+    },
+    {
+      "id": "review_04",
+      "title": "04. 轉譯機制、搖擺假說、突變與蛋白質降解（Ch.28）",
+      "subtitle": "轉譯方向・AARS 校對・Wobble 搖擺假說・Frameshift/跳針・溶小體 vs. 蛋白酶體",
+      "source_file": "Mathews Biochem 28 2026.12.13.pdf",
+      "file": "review_04_translation.json",
+      "anchor_pages": "p.3, 4, 8, 9, 10, 20, 45–48",
+      "badge": "轉譯與降解 Ch.28"
+    }
+  ],
   "chapters": [
     {
       "id": "ch01",
