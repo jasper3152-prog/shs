@@ -1,6 +1,6 @@
 {
   "subject": "細菌",
-  "updated_at": "2026-12-16T00:20:58",
+  "updated_at": "2026-12-16T00:24:46",
   "chapters": [
     {
       "id": "ch01",
@@ -233,109 +233,109 @@
         "id": "ch03_c01",
         "chapter_id": "ch03",
         "chapter_title": "Part 8 螺旋菌質體、木質部難養菌 Xylella 與其他難養病原（Spiroplasma, Xylella & More）",
-        "title": "螺旋菌質體（Spiroplasma）：螺旋運動、可純培養、宿主多樣的物種總表與循環增殖傳播",
+        "title": "螺旋菌質體（Spiroplasma）：螺旋開瓶器運動、可純培養（BSR／LD8）與物種／殺雄總覽",
         "slide_range": "p.1-p.2",
         "page_ref": "第 1-2 頁",
-        "intuition": "螺旋菌質體像一支會「開瓶器式」旋轉前進的螺旋細菌，住在昆蟲腸道、血淋巴或植物韌皮部；它雖然挑食，但只要給足營養豐富的培養基就能純培養，這點跟養不出來的菌質體完全不同！"
+        "intuition": "**`Spiroplasma`** 與菌質體同屬無細胞壁柔膜菌綱，但呈**螺旋狀並作開瓶器式（corkscrew）運動**，且**可在富含營養之 BSR／LD8 培養基純培養**！"
       },
       {
         "id": "ch03_c02",
         "chapter_id": "ch03",
         "chapter_title": "Part 8 螺旋菌質體、木質部難養菌 Xylella 與其他難養病原（Spiroplasma, Xylella & More）",
-        "title": "柑橘頑固病與玉米矮化病、螺旋菌質體致病假說（果糖消耗）、診斷與防治",
+        "title": "柑橘頑固病與玉米矮化病、果糖消耗致病假說、診斷（ScCCPP1）與誘捕植物防治",
         "slide_range": "p.3-p.5",
         "page_ref": "第 3-5 頁",
-        "intuition": "螺旋菌質體偏愛吃「果糖」：它把果糖吃光，伴細胞缺果糖就裝不了蔗糖進篩管，源葉堆積葡萄糖、光合作用基因被壓低，植物就生病；診斷靠症狀、PCR、生物指標與培養，防治靠乾淨接穗與誘捕植物。"
+        "intuition": "螺旋菌質體專吃**果糖**造成伴細胞缺果糖、**蔗糖裝載受阻**且**源葉葡萄糖堆積抑光合基因**；診斷可結合**純培養與 `ScCCPP1` 抗體**，防治則因**殺蟲劑效果差**而改重健康接穗與**誘捕植物（Trap plants）**。"
       },
       {
         "id": "ch03_c03",
         "chapter_id": "ch03",
         "chapter_title": "Part 8 螺旋菌質體、木質部難養菌 Xylella 與其他難養病原（Spiroplasma, Xylella & More）",
-        "title": "Xylella fastidiosa 分類地位、菌株代表與形態培養特性、細胞壁三型與全球分布",
+        "title": "Xylella fastidiosa 分類座標、生理培養特性、細胞壁三型與全球分布",
         "slide_range": "p.6-p.7",
         "page_ref": "第 6-7 頁",
-        "intuition": "Xylella 的名字就是「木頭（xylon）＋小的（ella）」：革蘭氏陰性、無鞭毛不運動、短桿狀、嚴格好氧，是 γ-變形菌綱黃單胞菌科的「木質部專一」成員，細胞壁還能長成皺褶、中間與平滑三種樣子！"
+        "intuition": "**`Xylella fastidiosa`**（`xylon` 木＋`ella` 小）隸屬 **γ-變形菌綱黃單胞菌科**（近緣 `Xanthomonas`），為 **G(-)、無鞭毛不運動、嚴格好氧**之木質部專一短桿菌，具**皺褶／中間／平滑三型細胞壁**。"
       },
       {
         "id": "ch03_c04",
         "chapter_id": "ch03",
         "chapter_title": "Part 8 螺旋菌質體、木質部難養菌 Xylella 與其他難養病原（Spiroplasma, Xylella & More）",
-        "title": "X. fastidiosa 五大亞種與寄主、廣泛寄主範圍（＞300 種）、X. taiwanensis 與重要病害清單",
+        "title": "X. fastidiosa 五大亞種寄主對照（>300 種寄主）與台灣新種 Xylella taiwanensis",
         "slide_range": "p.8",
         "page_ref": "第 8 頁",
-        "intuition": "Xylella 的亞種像分工的小隊：葡萄、杏仁與苜蓿歸 fastidiosa，桃李與榆歸 multiplex，柑橘歸 pauca，夾竹桃與金針花歸 sandyi，梓柳歸 tashke，台灣梨樹另有 X. taiwanensis！"
+        "intuition": "**`X. fastidiosa`** 橫掃 **`>300` 種**寄主植物，五大亞種各司寄主群；而台灣**梨葉緣焦枯病（Pear leaf scorch）**則由獨立新種 **`Xylella taiwanensis`** 引起！"
       },
       {
         "id": "ch03_c05",
         "chapter_id": "ch03",
         "chapter_title": "Part 8 螺旋菌質體、木質部難養菌 Xylella 與其他難養病原（Spiroplasma, Xylella & More）",
-        "title": "Xylella 致病機制（抗蒸散流爬行、水解酶穿紋孔膜、EPS 生物膜堵塞）與病徵及多種葉燒實例",
+        "title": "Xylella 致病因果鏈（逆流抽動・酶解紋孔膜・Fastidian gum 堵導管）與缺水型病徵",
         "slide_range": "p.9-p.12",
         "page_ref": "第 9-12 頁",
-        "intuition": "Xylella 會逆著蒸散流往上爬（抽動運動），用水解酶溶開紋孔膜，聚成生物膜並分泌類似黃原膠的 fastidian gum，把木質部導管堵住——所以病徵像缺水：葉緣焦枯、枝條回枯、葉柄還留在枝上！"
+        "intuition": "`Xylella` 無鞭毛卻靠**抽動運動（Twitching motility）逆蒸散流爬行**，以雙水解酶溶開**紋孔膜**後聚成含 **`fastidian gum`** 的 **EPS 生物膜堵死木質部**，引發**葉緣焦枯、綠島與葉柄殘留**！"
       },
       {
         "id": "ch03_c06",
         "chapter_id": "ch03",
         "chapter_title": "Part 8 螺旋菌質體、木質部難養菌 Xylella 與其他難養病原（Spiroplasma, Xylella & More）",
-        "title": "皮爾斯病（PD）田間診斷要點與 Xylella fastidiosa（CVC）基因組特徵：2.68 Mb、無 T3SS、噬菌體水平轉移",
+        "title": "皮爾斯病（PD）田間診斷要點與 X. fastidiosa（CVC）2.68 Mb 無 T3SS 基因組",
         "slide_range": "p.13",
         "page_ref": "第 13 頁",
-        "intuition": "皮爾斯病的診斷像偵探：果粒開始轉色時葉緣焦枯、葉片落了葉柄還留著、零星點狀發生、先從一兩根枝條開始，黃色黏蟲紙還能抓到媒介昆蟲；翻開基因組一看，它沒有 T3SS，卻有很多噬菌體來源的毒力基因！"
+        "intuition": "PD 與生理障礙的關鍵區分在於**零星點狀分布、初期僅少數枝條發病且葉柄存留**；其 **`2.68 Mb`** 基因組**缺乏 T3SS**，卻靠 **`>83` 個噬菌體來源基因**水平轉移取得毒力！"
       },
       {
         "id": "ch03_c07",
         "chapter_id": "ch03",
         "chapter_title": "Part 8 螺旋菌質體、木質部難養菌 Xylella 與其他難養病原（Spiroplasma, Xylella & More）",
-        "title": "Xylella 媒介昆蟲：木質部汁液取食者、前腸定殖（無潛伏期、無經齡期與經卵傳播）與玻璃翅尖頭葉蟬（GWSS）",
+        "title": "Xylella 木質部吸食媒介、前腸定殖例外（無潛伏／無經齡期）與 GWSS 生態數值",
         "slide_range": "p.14-p.16",
         "page_ref": "第 14-16 頁",
-        "intuition": "Xylella 的媒介是專吃木質部汁液的「尖頭葉蟬、沫蟬、蟬」：細菌貼在蟲的前腸，不潛伏就能傳，但蛻皮就掉光，所以只有成蟲能終生傳毒；明星媒介 GWSS 一次飛 400 公尺、能耐 -6~-7 °C 過冬！"
+        "intuition": "`Xylella` 專搭吸食木質部汁液的**尖頭葉蟬、沫蟬與蟬**，打破非循環型通例而在**前腸（pre-cibarium）持續增殖**（**無潛伏期、無經齡期、無經卵**）；明星媒介 **GWSS** 飛 **`400 m`**、耐 **`-6～-7 °C`** 且成蟲帶菌 **`>6 個月`**！"
       },
       {
         "id": "ch03_c08",
         "chapter_id": "ch03",
         "chapter_title": "Part 8 螺旋菌質體、木質部難養菌 Xylella 與其他難養病原（Spiroplasma, Xylella & More）",
-        "title": "Xylella 社會衝擊、偵測技術、專一性強化培養基（CS20、PW、PD2、BCYE）、分離方法與 PCR 偵測",
+        "title": "Xylella 偵測五法、專一強化培養基（CS20・PW・PD2・BCYE）與直接 PCR 靈敏度",
         "slide_range": "p.17-p.19",
         "page_ref": "第 17-19 頁",
-        "intuition": "Xylella 不是完全養不出來：只要用專一性強化培養基（如 PD2、BCYE），從木質化小枝或葉柄、葉脈切碎取汁，就能在盤上長出菌落；偵測則有症狀、電顯、光學顯微、ELISA 與 PCR 五招。"
+        "intuition": "`Xylella` 屬**部分難養菌**，取**木質化小枝或葉柄葉脈切碎（mincing）**即可於 **CS20／PW／PD2／BCYE** 強化培養基長出菌落，搭配病徵、光顯、電顯、ELISA 與直接 PCR 確診！"
       },
       {
         "id": "ch03_c09",
         "chapter_id": "ch03",
         "chapter_title": "Part 8 螺旋菌質體、木質部難養菌 Xylella 與其他難養病原（Spiroplasma, Xylella & More）",
-        "title": "Xylella 綜合防治：ELISA 檢測、四環黴素、熱水處理、轉殖 Shiva-1 砧木、耐病品種、天敵、噬菌體雞尾酒與副轉基因",
+        "title": "Xylella 綜合防治：DAS-ELISA、四環黴素、熱水／Shiva-1 砧木、耐病品種、寄生蜂、噬菌體與副轉基因",
         "slide_range": "p.20-p.23",
         "page_ref": "第 20-23 頁",
-        "intuition": "防 Xylella 要「十八般武藝」：健康苗木、四環黴素灌注或膠囊壓症狀、休眠插穗熱水處理、轉殖抗菌肽砧木、挑耐病葡萄品種、放卵寄生蜂、打噬菌體雞尾酒，甚至用共生菌的副轉基因技術反制玻璃翅尖頭葉蟬！"
+        "intuition": "防治 `Xylella` 採取八路並進：健康苗、**四環黴素（僅抑病徵）**、休眠插穗熱水處理、轉殖 **`Shiva-1`** 溶菌肽砧木、選種**耐病葡萄**、**GWSS 卵寄生蜂**、**噬菌體雞尾酒**及前腸**副轉基因**！"
       },
       {
         "id": "ch03_c10",
         "chapter_id": "ch03",
         "chapter_title": "Part 8 螺旋菌質體、木質部難養菌 Xylella 與其他難養病原（Spiroplasma, Xylella & More）",
-        "title": "台灣皮爾斯病與梨葉緣焦枯病：台灣媒介、X. taiwanensis 親緣、PCR 偵測與管理策略",
+        "title": "台灣皮爾斯病（PD）與梨葉緣焦枯病（Xylella taiwanensis）：台灣媒介、416 bp PCR 與管理",
         "slide_range": "p.24-p.27",
         "page_ref": "第 24-27 頁",
-        "intuition": "台灣也有 Xylella！葡萄皮爾斯病有白邊大葉蟬等媒介，梨樹的葉緣焦枯病則由獨立新種 Xylella taiwanensis 引起，還能用 PLS-F/PLS-R 引子做 PCR 抓出 416 bp 條帶；管理靠檢疫、監測、拔病株、除雜草與控蟲！"
+        "intuition": "台灣本土除葡萄 PD 外，梨樹還受獨立新種 **`Xylella taiwanensis`（`PLS229ᵀ`）** 危害，可以 **`PLS-F/PLS-R`** 引子擴增 **`416 bp`** 確診，並需搭配**施肥與避免乾旱逆境**管理！"
       },
       {
         "id": "ch03_c11",
         "chapter_id": "ch03",
         "chapter_title": "Part 8 螺旋菌質體、木質部難養菌 Xylella 與其他難養病原（Spiroplasma, Xylella & More）",
-        "title": "其他難養病原：Ca. Phlomobacter fragariae 與 Ca. Arsenophonus phytopathogenicus（草莓邊緣黃化、basses richesses）",
+        "title": "其他韌皮部難養菌：Ca. Phlomobacter fragariae（草莓邊緣黃化）與 Ca. Arsenophonus（低糖症候群）",
         "slide_range": "p.28-p.29",
         "page_ref": "第 28-29 頁",
-        "intuition": "兩個韌皮部「蟲媒小黑馬」：Phlomobacter 讓草莓葉緣黃化、近親是昆蟲共生菌 Arsenophonus；Arsenophonus phytopathogenicus 則讓糖用甜菜之類作物變成「低糖貧窮症候群」（basses richesses）！"
+        "intuition": "兩隻棲息**篩管**的 γ-變形菌小黑馬：**`Ca. Phlomobacter fragariae`** 搭飛蝨讓草莓葉緣黃化，近親 **`Ca. Arsenophonus phytopathogenicus`** 搭菱飛蝨引發甜菜**低糖症候群（basses richesses）**！"
       },
       {
         "id": "ch03_c12",
         "chapter_id": "ch03",
         "chapter_title": "Part 8 螺旋菌質體、木質部難養菌 Xylella 與其他難養病原（Spiroplasma, Xylella & More）",
-        "title": "Leifsonia xyli subsp. xyli 甘蔗宿根矮化病（革蘭氏陽性木質部限制菌、機械傳播）與全章結論",
+        "title": "Leifsonia xyli subsp. xyli 甘蔗宿根矮化病（G+ 木質部機械傳播）與難養菌全章總結",
         "slide_range": "p.30-p.31",
         "page_ref": "第 30-31 頁",
-        "intuition": "跟前面都靠蟲傳的難養菌不同，甘蔗宿根矮化病菌 Leifsonia xyli subsp. xyli 是革蘭氏陽性、生長慢的木質部限制菌，靠病株汁液「機械傳播」，還會分泌膠狀物堵導管；結論就是：這些難養菌住在篩管或導管裡，並與昆蟲關係密切！"
+        "intuition": "**`Leifsonia xyli` subsp. `xyli`** 是少數**革蘭氏陽性、靠汁液機械傳播**的木質部難養菌，分泌**膠狀物堵導管**致甘蔗莖細節間短；總結難養菌全靠獨佔**篩管／木質部棲位**（非細胞間隙）與昆蟲互動而繁盛。"
       },
       {
         "id": "ch04_c01",
@@ -621,104 +621,104 @@
       {
         "from": "ch03_c01",
         "to": "ch03_c02",
-        "relation": "物種與病害延伸",
-        "teacher_note": "先認識螺旋菌質體的形態、培養與物種後，再看兩大植物病原 S. citri 與 S. kunkelii 如何靠葉蟬傳播並造成柑橘頑固病與玉米矮化病。"
+        "relation": "螺旋菌質體物種延伸至病害致病",
+        "teacher_note": "認識可純培養的螺旋菌質體後，進一步剖析 `S. citri` 與 `S. kunkelii` 消耗果糖致病機制及診斷防治。"
       },
       {
         "from": "ch03_c02",
         "to": "ch03_c03",
-        "relation": "由韌皮部菌轉入木質部菌",
-        "teacher_note": "投影片在螺旋菌質體防治之後接著進入 Xylella，把話題從住韌皮部的柔膜菌轉到住木質部、有細胞壁的 γ-變形菌。"
+        "relation": "由韌皮部柔膜菌轉入木質部 γ 菌",
+        "teacher_note": "從無壁住韌皮部的 `Spiroplasma` 切換至有壁住木質部的 γ-變形菌 `Xylella fastidiosa`。"
       },
       {
         "from": "ch03_c03",
         "to": "ch03_c04",
-        "relation": "菌株到亞種寄主",
-        "teacher_note": "Xylella 的代表菌株（9a5c 柑橘、Ann-1 夾竹桃、Dixon 杏仁、Temecula 葡萄）正對應後面五個亞種與其寄主範圍。"
+        "relation": "代表菌株對應五大亞種寄主",
+        "teacher_note": "菌株 `Temecula/9a5c/Ann-1/Dixon` 直接對應 `fastidiosa/pauca/sandyi/multiplex` 五亞種寄主分工。"
       },
       {
         "from": "ch03_c04",
         "to": "ch03_c05",
-        "relation": "寄主病害背後的致病機制",
-        "teacher_note": "葡萄皮爾斯病、柑橘斑駁黃化與各種葉燒，共同的致病本質是木質部被 EPS 生物膜堵塞導致缺水型病徵。"
+        "relation": "跨寄主病害共享導管堵塞機制",
+        "teacher_note": "PD、CVC 與各類葉燒皆源於逆流抽動、酶穿紋孔膜與 `fastidian gum` 生物膜堵塞導管。"
       },
       {
         "from": "ch03_c05",
         "to": "ch03_c06",
-        "relation": "病徵診斷與基因組佐證",
-        "teacher_note": "病徵如葉緣焦枯與葉柄殘留可作為 PD 田間診斷依據，基因組缺 T3SS 並含噬菌體基因則解釋 Xylella 致病方式與傳統細菌不同。"
+        "relation": "病徵診斷與無 T3SS 基因組佐證",
+        "teacher_note": "葉柄殘留與零星枝條焦枯用於 PD 田間診斷，而無 T3SS 基因組證實其致病模式異於傳統壞死菌。"
       },
       {
         "from": "ch03_c06",
         "to": "ch03_c07",
-        "relation": "診斷時留意媒介昆蟲",
-        "teacher_note": "PD 診斷提到園區黃色黏蟲紙出現媒介昆蟲，下一步就是認識尖頭葉蟬、沫蟬與前腸定殖的傳播特性。"
+        "relation": "黏蟲紙監測對應木質部吸食媒介",
+        "teacher_note": "PD 園區黃色黏蟲紙對應尖頭葉蟬、沫蟬等專吸木質部汁液之前腸攜帶媒介。"
       },
       {
         "from": "ch03_c07",
         "to": "ch03_c08",
-        "relation": "媒介衝擊促成偵測研究",
-        "teacher_note": "玻璃翅尖頭葉蟬對加州葡萄園的威脅帶來社會衝擊，也推動 Xylella 的偵測與分離培養技術發展。"
+        "relation": "GWSS 衝擊推動分離與偵測技術",
+        "teacher_note": "GWSS 重創加州葡萄園加速建立 CS20/PW/PD2/BCYE 分離培養與直接組織 PCR 技術。"
       },
       {
         "from": "ch03_c08",
         "to": "ch03_c09",
-        "relation": "診斷後接防治",
-        "teacher_note": "完成偵測確認（含 ELISA 與 PCR）後，才進入健康苗木、四環黴素、耐病品種、生防與副轉基因等整合防治。"
+        "relation": "確診後串聯八大綜合防治",
+        "teacher_note": "經 DAS-ELISA 與 PCR 確診後，搭配四環黴素、熱水、`Shiva-1`、耐病種、寄生蜂、噬菌體與副轉基因。"
       },
       {
         "from": "ch03_c09",
         "to": "ch03_c10",
-        "relation": "通用防治落實到台灣",
-        "teacher_note": "全球通用的防治觀念在台灣被具體化為檢疫、監測、移除病株與替代寄主、控制雜草與媒介，並應用於梨葉緣焦枯病。"
+        "relation": "國際防治落實於台灣 PD 與梨病",
+        "teacher_note": "台灣本土除檢疫監測 PD 外，更確立獨立新種 `Xylella taiwanensis` 與 `416 bp` PCR 防治體系。"
       },
       {
         "from": "ch03_c10",
         "to": "ch03_c11",
-        "relation": "從木質部轉到其他韌皮部菌",
-        "teacher_note": "投影片最後一節「Other pathogens/diseases」把焦點從木質部的 Xylella 移到住在篩管的草莓與甜菜病原。"
+        "relation": "轉入其他篩管 γ-變形菌病原",
+        "teacher_note": "由木質部 `Xylella` 轉向同屬 γ 綱但居於篩管的 `Ca. Phlomobacter` 與 `Ca. Arsenophonus`。"
       },
       {
         "from": "ch03_c11",
         "to": "ch03_c12",
-        "relation": "蟲媒對照機械傳播",
-        "teacher_note": "Phlomobacter 與 Arsenophonus 皆靠飛蝨傳播，而 Leifsonia xyli subsp. xyli 則靠感染汁液機械傳播，是難養菌傳播方式的對照組。"
+        "relation": "飛蝨蟲媒對照汁液機械傳播",
+        "teacher_note": "飛蝨傳播之韌皮部菌與**機械傳播之 G(+) 木質部菌 `Leifsonia xyli`** 形成鮮明對照。"
       },
       {
         "from": "ch03_c01",
         "to": "ch02_c01",
-        "relation": "同屬柔膜菌綱",
-        "teacher_note": "Part 7 已介紹柔膜菌綱無細胞壁的共同特徵，Spiroplasma 屬 Spiroplasmataceae，與 Candidatus Phytoplasma 同在柔膜菌綱下，但可純培養。"
+        "relation": "同屬柔膜菌綱但可純培養",
+        "teacher_note": "`Spiroplasma` 與 Part 7 之 `Phytoplasma` 同無細胞壁，但能於 BSR／LD8 培養基純培養。"
       },
       {
         "from": "ch03_c02",
         "to": "ch02_c05",
-        "relation": "致病機制對照",
-        "teacher_note": "菌質體以效應蛋白（TENGU、SAP11）擾亂荷爾蒙，螺旋菌質體則以果糖利用干擾源葉碳水化合物與蔗糖裝載，兩者都導致韌皮部糖代謝失衡。"
+        "relation": "韌皮部碳水化合物致病機制對照",
+        "teacher_note": "菌質體以 `TENGU/SAP11` 擾荷爾蒙，螺旋菌質體則耗果糖阻蔗糖裝載並使源葉累積葡萄糖。"
       },
       {
         "from": "ch03_c07",
         "to": "ch01_c03",
-        "relation": "非循環型前腸攜帶",
-        "teacher_note": "Part 6 已歸類 Xylella 為非循環型、前腸攜帶且持續，並指出沒有經齡期傳播；本章補上無潛伏期、無經卵傳播與前腸可增殖等細節。"
+        "relation": "前腸持續非循環型細節補完",
+        "teacher_note": "補全 Part 6 定義之 `Xylella` 非循環前腸攜帶細節：無潛伏期、無經齡期、無經卵但前腸可增殖。"
       },
       {
         "from": "ch03_c03",
         "to": "ch01_c01",
-        "relation": "γ-變形菌綱分類對照",
-        "teacher_note": "Part 6 的分類樹指出 Xylella 屬 γ-變形菌綱，本章進一步說明它屬黃單胞菌科，與 Xanthomonas 近緣。"
+        "relation": "γ-變形菌綱分類地位細化",
+        "teacher_note": "細化 Part 6 分類樹，將 `Xylella` 定位至 γ-變形菌綱黃單胞菌科（近 `Xanthomonas`）。"
       },
       {
         "from": "ch03_c09",
         "to": "ch01_c08",
-        "relation": "副轉基因策略延伸",
-        "teacher_note": "Part 6 介紹以內共生菌與副轉基因控制柑橘木蝨，本章則展示把標記的 Alcaligenes 送進玻璃翅尖頭葉蟬前腸的副轉基因策略。"
+        "relation": "副轉基因跨媒介延伸應用",
+        "teacher_note": "延伸 Part 6 副轉基因概念至 GWSS：以表現 dsRed 之 `Alcaligenes` 定殖前腸反制 Xf。"
       },
       {
         "from": "ch03_c11",
         "to": "ch01_c02",
-        "relation": "韌皮部棲息菌補充",
-        "teacher_note": "Part 6 列出 Ca. Phlomobacter fragariae 為韌皮部棲息菌，本章補充其 γ-變形菌分類、近緣 Arsenophonus 與飛蝨媒介。"
+        "relation": "韌皮部有壁難養菌細部補全",
+        "teacher_note": "補全 Part 6 列出之韌皮部有壁菌 `Ca. Phlomobacter fragariae`（γ 綱、飛蝨 `Cixius wagneri`）。"
       },
       {
         "from": "ch04_c01",
