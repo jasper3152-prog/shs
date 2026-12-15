@@ -8,230 +8,302 @@
     {
       "id": "ch02_c01",
       "type": "concept",
-      "title": "柔膜菌綱（Mollicutes）分類階層與共同特徵：無細胞壁、175-250 nm、油煎蛋菌落、青黴素抗性",
+      "title": "柔膜菌綱（Mollicutes）五目分類與核心特徵：無細胞壁、175–250 nm、油煎蛋菌落、青黴素抗性",
       "slide_range": "p.1-p.2",
       "page_ref": "第 1-2 頁",
-      "intuition": "菌質體與螺旋菌質體都是軟壁菌門柔膜菌綱的「裸奔小個子」：沒有真正的細胞壁、直徑只有 175–250 nm，所以不怕破壞細胞壁的青黴素，但怕四環黴素這類抗生素！",
+      "intuition": "**柔膜菌綱（Mollicutes）**是直徑僅 **`175–250 nm`**、**無真正細胞壁**的超微原核生物，呈「**油煎蛋菌落**」且天生**對青黴素有抗性、對四環黴素敏感**。",
       "logic_chain": [
-        "步驟一（分類階層）：軟壁菌門（Division/Phylum Tenericutes）柔膜菌綱（Class Mollicutes）下分五個目——Acholeplasmatales（含 Acholeplasma 與 'Candidatus Phytoplasma'，後者標註為「昆蟲傳播的植物病原」）、Anaeroplasmatales（Anaeroplasma、Asteroleplasma）、Entomoplasmatales（Entomoplasmataceae 含 Entomoplasma、Mesoplasma；Spiroplasmataceae 含 Spiroplasma，標註為「節肢動物寄生菌外加部分植物病原」）、Haloplasmatales（Haloplasma）、Mycoplasmatales（'Candidatus Hepatoplasma'、Mycoplasma、Ureaplasma）。",
-        "步驟二（形態與構造共同特徵）：柔膜菌綱皆為原核生物（Prokaryotes），缺乏真正的細胞壁（Lack a true cell wall），屬超微細胞，內含細胞質、隨機分布的核糖體與核物質股線；直徑約 175–250 nm；形狀上螺旋菌質體（Spiroplasma）為螺旋狀（helical/spiral），植物菌質體（phytoplasma）則為多形性（pleomorphic）。",
-        "步驟三（繁殖、菌落與抗生素反應）：以二分裂（Binary fission）繁殖；菌落呈「油煎蛋狀（fried egg）」及／或衛星菌落（satellite colonies）；對青黴素（penicillin）有抗性，但對四環黴素（tetracycline）、氯黴素（chloramphenicol）、紅黴素（erythromycin）及其他抗生素敏感。"
+        "**軟壁菌門柔膜菌綱五目分類（p.1）**：**`Acholeplasmatales`**（`Acholeplasma`, **`'Ca. Phytoplasma'`**＝蟲媒植物病原）、`Anaeroplasmatales`（`Anaeroplasma`, `Asteroleplasma`）、**`Entomoplasmatales`**（`Entomoplasma`, `Mesoplasma`, **`Spiroplasma`**＝節肢動物寄生菌＋部分植物病原）、`Haloplasmatales`（`Haloplasma`）、`Mycoplasmatales`（`'Ca. Hepatoplasma'`, `Mycoplasma`, `Ureaplasma`）。",
+        "**形態與超微構造（p.1a–2a）**：無真正細胞壁（Lack a true cell wall）、直徑 **`175–250 nm`**、內含細胞質／隨機核糖體／核物質股線；電顯下 **`Spiroplasma` 呈螺旋狀（helical/spiral）**、**`Ca. Phytoplasma` 呈多形性（pleomorphic）**。",
+        "**繁殖、菌落與抗生素敏感譜（p.2b）**：採**二分裂（Binary fission）**；固體培養基呈**油煎蛋狀（fried egg）**與／或**衛星菌落（satellite colonies）**；**對青黴素（penicillin）具抗性**，對**四環黴素（tetracycline）、氯黴素（chloramphenicol）、紅黴素（erythromycin）**敏感。"
       ],
-      "exam_trap": "兩個最愛考的陷阱：① 屬於柔膜菌綱的 `Ca. Phytoplasma` 與 `Spiroplasma` 是「沒有真正細胞壁」的，所以形態是多形性或螺旋狀，**不是**有細胞壁的桿狀菌；② 抗生素反應要記成「**對青黴素有抗性（resistant to penicillin）**、對四環黴素／氯黴素／紅黴素敏感」，不要記反！另外菌落是「油煎蛋狀」。",
+      "comparison_table": {
+        "headers": ["比較項目", "`'Candidatus Phytoplasma'`（植物菌質體）", "`Spiroplasma`（螺旋菌質體）"],
+        "rows": [
+          ["**隸屬目／科**", "`Acholeplasmatales` / `Acholeplasmataceae`", "`Entomoplasmatales` / `Spiroplasmataceae`"],
+          ["**細胞形態與細胞壁**", "**多形性（Pleomorphic）**；**無真正細胞壁**", "**螺旋狀（Helical / spiral）**；**無真正細胞壁**"],
+          ["**人工培養與菌落**", "無法人工培養（冠 `Candidatus`）", "可於強化培養基培養；呈**油煎蛋／衛星菌落**"],
+          ["**抗生素反應**", "**抗青黴素**；對**四環黴素／氯黴素／紅黴素**敏感", "**抗青黴素**；對**四環黴素／氯黴素／紅黴素**敏感"]
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/images/細菌/ch02_p01a.webp",
+          "page": "p.1",
+          "caption": "電顯對比：多形性無細胞壁之 Ca. Phytoplasma（左）vs. 典型螺旋狀之 Spiroplasma（右）。"
+        },
+        {
+          "src": "assets/images/細菌/ch02_p02b.webp",
+          "page": "p.2",
+          "caption": "柔膜菌綱經典「油煎蛋狀（fried egg）」與衛星菌落外觀，及青黴素抗性／四環黴素敏感特性。"
+        }
+      ],
+      "exam_trap": "⚠️ 考點／防雷：① 為什麼柔膜菌綱對**青黴素（Penicillin）有抗性**？因為青黴素作用標的為**肽聚醣細胞壁**，而 Mollicutes **缺乏真正細胞壁**！② 別把兩個植物病原屬的目名搞混：**`Phytoplasma` 在 `Acholeplasmatales`**，**`Spiroplasma` 在 `Entomoplasmatales`**！",
       "key_terms": [
-        "Tenericutes / Mollicutes (軟壁菌門／柔膜菌綱)",
-        "175-250 nm",
-        "Lack a true cell wall (無真正細胞壁)",
-        "Fried egg colonies (油煎蛋菌落)",
-        "Resistant to penicillin (青黴素抗性)"
+        "Tenericutes / Mollicutes",
+        "175–250 nm / 無細胞壁",
+        "Pleomorphic vs. Helical",
+        "Fried egg colonies",
+        "抗 Penicillin / 敏 Tetracycline"
       ]
     },
     {
       "id": "ch02_c02",
       "type": "concept",
-      "title": "植物菌質體 16S rDNA RFLP 分群（33 群＞100 亞群）、iPhyClassifier 與昆蟲循環增殖型傳播週期",
+      "title": "菌質體 16S rDNA RFLP 分群（33 群・>100 亞群）、iPhyClassifier 與蟲媒傳播週期",
       "slide_range": "p.3-p.4",
       "page_ref": "第 3-4 頁",
-      "intuition": "菌質體養不出來，就靠 16S rDNA 的「限制酶指紋」幫它分群；到了蟲媒階段，菌質體不只是搭便車，而是在葉蟬體內先潛伏、增殖再跑到唾液腺，下一口才打進健康植株的韌皮部！",
+      "intuition": "無法培養的菌質體靠 **`1.25 kb` 16S rRNA 基因 × `17` 種限制酶 RFLP** 劃分為 **`33` 群／`>100` 亞群**（危害 `>700` 種植物）；在葉蟬體內須經歷**潛伏期與增殖**，屬**循環、持續、增殖型**。",
       "logic_chain": [
-        "步驟一（RFLP 分群標準）：植物菌質體（Phytoplasma，植物菌質體）依 1.25 kb 的 16S rRNA 基因片段，以一組 17 種限制酶進行 RFLP 分析（Lee et al., 1993, 1998）分成群（groups）與亞群（subgroups）；目前有 33 個 16S rRNA 群與超過 100 個亞群（Zhao and Davis, 2016），並與超過 700 種植物的危害有關。",
-        "步驟二（RFLP 原理與線上分類工具）：PCR 以引子 F、R 擴增 16S rDNA 基因片段後，用限制酶（投影片示意為 EcoRI）切割；不同細菌（Bacteria 1、2、3）因切位數目與位置不同，在電泳膠片上得到不同的片段條帶型式。線上工具 iPhyClassifier 提供「Candidatus Phytoplasma 種的歸屬」、「依相似度係數做 16Sr 群／亞群分類」、「RFLP 相似度係數表」、「虛擬膠片分析」與「RFLP 圖譜比較」。",
-        "步驟三（昆蟲傳播週期：循環、持續、增殖型）：循環示意圖依序為「獲毒取食（Acquisition feeding，從病株韌皮部吸入）→ 受感染的葉蟬（含唾液腺）→ 潛伏期（Latency period）與蟲體內增殖（Multiplication）→ 具傳染力的葉蟬 → 接種取食（Inoculation feeding）打入健康植株韌皮部細胞 → 植物內增殖成為病株」，總結為 circulative, persistent, and propagative。"
+        "**RFLP 分群規格（p.3a）**：以 **`1.25 kb` 16S rRNA 基因片段**經一組 **`17` 種限制酶**做 **RFLP** 分析（Lee et al., 1993, 1998）➔ 目前劃分為 **`33` 個 16Sr 群**、**`>100` 個亞群**（Zhao & Davis, 2016），相關受害植物 **`>700` 種**。",
+        "**RFLP 原理與 `iPhyClassifier` 工具（p.3b–4a）**：`PCR 擴增 16S rDNA（Primer F/R）` ➔ `限制酶（如 EcoRI）切割不同切位` ➔ `電泳呈現專一條帶指紋`；線上工具 **`iPhyClassifier`** 可執行種歸屬（`Ca. Phytoplasma`）、16Sr 群／亞群判定、相似度係數計算、**虛擬膠片（Virtual gel）**與 RFLP 圖譜比對。",
+        "**葉蟬循環增殖週期鏈（p.4b, Oshima et al. 2011 轉錄）**：`病株韌皮部 ➔ 獲毒取食（Acquisition feeding） ➔ 受感染葉蟬（Infected leafhopper） ➔ 潛伏期（Latency period）＋體內增殖（Multiplication）抵唾腺（Salivary gland） ➔ 具傳染力葉蟬（Infectious leafhopper） ➔ 接種取食（Inoculation feeding）注入健康株 Phloem cell ➔ 植物內增殖成病株`。"
       ],
-      "exam_trap": "數字與名詞必考：① 分群依據是 **1.25 kb 的 16S rRNA 基因片段、17 種限制酶 RFLP**；② 目前是 **33 個群、超過 100 個亞群、與超過 700 種植物受害有關**；③ 傳播方式要完整背成 **circulative（循環型）、persistent（持續型）、propagative（增殖型）**，且蟲體有「潛伏期（latency period）」，千萬不要寫成口針攜帶的非持續型！",
+      "images": [
+        {
+          "src": "assets/images/細菌/ch02_p03b.webp",
+          "page": "p.3",
+          "caption": "16S rDNA RFLP 分型原理：以 F/R 引子擴增後經 EcoRI 切割，三種細菌因切位差異於電泳產生不同條帶型式。"
+        },
+        {
+          "src": "assets/images/細菌/ch02_p04a.webp",
+          "page": "p.4",
+          "caption": "線上分類平台 iPhyClassifier 介面：提供 16Sr 群／亞群判定、相似度係數表與虛擬電泳膠片分析。"
+        },
+        {
+          "src": "assets/images/細菌/ch02_p04b.webp",
+          "page": "p.4",
+          "caption": "菌質體蟲媒傳播循環（Oshima et al., 2011）：獲毒取食 ➔ 潛伏期與增殖抵唾腺 ➔ 接種取食（Circulative, persistent, propagative）。"
+        }
+      ],
+      "exam_trap": "⚠️ 考點／防雷：數字必背四連發：**`1.25 kb` 16S rRNA 片段**、**`17` 種限制酶**、**`33` 群／`>100` 亞群**、**`>700` 種植物**！且蟲媒傳播必含**潛伏期（Latency period）與蟲體內增殖**（對照 `Xylella` 沒有潛伏增殖也無經齡期）。",
       "key_terms": [
-        "16S rRNA RFLP (1.25 kb, 17 種限制酶)",
-        "33 groups / >100 subgroups",
-        ">700 plant species",
-        "iPhyClassifier (線上分類工具)",
-        "Latency period (潛伏期)"
+        "1.25 kb 16S rRNA / 17 限制酶 RFLP",
+        "33 群 / >100 亞群 / >700 植物",
+        "iPhyClassifier (虛擬膠片)",
+        "Acquisition ➔ Latency/Multiplication ➔ Inoculation"
       ]
     },
     {
       "id": "ch02_c03",
       "type": "concept",
-      "title": "菌質體媒介昆蟲科別、宿主範圍依媒介而定、演化模型與菟絲子傳播、感染植株生理改變",
+      "title": "菌質體媒介昆蟲、宿主範圍依媒介而定、演化模型、菟絲子傳播與病株生理劇變",
       "slide_range": "p.5-p.6",
       "page_ref": "第 5-6 頁",
-      "intuition": "菌質體的宿主範圍常由「它搭上哪種蟲」決定：多食性的蟲能把菌質體帶到新植物，開出新的生態區位；而一旦住進韌皮部，病株的糖分、色素、蛋白與荷爾蒙都被它搞亂！",
+      "intuition": "菌質體的**寄主範圍常由媒介昆蟲決定（Vector-dependent）**，靠**多食性媒介**開拓新植物生態區位（亦能藉**菟絲子吸器**跨株傳播），定殖後全面打亂植株糖分、色素、蛋白與荷爾蒙平衡。",
       "logic_chain": [
-        "步驟一（媒介昆蟲與宿主範圍）：傳播菌質體的昆蟲科別包括葉蟬科（Cicadellidae，leafhoppers）、Fulgoridae（planthoppers）與木蝨科（Psyllidae，jumping plant lice；psyllids），「還有更多」；重點是「菌質體的宿主範圍常常取決於媒介（vector-dependent）」。",
-        "步驟二（Lee et al., 1998 菌質體演化模型）：共享相同媒介昆蟲及／或植物寄主的菌質體群（Plant species 1–4）之間彼此互通；透過多食性（polyphagous）媒介昆蟲，菌質體可進入非寄主植物（Species 5、6、8），形成「新的生態區位（New ecological niche）」——由新的媒介昆蟲傳播，或由未知媒介／營養繁殖（vegetative propagation）傳播；若為單食性或寡食性（monophagous or oligophagous）媒介昆蟲則限於特定植物（Species 7）。",
-        "步驟三（菟絲子傳播圖示與感染植株的生理變化）：投影片以圖示呈現菟絲子（dodder）以吸器（haustorium）連通植物韌皮部，病原（pathogen）藉此在植物間移動。感染植株的韌皮部、根與葉中碳水化合物濃度與健康植株不同；光合色素與可溶性蛋白濃度下降；荷爾蒙平衡與胺基酸運輸改變。"
+        "**三大代表媒介科與寄主決定律（p.5a）**：主要媒介為**葉蟬科（`Cicadellidae`, leafhoppers）**、**蠟蟬／飛蝨類（`Fulgoridae`, planthoppers）**、**木蝨科（`Psyllidae`, psyllids）**等；核心原則＝**寄主範圍往往取決於媒介昆蟲（host range is often vector-dependent）**。",
+        "**菌質體演化模型轉錄（p.5b, Lee et al. 1998）**：共享媒介或寄主的菌質體群在 `Plant Species 1–4` 間交流 ➔ 經**多食性媒介（Polyphagous insect vectors）**傳入非寄主植物（`Species 5, 6, 8`）開闢**新生態區位（New ecological niche**，後續可由新媒介、未知媒介或**營養繁殖**接手傳播）➔ 反之**單食／寡食性媒介（Monophagous / oligophagous）**則侷限於特定植物（`Species 7`）。",
+        "**菟絲子傳播與病株生理變化（p.6a–6b）**：**菟絲子（Dodder）**藉**吸器（Haustorium）**直連兩株植物之 **Phloem** 傳遞病原；感染植株發生三大生理劇變：① 韌皮部、根、葉**碳水化合物濃度異常**；② **光合色素與可溶性蛋白濃度下降**；③ **荷爾蒙平衡與胺基酸運輸改變**。"
       ],
-      "exam_trap": "別混淆：① 媒介昆蟲三大科要會寫——**葉蟬科（Cicadellidae）、Fulgoridae（飛蝨類 planthoppers）、木蝨科（Psyllidae）**；② 投影片重點句「**宿主範圍常取決於媒介（host range is often vector-dependent）**」；③ 感染後的植株變化是「**碳水化合物濃度不同、光合色素與可溶性蛋白下降、荷爾蒙平衡與胺基酸運輸改變**」，不是『純粹營養缺乏』！",
+      "images": [
+        {
+          "src": "assets/images/細菌/ch02_p05b.webp",
+          "page": "p.5",
+          "caption": "菌質體演化模型（Lee et al., 1998）：多食性媒介將菌質體帶入非寄主植物建立新生態區位，對比單／寡食性媒介之侷限。"
+        },
+        {
+          "src": "assets/images/細菌/ch02_p06a.webp",
+          "page": "p.6",
+          "caption": "菟絲子（Dodder）以吸器（Haustorium）連通相鄰植物韌皮部篩管進行菌質體傳播之示意與實景。"
+        }
+      ],
+      "exam_trap": "⚠️ 考點／防雷：① 申論關鍵句：**「Phytoplasma host range is often vector-dependent」**（多食性媒介擴張生態區位、單／寡食性媒介鎖定特定寄主）！② 非蟲媒植物間傳播橋樑：**菟絲子（Dodder）吸器連通韌皮部**與**營養繁殖（Vegetative propagation）**！③ 感染後光合色素與可溶性蛋白皆**下降**、碳水化合物／荷爾蒙／胺基酸運輸全數失衡。",
       "key_terms": [
         "Cicadellidae / Fulgoridae / Psyllidae",
-        "Vector-dependent host range (宿主範圍依媒介而定)",
-        "Polyphagous vector (多食性媒介)",
-        "Dodder / haustorium (菟絲子／吸器)",
-        "Carbohydrate / hormone balance changes (糖分與荷爾蒙失衡)"
+        "Vector-dependent host range",
+        "Polyphagous vs. Monophagous vectors",
+        "Dodder haustorium (菟絲子吸器)",
+        "色素／可溶性蛋白↓・荷爾蒙失衡"
       ]
     },
     {
       "id": "ch02_s01",
       "type": "summary",
-      "title": "階段小歸納：柔膜菌綱基本特徵、RFLP 分群與蟲媒傳播重點對照",
+      "title": "階段小歸納：柔膜菌綱特徵、RFLP 分群與媒介演化總表",
       "slide_range": "p.1-p.6",
       "page_ref": "第 1-6 頁",
-      "takeaway": "先認定它是「沒細胞壁、對青黴素有抗性的柔膜菌」，再用「16S rDNA RFLP 分群」識別身分，最後用「循環＋持續＋增殖的蟲媒傳播＋媒介決定宿主範圍」解釋它怎麼擴散。",
+      "takeaway": "鎖定「**無細胞壁抗青黴素 ➔ 1.25 kb × 17 酶 RFLP（33 群）➔ 循環增殖＋媒介決定寄主範圍**」三大支柱。",
       "comparison_table": {
-        "headers": [
-          "主題",
-          "關鍵事實",
-          "對照／延伸",
-          "名師必考關鍵"
-        ],
+        "headers": ["面向", "關鍵數據／名詞", "核心機制與考點"],
         "rows": [
-          [
-            "分類與形態",
-            "軟壁菌門柔膜菌綱；無真正細胞壁；175-250 nm",
-            "Spiroplasma 螺旋狀；phytoplasma 多形性",
-            "油煎蛋菌落；對青黴素抗性，對四環黴素／氯黴素／紅黴素敏感"
-          ],
-          [
-            "分群方法",
-            "1.25 kb 16S rRNA 基因 + 17 種限制酶 RFLP",
-            "33 群、>100 亞群；與 >700 種植物受害有關",
-            "iPhyClassifier 做歸屬、群／亞群、虛擬膠片與 RFLP 比較"
-          ],
-          [
-            "蟲媒傳播",
-            "葉蟬科、Fulgoridae、木蝨科等；循環、持續、增殖型（含潛伏期）",
-            "宿主範圍常由媒介決定；菟絲子亦可作為連通韌皮部的圖示途徑",
-            "對照 Part 6：Xylella 為非循環型前腸攜帶，與菌質體不同"
-          ],
-          [
-            "感染後生理變化",
-            "碳水化合物濃度改變、色素與可溶性蛋白下降",
-            "荷爾蒙平衡與胺基酸運輸改變",
-            "為後面症狀與致病機制（效應蛋白）鋪路"
-          ]
+          ["**柔膜菌綱特徵**", "無細胞壁、`175–250 nm`、油煎蛋菌落", "**抗青黴素**；敏四環黴素／氯黴素／紅黴素；`Phytoplasma` 多形性、`Spiroplasma` 螺旋狀"],
+          ["**分子分群**", "`1.25 kb` 16S rRNA ＋ `17` 限制酶 RFLP", "**`33` 群、`>100` 亞群、`>700` 種受害植物**；線上以 **`iPhyClassifier`** 虛擬膠片判別"],
+          ["**蟲媒與演化**", "葉蟬／飛蝨／木蝨；循環持續增殖（含潛伏期）", "**寄主範圍依媒介而定**；多食性媒介開拓新區位；可經**菟絲子吸器**或營養繁殖傳播"],
+          ["**病株生理**", "碳水化合物異常、荷爾蒙與胺基酸運輸改變", "光合色素與可溶性蛋白**雙降**"]
         ]
       }
     },
     {
       "id": "ch02_c04",
       "type": "concept",
-      "title": "菌質體病徵總覽：綠化、葉化、叢枝、大芽病與天狗巢（Tengu-su）",
+      "title": "菌質體典型病徵辨識：綠化、葉化、叢枝、大芽病與天狗巢（Tengu-su）",
       "slide_range": "p.7-p.9",
       "page_ref": "第 7-9 頁",
-      "intuition": "看病徵口訣：花該紅不紅變成綠（綠化）、花長成葉子（葉化）、一點長出一大叢小枝（叢枝），再加上日本天狗巢 Tengu-su——而且同一株植物還可能同時出現好幾種病徵！",
+      "intuition": "菌質體把植物花果變形得面目全非：**花變綠（Virescence）、花變葉（Phyllody）、單點爆叢枝（Witches' broom / 天狗巢）、花萼腫大（Big bud）**，且**同一株植物常同時出現多種病徵**。",
       "logic_chain": [
-        "步驟一（五大病徵定義）：① Virescence（綠化）：植物部位出現異常顏色（綠色）；② Phyllody（葉化）：花器官異常發育成葉片；③ Witches' broom（叢枝／掃帚病）：由單一點異常長出一團枝條；④ Big bud（大芽）症狀：花萼增大而輪生器官敗育；⑤ 另有萎凋（wilting）、矮化（stunting）與黃化（yellowing）。",
-        "步驟二（天狗巢 Tengu-su / free branching）：自由分枝、枝條增生的 Tengu-su（天狗巢）症狀，名稱來自日本傳說中長鼻子的天狗（tengu）在巢中的畫作（Utagawa Kunimaru，1811–1817）；典型寄主為泡桐（Paulownia）與桑（Mulberry）。",
-        "步驟三（實例與多病徵並存）：綠化實例為繡球花（Hydrangea）與美國石竹（Dianthus barbatus）；葉化實例為翠菊（Callistephus）、桑（Morus）與美國石竹；同一株植物上可同時觀察到多種病徵類型（Multiple symptom types could be observed on the same plant）。"
+        "**五大核心病徵與實例（p.7a–8b）**：**綠化（Virescence）**＝部位異常變綠（繡球花 `Hydrangea`、美國石竹 `Dianthus barbatus`）；**葉化（Phyllody）**＝花器官發育成葉片（翠菊 `Callistephus`、桑 `Morus`、美國石竹）；**叢枝（Witches' broom）**＝單點異常長出一團枝條；**大芽（Big bud）**＝花萼增大、輪生器官敗育；另伴隨萎凋、矮化、黃化。",
+        "**天狗巢（Tengu-su, p.7b）**：即自由分枝／叢枝增生病徵，典出歌川國丸（1811–1817）繪日本長鼻天狗築巢畫作；經典寄主為**泡桐（Paulownia）**與**桑（Mulberry）**。",
+        "**多病徵並存現象（p.9a）**：**同一株植物上可同時出現多種病徵類型**（Multiple symptom types could be observed on the same plant，如同時見叢枝、綠化、葉化與黃化）。"
       ],
-      "exam_trap": "病徵名詞最容易配錯：**Virescence＝花色「異常變綠」；Phyllody＝花器官「長成葉片」；Witches' broom＝單點長出「一叢枝條」；Big bud＝花萼增大、輪生器官敗育**。Tengu-su 其實是叢枝（free branching／shoot proliferation）的日文俗稱，寄主有泡桐與桑；另外要記得「同一株植物可出現多種病徵」！",
+      "comparison_table": {
+        "headers": ["病徵英文（中文）", "精準形態定義", "講義代表寄主實例"],
+        "rows": [
+          ["**Virescence（綠化）**", "植物花部等呈現**異常綠色**", "繡球花（`Hydrangea`）、美國石竹（`Dianthus barbatus`）"],
+          ["**Phyllody（葉化）**", "花器官異常發育轉變成**葉片構造**", "翠菊（`Callistephus`）、桑（`Morus`）、美國石竹"],
+          ["**Witches' broom / Tengu-su（叢枝／天狗巢）**", "單一節點爆長一團自由分枝（shoot proliferation）", "**泡桐（Paulownia）**、**桑（Mulberry）**"],
+          ["**Big bud（大芽病）**", "**花萼異常增大（enlarged calyces）**且花輪器官敗育", "番茄／茄科等多種作物（常伴隨黃化、矮化、萎凋）"]
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/images/細菌/ch02_p07a.webp",
+          "page": "p.7",
+          "caption": "菌質體五大病徵定義與田間實例（綠化、葉化、叢枝、大芽與萎凋黃化）。"
+        },
+        {
+          "src": "assets/images/細菌/ch02_p07b.webp",
+          "page": "p.7",
+          "caption": "天狗巢（Tengu-su）由來（歌川國丸畫作）與泡桐（Paulownia）、桑（Mulberry）典型叢枝實景。"
+        },
+        {
+          "src": "assets/images/細菌/ch02_p08a.webp",
+          "page": "p.8",
+          "caption": "綠化（Virescence）病徵實照：繡球花（Hydrangea）與美國石竹（Dianthus barbatus）花瓣轉綠。"
+        },
+        {
+          "src": "assets/images/細菌/ch02_p08b.webp",
+          "page": "p.8",
+          "caption": "葉化（Phyllody）病徵實照：翠菊（Callistephus）、桑（Morus）與美國石竹花器葉片化。"
+        },
+        {
+          "src": "assets/images/細菌/ch02_p09a.webp",
+          "page": "p.9",
+          "caption": "同一株染病植物上同時呈現多種菌質體病徵（Multiple symptom types）。"
+        }
+      ],
+      "exam_trap": "⚠️ 考點／防雷：四個英文名詞定義絕勿對調：**Virescence＝花色變綠**；**Phyllody＝花變葉片**；**Witches' broom / Tengu-su＝單點叢枝**（泡桐、桑）；**Big bud＝花萼腫大＋輪生器官敗育**！且同一株植物可同時表現多種病徵。",
       "key_terms": [
         "Virescence (綠化)",
         "Phyllody (葉化)",
-        "Witches' broom (叢枝)",
-        "Big bud (大芽)",
-        "Tengu-su (天狗巢)"
+        "Witches' broom / Tengu-su (天狗巢)",
+        "Big bud (大芽)"
       ]
     },
     {
       "id": "ch02_c05",
       "type": "concept",
-      "title": "菌質體如何致病：光合產物運輸受阻與效應蛋白（Sec 系統分泌、TENGU、SAP11 與 JA 路徑）",
+      "title": "菌質體致病機制：篩管胞內 SecA 分泌效應蛋白（免 TTSS）、TENGU 與 SAP11-JA 軸",
       "slide_range": "p.9-p.11",
       "page_ref": "第 9-11 頁",
-      "intuition": "住在篩管細胞「裡面」的菌質體不需要第三型分泌系統打針，它只要用一般的 SecA 通道把效應蛋白（effector）丟出去，就能搞亂植物荷爾蒙：TENGU 讓植物叢枝矮化，SAP11 則壓低茉莉酸（JA）讓蟲寶寶更多、更利傳播！",
+      "intuition": "菌質體住在**活篩管細胞質內**故**不需要 TTSS**，改用 **`SecA` 系統**分泌小效應蛋白經**原生質絲（SEL）**遠端擴散：**`TENGU`** 抑生長素與 JA 誘發叢枝矮化，**`SAP11`** 破壞 **`CIN-TCP`** 壓低 **`LOX2`/JA** 讓媒介葉蟬狂生子代！",
       "logic_chain": [
-        "步驟一（兩大致病假設）：① 感染植株的光合產物運輸受阻（impaired translocation of photosynthates）——源葉中碳水化合物含量高、光合作用速率降低；② 菌質體會產生效應蛋白（effectors）。",
-        "步驟二（為何不需要 TTSS）：大多數棲息於質外體（apoplast）的細菌病原（Pseudomonas、Ralstonia、Xanthomonas）演化出第三型分泌系統（TTSS）把毒力蛋白（效應蛋白）送進宿主細胞；而菌質體與螺旋菌質體住在活篩管細胞的細胞質內（reside intracellularly），不需要 TTSS，其效應蛋白可能經一般的 SecA 依賴型蛋白質轉位系統（general SecA-dependent protein translocation system）分泌。效應蛋白可調控宿主細胞過程，協助病原感染。",
-        "步驟三（TENGU 與 SAP11 兩大效應蛋白）：① TENGU（tengu-su inducer）是菌質體分泌的小分子蛋白，單一毒力因子即可誘發叢枝（witches' broom）與矮化（dwarfism），被推測同時抑制生長素（auxin）與茉莉酸（JA）相關路徑而影響植物發育；② SAP11（aster yellows–witches' broom, AY-WB 菌質體）可促進媒介昆蟲子代的產生、提高 AY-WB 被傳播的機會：SAP11 使 CIN-TCP 轉錄因子不穩定，導致 JA 合成下調（受傷時感染植株產生較少 JA），昆蟲子代增加。茉莉酸（JA）路徑調控對非生物逆境、昆蟲草食與壞死營養型真菌防禦、白粉病等活體營養型病原的反應，也調控發育過程。"
+        "**兩大致病機轉（p.9b）**：① **光合產物運輸受阻**（源葉高糖堆積、光合速率下降）；② **分泌效應蛋白（Effectors）**調控宿主發育與防禦。",
+        "**免 TTSS 與原生質絲擴散轉錄（p.10a–10b, Sugio et al. 2014）**：質外體病原（`Pseudomonas`, `Ralstonia`, `Xanthomonas`）需靠 **TTSS（第三型分泌系統）**將效應蛋白注入細胞 ➔ 反之菌質體與螺旋菌質體已居於活篩管**細胞質內（intracellularly）**，故**不需 TTSS**，直接經一般 **`SecA` 依賴型蛋白質轉位系統**釋出 ➔ 圖示小分子效應蛋白穿過 **Plasmodesmata（篩管➔伴細胞 `SEL > 67 kDa`；伴細胞➔韌皮薄壁 `10 < SEL < 50 kDa`）**並隨篩管流直達頂芽與根尖分生組織（sink）。",
+        "**`TENGU` 致病鏈（p.11a）**：單一分泌小蛋白 **TENGU（tengu-su inducer，轉基因圖 B `35S::PAM765` 獨立重現 `OY-infected` 病徵）** ➔ 同時抑制 **Auxin（生長素）** 與 **Jasmonic acid（JA）** 路徑 ➔ 單獨誘發 **叢枝（Witches' broom）與矮化（Dwarfism）**。",
+        "**`SAP11` 操控蟲媒繁殖鏈（p.11b, 9 步圖解轉錄）**：`AY-WB 菌質體於篩管分泌 SAP11` ➔ `穿細胞入葉肉細胞核（Nucleus）` ➔ `破壞 CIN-TCP 轉錄因子` ➔ `下調 LOX2 表現致受傷時 JA 合成大減` ➔ `抑制抗蟲防禦（JA 原司抗食草昆蟲、壞死性真菌與白粉病）` ➔ `葉蟬產卵與若蟲孵化數暴增，放大 AY-WB 傳播`。"
       ],
-      "exam_trap": "效應蛋白必考三點：① 為什麼菌質體不需要 **TTSS（第三型分泌系統）**？因為它住在**活篩管細胞的細胞質內**（細胞內寄生），效應蛋白可能經一般的 **SecA 依賴型蛋白質轉位系統**分泌；② **TENGU＝叢枝＋矮化**，抑制 **auxin 與 JA** 路徑；③ **SAP11＝破壞 CIN-TCP 轉錄因子 → JA 合成下降 → 昆蟲子代增加**（對菌質體傳播有利）。別把 TENGU 與 SAP11 的功能對調！",
+      "comparison_table": {
+        "headers": ["比較對象／效應蛋白", "分泌系統／棲位", "分子標的與荷爾蒙路徑", "最終表型與生態效應"],
+        "rows": [
+          ["**質外體細菌（`Pseudomonas/Ralstonia/Xanthomonas`）**", "**TTSS（第三型分泌系統）**／質外體", "穿透細胞壁膜注射多樣效應蛋白", "壓制植物免疫、造成壞死或萎凋"],
+          ["**菌質體 `TENGU`（`35S::PAM765`）**", "**`SecA` 系統（無 TTSS）**／篩管胞內", "同時抑制 **Auxin（生長素）與 JA** 相關路徑", "單一因子即可誘發**叢枝（Witches' broom）＋矮化**"],
+          ["**菌質體 `SAP11`（AY-WB）**", "**`SecA` 系統（無 TTSS）**／篩管胞內", "入核破壞 **`CIN-TCP`** 轉錄因子 ➔ 下調 **`LOX2` / JA 合成**", "降低植株防蟲力 ➔ **媒介葉蟬子代數暴增、助傳播**"]
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/images/細菌/ch02_p10b.webp",
+          "page": "p.10",
+          "caption": "菌質體效應蛋白體內運輸（Sugio et al., 2014）：經原生質絲（SEL > 67 kDa / 10–50 kDa）擴散至伴細胞與薄壁細胞，並隨篩管運往頂芽／根尖。"
+        },
+        {
+          "src": "assets/images/細菌/ch02_p11a.webp",
+          "page": "p.11",
+          "caption": "TENGU 單一毒力因子驗證：轉基因表現 35S::PAM765（右 B）直接重現 OY 菌質體感染（左 A）之矮化與叢枝病徵。"
+        },
+        {
+          "src": "assets/images/細菌/ch02_p11b.webp",
+          "page": "p.11",
+          "caption": "SAP11 九步分子生態循環：分泌入葉肉細胞核破壞 TCP ➔ 下調 LOX2/JA ➔ 提升葉蟬產卵孵化與若蟲獲毒率。"
+        }
+      ],
+      "exam_trap": "⚠️ 考點／防雷：① **為何菌質體不需 TTSS？**因為住在活篩管**細胞質內**，改用 **`SecA` 依賴轉位系統**分泌效應蛋白！② **`TENGU` vs. `SAP11` 切勿對調**：**`TENGU`**＝叢枝＋矮化（抑 Auxin & JA）；**`SAP11`**＝破壞 **`CIN-TCP`** ➔ **`LOX2`/JA 下降** ➔ 葉蟬子代增加！",
       "key_terms": [
-        "Impaired translocation of photosynthates",
-        "Effectors (效應蛋白)",
-        "SecA-dependent translocation (SecA 依賴轉位)",
-        "TENGU (witches' broom / dwarfism)",
-        "SAP11 / CIN-TCP / JA"
+        "SecA-dependent translocation (免 TTSS)",
+        "Plasmodesmata (SEL > 67 kDa)",
+        "TENGU / 35S::PAM765 (Auxin & JA↓)",
+        "SAP11 / CIN-TCP / LOX2 / JA↓"
       ]
     },
     {
       "id": "ch02_c06",
       "type": "concept",
-      "title": "菌質體為何要誘發症狀（五種可能解釋）與 0.86 Mb 縮減基因組（Ca. P. asteris OY 菌株）",
+      "title": "誘發症狀的五大演化目的與 0.86 Mb 極致縮減基因組（Ca. P. asteris OY）",
       "slide_range": "p.12",
       "page_ref": "第 12 頁",
-      "intuition": "病徵不是白白長的：新生嫩枝可以吸引昆蟲、花變葉能讓植物活更久，改變荷爾蒙與揮發物又能引蟲、壓制防禦；而這家伙只有 0.86 Mb 基因組，因為住在營養豐富的細胞裡，連必要基因都丟掉靠宿主養！",
+      "intuition": "菌質體把花變葉、爆長嫩枝絕非意外，而是為了**招引媒介、延後宿主死亡並壓制防禦**；其 **`0.86 Mb`** 迷你基因組（比 CLas `1.23 Mb` 更小）正體現高營養胞內寄生的**縮減式演化**。",
       "logic_chain": [
-        "步驟一（五種可能的誘發症狀目的）：① 綠化與叢枝：產生幼嫩營養組織可能吸引昆蟲媒介；② 葉化：使花發育逆轉，延長植物營養生長期並延後植物死亡；③ 干擾植物發育以降低或改變植物荷爾蒙（如茉莉酸 JA）的產生，這些荷爾蒙調控發育並在防禦訊號中扮演基本角色；④ 調控植物揮發物產生以吸引昆蟲媒介；⑤ 抑制防禦途徑，利於菌質體與昆蟲媒介的定殖。",
-        "步驟二（Ca. Phytoplasma asteris OY 菌株基因組）：基因組僅 0.86 Mb；為「營養豐富環境中的細胞內寄生菌」，因而發生「縮減式演化（Reductive evolution）」；缺乏過去被認為是自主複製細胞所必需的基因；具有負責從宿主細胞質吸收物質的轉運蛋白基因（transporter genes）。"
+        "**誘發病徵的五大演化目的（Why induce symptoms?）**：① **綠化與叢枝** ➔ 產生幼嫩營養組織吸引媒介昆蟲；② **葉化（Phyllody）** ➔ 逆轉開花以延長營養生長期、**延後植株死亡**；③ 干擾植物發育以改變／降低荷爾蒙（如 **JA**）；④ 調控**植物揮發物（volatiles）**吸引媒介昆蟲；⑤ **抑制宿主防禦途徑**，利於菌質體與媒介定殖。",
+        "**`Ca. Phytoplasma asteris` OY 菌株基因組特徵**：大小僅 **`0.86 Mb`**（營養豐富胞內寄生 ➔ **縮減式演化 Reductive evolution**）➔ 缺乏過去認為自主複製細胞所必需的多項基因 ➔ 保留大量**轉運蛋白基因（Transporter genes）**直接搶奪宿主細胞質養分。"
       ],
-      "exam_trap": "這頁是申論題寶庫：「Why induce symptoms on plants?」要能列出五個可能解釋（吸引昆蟲的幼嫩組織、葉化延後植物死亡、調控荷爾蒙如 JA、改變揮發物吸引昆蟲、抑制防禦）；基因組題要答出 **0.86 Mb、縮減式演化、缺乏自主複製所需基因、具宿主物質轉運蛋白**。注意與 Part 6 的 CLas 1.23 Mb 比較——菌質體基因組更小！",
+      "exam_trap": "⚠️ 考點／防雷：申論高頻題「Why induce symptoms on plants?」必答五大理由（嫩組織引蟲、葉化延壽、壓低 JA 荷爾蒙、改揮發物引蟲、抑防禦利定殖）；基因組大小別背混：**OY 菌質體 `0.86 Mb` < CLas `1.23 Mb`**！",
       "key_terms": [
-        "Why induce symptoms (誘發症狀的目的)",
-        "Attract insect vectors (吸引媒介昆蟲)",
+        "Why induce symptoms (五大演化目的)",
         "0.86 Mb genome (OY strain)",
         "Reductive evolution (縮減式演化)",
-        "Transporter genes (轉運蛋白基因)"
+        "Transporter genes"
       ]
     },
     {
       "id": "ch02_c07",
       "type": "concept",
-      "title": "菌質體診斷偵測七法、五大防治策略與一品紅分枝誘導菌質體（PoiBI）實例",
+      "title": "菌質體診斷六法、五大防治措施與一品紅分枝誘導菌質體（PoiBI）奇例",
       "slide_range": "p.13-p.14",
       "page_ref": "第 13-14 頁",
-      "intuition": "菌質體養不出來，診斷只好靠「看超薄切片、抗生素試探、ELISA、PCR、RFLP、qPCR」；防治則是乾淨種苗、抗病品種、控蟲、拔病株加四環黴素；而一品紅（聖誕紅）卻是靠菌質體才長得「分枝茂盛」的有趣例外！",
+      "intuition": "因無法純培養，診斷全靠**超薄切片、四環黴素試探、ELISA、PCR、RFLP、qPCR**；防治靠**健康種苗、抗病品種、控蟲、拔病株與四環黴素**；而聖誕節分枝茂盛的一品紅竟是靠 **`PoiBI`** 菌質體施法！",
       "logic_chain": [
-        "步驟一（診斷困難與偵測方法）：因菌質體無法培養（could not be cultured），診斷困難；可用的偵測方法包括：感染組織超薄切片觀察（electron microscopy 觀察）、使用抗生素（四環黴素 tetracycline）、酵素連結免疫吸附分析（ELISA）、聚合酶連鎖反應（PCR）、限制性片段長度多態性（RFLP）分析與即時定量 PCR（Quantitative PCR）。",
-        "步驟二（五大防治）：使用乾淨繁殖材料（clean propagation material）、抗病品種（resistant cultivars）、防治媒介昆蟲（control of vector insects）、栽培措施（移除病株，removal of diseased plants）、施用抗生素（四環黴素 tetracycline）。",
-        "步驟三（一品紅分枝誘導菌質體 PoiBI）：The poinsettia branch-induction phytoplasma (PoiBI)，投影片引用 Plant Health Progress 2000 評論標題 'Phytoplasma Casts a Magic Spell that Turns the Fair Poinsettia into a Christmas Showpiece'，圖示一品紅受感染後呈現分枝茂盛的株型（與未誘導的單枝株型對照）。"
+        "**無法培養之六大偵測診斷法（p.13a）**：① 感染組織**超薄切片電顯觀察**；② **抗生素反應試探（四環黴素 Tetracycline）**；③ **ELISA**；④ **PCR**；⑤ **RFLP 分析**；⑥ **Quantitative PCR（qPCR）**。",
+        "**五大綜合防治策略（p.13b）**：① 使用**乾淨繁殖材料（clean propagation material）**；② 選育**抗病品種（resistant cultivars）**；③ **防治媒介昆蟲**；④ 栽培清園（**移除病株**）；⑤ 施用抗生素（**四環黴素**）。",
+        "**正面園藝應用奇例——一品紅分枝誘導菌質體（`PoiBI`, p.14a）**：`The poinsettia branch-induction phytoplasma (PoiBI)` 感染一品紅後誘發自由分枝（圖示對照未感染單直高枝 vs. 感染後緊湊茂盛盆栽），將普通一品紅變成極具商業價值的聖誕節展示株。"
       ],
-      "exam_trap": "診斷與防治題要兩邊都背：診斷七項＝**超薄切片、抗生素（四環黴素）、ELISA、PCR、RFLP、qPCR**（因為不能培養所以沒有純培養法）；防治五項＝**乾淨繁殖材料、抗病品種、控制媒介昆蟲、移除病株、四環黴素**。PoiBI 的關鍵詞是 **poinsettia branch-induction（一品紅分枝誘導）**——菌質體讓一品紅變成聖誕節的分枝茂盛展示株。",
+      "comparison_table": {
+        "headers": ["實務面向", "完整項目清單（p.13–14）", "關鍵備註"],
+        "rows": [
+          ["**診斷與偵測（6 法）**", "超薄切片電顯、**四環黴素**反應、ELISA、PCR、RFLP、qPCR", "因無法人工培養，**絕無**傳統平板分離法"],
+          ["**田間防治（5 策）**", "乾淨繁殖材料、抗病品種、控媒介昆蟲、移除病株、**四環黴素**", "切斷無性營養繁殖與半翅目蟲媒雙重傳播鏈"],
+          ["**特殊正面利用**", "**`PoiBI`**（poinsettia branch-induction phytoplasma）", "利用菌質體分枝效應打造緊湊多枝的商業聖誕紅"]
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/images/細菌/ch02_p14a.webp",
+          "page": "p.14",
+          "caption": "一品紅分枝誘導菌質體（PoiBI）：感染株呈現緊湊茂盛分枝株型（右），對比健康未感染之高直少分枝株型（左）。"
+        }
+      ],
+      "exam_trap": "⚠️ 考點／防雷：① 菌質體診斷與防治均使用 **Tetracycline（四環黴素）**，千萬別寫 Penicillin（因無細胞壁天生抗青黴素）！② **`PoiBI`**（poinsettia branch-induction phytoplasma）是植物病原菌質體罕見的**商業園藝正面應用實例**。",
       "key_terms": [
-        "Not cultured (無法培養)",
-        "ELISA / PCR / RFLP / qPCR",
-        "Tetracycline (四環黴素)",
-        "Clean propagation material / removal of diseased plants",
-        "PoiBI (poinsettia branch-induction phytoplasma)"
+        "Ultrathin sections / ELISA / PCR / RFLP / qPCR",
+        "Tetracycline (診斷＋防治)",
+        "Clean propagation material / Removal of diseased plants",
+        "PoiBI (一品紅分枝誘導菌質體)"
       ]
     },
     {
       "id": "ch02_s02",
       "type": "summary",
-      "title": "階段小歸納：病徵、效應蛋白、誘發症狀目的與診斷防治總對照",
+      "title": "階段小歸納：菌質體病徵・效應蛋白・縮減基因組・診斷防治全景表",
       "slide_range": "p.7-p.14",
       "page_ref": "第 7-14 頁",
-      "takeaway": "從「病徵（綠化／葉化／叢枝／大芽／天狗巢）」到「效應蛋白（TENGU、SAP11 擾亂荷爾蒙）」再到「為何要誘發症狀」，最後落到「無法培養的診斷法與五大防治」，這條因果鏈就是菌質體申論題的完整答案骨架。",
+      "takeaway": "由「**病徵（綠化／葉化／叢枝／大芽）➔ SecA 分泌 TENGU & SAP11 抑 Auxin/JA ➔ 5 大引蟲延壽演化目的 ➔ 0.86 Mb 與四環黴素／分子診斷**」構成完整申論架構。",
       "comparison_table": {
-        "headers": [
-          "層次",
-          "核心內容",
-          "代表例子",
-          "名師必考關鍵"
-        ],
+        "headers": ["層次", "核心重點", "代表例／數值"],
         "rows": [
-          [
-            "病徵",
-            "Virescence、Phyllody、Witches' broom、Big bud、萎凋矮化黃化",
-            "繡球花綠化、翠菊與桑葉化、泡桐與桑天狗巢",
-            "同一株植物可同時出現多種病徵"
-          ],
-          [
-            "致病機制",
-            "光合產物運輸受阻；效應蛋白經 SecA 系統分泌（不需 TTSS）",
-            "TENGU：叢枝＋矮化（抑制 auxin/JA）；SAP11：破壞 CIN-TCP → JA↓ → 昆蟲子代↑",
-            "對照 Pseudomonas、Ralstonia、Xanthomonas 在質外體靠 TTSS 注射效應蛋白"
-          ],
-          [
-            "誘發症狀的目的",
-            "吸引媒介昆蟲、延長植株存活、擾亂荷爾蒙、改變揮發物、抑制防禦",
-            "叢枝／綠化＝幼嫩組織吸引蟲；葉化＝延後植物死亡",
-            "基因組 0.86 Mb（縮減式演化）也支持其依賴宿主養分的內寄生生活"
-          ],
-          [
-            "診斷與防治",
-            "診斷：超薄切片、四環黴素、ELISA、PCR、RFLP、qPCR；防治：乾淨材料、抗病品種、控蟲、移除病株、四環黴素",
-            "PoiBI 使一品紅分枝茂盛成為聖誕節展示株",
-            "因無法培養，診斷全靠顯微、免疫與分子方法"
-          ]
+          ["**五大病徵**", "Virescence、Phyllody、Witches' broom、Big bud、黃化矮化", "繡球花綠化、翠菊葉化、泡桐／桑天狗巢（同株可多徵並存）"],
+          ["**效應蛋白**", "篩管胞內經 **`SecA`** 分泌（**無 TTSS**），穿原生質絲（`SEL`）遠距作用", "**`TENGU`**（叢枝矮化，抑 Auxin/JA）；**`SAP11`**（毀 `CIN-TCP` ➔ `LOX2`/JA↓ ➔ 葉蟬子代↑）"],
+          ["**演化與基因組**", "嫩枝與揮發物引蟲、葉化延後死亡、抑防禦", "**`0.86 Mb`** 縮減式演化（缺自主複製基因、靠轉運蛋白吸宿主養分）"],
+          ["**診斷・防治・應用**", "切片／四環黴素／ELISA／PCR／RFLP／qPCR；乾淨種苗／抗病／控蟲／拔病株／四環黴素", "**`PoiBI`** 打造分枝茂盛的商業聖誕紅"]
         ]
       }
     }
@@ -240,74 +312,74 @@
     {
       "from": "ch02_c01",
       "to": "ch02_c02",
-      "relation": "分類後再以 RFLP 分群",
-      "teacher_note": "先確認菌質體屬於無細胞壁的柔膜菌綱，因為無法人工培養，才改用 16S rRNA 基因的 RFLP 分析把它分成 33 群、超過 100 個亞群。"
+      "relation": "無法培養故改以 16S RFLP 分群",
+      "teacher_note": "無細胞壁柔膜菌綱中的菌質體無法培養，故採 **`1.25 kb` 16S rRNA × `17` 限制酶 RFLP** 劃分 `33` 群／`>100` 亞群。"
     },
     {
       "from": "ch02_c02",
       "to": "ch02_c03",
-      "relation": "循環增殖傳播決定宿主範圍",
-      "teacher_note": "菌質體在葉蟬等媒介體內潛伏增殖後再傳到新寄主，所以它能侵染哪些植物，常常取決於它搭上哪一種媒介昆蟲。"
+      "relation": "循環增殖傳播決定寄主範圍",
+      "teacher_note": "在葉蟬等媒介體內潛伏增殖的特性，使菌質體**寄主範圍高度依賴媒介食性**（多食性媒介開拓新區位）。"
     },
     {
       "from": "ch02_c03",
       "to": "ch02_c04",
-      "relation": "韌皮部生理失衡表現為病徵",
-      "teacher_note": "感染後碳水化合物、色素、蛋白與荷爾蒙平衡改變，外觀就出現綠化、葉化、叢枝、大芽與萎凋矮化黃化等病徵。"
+      "relation": "生理與荷爾蒙失衡浮現典型病徵",
+      "teacher_note": "碳水化合物、色素、蛋白與荷爾蒙失調，外觀呈現綠化、葉化、叢枝（天狗巢）與大芽等變態發育。"
     },
     {
       "from": "ch02_c04",
       "to": "ch02_c05",
-      "relation": "病徵源於效應蛋白擾亂荷爾蒙",
-      "teacher_note": "典型的天狗巢叢枝與矮化其實是 TENGU 效應蛋白抑制 auxin 與 JA 相關路徑的結果，病徵與致病因子直接對應。"
+      "relation": "效應蛋白直接驅動發育病徵",
+      "teacher_note": "單一效應蛋白 **`TENGU`** 抑制生長素與 JA 即可重現天狗巢叢枝與矮化病徵。"
     },
     {
       "from": "ch02_c05",
       "to": "ch02_c06",
-      "relation": "效應蛋白解釋誘發症狀目的",
-      "teacher_note": "SAP11 壓低 JA 使昆蟲子代增加，正好呼應「改變荷爾蒙與抑制防禦，利於菌質體與蟲媒定殖」的誘發症狀目的。"
+      "relation": "SAP11 壓低 JA 驗證誘發症狀目的",
+      "teacher_note": "**`SAP11`** 破壞 `CIN-TCP` 壓低 JA 促葉蟬繁殖，直接印證誘發症狀是為了抑制防禦並吸引擴大媒介。"
     },
     {
       "from": "ch02_c06",
       "to": "ch02_c07",
-      "relation": "無法培養導致診斷困難",
-      "teacher_note": "縮減基因組讓菌質體依賴宿主養分而無法人工純培養，所以診斷要靠超薄切片、ELISA、PCR、RFLP 與 qPCR，防治也只能靠乾淨材料、控蟲與四環黴素。"
+      "relation": "0.86 Mb 縮減基因組導致診斷依賴分子法",
+      "teacher_note": "極度縮減致無法純培養，故診斷須靠電顯、ELISA、PCR、RFLP、qPCR，並以**四環黴素**替代無效的青黴素。"
     },
     {
       "from": "ch02_c03",
       "to": "ch02_c07",
-      "relation": "切斷媒介昆蟲傳播鏈",
-      "teacher_note": "既然菌質體依賴媒介昆蟲傳播並藉蟲決定宿主範圍，防治策略中「控制媒介昆蟲」與「移除病株」就是在切斷這條傳播鏈。"
+      "relation": "控蟲與乾淨種苗阻斷傳播鏈",
+      "teacher_note": "針對蟲媒與營養繁殖雙途徑，田間以控制媒介昆蟲、健康繁殖材料與拔除病株切斷擴散。"
     },
     {
       "from": "ch02_c01",
       "to": "ch01_c01",
-      "relation": "同屬難養菌的分類座標",
-      "teacher_note": "Part 6 已說明 Ca. Phytoplasma 屬軟壁菌門柔膜菌綱且無法人工培養；本章進一步展開柔膜菌綱的完整分類階層與共同特徵。"
+      "relation": "同屬難養菌軟壁菌門座標",
+      "teacher_note": "延伸 Part 6 總分類，展開軟壁菌門柔膜菌綱五大目與 `Phytoplasma`/`Spiroplasma` 系統位置。"
     },
     {
       "from": "ch02_c01",
       "to": "ch01_c02",
-      "relation": "無細胞壁與韌皮部棲息",
-      "teacher_note": "Part 6 指出菌質體與螺旋菌質體是「無細胞壁」且棲息於韌皮部的難養菌，本章的柔膜菌綱特徵（缺乏真正細胞壁、對青黴素有抗性）正是這個性質的延伸。"
+      "relation": "無細胞壁對應青黴素抗性",
+      "teacher_note": "柔膜菌綱是難養菌中唯一**無細胞壁**類群，因此天生對青黴素具抗性。"
     },
     {
       "from": "ch02_c02",
       "to": "ch01_c03",
-      "relation": "循環增殖型蟲媒傳播",
-      "teacher_note": "Part 6 歸類菌質體為「循環、持續、增殖型」傳播；本章用獲毒取食、潛伏期、蟲體內增殖與接種取食的循環圖具體說明這個傳播週期。"
+      "relation": "循環持續增殖型實例展開",
+      "teacher_note": "以獲毒 ➔ 潛伏增殖 ➔ 唾腺接種週期，具體闡述 Part 6 之 **Circulative, persistent, propagative** 傳毒。"
     },
     {
       "from": "ch02_c06",
       "to": "ch01_c05",
-      "relation": "縮減基因組比較",
-      "teacher_note": "Part 6 的 CLas 基因組為 1.23 Mb，本章的菌質體 OY 菌株只有 0.86 Mb，兩者都是韌皮部內寄生難養菌基因組縮減（reductive evolution）的代表。"
+      "relation": "縮減基因組大小對照",
+      "teacher_note": "OY 菌質體僅 **`0.86 Mb`**，較 Part 6 之 CLas（**`1.23 Mb`**）縮減更極致，皆缺 TTSS。"
     },
     {
       "from": "ch02_c07",
       "to": "ch01_c07",
-      "relation": "診斷與防治策略比較",
-      "teacher_note": "Part 6 的黃龍病診斷（澱粉、電顯、PCR、qPCR）與防治（控蟲、抗生素等）和本章菌質體的診斷與防治有重疊，都因無法純培養而依賴分子與顯微方法。"
+      "relation": "無法純培養之診斷防治比較",
+      "teacher_note": "兩者皆無法純培養而仰賴電顯、PCR、qPCR 確診，且均須雙管齊下控制半翅目蟲媒與病株。"
     }
   ]
 }
