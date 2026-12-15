@@ -1364,7 +1364,7 @@
                         {item.type === "summary" ? "總結" : item.page_ref || "頁"}
                       </span>
                       <span className="text-stone-700 dark:text-zinc-300 line-clamp-2 leading-relaxed">
-                        {item.title}
+                        <InlineMarkdown text={item.title} />
                       </span>
                     </button>
                   ))}
@@ -1459,7 +1459,7 @@
                               #{item.id}
                             </span>
                           </div>
-                          <h2 className="text-lg font-bold leading-snug">{item.title}</h2>
+                          <h2 className="text-lg font-bold leading-snug"><InlineMarkdown text={item.title} /></h2>
                         </div>
 
                         <button
@@ -2985,7 +2985,7 @@
                         {item.type === "summary" ? "總表" : item.page_ref || "重點"}
                       </span>
                       <span className="text-stone-700 dark:text-zinc-300 line-clamp-2 leading-relaxed">
-                        {item.title}
+                        <InlineMarkdown text={item.title} />
                       </span>
                     </button>
                   ))}
@@ -3068,7 +3068,7 @@
                             </span>
                           )}
                         </div>
-                        <h2 className="text-lg font-bold leading-snug">{item.title}</h2>
+                        <h2 className="text-lg font-bold leading-snug"><InlineMarkdown text={item.title} /></h2>
                       </div>
 
                       {(item.intuition || item.takeaway) && (
