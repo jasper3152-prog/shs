@@ -1,0 +1,239 @@
+{
+  "id": "review_02",
+  "title": "02. 基因組、衛星 DNA、PCR／qPCR 與定序圖譜（Ch.24）",
+  "source_file": "Mathews Biochem 4_2026.11.9 (1).pdf",
+  "anchor_pages": "p.16, 26, 32, 39, 40, 56, 60, 61, 71–72",
+  "scope_note": "聚焦三大考前必殺觀念群：**衛星 DNA 與 CODIS STR**、**PCR 循環與 qPCR Ct 值定量**、**基因構造、限制酶／Sanger／NGS 與雙酶切圖譜／RFLP**。",
+  "items": [
+    {
+      "id": "r02_01",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "【核心觀念群 1】衛星 DNA 分類、CsCl 浮力密度離心與法醫 CODIS STR 指紋鑑定",
+      "page_ref": "p.15–22, 35–37（錨點 p.16）",
+      "intuition": "真核基因組逾 **30%** 由**非編碼、位於基因間區的串聯重複衛星 DNA** 組成，因 **A/T 較輕、G/C 較重**在 **CsCl 離心**浮出獨立副帶；它既穩定**端粒／著絲粒**並微調表現，更因個人 **`AGAT` 等 STR 重複次數差異**成為 FBI **CODIS（13+7 位點）**破案核心！",
+      "images": [
+        {
+          "src": "assets/images/生化/review/r02_p17.webp",
+          "page": "p.17",
+          "caption": "CsCl 密度梯度離心管前後對比：Main band 居主體，Mini/Microsatellite 等衛星 DNA 依各自浮力密度浮出主帶上方形成 Satellite bands。"
+        },
+        {
+          "src": "assets/images/生化/review/r02_p21.webp",
+          "page": "p.21",
+          "caption": "串聯重複（Tandem repeats：例 AGAT 重複 8 次 vs. 9 次＋兩側保守序列）vs. 分散重複（Dispersed repeats）。"
+        },
+        {
+          "src": "assets/images/生化/review/r02_p36.webp",
+          "page": "p.36",
+          "caption": "FBI CODIS 系統：1998 年最早 13 個黃標 STR＋2017 年新增 7 個綠標（共 20 個 loci），右側 Chr 7/2/16 父母等位基因對比顯示檢體 `C` 吻合 `B`。"
+        }
+      ],
+      "transcription_notes": [
+        "**p.17 CsCl 圖標註**：隨機剪切為均一（Uniform）片段後於密度梯度（Gradient）離心 ➔ 管底沉澱為 **Cell debris（細胞殘骸）** ➔ 主帶為 **Main band** ➔ 上方分離出數條 **Satellite bands（如 minisatellites、microsatellites）**。",
+        "**p.21 紅藍文字標註**：串聯重複舉四核苷酸 **`AGAT`**（一人 **8 repeats**、另一人 **9 repeats**），左側保守 flanking 序列標 `CTAG`、右側標 `ACTAGACTAGACTA`，專供 PCR 引子定位複製出長度差異。",
+        "**p.36 CODIS 標註**：圖左下寫明「**最早只看 13 個 loci (1998)**」，圖例黃色＝`13 original CODIS Core STR Loci`、綠色＝`Additional 7 CODIS Core STR Loci added Jan 2017`；右側電泳標示每個個體自 `paternal`（父）與 `maternal`（母）同源染色體各繼承一條條帶，**犯罪現場 `DNA FROM CRIME SCENE (C)` 的 Chr 7/2/16 條帶與 `INDIVIDUAL B` 完全一致**。"
+      ],
+      "bullets": [
+        "**重複序列與衛星 DNA 佔比**：真核 **Repetitive sequences** 中高度重複的 **Satellite DNA**（串聯重複陣列）佔基因組 **> 30%**；因富含 **A/T（密度較輕）** 或 **G/C（密度較重）**，離心呈現有別主帶的特徵浮力密度。",
+        "**功能翻轉（非 Junk／Selfish DNA）**：透過微小局部效應**微調基因表現（fine-tuning gene expression）**並儲備演化多樣性潛力；四大共通特質為「**重複單元構成**、**非編碼（non-coding）**、**位於基因間區（intergenic regions）**、**維持著絲粒（centromere）與端粒（telomere）結構穩定**」。",
+        "**人類雙基因組對照（p.37）**：**核基因組 `3000 Mb / ~30,000 基因`**（`30%` 基因相關 [其中僅 `10%` Coding ＝全體 `3%`，`90%` Noncoding 含 Pseudogenes/Introns] ＋ `70%` 基因外 DNA [80% 低拷貝 + 20% 重複]）；**粒線體基因組 `16.6 kb / 37 基因`**（`2 rRNA + 22 tRNA + 13 多胜肽`）。"
+      ],
+      "comparison_table": {
+        "headers": ["分類／比較項目", "分子排列與分佈", "CsCl／電泳與鑑定表現", "高頻考點關鍵"],
+        "rows": [
+          ["**Tandem vs. Dispersed**", "**Tandem**：頭尾相接串聯（例 `AGAT`）；**Dispersed**：散佈染色體", "Tandem 重複次數個體差異大 ➔ DNA 指紋條帶分開", "STR 鑑識依賴**兩側保守序列設計引子**＋中間串聯重複數變異"],
+          ["**Satellite / Mini / Micro**", "皆屬 `non-coding`、位在 **`intergenic regions`**", "依 A/T（輕）或 G/C（重）偏向於主帶旁出現副帶", "微調基因表現＋維持 **centromere / telomere** 穩定"],
+          ["**洋菜膠體電泳（p.35）**", "Marker `100–1,000 bp` 注入 agarose gel", "磷酸骨架帶**負電**向**陽極 (+)** 移動；**小快大慢**", "越靠近井口上方片段越大，跑到底部片段越小"],
+          ["**CODIS STR 指紋（p.36）**", "分布自體與性染色體之短串聯重複位點", "同時放大父母雙方同源等位基因，比對條帶位置", "1998 年 **13 個** ＋ 2017 年新增 **7 個**（合計 **20 個**）"]
+        ]
+      },
+      "traps": [
+        "⚠️ 考點／防雷：衛星 DNA **不是基因外無用垃圾**，但也不屬於編碼外顯子——它「**不編碼蛋白質**」且「**位於基因間區（intergenic）**」，負責穩定**著絲粒／端粒**與微調表現！",
+        "⚠️ 考點／防雷：p.37 人類基因組樹狀圖百分比陷阱——`Coding DNA 10%` 僅佔「30% 基因相關區」的 10%，換算佔**全人類核基因組**只有 **`30% × 10% = 3%`**；而假基因（Pseudogenes）歸在 `30%` 基因相關區的 Noncoding DNA 裡！"
+      ],
+      "key_terms": [
+        "Satellite DNA (>30% / CsCl 浮力密度)",
+        "Tandem vs. Dispersed repeats",
+        "Intergenic / Centromere / Telomere",
+        "CODIS (13 + 7 STR loci)",
+        "核 3000 Mb (3% coding) vs. 粒線體 16.6 kb (37 基因)"
+      ]
+    },
+    {
+      "id": "r02_02",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "【核心觀念群 2】PCR 循環公式 `2ⁿ - 2n`、最佳試劑條件與 qPCR `Ct` 值 `2^ΔCt` 定量",
+      "page_ref": "p.22–29, 32–35（錨點 p.26, 32）",
+      "intuition": "PCR 靠耐熱 **Taq** 撐過 **`94°C` 變性 ➔ `55°C` 復性（決定專一性） ➔ `72°C` 延長**；完美等長目標股從 **Cycle 3 才生出 `2` 份（`2ⁿ - 2n`）**，而結合螢光的 **qPCR `Ct` 值**與病毒載量成**反比**，每差 10 輪濃度差 **`2¹⁰ = 1024 倍`**！",
+      "images": [
+        {
+          "src": "assets/images/生化/review/r02_p23.webp",
+          "page": "p.23",
+          "caption": "PCR Cycle 1–3 產物拆解：總雙股呈 `2, 4, 8` 倍增，但直到 Cycle 3 才出現 2 份兩端完美切齊的 target sequence（下方提示推算 Cycle 4 與 5）。"
+        },
+        {
+          "src": "assets/images/生化/review/r02_p27.webp",
+          "page": "p.27",
+          "caption": "PCR 熱循環 3 步驟標準溫度與時間設定：94°C (1 min) ➔ 54°C (45 s) ➔ 72°C (2 min)，重複 30–40 cycles。"
+        },
+        {
+          "src": "assets/images/生化/review/r02_p32.webp",
+          "page": "p.32",
+          "caption": "臨床案例（Ct 36 感染久 vs. Ct 16 近期感染）與 qPCR 螢光對循環數曲線：陽性 Sample 首次超越水平判定準繩之循環數即定義為 Ct 值。"
+        }
+      ],
+      "transcription_notes": [
+        "**p.23 圖片下方思考題轉錄**：「**於 cycle 3 時，我們可以獲得兩個完美複製的 target sequence，依此邏輯，試預測於 cycle 4 及 cycle 5 時會各有幾個呢？**」➔ 計算式：`2ⁿ - 2n` ➔ **Cycle 4 ＝ `16 - 8 = 8` 份；Cycle 5 ＝ `32 - 10 = 22` 份**。",
+        "**p.27–28 圖示重點**：使用 `Forward primer` 與 `reverse primer` 加上 `4` 種 `dNTPs`；p.28 紅字標註 `2³⁰=10,737,418`（投影片截斷末兩位數之指數示意）。",
+        "**p.32 新聞實例對照**：上方案例「**Ct 值 36 研判感染很久**（病毒極低）」；下方案例「**Ct 值 16 研判近期感染**（病毒極高、傳播力強）」；曲線圖中水平虛線為排除背景陰性之**判定準繩**，**No Template** 組維持平線。"
+      ],
+      "bullets": [
+        "**PCR 三大知識基石與諾貝爾獎**：獲 **1993 年 1/2 諾貝爾化學獎**（另 1/2 為定點突變）；由 **Kary Mullis（1983）** 發展，融合 ① **鹼基互補**、② **溫度控制雙螺旋變性／復性**、③ **DNA 聚合酶從引子 `3'-OH` 延伸**，並採用 ***Thermus aquaticus***（投影片拼 Thermas aquaticus）耐熱 **Taq DNA polymerase**。",
+        "**PCR 限制與病原體應用**：因 DNA 聚合酶**沒有適當引子就完全無法合成**，必須事先得知目標側翼序列；但此限制反而使 PCR 成為**驗證特定序列存在與否**及**快速檢測微小病原體（如 100 nm 流感／約 1/10 大小新冠病毒，取代傳統培養）**的最佳利器。",
+        "**qPCR `Ct` 值定量邏輯**：Ct（Cycle threshold）＝ 螢光突破設定準繩的循環數（例 `Ct 30` ＝ `2³⁰` 倍後可見）；`ΔCt = 1` 差 `2` 倍，**`Ct 20` 病毒濃度是 `Ct 30`（`ΔCt = 10`）的 `2¹⁰ = 1024 倍`**。"
+      ],
+      "comparison_table": {
+        "headers": ["步驟／最佳參數", "標準條件／數值", "生化機制與角色", "高頻考點／出錯後果"],
+        "rows": [
+          ["**Step 1 變性（Denaturation）**", "**`92–95°C`**（圖例 `94°C, 1 min`）", "打斷氫鍵解離雙股模板為單股", "Taq 耐高溫不失活，無須每輪補加酵素"],
+          ["**Step 2 復性（Renaturation）**", "**`54–56°C`**（圖例 `54°C, 45 s`）", "正反引子黏合至模板 `3'` 側翼", "**直接決定產物專一性**（太低生雜帶、太高黏不上）"],
+          ["**Step 3 延長（Extension）**", "**`72°C`**（圖例 `72°C, 2 min`；`30–40` 輪）", "Taq 最佳溫度，僅以 **dNTPs** 沿 `5'→3'` 合成", "Cycle `n` 總雙股 `2ⁿ`；完美等長股 `2ⁿ - 2n`（`0, 0, 2, 8, 22`）"],
+          ["**`Mg²⁺` & `dNTP` & `Pfu`**", "`Mg²⁺ 2.5 mM`；`dNTP 1.5–2 mM`；`Pfu` 酶", "`Mg²⁺` 穩配對與酵素；**`Pfu` 具 proofreading**", "調 dNTP 必同步調 `Mg²⁺`；高 dNTP／模板雜質增 Taq 出錯率"],
+          ["**Primer 濃度與設計三原則**", "**`3 μM`**；適當 Tm；**均勻 AT/GC**；兩端避多 GC", "PCR **最具影響力因素**", "過濃或頭尾（`3'/5'` 端）多 GC ➔ **自我配對黏合＋非專一產物**"]
+        ]
+      },
+      "traps": [
+        "⚠️ 考點／防雷：**`Cycle 4` 與 `Cycle 5` 完美目標片段題**：`2⁴ = 16` 與 `2⁵ = 32` 是「總雙股數」，扣除 `2n` 條帶長尾巴的模板／半長雜合鏈後，完美切齊目標股只有 **`Cycle 4 = 8`、`Cycle 5 = 22`**！",
+        "⚠️ 考點／防雷：**`Ct` 值高低陷阱**：Ct 越**低**（如 `Ct 16`）＝原始病毒載量越**高**、傳染力越強；計算 `Ct 20` vs. `Ct 30` 濃度差異為 **`2¹⁰ = 1024 倍`**（千萬不可答 1.5 倍或 10 倍）！"
+      ],
+      "key_terms": [
+        "PCR 1993 諾貝爾獎 / Taq polymerase",
+        "2ⁿ - 2n (Cycle 3=2, 4=8, 5=22)",
+        "Annealing 54–56°C (專一性關鍵)",
+        "Mg²⁺ 2.5 mM / Pfu proofreading / Primer 3 μM",
+        "qPCR Ct 反比與 ΔCt=10 (1024 倍)"
+      ]
+    },
+    {
+      "id": "r02_03",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "【核心觀念群 3A】原真核構造、斷裂基因剪接、Type I–IV 限制酶與命名規則",
+      "page_ref": "p.38–40, 42–45, 51–54（錨點 p.39, 40）",
+      "intuition": "細菌是**無內含子的環形超螺旋**，真核則是**纏繞組蛋白且含內含子的線性斷裂基因（須經 Splicing）**；而基因剪刀首選**不需 ATP、只靠 `Mg²⁺` 在 `4–8 nt` 迴文原位切割的 Type II 限制酶**，細菌靠 **methylase 在半甲基化位點補貼甲基**防止自切！",
+      "images": [
+        {
+          "src": "assets/images/生化/review/r02_p38.webp",
+          "page": "p.38",
+          "caption": "真核與原核 DNA 構造差異整理（線性+histones+intron vs. 環形+supercoil+無 intron；紅字提醒納入病毒則異同更多）。"
+        },
+        {
+          "src": "assets/images/生化/review/r02_p39.webp",
+          "page": "p.39",
+          "caption": "真核 Split gene（斷裂基因）表現路徑：Promoter 引導 Exon 1–4 與 Intron 1–3 轉錄 ➔ Primary RNA ➔ Splicing ➔ Mature mRNA ➔ Protein。"
+        },
+        {
+          "src": "assets/images/生化/review/r02_p44.webp",
+          "page": "p.44",
+          "caption": "EcoRI 半甲基化保護機制：(a) 複製產生一股無甲基的 hemimethylated 位點，由 Methylase 補上第二股保護；(b) 完全未甲基化外來 DNA 遭 EcoRI 雙股切出交錯末端。"
+        },
+        {
+          "src": "assets/images/生化/review/r02_p53.webp",
+          "page": "p.53",
+          "caption": "Table 24-3 Type II 限制酶切位（含 `m` 甲基保護位點標記）與三段式命名規則（斜體屬種 3 字母＋正體菌株＋羅馬數字）。"
+        }
+      ],
+      "transcription_notes": [
+        "**p.38 紅字提醒**：「稍後會講到，這裡只簡單講（**不只這些**），請自行彙整」；並註記「若考慮**病毒**，則需考慮的異同更多（Table 24-1, Page 1008）」。",
+        "**p.53 紅框文字與 `m` 標記**：左側標註「**斜體字是源自菌的學名，第一個字幕（母）是屬名一定大寫，接下來種名是小寫**；**正體字（有時大寫有時小寫）是菌株**；**接下來依酵素特徵分類**」。表格切位標註了防切甲基 `m` 位置：如 EcoRI（`G↓AmATTC`）、EcoRII（`CmC↓GG`）、HaeIII（`GG↓CmC`）、HindIII（`mA↓AGCTT`）。"
+      ],
+      "bullets": [
+        "**限制酶活性與緩衝液實作（p.45–47）**：`1 Unit` ＝ 在最佳條件（`37°C`、`0.05 ml`）於 **`1 小時`內完全水解 `1 μg λ DNA`**；商品附 `10X stock`（`-20°C` / 含 `50% glycerol` 保存，熱失活如 HindIII `65°C 20 min`）；多酶共切先挑共同高活性緩衝液（如 AluI+Alw44I 選 **Buffer C**），或採**「由低濃度緩衝液先切，再漸次提高濃度」**。",
+        "**二聚體小溝辨識、末端與例外（p.51–53）**：專切糖-磷酸雙酯鍵；同源二聚體結合 DNA 時會產生**構型變形（conformational change）**並伸入**小溝（minor groove）**鎖定序列；切出 **`5'` 突出（HindIII）**、**`3'` 突出（PstI）**黏性末端或 **平端（EcoRV）**，而 **`HgaI`、`PleI` 為非對稱且切在辨識區外之例外**。"
+      ],
+      "comparison_table": {
+        "headers": ["限制酶型別", "必須輔因子", "辨識序列特徵", "切割位置與應用特點"],
+        "rows": [
+          ["**Type I**", "**`adoMet` + `ATP` + `Mg²⁺`**", "特定未甲基化序列（兼甲基化＋切割）", "距辨識點**隨機距離**亂切，不適合建構圖譜"],
+          ["**Type II（主力）**", "**僅需 `Mg²⁺`、免 `ATP`**", "雙股未甲基化 **`4–8 nt` 迴文**（`HgaI/PleI` 除外）", "**辨識與切割在同一位點**；多用於基因選殖與圖譜"],
+          ["**Type III**", "**`adoMet` + `ATP`**", "兩獨立**反向非迴文序列**", "切於辨識位點**後方 `20–30 bp`** 處"],
+          ["**Type IV**", "視系統而定", "同時辨認**正常與經修飾（methylated）DNA**", "切於其中一位點**約 `30 bp`** 外（唯一切修飾 DNA）"]
+        ]
+      },
+      "traps": [
+        "⚠️ 考點／防雷：詢問哪型限制酶最常用及能量需求：選 **Type II（不需 ATP、只要 `Mg²⁺`）**；**Type I 與 Type III 都要消耗 ATP 與 adoMet**；**唯獨 Type IV 可切修飾過的 DNA**！",
+        "⚠️ 考點／防雷：酶切電泳異常必分兩招——① 多出額外小雜帶＝**星號活性（Star activity，脫靶切割）**；② 條帶黏蛋白滯留上移＝**凝膠位移（Gel-shift）**，解法是在 **`loading dye` 加入 `SDS`** 解離酵素！"
+      ],
+      "key_terms": [
+        "Split gene (Exon / Intron / Splicing)",
+        "Type I–IV 限制酶 (Type II 免 ATP)",
+        "Hemimethylated + Methylase",
+        "1 Unit (37°C / 1 hr / 1 μg λ DNA)",
+        "HgaI & PleI / Star activity vs. SDS Gel-shift"
+      ]
+    },
+    {
+      "id": "r02_04",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "【核心觀念群 3B】桑格定序（ddNTP）、NGS 晶片叢集、42 kb 雙酶切圖譜、FISH 與 RFLP",
+      "page_ref": "p.55–61, 71–72（錨點 p.56, 60, 61, 72）",
+      "intuition": "**桑格定序**靠缺 **`3'-OH`** 的 `ddNTP` 斷尾，從膠片**最下方最短條帶往上讀就是新生股 `5'→3'` 序列**；**NGS** 靠 Flowcell 接頭進行橋式 PCR 成叢集實現**平行多工高產出**；而遇到雙酶切條帶和 **小於全長**（`28 < 42 kb`），就是有**等長碎片疊在同一條亮帶裡**！",
+      "images": [
+        {
+          "src": "assets/images/生化/review/r02_p55.webp",
+          "page": "p.55",
+          "caption": "桑格雙去氧定序法全圖解：³²P 引子沿 `5'→3'` 延伸並被 ddNTP 強制終止；最下方最短帶對應 `5'` 端，紅字由下往上讀出互補股再反推藍字模板股。"
+        },
+        {
+          "src": "assets/images/生化/review/r02_p56.webp",
+          "page": "p.56",
+          "caption": "四色螢光毛細管電泳定序：四種 ddNTP 改接不同螢光染料可同管反應，經單一毛細管分離並由雷射掃描輸出彩色波峰圖。"
+        },
+        {
+          "src": "assets/images/生化/review/r02_p57.webp",
+          "page": "p.57",
+          "caption": "次世代定序（NGS）七步驟流程：Adaptor 固定片段 ➔ 彎曲配對橋式 PCR ➔ 複製形成 Cluster 放大訊號 ➔ 逐輪掃描螢光（平行多工、快速、高產出）。"
+        },
+        {
+          "src": "assets/images/生化/review/r02_p60.webp",
+          "page": "p.60",
+          "caption": "p.59–60 限制酶圖譜實戰解題：全長 42 kb（EcoRI 切 10, 28；XbaI 切 6, 18, 38），雙酶切電泳僅見 10, 8, 6, 4 kb（疊帶驗證）。"
+        },
+        {
+          "src": "assets/images/生化/review/r02_p61.webp",
+          "page": "p.61",
+          "caption": "FISH 螢光原位雜交：依定序序列製作螢光探針直接與染色體雜合，標定基因位於染色體 0–100% 物理座標。"
+        },
+        {
+          "src": "assets/images/生化/review/r02_p71.webp",
+          "page": "p.71",
+          "caption": "RFLP ＋ 南方墨點法（Southern blotting）：酶切出 `genomic library` ➔ 電泳 ➔ 變性轉印尼龍膜 ➔ 放射性探針互黏 ➔ X 光片證實 Evidence 與 Suspect 1 吻合。"
+        }
+      ],
+      "transcription_notes": [
+        "**p.55 紅藍手註完整轉錄**：左上「**同位素標示在 ³²P，方便觀察**」；右上方註記「**化學法（phosphormidite）不需模板**，需程式化添加清除試藥循環，且由 `5'` 往 `3'` 延長，與酵素法不同」；右側公式框「**系統中 dNTP 和 ddNTP 的比例約 `1 比 10`**，缺 `3'` 的 `-OH` 無法與 `5'` 磷酸成鍵即終止」；電泳旁紅字「由結果可知紅鏈的序列（`5'-GATTCGAGCTGA-3'`）」與藍字「反推可知目標藍鏈的序列（`3'-CTAAGCTCGACT-5'`）」。",
+        "**p.57 紅字結論**：底部標明「次世代定序是眾多方法的集合，只要能滿足 **平行多工**、快速、高產出都算」。",
+        "**p.71 紅黑標註完整轉錄**：上方黑字「**缺點是至少要 `>25 ng` 的 DNA 才行**」；紅字說明同一人同源 DNA 亦可有 polymorphism 影響酶切大小；中間註明重要專有名詞「**一堆染色體的碎片總和稱作 `(genomic) library`（Page 1014）**」；探針旁標註「**只有相對應的才會互黏**」；底部紅字「**Southern blotting**」，右下方問「證物上的血跡到底是誰的？」（結果 Evidence `E` 與 Suspect 1 `S` 吻合）。"
+      ],
+      "bullets": [
+        "**p.59–60 限制酶圖譜直觀解題 4 步驟（42 kb 實例）**：① **定單切座標** ➔ EcoRI 在 `10, 28` 切 2 刀（得 `10, 18, 14 kb`）；XbaI 在 `6, 18, 38` 切 3 刀（得 `6, 12, 20, 4 kb`） ② **合併所有切點排序** ➔ `0 — 6 — 10 — 18 — 28 — 38 — 42` ③ **相減列出 6 個真實碎片** ➔ `6 kb`、`4 kb`（6–10）、`8 kb`（10–18）、`10 kb`（18–28）、`10 kb`（28–38）、`4 kb`（38–42），總和 `42 kb` ④ **畫出電泳條帶** ➔ 因有**兩段 `10 kb`** 與**兩段 `4 kb`** 在同位置重疊，雙酶切泳道只會看見 **`10, 8, 6, 4 kb` 四條帶（和 = `28 kb < 42 kb`）**！",
+        "**RFLP vs. PCR-STR 鑑識門檻**：RFLP（限制性片段長度多態性）須搭配 **Southern blotting（先變性雙股為單股轉印尼龍膜，再以放射性探針雜交）**，最大缺點是**需 `> 25 ng` 完整 DNA**，微量或降解樣品則改用 PCR。"
+      ],
+      "traps": [
+        "⚠️ 考點／防雷：**桑格電泳「問哪一股」防呆**：由膠片**最底下往上讀**出來的是「**新生互補股的 `5' → 3'`**」；若題目問「**原始模板股 `5' → 3'` 序列**」，務必做鹼基互補並將方向反轉！",
+        "⚠️ 考點／防雷：**限制酶圖譜相加小於全長（如 `28 < 42 kb`）**：立刻判斷「**必有多條一樣長的碎片重疊在同一條電泳亮帶上**」（`42 - 28 = 14 = 10 + 4`，代表 `10 kb` 與 `4 kb` 各重複出現兩段）！",
+        "⚠️ 考點／防雷：**`genomic library` 定義**＝「**一堆染色體切碎後的碎片總和**」（講義明記為重要專有名詞）；Southern blotting 轉印前若忘記 **Denature（變性為單股）**，放射性單股探針將完全無法雜交！"
+      ],
+      "key_terms": [
+        "Sanger ddNTP (缺 3'-OH / 由下往上讀 5'→3')",
+        "四色螢光毛細管定序",
+        "NGS (Adaptor / Bridge PCR / Cluster / 平行多工)",
+        "42 kb 限制圖譜 (10與4 kb 同長重疊)",
+        "FISH & RFLP-Southern blot (>25 ng / genomic library)"
+      ]
+    }
+  ]
+}
