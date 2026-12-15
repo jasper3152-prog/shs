@@ -1,6 +1,6 @@
 {
   "subject": "細菌",
-  "updated_at": "2026-12-16T00:24:46",
+  "updated_at": "2026-12-16T00:30:12",
   "chapters": [
     {
       "id": "ch01",
@@ -341,100 +341,100 @@
         "id": "ch04_c01",
         "chapter_id": "ch04",
         "chapter_title": "Part 9 快速壞死性細菌病害（Rapid Necrotizing Diseases：Xanthomonas、Erwinia、Pseudomonas 與 Paracidovorax）",
-        "title": "快速壞死性病害總論：分泌系統分工、胞間生長、毒素導致滲漏水浸與 γ-變形菌三科",
+        "title": "快速壞死性病害總論：四大分泌系統分工、胞間生長毒素滲漏與 γ-變形菌三科",
         "slide_range": "p.1-p.2",
         "page_ref": "第 1-2 頁",
-        "intuition": "壞死性細菌不鑽進篩管或導管，而是在細胞「間隙」裡生長，用毒素讓周圍細胞漏出電解質，先出現水浸狀，接著組織塌陷乾枯；而且主要是 γ-變形菌，靠第三型分泌系統把效應蛋白打進宿主細胞！"
+        "intuition": "**壞死性細菌（Necrogenic bacteria）**棲息於**細胞間隙（intercellularly）**，多屬 **γ-變形菌三科**並配備 **T3SS**，藉毒素破壞膜電位致**電解質滲漏（水浸狀）➔ 組織塌陷乾枯**！"
       },
       {
         "id": "ch04_c02",
         "chapter_id": "ch04",
         "chapter_title": "Part 9 快速壞死性細菌病害（Rapid Necrotizing Diseases：Xanthomonas、Erwinia、Pseudomonas 與 Paracidovorax）",
-        "title": "黃單胞菌屬（Xanthomonas）特徵、分類沿革與番茄／辣椒細菌性斑點病的病原與傳播感染",
+        "title": "黃單胞菌屬（Xanthomonas）特徵、學名變遷與番茄／辣椒細菌性斑點病四病原",
         "slide_range": "p.3-p.5",
         "page_ref": "第 3-5 頁",
-        "intuition": "黃單胞菌是「黃色素＋黃原膠」雙料選手：單極鞭毛、革蘭氏陰性、好氧，27 個種共害約 400 種植物，而且專一性超高，學名改來改去；番茄與辣椒的細菌性斑點病就是牠的代表作，靠氣孔鑽進去、喜歡高溫高濕、靠種子與雨水傳！"
+        "intuition": "**`Xanthomonas`** 為 **G(-)、好氧、單極鞭毛**，多數產**黃色素（xanthomonadin）與黃原膠（xanthan gum）**，含 **`27` 種／`~400` 寄主**且具高度致病型專一性；番茄／辣椒斑點病由**四大類群**經**氣孔**於 **`25–32 °C` 高濕**入侵！"
       },
       {
         "id": "ch04_c03",
         "chapter_id": "ch04",
         "chapter_title": "Part 9 快速壞死性細菌病害（Rapid Necrotizing Diseases：Xanthomonas、Erwinia、Pseudomonas 與 Paracidovorax）",
-        "title": "芒果細菌性黑斑病（X. citri pv. mangiferaeindicae）與柑橘潰瘍病（X. citri subsp. citri）",
+        "title": "芒果細菌性黑斑病（不產黃色素！）與柑橘潰瘍病（葉有黃暈・莖無黃暈・加糖極黏稠）",
         "slide_range": "p.6-p.8",
         "page_ref": "第 6-8 頁",
-        "intuition": "兩個都是 X. citri 家族：芒果黑斑病菌不產黃色素卻產黃原膠，靠風雨昆蟲露水從傷口鑽進去；柑橘潰瘍病葉片會長出「帶黃暈的木栓化隆起斑」，而莖上的病斑沒有黃暈，最適生長溫度 25–30 °C！"
+        "intuition": "同屬 `X. citri` 家族卻各有絕活：**芒果黑斑病菌不產黃色素（`xanthomonadin -`）但產黃原膠**；**柑橘潰瘍病**葉與果病斑呈**木栓化伴黃暈**，唯獨**莖部病斑沒有黃暈**！"
       },
       {
         "id": "ch04_c04",
         "chapter_id": "ch04",
         "chapter_title": "Part 9 快速壞死性細菌病害（Rapid Necrotizing Diseases：Xanthomonas、Erwinia、Pseudomonas 與 Paracidovorax）",
-        "title": "水稻黃單胞菌：白葉枯病（Xoo）與細菌性條斑病（Xoc）及其他 Xanthomonas 病害圖例",
+        "title": "水稻黃單胞菌雙煞：白葉枯病（Xoo 維管束）vs. 細菌性條斑病（Xoc 葉脈間）",
         "slide_range": "p.9-p.10",
         "page_ref": "第 9-10 頁",
-        "intuition": "水稻有兩種黃單胞菌病害：白葉枯病菌 Xoo 能感染維管束、種子帶菌卻常不顯症；條斑病菌 Xoc 則在葉脈間長出窄窄的水浸條斑，再變黃橘到褐色！"
+        "intuition": "**`Xoo`（白葉枯病）**沿葉尖葉緣進攻並**入侵維管束**，帶菌種子長出的苗常無症狀；**`Xoc`（細菌性條斑病）**則侷限於**葉脈間（interveinal）**形成細長水浸條斑！"
       },
       {
         "id": "ch04_c05",
         "chapter_id": "ch04",
         "chapter_title": "Part 9 快速壞死性細菌病害（Rapid Necrotizing Diseases：Xanthomonas、Erwinia、Pseudomonas 與 Paracidovorax）",
-        "title": "黃單胞菌鑑定：表型特徵、宿主接種專一性測試與 16S rDNA／MLSA／專一引子 PCR 分子鑑定",
+        "title": "黃單胞菌四大鑑定策略：表型（NA/YDC）、宿主專一性接種、16S vs. MLSA 與專一 PCR",
         "slide_range": "p.11-p.13",
         "page_ref": "第 11-13 頁",
-        "intuition": "鑑定黃單胞菌有兩條路：看外表（黃色素不一定有、黃原膠有）、看寄主（接種原寄主與各種寄主做專一性測試）；分子上 16S rDNA 解析度不夠，要用多基因座序列分析（MLSA），再設計種／致病型專一引子做 PCR。"
+        "intuition": "黃單胞菌因 **16S rDNA 相似度高達 `99.93–100%` 難以分種**，必須結合**表型（YDC 黏液菌落）＋宿主專一性接種＋多基因座序列分析（MLSA）＋種／致病型專一引子 PCR** 四路確診！"
       },
       {
         "id": "ch04_c06",
         "chapter_id": "ch04",
         "chapter_title": "Part 9 快速壞死性細菌病害（Rapid Necrotizing Diseases：Xanthomonas、Erwinia、Pseudomonas 與 Paracidovorax）",
-        "title": "梨與蘋果火傷病（Erwinia amylovora）：首個證實的植物病原細菌與完整病徵學",
+        "title": "梨與蘋果火傷病（Erwinia amylovora）：史上首個植物病原細菌與牧羊人手杖病徵學",
         "slide_range": "p.13-p.15",
         "page_ref": "第 13-15 頁",
-        "intuition": "火傷病菌是「非軟腐型壞死性歐文氏菌」，更是史上第一個被證實會引起植物病害的細菌（1800 年代晚期）；病徵像被火燒：花水浸變深綠、新梢從尖端變黑並彎成牧羊人手杖、皮下組織紅色條紋，最後形成潰瘍！"
+        "intuition": "**`Erwinia amylovora`**（非軟腐壞死型歐文氏菌）是 **1800 年代晚期史上第一個被證實致病的植物病原細菌**，招牌病徵為**花變深綠水浸、新梢焦黑彎成「牧羊人手杖（Shepherd-crook）」、滲出菌膿滴與樹皮下紅色條紋潰瘍**！"
       },
       {
         "id": "ch04_c07",
         "chapter_id": "ch04",
         "chapter_title": "Part 9 快速壞死性細菌病害（Rapid Necrotizing Diseases：Xanthomonas、Erwinia、Pseudomonas 與 Paracidovorax）",
-        "title": "火傷病菌寄主範圍、細菌特性、病循環與傳播（花柱頭增殖）及致病因子 amylovoran／levan",
+        "title": "火傷病菌寄主、周生鞭毛兼性厭氧、花柱頭唯一表生循環與毒力因子 Amylovoran／Levan",
         "slide_range": "p.16-p.18",
         "page_ref": "第 16-18 頁",
-        "intuition": "火傷病菌不是表生菌，唯一能在健康植物表面繁殖的地方是花的柱頭；傳粉昆蟲把它從花傳到花，遠距離靠苗木移動，近距離靠含 EPS 的菌膿隨風雨昆蟲鳥類傳；而致病的關鍵武器是胞外多醣 amylovoran 與 levan！"
+        "intuition": "`E. amylovora` **不是表生菌**，唯一在健康株表面增殖處是**花柱頭（stigmatic surfaces）**；靠**傳粉昆蟲與菌膿**擴散，且缺乏五醣聚合物 **`amylovoran` 就完全失去致病力與導管擴散力**！"
       },
       {
         "id": "ch04_c08",
         "chapter_id": "ch04",
         "chapter_title": "Part 9 快速壞死性細菌病害（Rapid Necrotizing Diseases：Xanthomonas、Erwinia、Pseudomonas 與 Paracidovorax）",
-        "title": "Pseudomonas syringae 果樹細菌性潰瘍病：病史、病徵、寄主、LOPAT 特性、病循環與冰核活性（INA）及其他假單胞菌",
+        "title": "Pseudomonas syringae 果樹流膠潰瘍病：LOPAT 鑑別、四季循環、冰核活性（INA）與其他假單胞菌",
         "slide_range": "p.19-p.22",
         "page_ref": "第 19-22 頁",
-        "intuition": "果樹潰瘍病（流膠病）靠 P. syringae 把枝幹卡死；牠在木質部位越冬、在春天花葉上表生再爆發，還會用外膜上的冰核蛋白把水「冰」在比冰點稍低的溫度，霜害一來就讓傷口進菌、病情加重！"
+        "intuition": "**`P. syringae`** 引發李屬果樹**流膠潰瘍病**（**LOPAT＝`+ - - - +`**、KB 螢光 `+`），於**木質組織越冬**並藉外膜**冰核活性（INA）**在略低於冰點催冰造成霜害傷口大舉入侵！"
       },
       {
         "id": "ch04_c09",
         "chapter_id": "ch04",
         "chapter_title": "Part 9 快速壞死性細菌病害（Rapid Necrotizing Diseases：Xanthomonas、Erwinia、Pseudomonas 與 Paracidovorax）",
-        "title": "Paracidovorax citrulli（舊名 Acidovorax citrulli）：菌體特性、種子帶菌傳播循環與病徵",
+        "title": "Paracidovorax citrulli（舊名 Acidovorax citrulli）：41 °C 生長、無螢光與種子傳播循環",
         "slide_range": "p.23-p.25",
         "page_ref": "第 23-25 頁",
-        "intuition": "這支菌靠「種子」帶毒：種子表面與內部存活成為初次接種源，雨水與水滴散播，從自然開口與傷口進入，幼苗更容易中；病果腐爛長出種子又繼續當下一代的種源——一個循環全靠種子！"
+        "intuition": "**`Paracidovorax citrulli`**（舊名 `Acidovorax citrulli`）能在 **`41 °C`** 生長且 **King's B 不產螢光**，以**種子表面／內部帶菌**作初次接種源，引發瓜類幼苗猝倒與果實水浸龜裂！"
       },
       {
         "id": "ch04_c10",
         "chapter_id": "ch04",
         "chapter_title": "Part 9 快速壞死性細菌病害（Rapid Necrotizing Diseases：Xanthomonas、Erwinia、Pseudomonas 與 Paracidovorax）",
-        "title": "假單胞菌毒力因子：病毒素（syringomycin、tabtoxin、phaseolotoxin）、T3SS 效應蛋白與 Flor 基因對基因假說",
+        "title": "假單胞菌毒力雙武器（成孔毒素／抗代謝物＋T3SS 效應蛋白）與 Flor 基因對基因假說",
         "slide_range": "p.26-p.27",
         "page_ref": "第 26-27 頁",
-        "intuition": "假單胞菌有兩支槍：毒素（成孔毒素 syringomycin 打穿質膜、抗代謝物 tabtoxin 與 phaseolotoxin 阻斷胺基酸合成）和 T3SS 效應蛋白（壓制寄主防禦或誘使植物細胞釋出養分）；而能不能發病取決於 Flor 的基因對基因：寄主有 R 基因且病原有對應 avr 才會被識破！"
+        "intuition": "假單胞菌靠**病毒素**（成孔打膜 **`syringomycin`** ＋抑胺基酸合成 **`tabtoxin / phaseolotoxin`**）與 **T3SS 效應蛋白**（定寄主範圍）攻堅；而 **Flor（1946）基因對基因**決定唯獨 **`R × avr+`** 觸發不親和抗病（無病）！"
       },
       {
         "id": "ch04_c11",
         "chapter_id": "ch04",
         "chapter_title": "Part 9 快速壞死性細菌病害（Rapid Necrotizing Diseases：Xanthomonas、Erwinia、Pseudomonas 與 Paracidovorax）",
-        "title": "壞死性細菌病害管理：抗病品種、消除接種源、修剪消毒、栽培管理與噴施鏈黴素／銅劑",
+        "title": "壞死性細菌病害五大防治管理：抗病品種、清除越冬潰瘍、修剪消毒、避頭頂灑水與鏈黴素／銅劑",
         "slide_range": "p.28-p.29",
         "page_ref": "第 28-29 頁",
-        "intuition": "壞死性細菌病沒有單一神藥，要多管齊下且以預防為主：最有效是選抗病品種（蘋果有中抗品種、梨選擇有限），再配合清除越冬潰瘍、修剪工具消毒、減少傷口與控蟲、避免頭頂灑水，雹災後立刻噴鏈黴素或銅劑！"
+        "intuition": "壞死菌防治重「**預防為主的多面向整合**」：**選抗病品種最有效**（蘋果有中抗種、梨選擇有限），配合**清越冬潰瘍、漂白水／酒精消毒剪刀、忌頭頂灑水**，且**冰雹後須立即噴鏈黴素或銅劑**！"
       },
       {
         "id": "ch05_c01",
@@ -723,98 +723,98 @@
       {
         "from": "ch04_c01",
         "to": "ch04_c02",
-        "relation": "總論到代表屬",
-        "teacher_note": "壞死性細菌的總論說明 γ-變形菌與 T3SS 的共通特徵，接著從黃單胞菌屬開始逐一介紹代表性屬的特性與病害。"
+        "relation": "壞死三科展開黃單胞菌屬",
+        "teacher_note": "從 γ-變形菌壞死三科與 T3SS 通則切入代表屬 `Xanthomonas` 及番茄／辣椒斑點病。"
       },
       {
         "from": "ch04_c02",
         "to": "ch04_c03",
-        "relation": "同屬不同寄主病害",
-        "teacher_note": "番茄辣椒斑點病之後延伸到 X. citri 家族的芒果黑斑病與柑橘潰瘍病，同屬不同寄主，病徵與傳播各有細節。"
+        "relation": "同屬延伸至 X. citri 雙果樹病",
+        "teacher_note": "從茄科斑點病轉向 `X. citri` 家族之芒果黑斑病（無黃色素）與柑橘潰瘍病（莖無黃暈）。"
       },
       {
         "from": "ch04_c03",
         "to": "ch04_c04",
-        "relation": "進入水稻黃單胞菌",
-        "teacher_note": "從果樹上的 X. citri 轉到水稻上的 X. oryzae 兩個 pathovar，說明同屬菌在不同作物上可引起葉枯與條斑兩種不同病徵。"
+        "relation": "轉向水稻白葉枯與條斑病",
+        "teacher_note": "比較同屬 `X. oryzae` 兩致病型：`Xoo` 維管束葉緣 vs. `Xoc` 葉脈間條斑。"
       },
       {
         "from": "ch04_c04",
         "to": "ch04_c05",
-        "relation": "病徵之後談鑑定",
-        "teacher_note": "看過多種 Xanthomonas 病害後，需要靠表型、宿主專一性與分子方法來鑑定到種或致病型。"
+        "relation": "高度專一性仰賴 MLSA 與專一 PCR 鑑定",
+        "teacher_note": "因 16S 相似度達 `99.93–100%`，須以表型、宿主接種、**MLSA** 與致病型專一 PCR 區隔。"
       },
       {
         "from": "ch04_c05",
         "to": "ch04_c06",
-        "relation": "由鑑定轉到歐文氏菌",
-        "teacher_note": "黃單胞菌鑑定告一段落，投影片接著介紹另一類壞死性細菌——非軟腐型歐文氏菌 Erwinia amylovora 引起的火傷病。"
+        "relation": "轉入非軟腐歐文氏菌火傷病",
+        "teacher_note": "從黃單胞菌科轉向歐文氏菌科首個植物病原細菌 `Erwinia amylovora`。"
       },
       {
         "from": "ch04_c06",
         "to": "ch04_c07",
-        "relation": "病徵到病循環與毒力",
-        "teacher_note": "火傷病的典型病徵是因為細菌在花柱頭增殖後經傳粉昆蟲傳播，並靠 amylovoran 與 levan 等胞外多醣突破寄主防線。"
+        "relation": "火傷病徵對應花柱頭循環與 EPS 毒力",
+        "teacher_note": "牧羊人手杖與菌膿源自花柱頭表生增殖、傳粉蟲散播及 **`amylovoran`／`levan`** 毒力因子。"
       },
       {
         "from": "ch04_c07",
         "to": "ch04_c08",
-        "relation": "胞外多醣到冰核活性",
-        "teacher_note": "火傷病以 EPS 作為毒力因子，P. syringae 則多一項冰核活性（INA），兩者都是透過特殊表面物質加強侵染與傳播。"
+        "relation": "胞外多醣對照冰核活性 INA",
+        "teacher_note": "`E. amylovora` 靠 EPS 菌膿擴散；`P. syringae` 則藉外膜 **INA 冰核蛋白**借霜害入侵。"
       },
       {
         "from": "ch04_c08",
         "to": "ch04_c09",
-        "relation": "假單胞菌與種子傳播菌",
-        "teacher_note": "P. syringae 經木質部越冬，而 Paracidovorax citrulli 則以種子作初次接種源，兩者的傳播與越冬策略形成對照。"
+        "relation": "木質越冬對照種子帶菌循環",
+        "teacher_note": "`P. syringae` 靠木質潰瘍越冬且 KB 螢光 `+`；`Paracidovorax citrulli` 靠種子初染且 KB 螢光 `-`。"
       },
       {
         "from": "ch04_c08",
         "to": "ch04_c10",
-        "relation": "病徵到毒力因子",
-        "teacher_note": "果樹潰瘍病的壞死與流膠，源自 syringomycin 等病毒素與 T3SS 效應蛋白；各 pathovar 的寄主專一性也由此決定。"
+        "relation": "潰瘍流膠源自病毒素與 T3SS 效應蛋白",
+        "teacher_note": "`P. syringae` 靠 `syringomycin`、抗代謝物與 T3SS 效應蛋白致病並決定 50+ 致病型專一性。"
       },
       {
         "from": "ch04_c10",
         "to": "ch04_c11",
-        "relation": "致病機制到管理策略",
-        "teacher_note": "了解毒素與效應蛋白如何致病後，管理策略才會強調抗病品種、消除接種源與預防性噴藥。"
+        "relation": "致病機制對應預防為主五大管理",
+        "teacher_note": "基於基因對基因抗病與傷口侵入特性，採抗病品種、清潰瘍、消毒剪刀與雹後噴鏈黴素／銅劑。"
       },
       {
         "from": "ch04_c07",
         "to": "ch04_c11",
-        "relation": "火傷病抗病品種與消毒",
-        "teacher_note": "火傷病管理中最有效的是抗病品種（蘋果有中抗品種、梨選擇有限），並移除越冬潰瘍與消毒修剪工具。"
+        "relation": "火傷病育種瓶頸與修剪清園",
+        "teacher_note": "對應梨缺乏抗病品種之限制，田間須嚴格拔除越冬潰瘍與漂白水／酒精消毒剪刀。"
       },
       {
         "from": "ch04_c01",
         "to": "ch02_c05",
-        "relation": "T3SS 與 Sec 系統對照",
-        "teacher_note": "Part 7 指出菌質體住在篩管細胞內不需 TTSS，其效應蛋白經 SecA 系統分泌；本章的壞死性細菌則在質外體或胞間靠 T3SS 注射效應蛋白。"
+        "relation": "質外體 T3SS 對照篩管胞內 SecA",
+        "teacher_note": "壞死菌在胞間靠 **T3SS** 打針；Part 7 菌質體在篩管胞內免 TTSS、改用 **SecA** 分泌。"
       },
       {
         "from": "ch04_c01",
         "to": "ch03_c06",
-        "relation": "Xylella 無 T3SS 對照",
-        "teacher_note": "Part 8 指出 Xylella 基因組缺乏 T3SS，致病機制獨特；本章的壞死性細菌則普遍配備 T3SS，兩者致病策略相異。"
+        "relation": "配備 T3SS 對照 Xylella 無 T3SS",
+        "teacher_note": "壞死三科普遍配備 T3SS，與 Part 8 缺乏 T3SS 之 `Xylella` 形成對比。"
       },
       {
         "from": "ch04_c02",
         "to": "ch03_c03",
-        "relation": "同屬黃單胞菌科",
-        "teacher_note": "Part 8 說明 Xylella 與 Xanthomonas 同屬 Xanthomonadaceae，本章進一步介紹 Xanthomonas 屬的特徵與多種病害。"
+        "relation": "同屬黃單胞菌科（Xanthomonadaceae）",
+        "teacher_note": "`Xanthomonas` 與 Part 8 之 `Xylella` 同屬 γ-變形菌綱黃單胞菌科。"
       },
       {
         "from": "ch04_c01",
         "to": "ch01_c02",
-        "relation": "胞間生長對韌皮部木質部",
-        "teacher_note": "Part 6 比較了韌皮部與木質部棲息菌；本章的壞死性細菌則在細胞間隙生長並迅速殺死組織，棲位完全不同。"
+        "relation": "胞間棲位對照維管束棲位",
+        "teacher_note": "壞死菌於**細胞間隙**迅速致死組織，迥異於 Part 6 專居篩管／木質部之難養菌。"
       },
       {
         "from": "ch04_c11",
         "to": "ch03_c09",
-        "relation": "防治策略對照",
-        "teacher_note": "Part 8 針對 Xylella 使用四環黴素、耐病品種與生防，本章壞死性細菌則強調抗病品種、消除接種源與鏈黴素／銅劑，部分策略（抗病品種、修剪消毒）互通。"
+        "relation": "防治藥劑差異（鏈黴素／銅 vs. 四環黴素）",
+        "teacher_note": "壞死菌以抗病品種、清園與**鏈黴素／銅劑**為主；難養菌則重健康種苗、控蟲與**四環黴素**。"
       },
       {
         "from": "ch04_c01",
