@@ -1,0 +1,126 @@
+{
+  "id": "review_01",
+  "title": "01. 核酸基礎結構與 DNA vs. RNA 對比（Ch.4）",
+  "source_file": "Mathews Biochem 4 -2026.10.19.pdf",
+  "anchor_pages": "p.31–32（相關觀念群 p.27–32）",
+  "scope_note": "聚焦 **核苷／核苷酸組成**、**2'-OH vs. 2'-H**、**3'→5' 磷酸雙酯鍵聚合方向** 與 **DNA 雙螺旋 vs. tRNA 單股折疊** 之核心對照。",
+  "items": [
+    {
+      "id": "r01_01",
+      "type": "concept",
+      "is_anchor": false,
+      "title": "核苷 vs. 核苷酸組成、含氮鹼基分類與 2'-OH 結構差異",
+      "page_ref": "p.27–28",
+      "intuition": "**核苷（Nucleoside）＝ 含氮鹼基 ＋ 五碳醣**；再於五碳醣 **`5' 碳`**接上磷酸基團即構成**核苷酸（Nucleotide）**，而 DNA 與 RNA 的化學分野就在 **`2' 碳`** 是 **`-H`** 還是 **`-OH`** 以及 **`T` vs. `U`**。",
+      "images": [
+        {
+          "src": "assets/images/生化/review/r01_p27.webp",
+          "page": "p.27",
+          "caption": "核酸化學三層結構總覽：(a) 多核苷酸鏈 `5'→3'` 骨架、(b) 核苷酸（5' 接磷酸、1' 接鹼基）與核苷拆解、(c) 嘧啶／嘌呤及 2'-H／2'-OH 五碳醣對比。"
+        }
+      ],
+      "transcription_notes": [
+        "**圖 (a) 多核苷酸鏈（Polynucleotide, or nucleic acid）**：藍色帶狀標示 **Sugar-phosphate backbone**，頂端標記 **`5' end`**（連接 `5'C` 磷酸），底端標記 **`3' end`**（保留游離 **`-OH`** 位於 `3'C`），側鏈垂直伸出黃色含氮鹼基。",
+        "**圖 (b) 單體組裝架構（Nucleotide）**：含氮鹼基鍵結於五碳醣 **`1'C`**，五碳醣＋鹼基以大括號標記為 **Nucleoside**；黃圈標示帶 2 負電的 **Phosphate group**（`-O-P(=O)(O⁻)-O-`）連接於 **`5'C`**（`CH₂`），下方標明 **`3'C`**。",
+        "**圖 (c) 紅藍字與化學結構對比（Nucleoside components）**：**Pyrimidines（單環六員環）**包含 `Cytosine (C)`、藍字 **`Thymine (T, in DNA)`**（5 位有 `-CH₃`）、紅字 **`Uracil (U, in RNA)`**；**Purines（六員環併五員環雙環）**包含 `Adenine (A)` 與 `Guanine (G)`；五碳醣 `2'C` 下方以**藍字 `H` 標示 `Deoxyribose (in DNA)`**、以**紅字 `OH` 標示 `Ribose (in RNA)`**。"
+      ],
+      "bullets": [
+        "**組成公式**：**Nucleoside（核苷）** ＝ `Nitrogenous base + Sugar`；**Nucleotide（核苷酸）** ＝ `Nucleoside + Phosphate group`。",
+        "**兩大家族含氮鹼基**：**嘧啶（Pyrimidines：`C, T, U`）**具**單一六員環**；**嘌呤（Purines：`A, G`）**具**六員環融合五員環之雙環**。",
+        "**五碳醣鑑定關鍵**：**DNA 為去氧核糖（Deoxyribose）**（2' 碳接 `-H`），**RNA 為核糖（Ribose）**（2' 碳接 `-OH`）。"
+      ],
+      "comparison_table": {
+        "headers": ["結構組分", "DNA 專屬特徵", "RNA 專屬特徵", "共同結構／規則"],
+        "rows": [
+          ["**基本單體名稱**", "去氧核糖核苷酸（dNMP 單元）", "核糖核苷酸（NMP 單元）", "**核苷（無磷酸）**＝鹼基（`1'C`）＋五碳醣"],
+          ["**五碳醣（Pentose）**", "**去氧核糖（Deoxyribose）**：`2'C` 為 **`-H`**", "**核糖（Ribose）**：`2'C` 為 **`-OH`**", "`5'C` 接磷酸基團；`3'C` 保留游離 `-OH` 供延長"],
+          ["**單環嘧啶（Pyrimidines）**", "`C` ＋ **藍標 `T`（Thymine，含 5-甲基）**", "`C` ＋ **紅標 `U`（Uracil，無 5-甲基）**", "單一六員雜環；**C 同時存在於 DNA 與 RNA**"],
+          ["**雙環嘌呤（Purines）**", "`A, G`", "`A, G`", "六員環＋五員環並聯；DNA 與 RNA 共用"]
+        ]
+      },
+      "traps": [
+        "⚠️ 考點／防雷：題目詢問 **Nucleoside（核苷）** 與 **Nucleotide（核苷酸）** 差異時，只差一個「**磷酸基團（Phosphate group）**」，且磷酸必定接在五碳醣的 **`5' 碳`**、含氮鹼基必定接在 **`1' 碳`**（不是 2' 或 3' 碳）！",
+        "⚠️ 考點／防雷：**`T`（Thymine）與 `U`（Uracil）**結構僅差在環上一個 **`-CH₃` 甲基**（T = 5-甲基化的 U），且圖 (c) 特別用藍字標 `T, in DNA`、紅字標 `U, in RNA`。"
+      ],
+      "key_terms": [
+        "Nucleoside (Base + Sugar)",
+        "Nucleotide (Nucleoside + Phosphate)",
+        "Pyrimidines (C, T, U) vs. Purines (A, G)",
+        "Deoxyribose (2'-H) vs. Ribose (2'-OH)"
+      ]
+    },
+    {
+      "id": "r01_02",
+      "type": "concept",
+      "is_anchor": false,
+      "title": "核苷酸聚合：`3'→5'` 共價磷酸雙酯鍵與糖-磷酸骨架構型",
+      "page_ref": "p.29–30",
+      "intuition": "單體連接時，由前一個核苷酸 **`3' 碳的 -OH`** 攻擊下一個核苷酸 **`5' 碳的磷酸`**形成共價骨架，讓整條多核苷酸鏈具有明確的 **`5' → 3'` 方向性**，而每段基因的獨特密碼就寫在側邊伸出的鹼基序列上。",
+      "images": [
+        {
+          "src": "assets/images/生化/review/r01_p29.webp",
+          "page": "p.29",
+          "caption": "相鄰核苷酸連接示意圖：前端五碳醣 `3'C` 之 `-OH` 與後端 `5'C` 之磷酸基形成共價鍵結（`5' end` 在上、`3' end` 在下）。"
+        }
+      ],
+      "transcription_notes": [
+        "**p.29 圖片與標註**：圖中展示兩組串連五碳醣-磷酸單位，明確標示上方五碳醣 `3'` 位置經磷酸橋接至下方五碳醣 **`5'` 碳（`CH₂`）**，維持 **糖-磷酸骨架（Sugar-phosphate units）** 在外側、含氮鹼基作為 **附屬側鏈（appendages）** 朝外/內延伸的幾何排列。"
+      ],
+      "bullets": [
+        "**聚合鍵結方向**：相鄰核苷酸以共價鍵連接前一個 **`3' 碳 `-OH`** 與下一個 **`5' 碳磷酸基團`** ➔ 形成規則交替的**糖-磷酸骨架（Sugar-phosphate backbone）**。",
+        "**基因特異性來源**：骨架化學結構在所有核酸中皆相同，唯有沿 DNA 或 mRNA 排列的**含氮鹼基序列（sequence of bases）**對每個基因皆獨一無二。",
+        "**雙股反向平行（Antiparallel）**：DNA 雙螺旋兩條鏈沿相反方向（一條 `5'→3'`、另一條 `3'→5'`）圍繞假想中心軸盤旋，且單一 DNA 分子包含許多基因。"
+      ],
+      "traps": [
+        "⚠️ 考點／防雷：講義 p.30 原投影片誤植為 `RNA molecules usually exist as single polypeptide chains`，實務正解為**單股多核苷酸鏈（single polynucleotide chains）**；切勿在考卷上把 RNA 寫成多胜肽（polypeptide）！"
+      ],
+      "key_terms": [
+        "3'-OH ➔ 5'-Phosphate 共價鍵結",
+        "Sugar-phosphate backbone",
+        "Antiparallel (反向平行 5'→3')"
+      ]
+    },
+    {
+      "id": "r01_03",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "【核心錨點 p.31–32】DNA 雙螺旋 vs. RNA（tRNA）分子結構對比與鹼基互補配對",
+      "page_ref": "p.31–32",
+      "intuition": "**DNA** 靠兩條反向平行鏈以 **`A=T`、`G≡C`** 形成規律雙螺旋儲存基因；**RNA（如 tRNA）**雖通常是單股，卻能靠**分子內部區段自我鹼基互補（`G-C`、`A-U`）**折疊成精密功能性三維立體構型！",
+      "images": [
+        {
+          "src": "assets/images/生化/review/r01_p32.webp",
+          "page": "p.32（對應錨點圖）",
+          "caption": "(a) 反向平行 DNA 雙螺旋（`5'→3'` 與 `3'→5'`，內部 `A···T` 與 `G···C` 氫鍵配對）vs. (b) 單股 tRNA 三維折疊與內部局部 `G···C` / `U···A` 互補區段。"
+        }
+      ],
+      "transcription_notes": [
+        "**左圖 (a) DNA 雙螺旋細節**：藍色雙帶標記為 **Sugar-phosphate backbones**，兩側上端標示 **`5'` 與 `3'`**、下端標示 **`3'` 與 `5'`**（反向平行）；中央虛線標註為 **Hydrogen bonds**；放大區顯示 **`T···A`、`G···C`、`C···G`、`A···T`、`C···G`、`T···A`**，底框總結為 **Base pair joined by hydrogen bonding**。",
+        "**右圖 (b) Transfer RNA（tRNA）立體折疊細節**：僅由**單一條青綠色糖-磷酸骨架（single strand）**回折盤繞而成，並非雙股獨立長鏈；局部回折區以虛線標示 **Hydrogen bonds**，右下角放大區顯示 RNA 內部互補的 **`G···C`、`G···C`、`U···A`** 鹼基配對框線（亦標示 **Base pair joined by hydrogen bonding**）。"
+      ],
+      "bullets": [
+        "**鹼基互補規則（Complementary base pairing）**：DNA 內部固定 **`A` 配 `T`、`G` 配 `C`**；RNA 以 **`U` 取代 `T`**，改為 **`A` 配 `U`、`G` 配 `C`**，皆由**氫鍵（Hydrogen bonds）**維繫。",
+        "**雙鍵與三維摺疊模式差異**：互補配對不僅發生在 DNA 雙股之間，亦可發生於**兩條 RNA 分子之間**或**同一條單股 RNA 分子內部的不同區段（如 tRNA）** ➔ 賦予單股 RNA 複雜立體結構與催化／轉運機能。"
+      ],
+      "comparison_table": {
+        "headers": ["比較維度", "DNA（圖 a）", "RNA / tRNA（圖 b）"],
+        "rows": [
+          ["**股數與骨架架構**", "**雙股**多核苷酸鏈，呈**反向平行（`5'→3'` vs. `3'→5'`）**均勻雙螺旋", "通常為**單股**多核苷酸鏈（無另一條獨立互補鏈）"],
+          ["**五碳醣 2' 取代基**", "**Deoxyribose（2'-H）**", "**Ribose（2'-OH）**"],
+          ["**鹼基組成與互補配對**", "`A` ↔ `T`、`G` ↔ `C`（跨兩條獨立股配對）", "`A` ↔ **`U`**、`G` ↔ `C`（**分子內部自我折疊局部配對**或雙 RNA 間配對）"],
+          ["**空間立體形態與分工**", "規律長軸螺旋；單一 DNA 含大量基因專職遺傳儲存", "單鏈回折成特徵三維構型（如 tRNA），具特定空間辨識與分子功能"]
+        ]
+      },
+      "traps": [
+        "⚠️ 考點／防雷：**「RNA 是單股 ＝ RNA 沒有氫鍵配對」是標準錯誤選項！** 正如錨點圖 (b) tRNA 所示，單股 RNA 分子內部會藉由**自我互補區段形成局部 `G···C` 與 `U···A` 氫鍵配對**（莖環／三維摺疊），這正是 tRNA 與核酶（ribozyme）擁有立體功能構型的關鍵！",
+        "⚠️ 考點／防雷：認清 DNA 雙螺旋兩條骨架必須是**反向平行（Antiparallel：`5'→3'` 配對 `3'→5'`）**，若畫成同向平行則鹼基無法對準形成氫鍵。"
+      ],
+      "key_terms": [
+        "DNA Double Helix (Antiparallel)",
+        "Transfer RNA (tRNA) 三維回折",
+        "Complementary base pairing (A-T / A-U / G-C)",
+        "Hydrogen bonds (分子間 vs. 分子內配對)"
+      ]
+    }
+  ]
+}
