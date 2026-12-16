@@ -1,0 +1,556 @@
+{
+  "id": "essence",
+  "title": "精華區總結｜按屬比較病原與病徵",
+  "source_file": "細菌 ch01～ch05",
+  "headers": [
+    "種／亞種／致病型",
+    "病害名稱",
+    "主要寄主",
+    "招牌病徵與生理／分子差異",
+    "傳播媒介或途徑"
+  ],
+  "items": [
+    {
+      "id": "genus1",
+      "title": "Ca. Liberibacter（韌皮部桿菌屬）",
+      "page_ref": "ch01",
+      "intuition": "α-2 變形菌綱、G−，植物病原多定殖篩管，由木蝨循環、持續、增殖型傳播。",
+      "tables": [
+        {
+          "rows": [
+            [
+              "Ca. L. africanus（CLaf）",
+              "黃龍病 HLB",
+              "柑橘",
+              "非洲型、葉片澱粉堆積",
+              "非洲柑橘木蝨 Trioza erytreae"
+            ],
+            [
+              "Ca. L. asiaticus（CLas）",
+              "黃龍病 HLB",
+              "柑橘",
+              "斑駁黃化、歪果；1.23 Mb、GC 36.5%、缺 T3SS 與胞外分解酶",
+              "亞洲柑橘木蝨 Diaphorina citri（ACP）、經卵 2–6%"
+            ],
+            [
+              "Ca. L. americanus（CLam）",
+              "黃龍病 HLB",
+              "柑橘",
+              "美洲型、篩管阻塞",
+              "亞洲柑橘木蝨 ACP"
+            ],
+            [
+              "Ca. L. solanacearum（Lso）A/B",
+              "斑馬紋病 ZC",
+              "馬鈴薯、番茄、椒類",
+              "紫葉、空中塊莖、油炸黑紋",
+              "Bactericera cockerelli、嫁接至曼陀羅"
+            ],
+            [
+              "Lso C",
+              "胡蘿蔔黃化",
+              "胡蘿蔔",
+              "北歐、德國；生長異常",
+              "Trioza apicalis"
+            ],
+            [
+              "Lso D/E",
+              "繖形科黃化",
+              "胡蘿蔔、芹菜",
+              "西班牙、法國、摩洛哥",
+              "Bactericera trigonica"
+            ],
+            [
+              "Ca. L. europaeus（Leu）",
+              "金雀花矮化",
+              "梨、蘋果、蘇格蘭金雀花",
+              "薔薇科多無症狀、金雀花梢黃化",
+              "Cacopsylla pyri／Arytainilla spartiophila"
+            ],
+            [
+              "Liberibacter crescens（Lcr）",
+              "未明",
+              "山木瓜",
+              "波多黎各分離株、可純培養",
+              "未知"
+            ]
+          ]
+        }
+      ],
+      "mnemonics": [
+        "本表僅 Lcr 可純培養，省去 Candidatus。CLas 共培養不算純培養。",
+        "HLB 葉片積澱粉，ZC 塊莖澱粉轉水溶性糖。Lso 舊稱 Ca. L. psyllaurous。",
+        "CLaf 搭非洲木蝨，CLas、CLam 同搭亞洲木蝨。Lso 單倍型（Haplotype） A/B 找茄科，C 找胡蘿蔔，D/E 加芹菜。"
+      ]
+    },
+    {
+      "id": "genus2",
+      "title": "Ca. Phytoplasma（植物菌質體屬）",
+      "page_ref": "ch01、ch02",
+      "intuition": "柔膜菌綱（直徑 175–250 nm）無細胞壁、具多形性、抗青黴素，局限篩管，蟲體內增殖且有潛伏期。",
+      "tables": [
+        {
+          "rows": [
+            [
+              "Ca. P. asteris（OY）",
+              "洋蔥黃化病",
+              "洋蔥",
+              "0.86 Mb、TENGU、矮化叢枝",
+              "葉蟬"
+            ],
+            [
+              "AY-WB",
+              "翠菊黃化叢枝病",
+              "翠菊等",
+              "SAP11 → CIN-TCP 降解 → LOX2、JA 下降",
+              "葉蟬、產卵增加"
+            ],
+            [
+              "PoiBI",
+              "一品紅分枝誘導",
+              "一品紅",
+              "側芽增生、盆花株型飽滿",
+              "嫁接、帶菌插穗"
+            ],
+            [
+              "Ca. P. ulmi",
+              "榆樹黃化病",
+              "榆樹",
+              "韌皮部壞死",
+              "葉蟬、無經卵"
+            ],
+            [
+              "甘蔗白葉病菌質體",
+              "甘蔗白葉病",
+              "甘蔗",
+              "白葉、分蘗多",
+              "Matsumuratettix hiroglyphicus、有經卵"
+            ]
+          ]
+        }
+      ],
+      "mnemonics": [
+        "綠化看花變綠，葉化看花器變葉，叢枝看側芽密生，大芽看花芽膨大。",
+        "OY 記 TENGU，AY-WB 記 SAP11，PoiBI 分枝有觀賞價值。經卵記甘蔗有、榆樹無。",
+        "分群記 16S rDNA 1.25 kb × 17 種限制酶，33 群、>100 亞群、>700 種寄主。"
+      ]
+    },
+    {
+      "id": "genus3",
+      "title": "Spiroplasma（螺旋菌質體屬）",
+      "page_ref": "ch03",
+      "intuition": "柔膜菌綱無細胞壁，螺旋形、開瓶器式運動，常見於昆蟲腸道、血淋巴或植物篩管。",
+      "tables": [
+        {
+          "rows": [
+            [
+              "S. citri",
+              "柑橘頑固病、辣根脆根病",
+              "柑橘、辣根",
+              "果實畸形、可純培養",
+              "葉蟬 Circulifer tenellus、C. haematoceps"
+            ],
+            [
+              "S. kunkelii",
+              "玉米矮化病",
+              "玉米",
+              "節間短縮、矮化",
+              "玉米葉蟬 Dalbulus maidis"
+            ],
+            [
+              "S. phoeniceum",
+              "長春花病",
+              "長春花",
+              "植株生長異常",
+              "講義未列"
+            ],
+            [
+              "S. mirum",
+              "實驗性白內障",
+              "乳鼠",
+              "水晶體混濁",
+              "實驗接種"
+            ],
+            [
+              "S. melliferum",
+              "蜜蜂螺旋菌質體病",
+              "蜜蜂",
+              "蜂群病害",
+              "講義未列"
+            ],
+            [
+              "S. apis",
+              "五月病",
+              "蜜蜂",
+              "May disease",
+              "講義未列"
+            ],
+            [
+              "S. taiwanense",
+              "蚊蟲感染",
+              "三斑家蚊",
+              "Culex tritaeniorhynchus 相關菌",
+              "講義未列"
+            ]
+          ]
+        }
+      ],
+      "mnemonics": [
+        "柑橘頑固病搭葉蟬，無經卵。黃龍病搭木蝨。",
+        "乳鼠認 mirum，五月病認 apis，三斑家蚊認 taiwanense。",
+        "殺雄只見於部分螺旋菌質體菌株，雄性胚胎或幼蟲特異死亡。"
+      ]
+    },
+    {
+      "id": "genus4",
+      "title": "Xylella（木質部難養菌屬）",
+      "page_ref": "ch03",
+      "intuition": "γ 變形菌綱、G−，定殖木質部，在媒介前腸增殖，屬非循環持續型。",
+      "tables": [
+        {
+          "rows": [
+            [
+              "X. fastidiosa subsp. fastidiosa",
+              "皮爾斯病 PD、苜蓿矮化",
+              "葡萄、杏仁、苜蓿、楓",
+              "葉焦、葉柄殘留、枝條綠島",
+              "大葉蟬、沫蟬"
+            ],
+            [
+              "X. fastidiosa subsp. multiplex",
+              "桃偽病、李葉灼",
+              "桃、李、杏仁、榆、懸鈴木、野葡萄",
+              "桃樹矮化、葉燒",
+              "木質部吸汁昆蟲"
+            ],
+            [
+              "X. fastidiosa subsp. pauca",
+              "斑駁黃化 CVC、咖啡葉燒",
+              "柑橘、咖啡",
+              "葉斑駁、果小；CVC 株 2.68 Mb、2 個質體、>83 個噬菌體來源基因",
+              "木質部吸汁昆蟲"
+            ],
+            [
+              "X. fastidiosa subsp. sandyi",
+              "夾竹桃葉燒",
+              "夾竹桃、金針花、藍花楹、玉蘭",
+              "葉緣焦枯",
+              "木質部吸汁昆蟲"
+            ],
+            [
+              "X. fastidiosa subsp. tashke",
+              "梓柳葉燒",
+              "梓柳",
+              "景觀樹葉燒",
+              "木質部吸汁昆蟲"
+            ],
+            [
+              "Xylella taiwanensis",
+              "梨葉緣焦枯病 PLS",
+              "台灣梨樹",
+              "獨立種、PLS229ᵀ、416 bp",
+              "講義未確證媒介"
+            ]
+          ]
+        }
+      ],
+      "mnemonics": [
+        "葡萄找 fastidiosa，桃李找 multiplex，柑橘找 pauca，夾竹桃找 sandyi，梓柳找 tashke。",
+        "X. fastidiosa 寄主 >300 種，缺 T3SS。台灣梨 416 bp 另列獨立種。",
+        "前腸帶菌無潛伏期，蛻皮即失，無經齡、無經卵。"
+      ]
+    },
+    {
+      "id": "genus5",
+      "title": "Xanthomonas（黃單胞菌屬）",
+      "page_ref": "ch04",
+      "intuition": "γ 變形菌綱、G−、好氧、單極鞭毛，多產 xanthomonadin 與黃原膠，講義列 27 種、約 400 種寄主。",
+      "tables": [
+        {
+          "title": "番茄／辣椒斑點病（舊稱 X. campestris pv. vesicatoria）",
+          "rows": [
+            [
+              "X. euvesicatoria pv. euvesicatoria",
+              "細菌性斑點病",
+              "番茄、辣椒",
+              "A 群、舊 X. euvesicatoria",
+              "風雨、氣孔"
+            ],
+            [
+              "X. hortorum pv. gardneri",
+              "細菌性斑點病",
+              "番茄、辣椒",
+              "D 群、舊 X. gardneri",
+              "風雨、氣孔"
+            ],
+            [
+              "X. vesicatoria",
+              "細菌性斑點病",
+              "主要番茄",
+              "B 群、水浸斑",
+              "風雨、氣孔"
+            ],
+            [
+              "X. euvesicatoria pv. perforans",
+              "細菌性斑點病",
+              "講義僅列番茄",
+              "C 群、舊 X. perforans",
+              "風雨、氣孔"
+            ]
+          ]
+        },
+        {
+          "title": "X. citri 的柑橘與芒果病害",
+          "rows": [
+            [
+              "X. citri subsp. citri",
+              "柑橘潰瘍病",
+              "柑橘",
+              "隆起木栓斑、葉有黃暈、莖無黃暈",
+              "風雨、氣孔、傷口"
+            ],
+            [
+              "X. citri pv. mangiferaeindicae",
+              "芒果黑斑病",
+              "芒果",
+              "黑色角斑、無黃色素",
+              "風雨、傷口"
+            ]
+          ]
+        },
+        {
+          "title": "X. oryzae 的水稻病害",
+          "rows": [
+            [
+              "X. oryzae pv. oryzae（Xoo）",
+              "白葉枯病",
+              "水稻",
+              "入維管束、葉緣枯白、帶菌種子幼苗常無症狀",
+              "水孔、傷口"
+            ],
+            [
+              "X. oryzae pv. oryzicola（Xoc）",
+              "細菌性條斑病",
+              "水稻",
+              "葉脈間狹長水浸條斑",
+              "氣孔、傷口"
+            ]
+          ]
+        }
+      ],
+      "mnemonics": [
+        "斑點病 A、D 兼害番茄辣椒，B 主番茄，C 依講義只列番茄。",
+        "柑橘莖無黃暈，芒果菌無黃色素。柑橘菌舊名依序為 Pseudomonas citri、X. campestris pv. citri、X. axonopodis pv. citri。",
+        "Xoo 進維管束，Xoc 留葉脈間。16S 相似度可達 99.93–100%，難分致病型。"
+      ]
+    },
+    {
+      "id": "genus6",
+      "title": "Pseudomonas（假單胞菌屬）",
+      "page_ref": "ch04、ch05",
+      "intuition": "γ 變形菌綱、G−、好氧、極生鞭毛，植物病原可引起壞死、潰瘍或局部增生。",
+      "tables": [
+        {
+          "rows": [
+            [
+              "P. syringae pv. syringae",
+              "細菌性潰瘍病",
+              "核果類等 >180 種",
+              "流膠、冰核活性、syringomycin（syrB）",
+              "雨濺、霜傷口"
+            ],
+            [
+              "P. syringae pv. tabaci",
+              "野火病",
+              "菸草",
+              "11528、壞死斑伴黃暈",
+              "雨濺、氣孔"
+            ],
+            [
+              "P. syringae pv. tomato",
+              "細菌性斑疹病",
+              "番茄",
+              "DC3000、細小黑斑",
+              "雨濺、氣孔"
+            ],
+            [
+              "P. cichorii",
+              "葉斑病",
+              "芹菜、向日葵",
+              "台灣紀錄、葉部壞死",
+              "水滴飛濺"
+            ],
+            [
+              "P. aeruginosa",
+              "貯藏期腐敗",
+              "洋蔥",
+              "鱗莖腐爛",
+              "貯藏傷口"
+            ],
+            [
+              "P. savastanoi pv. savastanoi",
+              "橄欖瘤病",
+              "橄欖",
+              "枝條瘤狀增生",
+              "雨水、傷口"
+            ],
+            [
+              "P. savastanoi pv. nerii",
+              "夾竹桃瘤病",
+              "夾竹桃",
+              "枝條瘤狀增生",
+              "雨水、傷口"
+            ]
+          ]
+        }
+      ],
+      "mnemonics": [
+        "P. syringae 有 >50 個致病型，KB 螢光＋、LOPAT +---+，氧化酶陰性。>180 種寄主指 pv. syringae。",
+        "菸草認 tabaci，番茄認 tomato。非寄主常出現過敏反應 HR。",
+        "壞死流膠找 syringae，長瘤找 savastanoi，橄欖與夾竹桃再按致病型拆分。"
+      ]
+    },
+    {
+      "id": "genus7",
+      "title": "Erwinia／Pantoea／Pectobacterium 關聯群",
+      "page_ref": "ch04、ch05",
+      "intuition": "三屬同屬 γ 變形菌綱的 G− 桿菌，可依壞死、增生與組織浸解區分。",
+      "tables": [
+        {
+          "rows": [
+            [
+              "Erwinia amylovora",
+              "火傷病",
+              "蘋果、梨等薔薇科 ≥32 屬、200 種",
+              "花柱頭表生、牧羊杖狀、菌膿、非軟腐",
+              "昆蟲、雨水、蜜腺"
+            ],
+            [
+              "Pantoea agglomerans",
+              "滿天星癭病、甜菜癭病",
+              "滿天星、甜菜",
+              "Pag／Pab、2 週可見癭瘤",
+              "傷口"
+            ],
+            [
+              "Pectobacterium spp.",
+              "細菌性軟腐病",
+              "馬鈴薯等肉質組織",
+              "T2SS、細胞壁降解酶、浸解",
+              "傷口、帶菌繁殖材料"
+            ]
+          ]
+        }
+      ],
+      "mnemonics": [
+        "火傷看花柱頭與焦黑彎梢，軟腐看組織浸解，癭病看增生。",
+        "Pantoea agglomerans 舊名有 Erwinia herbicola、Enterobacter agglomerans、Erwinia melletiae。",
+        "火傷菌周生鞭毛、兼性厭氧，與極生鞭毛的假單胞菌有別。"
+      ]
+    },
+    {
+      "id": "genus8",
+      "title": "Agrobacterium／Allorhizobium／Rhizobium（腫瘤與毛根群）",
+      "page_ref": "ch05",
+      "intuition": "α 變形菌綱、G−，致病株經傷口感染並藉 T4SS 將質體上的 T-DNA 送入植物細胞。",
+      "tables": [
+        {
+          "rows": [
+            [
+              "Agrobacterium tumefaciens 種複合群（Atsc）",
+              "冠癭病",
+              ">93 科、多為雙子葉",
+              "根頸腫瘤（2–3 週）、約 200 kb Ti 質體、tms／tmr／tml",
+              "土壤、根冠傷口"
+            ],
+            [
+              "Allorhizobium vitis",
+              "葡萄冠癭病",
+              "葡萄",
+              "藤蔓瘤、Ti 質體",
+              "帶菌苗木、凍傷口"
+            ],
+            [
+              "Rhizobium (Agrobacterium) rhizogenes",
+              "毛根病",
+              "雙子葉植物",
+              "Ri 質體、多分枝不定根、非完全向地性、皺葉",
+              "土壤、傷口"
+            ]
+          ]
+        }
+      ],
+      "mnemonics": [
+        "Ti 長瘤，Ri 長毛根。葡萄冠癭優先想到 A. vitis。",
+        "看突變表型，缺 tms（生長素）長芽，缺 tmr（分裂素）長根，缺 tml 長巨大未分化瘤。",
+        "T-DNA 帶 opine 合成基因，vir 與 opine 分解基因留在細菌。"
+      ]
+    },
+    {
+      "id": "genus9",
+      "title": "其餘單屬特例快速對照",
+      "page_ref": "ch01、ch03～05",
+      "intuition": "跨屬先看染色與棲位，篩管組為 γ 綱 G−，木質部組為 G+，瓜果與帶化病另看病徵。",
+      "tables": [
+        {
+          "rows": [
+            [
+              "Ca. Phlomobacter fragariae",
+              "草莓邊緣黃化病",
+              "草莓",
+              "γ 綱、篩管、葉緣黃化",
+              "飛蝨 Cixius wagneri"
+            ],
+            [
+              "Ca. Arsenophonus phytopathogenicus",
+              "低糖症候群（basses richesses）",
+              "甜菜",
+              "γ 綱、篩管、糖含量下降",
+              "菱飛蝨 Pentastiridius leporinus"
+            ],
+            [
+              "Leifsonia xyli subsp. xyli",
+              "甘蔗宿根矮化病",
+              "甘蔗",
+              "G+、木質部膠堵、細莖短節",
+              "汁液、刀具機械傳播"
+            ],
+            [
+              "Leifsonia xyli subsp. cynodontis",
+              "狗牙根矮化病",
+              "狗牙根",
+              "G+、木質部、矮化",
+              "汁液機械傳播"
+            ],
+            [
+              "Clavibacter michiganensis subsp. sepedonicus",
+              "環腐病",
+              "馬鈴薯",
+              "G+、維管束環腐爛",
+              "帶菌種薯、切刀"
+            ],
+            [
+              "Paracidovorax citrulli",
+              "瓜類細菌性果斑病",
+              "西瓜等瓜類",
+              "幼苗猝倒、果面水浸龜裂、41°C、KB 螢光 −",
+              "種子內外帶菌、雨濺"
+            ],
+            [
+              "Rhodococcus fascians",
+              "帶化病",
+              "單、雙子葉觀賞植物",
+              "G+、扁平緞帶狀莖",
+              "帶菌繁殖材料"
+            ]
+          ]
+        }
+      ],
+      "mnemonics": [
+        "草莓黃邊、甜菜低糖靠飛蝨。三個 G+ 木質部病原靠機械傳播，Leifsonia xyli 舊稱 Clavibacter xyli。",
+        "瓜類果斑菌舊名有 Acidovorax citrulli、A. avenae subsp. citrulli、P. pseudoalcaligenes subsp. citrulli。",
+        "緞帶狀莖認 Rhodococcus fascians，舊稱 Corynebacterium fascians。"
+      ]
+    }
+  ]
+}

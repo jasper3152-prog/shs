@@ -1,6 +1,13 @@
 {
   "subject": "細菌",
-  "updated_at": "2026-12-16T00:33:04",
+  "updated_at": "2026-12-17T00:00:00",
+  "review": [
+    {
+      "id": "essence",
+      "title": "精華區總結｜九大病原分組",
+      "file": "essence.json"
+    }
+  ],
   "chapters": [
     {
       "id": "ch01",
