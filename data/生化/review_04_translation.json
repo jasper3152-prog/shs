@@ -2,337 +2,461 @@
   "id": "review_04",
   "title": "04. 轉譯機制、搖擺假說、突變與蛋白質降解（Ch.28）",
   "source_file": "Mathews Biochem 28 2026.12.13.pdf",
-  "anchor_pages": "p.3, 4, 8, 9, 10, 20, 45, 46, 47, 48",
-  "scope_note": "聚焦 **轉譯方向與原核邊轉錄邊轉譯（p.3–6）**、**遺傳密碼與 AARS 校對解碼（p.7–11）**、**Wobble 搖擺假說與密碼表規律（p.12–17）**、**閱讀框／點突變／病毒跳針（p.18–21）** 及 **溶小體 vs. 泛素-蛋白酶體降解系統（p.44–48）**。",
+  "anchor_pages": "p.3–21、44–48",
+  "scope_note": "分清核糖體如何讀取密碼、胺基酸如何接上 tRNA，以及細胞如何選擇待分解的蛋白質。",
   "items": [
     {
       "id": "r04_01",
       "type": "concept",
       "is_anchor": true,
-      "title": "【核心觀念群 1】轉錄／轉譯方向與起點差異、原核邊轉錄邊轉譯（Shine-Dalgarno 與 Polysome）",
-      "page_ref": "p.3–6（錨點 p.3, 4）",
-      "intuition": "轉錄合成 mRNA 必為 **`5' → 3'`**（Nontemplate 股即 Coding strand），轉譯沿 mRNA **`5' → 3'`** 讀碼並由蛋白 **`N 端 → C 端`**延伸；但**轉錄起點（看 Promoter，並非 AUG）≠ 轉譯起點（mRNA 中段的 AUG）**，且原核因無核膜而能「邊轉錄邊轉譯（**Co-transcriptional translation**）」形成串珠狀 **Polysome**！",
+      "title": "讀碼方向、轉錄偶聯與多核糖體",
+      "page_ref": "p.3–6",
+      "intuition": "RNA 的第一個鹼基由轉錄起點決定，蛋白質的第一個殘基則取決於轉譯起點。",
       "images": [
-        {
-          "src": "assets/images/生化/review/r04_p03.webp",
-          "page": "p.3（錨點）",
-          "caption": "轉錄與轉譯方向性全圖：上方 Nontemplate 股「又稱 coding strand」；底部紅字強調轉錄起點（參考 promoter）與轉譯起點（mRNA 中某處 AUG）並非同位對齊。"
-        },
-        {
-          "src": "assets/images/生化/review/r04_p04.webp",
-          "page": "p.4（錨點）",
-          "caption": "原核 vs. 真核轉錄轉譯空間比較：原核進行 co-transcriptional translation；真核須於核內完成 Splicing & remove intron 後送出核外，尚有 post-translational processes 未顯示。"
-        },
         {
           "src": "assets/images/生化/review/r04_p05.webp",
           "page": "p.5",
-          "caption": "原核邊轉錄邊轉譯（Simultaneously Translation）：核糖體 `30S/50S` 認 `5'` 端 Shine-Dalgarno 序列於 AUG 裝上 `fMet`，密集接力形成 Polysome。"
-        },
-        {
-          "src": "assets/images/生化/review/r04_p06.webp",
-          "page": "p.6",
-          "caption": "核糖體轉譯四步驟總覽：tRNA 以 anticodon 配對 mRNA codon（起始為 `AUG / Met(fMet)`）➔ 形成 Peptide bond ➔ 沿 `5'→3'` 移位 ➔ 遇 `Stop codon (UGA)` 由 Release factor 切割釋出。"
+          "caption": "同一基因上的多個轉錄本，以及每條訊息上的多核糖體。"
         }
       ],
-      "transcription_notes": [
-        "**p.3 藍字與教師方框轉錄**：DNA 上方 Nontemplate strand 標示藍字「**又稱 coding strand**」。右側方框強調本圖精簡細節但想傳達三點：① DNA 訊息可轉錄到 RNA；② mRNA 以三個核苷酸鹽基密碼為單位轉譯成胜肽鏈；③ **轉錄時 `5'` 先出來並往 `3'` 延伸；轉譯時 `N 端`先出來並往 `C 端`延伸**。底部紅黑警語：「**特別注意轉錄和轉譯的起點不見得如圖般相對應且同位置開始**：1. 由 DNA 轉錄出 mRNA **並非從 AUG 開始**，轉錄起點參考 DNA 上的 **promoter** 序列；2. 轉譯起點通常位於轉錄出的 mRNA 中某處，常以 **AUG** 作為轉譯起始信號」。",
-        "**p.4 紅藍字與手寫轉錄**：左側 **PROKARYOTE（原核生物）** 底部標紅框 **co-transcriptional translation**；右側 **EUKARYOTE（真核生物）** 於 Nucleus 與 Cytoplasm 之間紫框 Processing 旁加紅字「**Splicing & remove intron**」，底部紅字補充「**還有 post-translational processes 未顯示**」。",
-        "**p.5 原核 5 步驟數字標註轉錄**：① 轉錄出的 mRNA 像擠牙膏似的伸長（`5'` 端在前）；② RNA polymerase 接在 promoter 沿 DNA 移動轉錄，空出位子後立刻再接上新的 RNA polymerase；③ Ribosome 在 `5'` 端找特殊序列（**Shine-Dalgarno sequence**）結合後，於附近起始密碼子 **`AUG`** 裝上起始胺基酸 **`fMet`**；④ Ribosome（`30S`＋`50S`）沿 mRNA **`5' → 3'`** 移動，胜肽由 **`N 端`** 起始伸長；⑤ 不斷有新 ribosome 補上 `5'` 空位，同步形成多個 **Polysome**。",
-        "**p.6 手寫與圖示細節轉錄**：左上角手寫「**Start codon : AUG (methionine)**」。圖示 4 步驟序列為 `AUG (fMet) — GUU (Val) — GGC (Gly) — GAU (Asp) — AGU (Ser) — UUC (Phe) — CGA (Arg) — AAA (Lys) — UGA (Stop)` 合成 8 個胺基酸多胜肽，最後由 **Release factor** 進行 Cleavage and release。"
+      "transcription_notes": [],
+      "bullets": [
+        "**【①轉錄】**：聚合酶沿模板股前進 ➔ 新生 RNA 的 5′ 端先露出 ➔ 可供核糖體接近。",
+        "**【②就位】**：細菌小次單元辨識 Shine-Dalgarno 序列，將起始密碼對準讀取位置。",
+        "**【③起始】**：起始 tRNA 帶來 fMet ➔ 反密碼子與 AUG 配對 ➔ 確立閱讀框。",
+        "**【④接力】**：核糖體沿 mRNA 的 5′→3′ 方向讀碼，胜肽從 N 端向 C 端延長。",
+        "**【⑤多核糖體】**：前一個核糖體前進後，下一個接上同一條訊息，各自合成一條胜肽。"
       ],
-      "comparison_table": {
-        "headers": ["比較項目", "原核生物（Prokaryote）", "真核生物（Eukaryote）"],
-        "rows": [
-          ["**轉錄與轉譯時空關係**", "無核膜阻隔 ➔ **邊轉錄邊轉譯（Co-transcriptional translation）**，mRNA 還在做就啟動多聚核糖體 **Polysome**", "核膜區隔空間 ➔ 核內轉錄與 **Splicing 切除 Intron** ➔ Transport 送至細胞質才進行轉譯（另有 **post-translational processes**）"],
-          ["**核糖體定位與起始**", "核糖體（`30S + 50S`）先抓 mRNA `5'` 端 **Shine-Dalgarno 序列** ➔ 鎖定附近 **`AUG`** 裝上 **`fMet`**", "成熟單順反子 mRNA 出核後於細胞質組裝核糖體並從 **`AUG`** 裝上 **`Met`**"],
-          ["**方向性與起點通則**", "皆為 mRNA `5'→3'` 合成與閱讀 ➔ 多胜肽 **`N 端 → C 端`**延伸；**轉錄起點（promoter）≠ 轉譯起點（`AUG`）**", "方向與起終點區別規則相同（`5'` 端與 `3'` 端各有非轉譯區，遇 **Stop codon** 由 **Release factor** 切離釋出）"]
-        ]
-      },
       "traps": [
-        "⚠️ 考點／防雷：**「轉錄起點 `+1` 就是 `AUG`」是絕對錯誤觀念！** p.3 明確示警：DNA 轉錄從 **promoter** 下游特定位置起跑（先抄出一段 `5'` 前導區），轉譯起點 **`AUG`** 才位於 mRNA 中段某處，兩者位置並不重合！",
-        "⚠️ 考點／防雷：原核因可邊轉錄邊轉譯，**多個 RNA 聚合酶可同時抄同一基因、同一條 mRNA 上可同時掛滿多顆核糖體（Polysome）**，靠 **Shine-Dalgarno sequence** 引導在 **`AUG`** 裝入 **`fMet`**。"
+        "轉錄起點 +1 與 AUG 之間常隔著 5′ 非轉譯區。多核糖體是多個核糖體共讀一條訊息，真核也有。"
       ],
       "key_terms": [
-        "5'→3' 轉錄/轉譯 & N→C 端延伸",
-        "Promoter 起點 ≠ AUG 轉譯起點",
-        "Co-transcriptional translation (原核)",
-        "Shine-Dalgarno sequence & fMet & Polysome",
-        "Splicing & Release factor"
-      ]
+        "Shine-Dalgarno",
+        "fMet",
+        "Polysome"
+      ],
+      "comparison_table": {
+        "headers": [
+          "比較項目",
+          "典型細菌",
+          "真核胞質"
+        ],
+        "rows": [
+          [
+            "轉錄與轉譯",
+            "同在胞質，可同步",
+            "核內轉錄與加工，輸出後才轉譯"
+          ],
+          [
+            "起始位置判定",
+            "局部序列配對定位",
+            "通常由 5′ 帽端招募並掃描"
+          ],
+          [
+            "起始胺基酸",
+            "甲醯化的甲硫胺酸",
+            "未甲醯化的甲硫胺酸"
+          ],
+          [
+            "訊息配置",
+            "可含多個獨立讀框",
+            "常見一個主要讀框"
+          ]
+        ]
+      }
     },
     {
       "id": "r04_02",
       "type": "concept",
       "is_anchor": true,
-      "title": "【核心觀念群 2】遺傳密碼專一／退化性（Degeneracy）與 AARS 兩次解碼及校對水解",
-      "page_ref": "p.7–11（錨點 p.8, 9, 10）",
-      "intuition": "遺傳密碼具**專一明確性（Unambiguous：1 個密碼只對 1 種胺基酸）**與**退化性（Degenerate：64 密碼配 20 胺基酸以抗突變，唯獨 Met 與 Trp 只有 1 組密碼）**；而轉譯精準度的第一道守門員就是 **AARS（兩次解碼的第一關）**：耗 **2 個高能磷酸鍵**將正確胺基酸裝上 tRNA `3'` 端 **`-OH`**，並在 **`aminoacyl-AMP`** 階段先執行**校對水解**把錯的胺基酸退貨！",
+      "title": "AARS 充電與兩次解碼",
+      "page_ref": "p.7–11",
+      "intuition": "正確轉譯需要兩次辨認，先把胺基酸裝對，再把 tRNA 放到正確的密碼子上。",
       "images": [
         {
-          "src": "assets/images/生化/review/r04_p07.webp",
-          "page": "p.7",
-          "caption": "遺傳密碼專一性（Unambiguous）：1 組 mRNA 三聯密碼（codon）只對應唯一 1 種胺基酸；tRNA 扮演同時接胺基酸與反密碼子（anticodon）的 Adaptor 轉接頭。"
-        },
-        {
-          "src": "assets/images/生化/review/r04_p08.webp",
-          "page": "p.8（錨點）",
-          "caption": "密碼退化性（Degeneracy）：多組同義密碼降低點突變傷害；唯獨 Methionine 與 Tryptophan 在標準遺傳密碼中只有唯一 1 組密碼子。"
-        },
-        {
           "src": "assets/images/生化/review/r04_p09.webp",
-          "page": "p.9（錨點）",
-          "caption": "Aminoacyl-tRNA 兩步合成與校對機制：先消耗 ATP 生成 Aminoacyl-AMP（若接錯在此階段水解校對），再接至 tRNA `3'` 端 AMP 殘基核糖的 `-OH`。"
-        },
-        {
-          "src": "assets/images/生化/review/r04_p10.webp",
-          "page": "p.10（錨點）",
-          "caption": "AARS 總反應式與「兩次解碼」概念：第 1 次解碼由 AARS 配對正確胺基酸與 tRNA（如 `alanyl-tRNA^Ala`）；第 2 次解碼才由 anticodon 配 codon。"
-        },
-        {
-          "src": "assets/images/生化/review/r04_p11.webp",
-          "page": "p.11",
-          "caption": "解碼數量思考：64 組減 3 組終止碼剩 61 組有義密碼對應 20 種胺基酸，因 Wobble 搖擺假說而不需準備 61 種 tRNA。"
+          "page": "p.9",
+          "caption": "胺醯腺苷酸的形成、錯誤中間體水解與正確胺醯基轉移。"
         }
       ],
-      "transcription_notes": [
-        "**p.7–8 藍字與筆記轉錄**：p.7 手寫補充 unambiguous 即 `clear`，轉接頭 Adaptor（tRNA）「須要對應到 codon 與胺基酸」；藍字三點總結：① mRNA 上三個鹽基一組稱作 **codon**；② tRNA 上對應 mRNA 的鹽基序列稱作 **anticodon**；③ **tRNA（adaptor）也有多種樣式（不同 anticodon）**才能對應多種 codon。p.8 底註：「1. `4³ = 64` 種組合（codon）一定且只對應 1 個胺基酸，**不存在 1 個 codon 對應兩種胺基酸**（即 **unambiguous**）；2. 但不同 codon 可對應相同胺基酸，64 種沒有對應足 64 種胺基酸，故說 **degenerate**」，並以紅字標註 **minimizes the effects of mutations** 及唯一單密碼胺基酸 **methionine** 與 **tryptophan**。",
-        "**p.9 AARS 兩步機制與手寫註解轉錄**：細胞含 **20 種 AARS**（對應 20 種標準胺基酸），受質為 **isoacceptor tRNAs**。手寫重點：「`AARS` 要裝到 tRNA」；「`tRNA` 裝在 `-OH group` 上面」；「`Amino acid` 要裝在 `3'-OH`（**胺基酸裝在 tRNA 的 `3'` 端 AMP 殘基核糖上的 `OH`**）」。藍框 **Proofreading mechanism（Page 1189）**：箭頭明確指向中間產物 **Aminoacyl-adenylate (aminoacyl-AMP)**，註記「**萬一接錯了胺基酸，即在此階段水解分開，不會繼續接上 tRNA**」（旁附手寫：Translation 時也有 proofreading 的過程）。",
-        "**p.10 兩次解碼與命名手寫轉錄**：反應式 **`Amino acid + tRNA + ATP ➔ Aminoacyl-tRNA + AMP + PPi`**。手寫：「**tRNA 至少有 20 種 AA**」；圈註 **`tRNA^Ala`** 為「adaptor 對應到 alanine」，右括號 **`alanyl-tRNA^Ala`** 標記「有裝上 alanyl，用 covalent bond」。底部黑字精要：**第一次解碼 ＝ 特定的酵素（AARS）催化將特定的胺基酸接在特定的 tRNA 上**；**第二次解碼 ＝ tRNA 的 anticodon 對 mRNA 上的 codon**。",
-        "**p.11 數量思考手寫轉錄**：`4^3 = 64` 扣掉 `3` 個 termination codon 剩 `61` 組 codon，但胺基酸只有 `20` 種；針對「有必要準備 61 種 tRNA？」下方手寫解答：「**不 ➔ 因為有 Wobble hypothesis**」。"
-      ],
+      "transcription_notes": [],
       "bullets": [
-        "**專一 vs. 退化判讀**：**Unambiguous（明確性）**＝「1 組 codon 絕不對應 2 種胺基酸」；**Degenerate（退化性）**＝「多種 codon 可共指同一胺基酸」，大幅緩衝單點突變傷害。",
-        "**AARS 兩步能量帳本**：步驟 ① `AA + ATP ➔ AA-AMP + PPi`（**校對水解把關點**：若活化錯胺基酸即在此水解拆離）➔ 步驟 ② `AA-AMP + tRNA ➔ AA-tRNA + AMP`（以共價酯鍵裝至 tRNA `3'` 端之 **`-OH`**）➔ 因 `PPi` 隨即水解成 `2 Pi`，等於每次充電消耗 **2 個高能磷酸鍵（`ATP ➔ AMP + 2 Pi`）**。"
+        "**【①活化】**：胺基酸與 ATP ➔ AARS ➔ aminoacyl-AMP 與 PPi。",
+        "**【校對分支】**：若誤活化相似胺基酸，具校對功能的 AARS 可水解錯誤的胺醯腺苷酸。",
+        "**【②轉移】**：正確胺醯基 ➔ AARS 轉接到 tRNA 末端 3′-OH ➔ 放出 AMP。",
+        "**【能量結算】**：ATP 轉成 AMP，釋出的 PPi 再水解，因此充電一次消耗兩個高能鍵。"
       ],
       "traps": [
-        "⚠️ 考點／防雷：**唯一只有「單一密碼子」的兩個胺基酸**：僅 **Methionine（`AUG`）** 與 **Tryptophan（`UGG`）** 沒有同義密碼子，其餘 18 種胺基酸皆有 2～6 組密碼子！",
-        "⚠️ 考點／防雷：**為何說轉譯有「兩次解碼」？**核糖體只管查核 mRNA codon 與 tRNA anticodon 的配對（第 2 次解碼），**不會檢查 tRNA 頭頂背的胺基酸對不對**；若第一次解碼（AARS）接錯卻沒靠 **aminoacyl-AMP 校對水解**擋下，核糖體就會錯把假胺基酸裝進蛋白質！",
-        "⚠️ 考點／防雷：**AARS 消耗幾個高能鍵？**反應產生 **`AMP + PPi`**（`PPi` 再被焦磷酸酶水解推動反應），故相當於耗掉 **2 個高能磷酸鍵**，而非只有 1 個 ATP ➔ ADP。"
+        "標準遺傳密碼只有 Met 的 AUG 與 Trp 的 UGG 是單一密碼。多數細胞約有 20 種 AARS。"
       ],
       "key_terms": [
-        "Unambiguous vs. Degenerate",
-        "Met (AUG) & Trp (UGG) 單一密碼",
-        "AARS (20種) & Aminoacyl-AMP",
-        "3'-OH 共價酯鍵 & 耗 2 高能鍵",
-        "第一次解碼 (AARS + Proofreading) vs. 第二次解碼"
-      ]
+        "AARS",
+        "aminoacyl-AMP",
+        "校對"
+      ],
+      "comparison_table": {
+        "headers": [
+          "關卡",
+          "辨認對象",
+          "結果"
+        ],
+        "rows": [
+          [
+            "第一次解碼",
+            "AARS 辨認胺基酸與相應 tRNA",
+            "決定攜帶什麼殘基"
+          ],
+          [
+            "第二次解碼",
+            "核糖體檢查密碼子與反密碼子",
+            "決定該 tRNA 何時進入"
+          ],
+          [
+            "錯裝陷阱",
+            "反密碼子正確但攜帶錯誤殘基",
+            "仍可能接入錯誤胺基酸"
+          ]
+        ]
+      }
     },
     {
       "id": "r04_03",
       "type": "concept",
-      "is_anchor": false,
-      "title": "【核心觀念群 3】Wobble 搖擺假說（`I` 配 `U/C/A`）、Isoacceptor tRNAs 與密碼表疏水規律",
-      "page_ref": "p.12–17",
-      "intuition": "因為 **mRNA 密碼子第 3 碼（`3'` 端）** 與 **tRNA 反密碼子第 1 碼（`5'` 端）** 採**非典型 Watson-Crick 氫鍵**、保留幾何彈性（**Wobble 搖擺**），特別是次黃嘌呤 **`I`（IMP）可一口氣配對 `U, C, A`**，所以**不到 61 種 tRNA** 就能解完 61 組密碼；此外密碼表只要**第 2 碼是 Pyrimidine（尤指 `U`）**，對應的多為**疏水性胺基酸**！",
+      "is_anchor": true,
+      "title": "Wobble 搖擺假說與同受體 tRNA",
+      "page_ref": "p.12–13",
+      "intuition": "反密碼子與密碼子方向相反，配對最有彈性的兩端正好相遇。",
       "images": [
         {
           "src": "assets/images/生化/review/r04_p13.webp",
           "page": "p.13",
-          "caption": "Wobble 搖擺假說全圖（Table 28-2）：`tRNA^Ala` 以 `3'-CGI-5'` 一人通吃 `GCU/GCC/GCA`；表列 tRNA `5'` 與 mRNA `3'` 非典型氫鍵配對規則（`I` 配 `U, C, A`）。"
-        },
-        {
-          "src": "assets/images/生化/review/r04_p14.webp",
-          "page": "p.14",
-          "caption": "Codons₃ 密碼子前兩碼主導規律（4² = 16 種）：紅底區塊（Ser/Leu/Pro/Arg/Thr/Val/Ala/Gly）前兩碼對了，第 3 碼突變成任何鹼基都沒關係。"
-        },
-        {
-          "src": "assets/images/生化/review/r04_p15.webp",
-          "page": "p.15",
-          "caption": "Codons₄ 極性群聚規律：按胺基酸極性著色，第二碼為 Pyrimidine（`U`/`C`，尤其 `U` 行標 non-polar）者第一、三碼無論如何變換仍多對應疏水性胺基酸。"
-        },
-        {
-          "src": "assets/images/生化/review/r04_p16.webp",
-          "page": "p.16",
-          "caption": "Stop Codons 與單密碼標註：61 組指定胺基酸＋3 組終止碼（`UAA, UAG, UGA`）；藍底標出僅各具單一組密碼子的 `Met (AUG)` 與 `Trp (UGG)`。"
-        },
-        {
-          "src": "assets/images/生化/review/r04_p17.webp",
-          "page": "p.17",
-          "caption": "標準遺傳密碼表直向記憶架構：第一／二碼按 pyrimidine/purine 分區，底註三口訣「先記特殊密碼、頭兩碼常同故記直的、第二碼 pyrimidine 多疏水」。"
+          "caption": "肌苷與不同鹼基形成氫鍵的幾何排列，以及 U–G 配對。"
         }
       ],
-      "transcription_notes": [
-        "**p.12–13 定義與 Table 28-2（Page 1181）重點轉錄**：p.12 定義：「**the third codon position (`3'` 端) and the `5'` anticodon position** 存在氫鍵幾何彈性（flexibility / wobble），使部分 tRNA 可辨識多於一個 codon」。p.13 頂部定義 **isoacceptor tRNAs**：攜帶**相同胺基酸但有不同 anticodon** 的 tRNAs。左側紅箭頭指 `tRNA^Ala` 提示「**注意命名方式**」（上標固定寫目標胺基酸）。底註說明：「**注意此處的氫鍵配對不是典型的 Watson-Crick 配對，也就是因為如此，一個鹽基可以對應到好幾種鹽基**」（圖示 `I·U`、`I·C`、`I·A` 與 `U·G / G·U` 非對稱氫鍵；`I = inosinate (IMP)`）。",
-        "**p.14–17 密碼表註解與老師口訣轉錄**：p.14 手寫「前兩碼有 **`4^2 = 16` 種**」，底部三點：① 很多時候前兩碼對了就好，第三碼突變成什麼都沒關係（紅底 Ser, Leu, Pro, Arg, Thr, Val, Ala, Gly）；② 更多時候第三碼只要維持同類 **purine（`A/G`）**或同類 **pyrimidine（`U/C`）**突變，結果依然相同（degeneracy 好處）。p.15 紅筆圈起 `Second Position` 的 **`U`** 旁標 **`non-polar`**，底註：「此圖顏色是以極性差異區分，可見三碼中**只要第二碼是嘧啶（pyrimidine），第一、三碼不管怎麼變，對應的多還是忌水胺基酸（hydrophobic）**」。p.16 底註：「此圖顏色標示的是只有唯一一組 codon 對應的胺基酸（`Met`, `Trp`）及特殊的結束信號（`UAA, UAG, UGA`）」。p.17 總結記憶法：「1. 先記特殊密碼；2. 胺基酸頭兩碼通常一樣，因此記直的；3. 第二碼是 pyrimidine 的通常是 hydrophobic」。"
+      "transcription_notes": [],
+      "bullets": [
+        "**【定位】**：先把密碼子寫成 5′→3′，再將反密碼子反向對齊，找出第三碼的搭檔。",
+        "**【一對多】**：搖擺位容許部分非典型氫鍵，因此單一 tRNA 就能辨識幾種同義密碼。",
+        "**【同受體】**：不同 tRNA 可帶相同胺基酸，卻用不同反密碼子讀取各自對應的密碼。"
       ],
-      "comparison_table": {
-        "headers": ["tRNA `5'` 端反密碼子（第 1 碼 Wobble 位）", "可配對之 mRNA `3'` 端密碼子（第 3 碼）", "可對應之密碼子數／化學備註"],
-        "rows": [
-          ["**`C`**", "僅 **`G`**", "嚴格配對（1 種）"],
-          ["**`A`**", "僅 **`U`**", "嚴格配對（1 種）"],
-          ["**`U`**", "**`A, G`**（**Purine**）", "可搖擺配對 2 種嘌呤（含 `U·G` 非典型氫鍵）"],
-          ["**`G`**", "**`U, C`**（**Pyrimidine**）", "可搖擺配對 2 種嘧啶（含 `G·U` 非典型氫鍵）"],
-          ["**`I`（Inosine / IMP，次黃嘌呤）**", "**`U, C, A`**", "**搖擺王者！1 個 `I` 通吃 3 種鹼基**（如 `tRNA^Ala` `3'-CGI-5'` 讀 `GCU/GCC/GCA`）"]
-        ]
-      },
       "traps": [
-        "⚠️ 考點／防雷：**方向性必考陷阱！**發生搖擺的位置是 **mRNA 密碼子「第 3 碼（`3'` 端）」** ↔ **tRNA 反密碼子「第 1 碼（`5'` 端）」**，兩股配對永遠**反向平行（Antiparallel）**！寫出 mRNA `5'-GCU-3'` 時，反密碼子寫作 `3'-CGI-5'`（或依習題慣例寫為 `5'-IGC-3'`）。",
-        "⚠️ 考點／防雷：**`I`（Inosinate）不能配 `G`！**在 tRNA `5'` 端的 **`I` 只配 `U, C, A`**（唯獨不配 `G`）；若要讀取以 **`G`** 結尾的密碼子，tRNA `5'` 端必須用 **`C`** 或 **`U`**。",
-        "⚠️ 考點／防雷：請背熟密碼表 3 個終止碼 **`UAA, UAG, UGA`**、起始碼 **`AUG` (`Met`)**、單一密碼 **`UGG` (`Trp`)**，以及「**第二碼為 `U`（Pyrimidine）幾乎全對應疏水性（非極性）胺基酸**」之容錯規律！"
+        "5′-IGC-3′ 能讀 GCU、GCC、GCA，卻不能讀 GCG。肌苷 I 放在反密碼子上。"
       ],
       "key_terms": [
-        "Wobble hypothesis (mRNA 3' ↔ tRNA 5')",
-        "Inosine (I) 配 U, C, A",
-        "Isoacceptor tRNAs (同胺基酸不同反密碼子)",
-        "4² = 16 種前兩碼主導",
-        "第二碼為 Pyrimidine ➔ 疏水胺基酸"
-      ]
+        "Wobble",
+        "肌苷",
+        "Isoacceptor"
+      ],
+      "comparison_table": {
+        "headers": [
+          "tRNA 反密碼子 5′ 首碼",
+          "mRNA 密碼子 3′ 末碼",
+          "可配種類"
+        ],
+        "rows": [
+          [
+            "C",
+            "G",
+            "1"
+          ],
+          [
+            "A",
+            "U",
+            "1"
+          ],
+          [
+            "U",
+            "A、G",
+            "2"
+          ],
+          [
+            "G",
+            "U、C",
+            "2"
+          ],
+          [
+            "I",
+            "U、C、A",
+            "3"
+          ]
+        ]
+      }
     },
     {
       "id": "r04_04",
       "type": "concept",
       "is_anchor": true,
-      "title": "【核心觀念群 4】連續無逗點閱讀框、點突變三型對照、Frameshift 與病毒程式化跳針（`gag-pol`）",
-      "page_ref": "p.18–21（錨點 p.20）",
-      "intuition": "天然遺傳密碼採**連續、不重疊、無標點（Unpunctuated, non-overlapping）**三碼閱讀框，故僅**插入／刪除 3 的倍數個核苷酸**能保留原閱讀框，非 3 倍數即造成全盤崩壞的 **Frameshift 位移突變**；單鹼基點突變依後果分 **Silent／Missense／Nonsense**，但**腫瘤反轉錄病毒（Rous sarcoma virus）**卻刻意利用**固定頻率的 `-1` 跳針（`gag-pol`）**越過終止碼 `UAG`，藉同一條 mRNA 同時造出大量結構蛋白與適量酵素！",
-      "images": [
-        {
-          "src": "assets/images/生化/review/r04_p18.webp",
-          "page": "p.18",
-          "caption": "三種假想編碼方式對比（Figure 28-3）：細胞實際採用 (c) Unpunctuated code（連續無空白、非重疊），唯獨刪除／插入 3 個核苷酸或其倍數才能恢復閱讀框。"
-        },
-        {
-          "src": "assets/images/生化/review/r04_p19.webp",
-          "page": "p.19",
-          "caption": "閱讀框起點與位移突變：同一序列從第 1/2/3 格起讀產出不同胺基酸；右圖插入 1 個 `U` 或刪除 1 個 `C` 使後續所有三碼配對全面錯位（Frameshift）。"
-        },
-        {
-          "src": "assets/images/生化/review/r04_p20.webp",
-          "page": "p.20（錨點）",
-          "caption": "編碼區點突變三大分類（以 `UCA (Ser)` 為基準）：變 `UAA`（Stop）為 Nonsense、變 `UCU`（仍 Ser）為 Silent、變 `CCA`（Pro）為 Missense。"
-        },
-        {
-          "src": "assets/images/生化/review/r04_p21.webp",
-          "page": "p.21",
-          "caption": "有意義的程式化跳針（Translational Frame-shifting）：Rous sarcoma virus 於 `gag` 末段 `UUA` 偶爾 `-1` 退回一格讀成 `AUA(Ile)-GGG-AGG-GCC`，跳過 `UAG` 續做 `pol`。"
-        }
+      "title": "遺傳密碼表與胺基酸側鏈速查",
+      "page_ref": "p.14–17",
+      "intuition": "查表先按前兩碼找格子，再用第三碼確認殘基和側鏈性質。",
+      "images": [],
+      "transcription_notes": [],
+      "bullets": [
+        "**【排列規則】**：四種鹼基的前兩碼形成 4²＝16 格，第三碼把每格再分成四種可能。",
+        "**【專一性】**：標準密碼共 64 組，其中 61 組有義，每個有義密碼只指定一種胺基酸。",
+        "**【退化性】**：多個密碼可指定同一胺基酸，例如 GC 開頭的四組密碼都指向丙胺酸。",
+        "**【第二碼】**：第二碼為嘧啶時常見疏水性殘基，尤其是 U 欄，但這條趨勢仍有例外。"
       ],
-      "transcription_notes": [
-        "**p.18 Figure 28-3（Page 1177）重點轉錄**：4 種鹼基取兩碼僅 `4×4 = 16` 種（不足 20 種），最少需三碼（`4×4×4 = 64`）。比較三模型：(a) Overlapping code 雖省資源但 1 個點突變會改 2 個胺基酸；(b) Punctuated code 編碼間留空白太佔資源（需刪 4 nt 才復框）；(c) **Unpunctuated code** 連續無間隔、較省資源、經 mRNA 轉譯胜肽實驗證實為**實際機制**（需刪 **3 nt 或其倍數**才恢復閱讀框）。",
-        "**p.19–20 實例與嚴重程度轉錄**：p.19 左側 `~AUGCAUGCAUGC~` 示範 3 種 reading frame；右側原始 `UCA(Ser)-CCU(Pro)-AUG(Met)-GCU(Ala)` 插入 `U` 成 `UCA(Ser)-UCC(Ser)-UAU(Tyr)-GGCU`、刪除 `C` 成 `UCA(Ser)-CUA(Leu)-UGG(Trp)-CU`。p.20（錨點）底部標示「**突變造成的後果嚴重程度不一**」：以正確 `UCA (Ser)` 示範——`UAA` 旁註「**變成終點，使得轉譯產品未依照藍圖成無用胜肽（半途而廢）**」（**Nonsense**）；`UCU` 旁註「**雖然突變卻不影響轉譯結果**」（**Silent**）；`CCA (Pro)` 旁註「**突變成另一個胺基酸，或許會改變轉譯產品特性**」（**Missense**）。",
-        "**p.21 反轉錄病毒跳針轉錄**：病毒基因組圖為 `LTR — gag（病毒殼基因 1）— pol（反轉錄酶基因）— env（病毒殼基因 2）— src（致癌基因）— LTR`（右上病毒構造含 Gag, Env, Reverse transcriptase, Integrase, Protease, tRNA, RNA genome）。`gag reading frame` 序列：`CUA(Leu)-GGG(Gly)-CUC(Leu)-CGC(Arg)-UUG(Leu)-ACA(Thr)-AAU(Asn)-UUA(Leu)-UAG(Stop)`；當退回 1 格進入 `pol reading frame` 時改切為 `...AAU-UU` ＋ **`AUA(Ile)-GGG(Gly)-AGG(Arg)-GCC(Ala)`**。藍字四點與底註：「• 序列是 Rous sarcoma virus（投影片誤植作 Rocus），一種腫瘤病毒的序列。• 原本 gag 作出來的 mRNA 讀到 stop codon 就應該終止。• 但偶而在裝置對應的 tRNA 時會跳針，因而沒有終止而繼續。• **由於跳針發生有固定次數頻率，因而同一組基因訊息可以做出兩種內容相異且數量不同的產物。**」「**這是有意義的跳針（對照前一張投影片）**」。"
-      ],
-      "comparison_table": {
-        "headers": ["突變／位移類型", "序列變化實例（p.19–21）", "轉譯結果與生理影響"],
-        "rows": [
-          ["**Silent mutation（沉默突變）**", "`UCA` (Ser) ➔ `UCU` (Ser)", "多拜第 3 碼退化性所賜，胺基酸**完全不變**，不影響蛋白結構功能"],
-          ["**Missense mutation（錯義突變）**", "`UCA` (Ser) ➔ `CCA` (Pro)", "換成**另一種胺基酸**，嚴重度視取代位置與極性差異（可能變質或無害）"],
-          ["**Nonsense mutation（無義突變）**", "`UCA` (Ser) ➔ `UAA` (Stop)", "提前遇終止密碼，轉譯**半途而廢截短**，多產出無功能残缺胜肽（嚴重性高）"],
-          ["**Frameshift（一般位移突變）**", "非 3 倍數插／刪（如 `+U` 或 `-C`）", "突變點之後所有三碼閱讀框**全面錯位改寫**並常提前遇終止碼"],
-          ["**Programmed Frameshift（程式化跳針）**", "**Rous sarcoma virus** `gag-pol`（`-1` 跳回讀 `AUA` 越過 `UAG`）", "**非意外錯誤！**藉固定低頻率跳針，由同一 mRNA 控產「大量 Gag 殼蛋白＋少量 Pol 反轉錄酶」"]
-        ]
-      },
       "traps": [
-        "⚠️ 考點／防雷：**插入或刪除「3 個核苷酸（或其倍數）」不會造成整體閱讀框位移！**唯獨僅插刪 1 個、2 個、4 個等「非 3 的倍數」才引發致命 **Frameshift**。",
-        "⚠️ 考點／防雷：通常突變（Frameshift）越靠 N 端越慘，但別誤以為所有 Frameshift 都是隨機壞事——考題問「**有意義的閱讀框位移／跳針實例**」時，請寫出反轉錄腫瘤病毒（**Rous sarcoma virus**）的 **`gag-pol` 程式化 `-1` 跳針機制**！"
+        "UAA、UAG、UGA 是終止訊號。蛋白質常看 280 nm 吸收，核酸則看 260 nm。"
       ],
       "key_terms": [
-        "Unpunctuated & Non-overlapping triplet code",
-        "Silent / Missense / Nonsense mutations",
-        "Frameshift (± 3n 才復框)",
-        "Rous sarcoma virus (gag-pol) 程式化跳針"
-      ]
+        "退化性",
+        "側鏈",
+        "雙硫鍵",
+        "280 nm"
+      ],
+      "comparison_table": {
+        "headers": [
+          "胺基酸",
+          "側鏈特徵",
+          "辨識重點"
+        ],
+        "rows": [
+          [
+            "Gly 甘胺酸",
+            "H",
+            "最小，α 碳無手性"
+          ],
+          [
+            "Ala 丙胺酸",
+            "甲基",
+            "第二小"
+          ],
+          [
+            "Trp 色胺酸",
+            "芳香吲哚環",
+            "280 nm 吸收強，Tyr 也有貢獻"
+          ],
+          [
+            "Cys 半胱胺酸",
+            "硫醇基 –SH",
+            "兩個硫醇氧化 ➔ S–S 雙硫鍵"
+          ],
+          [
+            "Ser、Thr、Tyr",
+            "羥基 –OH",
+            "常見磷酸化位置"
+          ],
+          [
+            "His、Arg、Lys",
+            "鹼性，可帶正電",
+            "生理 pH 下 Arg、Lys 多帶正電，His 僅部分質子化"
+          ],
+          [
+            "Asp、Glu",
+            "酸性羧基",
+            "生理 pH 下多帶負電"
+          ],
+          [
+            "Pro 脯胺酸",
+            "側鏈與主鏈氮成環",
+            "限制主鏈旋轉"
+          ]
+        ]
+      }
     },
     {
       "id": "r04_05",
       "type": "concept",
       "is_anchor": true,
-      "title": "【核心觀念群 5】蛋白質降解系統（一）：溶小體（Lysosome）構造、A/B/C/D 四路徑與自溶",
-      "page_ref": "p.44–45（錨點 p.45）",
-      "intuition": "細胞兩大蛋白降解系統之一為有膜囊泡包覆酸性水解酶的**溶小體（Lysosome）**；由高基氏體出芽成**初級溶小體（Primary lysosome）**後，分別以 **A（胞吐清胞外）**、**B（自噬清老舊粒線體）**、**C（異噬／吞噬清細菌）**三條線安全隔離消化再利用，而收到特定死亡信號時則走 **D（自溶 Autolysis）**破膜自毁整個細胞！",
+      "title": "點突變、閱讀框與 gag-pol 程式化跳針",
+      "page_ref": "p.18–21",
+      "intuition": "先看核酸序列有沒有改變，再判斷核糖體是否仍沿同一個閱讀框前進。",
       "images": [
         {
-          "src": "assets/images/生化/review/r04_p44.webp",
-          "page": "p.44",
-          "caption": "蛋白質降解第一系統（Lysosome）：雙層磷脂膜囊泡包裹糖基化膜運輸蛋白與蛋白酶／水解酶混合物（Hydrolytic Enzyme Mixture）。"
-        },
-        {
-          "src": "assets/images/生化/review/r04_p45.webp",
-          "page": "p.45（錨點）",
-          "caption": "溶小體 A/B/C/D 四大運作路徑（Figure 28-48）：A 胞吐、B 自噬、C 異噬（融合形成次級溶小體分解回收）、D 溶小體膜崩解引發自溶（Autolysis）。"
+          "src": "assets/images/生化/review/r04_p21.webp",
+          "page": "p.21",
+          "caption": "Rous sarcoma virus 的 gag、pol 閱讀框與交界處重新分組。"
         }
       ],
-      "transcription_notes": [
-        "**p.44 溶小體構造要點轉錄**：細胞內有兩大降解不必要蛋白機制；第一種靠含蛋白酶（proteases）及其他水解酶（hydrolytic enzymes）的胞器 **lysosome**，專門分解被**膜狀囊泡（membranous vesicle）**包圍的蛋白質（圖示 Lipid Bilayer 外膜嵌入 Glycosylated Membrane Transport Proteins，內部為 Hydrolytic Enzyme Mixture）。",
-        "**p.45 Lysosomal System（Figure 28-48, Page 1221）A/B/C/D 原文轉錄**：由 **Golgi complex** 出芽形成含紅色顆粒「Degradative enzymes」的 **Primary lysosomes**，四條路徑如圖右側講義說明：",
-        "**Path A**：`Primary lysosome` 內含的蛋白酶在 lysosome 與細胞膜融合後**送出胞外（Exocytosis）**，分解**胞外蛋白質**。",
-        "**Path B & C**：要分解的東西（圖示 B：**平滑內質網 Smooth ER 包覆老舊粒線體**形成 `Autophagic vesicle`；或圖示 C：**細胞透過 Phagocytosis 吞噬入侵病菌**形成 `Phagocytic vacuole`）**被膜包起來與細胞其他部分形成區隔**，再與 `Primary lysosome` 合體成 **Secondary lysosomes（`Autophagic lysosome` / `Heterophagic lysosome`）**，藉由 lysosome 中的蛋白酶分解後清除（消化產物釋回細胞質再利用，剩餘殘體 **Residual body** 排至胞外）。",
-        "**Path D**：**當收到特殊信號指示時，lysosome 膜結構崩解（Rupture of lysosome），釋出其中的蛋白酶分解細胞本體，稱做 `autolysis`（自溶、自體消化）**。"
+      "transcription_notes": [],
+      "bullets": [
+        "**【閱讀框】**：同一方向有三種起讀位置，選定後每三碼連續讀取，彼此不重疊也沒有標點。",
+        "**【①原框】**：多數核糖體沿 gag 讀框前進 ➔ 遇到 UAG 終止 ➔ 釋放 Gag 蛋白。",
+        "**【②滑移】**：少數核糖體在交界處向後滑一個鹼基 ➔ 三聯碼重新分組 ➔ 原終止碼不再同框。",
+        "**【③接續】**：核糖體沿 pol 閱讀框繼續延長，最終產生較少量的 Gag–Pol 融合蛋白。"
       ],
-      "comparison_table": {
-        "headers": ["路徑編號", "路徑名稱與受質來源", "運作流程（條件／啟動 ➔ 過程 ➔ 結果）", "是否破裂傷及本體細胞"],
-        "rows": [
-          ["**Path A**", "**Exocytosis（胞吐作用）**／胞外蛋白", "高基氏體生 Primary lysosome ➔ 移至細胞膜融合 ➔ 釋出蛋白酶於細胞外消化受質", "否（酵素直接排往胞外）"],
-          ["**Path B**", "**Autophagy（自噬作用）**／胞內老舊胞器（如粒線體）", "Smooth ER 膜包覆老化粒線體（Autophagic vesicle）➔ 與初級溶小體合體成 **Autophagic lysosome** ➔ 產物釋回再利用＋殘體排出", "否（全程被雙層／囊泡膜隔離）"],
-          ["**Path C**", "**Heterophagy / Phagocytosis（異噬）**／外來病原菌", "吞噬作用包入細菌（Phagocytic vacuole）➔ 與初級溶小體合體成 **Heterophagic lysosome** ➔ 分解清除＋殘體排出", "否（隔離於次級溶小體內）"],
-          ["**Path D**", "**Autolysis（自溶／自體消化）**／整個宿主細胞", "接獲特殊信號指示 ➔ **溶小體膜直接崩解** ➔ 水解酶湧出細胞質直接分解自身細胞", "**是！直接消滅並瓦解本體細胞**"]
-        ]
-      },
       "traps": [
-        "⚠️ 考點／防雷：**區分「自噬（Autophagy, Path B）」與「自溶（Autolysis, Path D）」！** **Autophagy** 是用平滑內質網把老舊胞器「裝進膜袋」再送去溶小體回收再利用，**細胞不會死**；**Autolysis** 則是溶小體「破膜放水」，把整顆細胞自己消化掉！",
-        "⚠️ 考點／防雷：溶小體的水解酶平常安全鎖在膜內，**Primary lysosome** 還沒與受質囊泡合體；合體後才稱為 **Secondary lysosome**（分為自噬溶小體與異噬溶小體）。"
+        "增減三個鹼基可保持下游讀框，局部殘基仍可能改變。跳針例為反轉錄病毒 Rous sarcoma virus。"
       ],
       "key_terms": [
-        "Primary vs. Secondary lysosome",
-        "Path A: Exocytosis (胞吐)",
-        "Path B: Autophagy (自噬 & Residual body)",
-        "Path C: Heterophagy / Phagocytosis (異噬)",
-        "Path D: Autolysis (自溶)"
-      ]
+        "Silent",
+        "Missense",
+        "Nonsense",
+        "Frameshift"
+      ],
+      "comparison_table": {
+        "headers": [
+          "類別",
+          "序列事件",
+          "結果"
+        ],
+        "rows": [
+          [
+            "沉默 Silent",
+            "UCA ➔ UCU",
+            "Ser 不變"
+          ],
+          [
+            "錯義 Missense",
+            "UCA ➔ CCA",
+            "Ser 換成 Pro"
+          ],
+          [
+            "無義 Nonsense",
+            "UCA ➔ UAA",
+            "提早終止"
+          ],
+          [
+            "一般 Frameshift",
+            "插入或刪除非三倍數鹼基",
+            "下游讀框改變"
+          ],
+          [
+            "程式化 −1 跳針",
+            "RNA 鹼基數不變",
+            "同一訊息可產生兩種長度的產物"
+          ]
+        ]
+      }
     },
     {
       "id": "r04_06",
       "type": "concept",
       "is_anchor": true,
-      "title": "【核心觀念群 6】蛋白質降解系統（二）：胞質 4 大降解訊號、泛素-蛋白酶體與雙系統比較表",
-      "page_ref": "p.46–48（錨點 p.46, 47, 48）",
-      "intuition": "游離在細胞質的蛋白酶必須受最嚴格管制，因此第二系統**泛素-蛋白酶體（Ubiquitin-Proteasome）**僅挑帶有 **4 大降解訊號（泛素化、金屬氧化、PEST、N 端法則）**的目標蛋白下手：**先共價貼上 Polyubiquitin 標籤 ➔ 消耗 ATP 解摺疊送入筒狀蛋白酶體切碎 ➔ 泛素鏈完整脫落回收**，與無須 ATP、廣譜清理回收的**溶小體**形成精密互補！",
+      "title": "溶小體的 A、B、C、D 四條路徑",
+      "page_ref": "p.44–45",
+      "intuition": "把來源與作用位置分開判斷，就能區分細胞回收自身成分和分解外來物的途徑。",
       "images": [
         {
-          "src": "assets/images/生化/review/r04_p46.webp",
-          "page": "p.46（錨點）",
-          "caption": "細胞質蛋白降解嚴格控管四大結構訊號：① 泛素化（Ubiquitination）、② 金屬催化特定殘基氧化、③ PEST 序列、④ 特定 N 端胺基酸殘基（N-end rule）。"
-        },
-        {
-          "src": "assets/images/生化/review/r04_p47.webp",
-          "page": "p.47（錨點）",
-          "caption": "泛素-蛋白酶體（Ubiquitin-Proteasome）循環：多聚泛素鏈標記引導 ➔ 耗 ATP→ADP+Pi 解摺疊進入筒腔切成短胜肽 ➔ 泛素鏈脫落回收；右註 ubiquitin 另有非破壞蛋白機能。"
+          "src": "assets/images/生化/review/r04_p45.webp",
+          "page": "p.45",
+          "caption": "初級溶小體的分流、囊泡融合與殘餘體去向。"
         }
       ],
-      "transcription_notes": [
-        "**p.46 細胞質降解控管與四大特徵轉錄**：相較於溶小體酵素被安全隔離在囊泡中，任何游離於正常細胞質（cytosol）中的蛋白酶活性都必須受極嚴格控管，只能專一摧毀該毀滅的蛋白。決定蛋白被標記摧毀的 **Four structural features**：① **ubiquitination（泛素化，藍色粗體強調）**；② **metal-catalyzed oxidation of particular residues（特定殘基之金屬催化氧化）**；③ **PEST sequences（富含 Pro, Glu, Ser, Thr 序列）**；④ **particular N-terminal residues（特定 N 端胺基酸殘基，即 N-end rule）**。",
-        "**p.47 泛素-蛋白酶體圖解與手寫補充轉錄**：胞內第二途徑仰賴 **proteasome（紅色）**，目標蛋白須**先被小型蛋白 `ubiquitin` 共價標記（藍色）**才能進入。運作鏈：`Polyubiquitin chain` 引導目標蛋白對接 `Proteasome` ➔ **消耗 `ATP → ADP + Pi` 將多肽鏈解摺疊（unfolded）**並送入筒狀內部 ➔ 內部蛋白酶活性位將多肽切為小胜肽擴散釋出 ➔ **`Polyubiquitin` 完整脫落回收再利用**。右側關鍵中文註記：**「近來又發現 ubiquitin 有標示需破壞蛋白以外的功能」**。",
-        "**p.48（純文字表格完整收錄）**：詳細比較 `Proteasome（蛋白酶體）` vs. `Lysosome（溶酶體）` 七大面向（結構、主要功能、降解機制、降解範圍、定位、能量需求、生物學意義），結論明確定義：**Proteasome 側重「蛋白質品質控制」（精準型：週期控制、訊號傳導、MHC I 抗原呈現）；Lysosome 側重「細胞清除與回收」（廣泛型：胞內外大分子與整個胞器自噬）**。"
-      ],
+      "transcription_notes": [],
       "bullets": [
-        "**泛素-蛋白酶體因果流程**：`目標蛋白暴露降解訊號（N端/PEST/氧化） ➔ 共價接上 Polyubiquitin 多聚泛素鏈 ➔ 對接筒狀 Proteasome ➔ 耗 ATP 解摺疊送入內部腔室 ➔ 切碎成短胜肽釋出並回收完整泛素鏈`。",
-        "**胞質蛋白壽命 4 大決定訊號**：**① Ubiquitination**（主導送往蛋白酶體之共價標籤）、**② 金屬催化特定殘基氧化**（結構受損標記）、**③ PEST 序列**（含 Pro/Glu/Ser/Thr 之短半衰期序列）、**④ 特定 N 端殘基**（N-end rule 決定蛋白穩定度）。"
+        "**【①來源】**：高基氏體包裝水解酶 ➔ 囊泡出芽 ➔ 形成講義所稱的初級溶小體。",
+        "**【②融合】**：初級溶小體與帶有受質的囊泡融合 ➔ 形成次級溶小體 ➔ 在酸性腔內消化。",
+        "**【③回收】**：可利用的小分子回到胞質，無法分解的物質留在殘餘體，之後可排出細胞。"
       ],
-      "comparison_table": {
-        "headers": ["比較維度（p.48 完整對照）", "Proteasome（蛋白酶體）", "Lysosome（溶酶體／溶小體）"],
-        "rows": [
-          ["**結構構造**", "**無膜包覆**，由蛋白質組成的筒狀複合體", "**有膜包覆**的球狀胞器，內含多種酸性水解酶"],
-          ["**主要功能核心**", "**精準型品質控制**：降解胞內不需要、短壽命或錯誤摺疊蛋白質", "**廣泛型清除回收**：分解胞外攝入物、胞內大分子及整個受損胞器（自噬）"],
-          ["**降解機制**", "高度依賴「**泛素（Ubiquitin）共價標記**」，送入筒腔進行蛋白水解", "利用**酸性環境**與多種水解酶（蛋白酶、脂肪酶、核酸酶等）非專一分解"],
-          ["**降解受質範圍**", "**高度專一**：僅蛋白質（主要為短壽命調控蛋白或異常蛋白）", "**極廣泛**：蛋白質、脂質、核酸、碳水化合物，甚至整個細胞器"],
-          ["**細胞內定位**", "存在於**細胞質（Cytosol）與細胞核（Nucleus）**中", "存在於**細胞質**中（為膜性胞器）"],
-          ["**能量需求（必考！）**", "**需要消耗 ATP**（驅動解摺疊並推進筒腔降解）", "**不需消耗 ATP**（直接仰賴酸性環境與水解酶作用）"],
-          ["**生物學意義**", "維持蛋白質品質控制、**調節細胞週期／訊號傳導**、**免疫反應（如 MHC I 抗原呈現）**", "負責細胞清除、資源回收與胞內環境穩定（自噬、異噬）"]
-        ]
-      },
       "traps": [
-        "⚠️ 考點／防雷：**哪一個系統需要消耗 ATP？** **Proteasome 必須消耗 ATP**（解摺疊多肽並送入筒狀體）；**Lysosome 不需消耗 ATP**，僅靠囊泡酸性環境與水解酶即可作用！（註：泛素標記本身與蛋白酶體進料都需耗能）。",
-        "⚠️ 考點／防雷：**泛素（Ubiquitin）會不會一起被蛋白酶體切爛？不會！**從 p.47 圖示可清楚看見，多肽被送進筒內切碎的同時，**整條多聚泛素鏈會完整脫落並回收再利用**！",
-        "⚠️ 考點／防雷：**泛素是不是只用來標記「要摧毀的蛋白」？錯！** p.47 特別註明：「**近來又發現 ubiquitin 有標示需破壞蛋白以外的功能**」（非降解訊號調控角色）。",
-        "⚠️ 考點／防雷：看到題目考 **PEST 序列**、**N 端殘基法則（N-end rule）**、**金屬催化氧化**或 **MHC I 抗原呈現／細胞週期調控**，全部對應到**細胞質的 Ubiquitin-Proteasome 系統**而非溶小體！"
+        "自噬時酵素仍受膜隔離，自溶則是隔離失效。兩者都涉及自身成分，機制和結果不同。"
       ],
       "key_terms": [
-        "Ubiquitination / Polyubiquitin (完整脫落回收)",
-        "Metal-catalyzed oxidation / PEST / N-end rule",
-        "Proteasome (無膜 / 細胞質+核 / 耗 ATP / 品質控制)",
-        "Lysosome (有膜 / 不耗 ATP / 廣譜清除回收)",
-        "Ubiquitin 非降解調控功能"
-      ]
+        "溶小體",
+        "自噬",
+        "異噬",
+        "自溶"
+      ],
+      "comparison_table": {
+        "headers": [
+          "路徑",
+          "受質或起點",
+          "機制與去向"
+        ],
+        "rows": [
+          [
+            "A 胞吐 Exocytosis",
+            "含酵素囊泡",
+            "與細胞膜融合 ➔ 酵素釋往胞外"
+          ],
+          [
+            "B 自噬 Autophagy",
+            "受損粒線體等自身結構",
+            "自噬體包裹 ➔ 送往溶小體"
+          ],
+          [
+            "C 異噬 Heterophagy",
+            "外來細菌或顆粒",
+            "吞噬泡包裹 ➔ 送往溶小體"
+          ],
+          [
+            "D 自溶 Autolysis",
+            "溶小體膜破裂",
+            "酵素外洩 ➔ 分解自身結構"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r04_07",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "胞質降解訊號與泛素回收",
+      "page_ref": "p.46–48",
+      "intuition": "蛋白酶體將選定的蛋白質展開並切成短胜肽，泛素則從入口處回收。",
+      "images": [
+        {
+          "src": "assets/images/生化/review/r04_p47.webp",
+          "page": "p.47",
+          "caption": "多聚泛素辨識、ATP 驅動解摺疊與胜肽釋放。"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【受損訊號】**：金屬催化氧化能改變特定胺基酸殘基，使受損蛋白較容易被辨認。",
+        "**【序列訊號】**：PEST 區段富含 Pro、Glu、Ser 與 Thr，常見於短壽命調控蛋白。",
+        "**【端點訊號】**：N 端法則指出，暴露在蛋白質最前端的殘基種類可影響蛋白質半衰期。",
+        "**【①標記】**：目標蛋白 ➔ 泛素經酵素系統逐次共價接合 ➔ 形成可被辨識的多聚泛素鏈。",
+        "**【②對接】**：帶標記的受質 ➔ 調節顆粒辨識 ➔ 去泛素酶切下泛素鏈，完整回收泛素。",
+        "**【③輸送】**：ATP 水解成 ADP 與 Pi ➔ 馬達展開受質 ➔ 多肽進入蛋白酶體核心。",
+        "**【④切割】**：腔內蛋白酶水解胜肽鍵 ➔ 短胜肽釋出 ➔ 蛋白酶體可接收下一個受質。"
+      ],
+      "traps": [
+        "泛素化也能調節膜蛋白運輸、DNA 修復與訊號傳遞。標記的數目和連接方式都會影響去向。"
+      ],
+      "key_terms": [
+        "PEST",
+        "N 端法則",
+        "泛素",
+        "蛋白酶體"
+      ],
+      "comparison_table": {
+        "headers": [
+          "比較維度",
+          "Proteasome 蛋白酶體",
+          "Lysosome 溶小體"
+        ],
+        "rows": [
+          [
+            "結構",
+            "無膜筒狀蛋白複合體",
+            "有膜酸性胞器"
+          ],
+          [
+            "主要功能",
+            "選擇性移除異常或不再需要的蛋白",
+            "清理攝入物與受損胞器"
+          ],
+          [
+            "降解機制",
+            "典型途徑辨識泛素標記，於核心切割",
+            "腔內酸性水解酶分解受質"
+          ],
+          [
+            "降解範圍",
+            "多為短壽命、受損或錯摺蛋白",
+            "蛋白質、脂質、核酸、醣類與整個胞器"
+          ],
+          [
+            "定位",
+            "細胞質與細胞核",
+            "胞質中的膜性胞器"
+          ],
+          [
+            "能量需求",
+            "ATP 驅動解摺疊與輸送",
+            "水解本身不直接耗 ATP，維持酸性需要 ATP"
+          ],
+          [
+            "生物學意義",
+            "蛋白品質控制、細胞週期與 MHC I 抗原呈現",
+            "自噬、資源回收及細胞穩態"
+          ]
+        ]
+      }
     }
   ]
 }
