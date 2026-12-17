@@ -6,6 +6,13 @@
     "nodes": [],
     "edges": []
   },
-  "review": [],
-  "updated_at": "2026-12-18T01:34:04"
+  "review": [
+    {
+      "id": "chem_review_quiz",
+      "title": "Ch.6–11 必考小考原題",
+      "file": "chem_review_quiz.json",
+      "item_count": 47
+    }
+  ],
+  "updated_at": "2026-12-18T01:36:11"
 }

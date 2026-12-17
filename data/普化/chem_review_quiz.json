@@ -1,0 +1,808 @@
+{
+  "id": "chem_review_quiz",
+  "title": "Ch.6–11 必考小考原題",
+  "source_file": "code_artifact.md",
+  "items": [
+    {
+      "id": "chem_quiz_01",
+      "type": "concept",
+      "title": "Ch.6 第 1 題 · 生成焓",
+      "question": "1. Use the information provided to determine $\\Delta H^\\circ_{\\text{rxn}}$ for the following reaction:\n   $$\n   \\text{CH}_4(g) + 4\\text{Cl}_2(g) \\rightarrow \\text{CCl}_4(g) + 4\\text{HCl}(g) \\qquad \\Delta H^\\circ_{\\text{rxn}} = \\text{?}\n   $$\n\n   | Substance | $\\Delta H^\\circ_f$ ($\\text{kJ/mol}$) |\n   | $\\text{CH}_4(g)$ | $-75$ |\n   | $\\text{CCl}_4(g)$ | $-96$ |\n   | $\\text{HCl}(g)$ | $-92$ |",
+      "meaning": "求甲烷氯化的標準反應焓。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "反應焓等於產物生成焓總和減反應物總和。各項都要乘上係數。",
+      "logic_chain": [
+        "Cl₂ 標準態 ➔ 生成焓為零",
+        "−96＋4(−92)−(−75) ➔ −389 kJ"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_02",
+      "type": "concept",
+      "title": "Ch.6 第 2 題 · Hess 定律",
+      "question": "2. Use the standard reaction enthalpies given below to determine $\\Delta H^\\circ_{\\text{rxn}}$ for the following reaction:\n   $$\n   2\\text{NO}(g) + \\text{O}_2(g) \\rightarrow 2\\text{NO}_2(g) \\qquad \\Delta H^\\circ_{\\text{rxn}} = \\text{?}\n   $$\n   Given:\n   * $\\text{N}_2(g) + \\text{O}_2(g) \\rightarrow 2\\text{NO}(g) \\qquad \\Delta H^\\circ_{\\text{rxn}} = +183\\text{ kJ}$\n   * $\\frac{1}{2}\\text{N}_2(g) + \\text{O}_2(g) \\rightarrow \\text{NO}_2(g) \\qquad \\Delta H^\\circ_{\\text{rxn}} = +33\\text{ kJ}$",
+      "meaning": "求 NO 氧化的焓變。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "焓是狀態函數。反向時焓變反號，倍乘時焓變同比放大。",
+      "logic_chain": [
+        "第一式反向、第二式乘二 ➔ 消去 N₂",
+        "−183＋2×33 ➔ −117 kJ"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_03",
+      "type": "concept",
+      "title": "Ch.6 第 3 題 · 熱化學計量",
+      "question": "3. What volume of benzene ($\\text{C}_6\\text{H}_6$, $d = 0.88\\text{ g/mL}$, molar mass $= 78.11\\text{ g/mol}$) is required to produce $1.5 \\times 10^3\\text{ kJ}$ of heat according to the following reaction?\n   $$\n   2\\text{C}_6\\text{H}_6(l) + 15\\text{O}_2(g) \\rightarrow 12\\text{CO}_2(g) + 6\\text{H}_2\\text{O}(g) \\qquad \\Delta H^\\circ_{\\text{rxn}} = -6278\\text{ kJ}\n   $$",
+      "meaning": "求指定放熱量所需的苯體積。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "熱量隨反應進度成比例。先用反應係數換算莫耳數，再由密度求體積。",
+      "logic_chain": [
+        "1500×2/6278 ➔ 0.478 mol",
+        "0.478×78.11/0.88 ➔ 42 mL"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_04",
+      "type": "concept",
+      "title": "Ch.6 第 4 題 · 定容量熱",
+      "question": "4. A $12.8\\text{ g}$ sample of ethanol ($\\text{C}_2\\text{H}_5\\text{OH}$) is burned in a bomb calorimeter with a heat capacity of $5.65\\text{ kJ/}^\\circ\\text{C}$. Using the information below, determine the final temperature of the calorimeter if the initial temperature is $25.0^\\circ\\text{C}$. The molar mass of ethanol is $46.07\\text{ g/mol}$.\n   $$\n   \\text{C}_2\\text{H}_5\\text{OH}(l) + 3\\text{O}_2(g) \\rightarrow 2\\text{CO}_2(g) + 3\\text{H}_2\\text{O}(g) \\qquad \\Delta H^\\circ_{\\text{rxn}} = -1235\\text{ kJ}\n   $$",
+      "meaning": "求燃燒乙醇後的終溫。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "定容量熱測 ΔU，熱量計吸熱等於系統放熱量。題給 ΔH，可先近似 ΔU≈ΔH。",
+      "logic_chain": [
+        "12.8/46.07 ➔ 0.278 mol",
+        "25.0＋0.278×1235/5.65 ➔ 約 85.7°C"
+      ],
+      "exam_trap": "嚴格以 298 K 理想氣體修正，Δn＝1，ΔU＝ΔH−RT，終溫約 85.9°C。",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_05",
+      "type": "concept",
+      "title": "Ch.6 第 5 題 · 溶液量熱",
+      "question": "5. What is the enthalpy change (in $\\text{kJ}$) of a chemical reaction that raises the temperature of $250.0\\text{ mL}$ of solution having a density of $1.25\\text{ g/mL}$ by $7.80^\\circ\\text{C}$? (The specific heat of the solution is $3.74\\text{ J/g}\\cdot\\text{K}$.)",
+      "meaning": "求使溶液升溫的反應焓。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "溶液吸熱量為 $q=mc\\Delta T$。定壓且忽略容器吸熱時，反應焓與溶液熱量相反。",
+      "logic_chain": [
+        "250.0×1.25 ➔ 312.5 g",
+        "−312.5×3.74×7.80 J ➔ −9.12 kJ"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_06",
+      "type": "concept",
+      "title": "Ch.7 第 1 題 · 光子能量",
+      "question": "1. Calculate the energy of the red light emitted by a neon atom with a wavelength of $703.2\\text{ nm}$.",
+      "meaning": "求單一紅光光子的能量。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "光速等於波長乘頻率。代入 $E=hν$ 可得 $E=hc/λ$。",
+      "logic_chain": [
+        "703.2 nm ➔ 7.032×10⁻⁷ m",
+        "hc/λ ➔ 2.825×10⁻¹⁹ J"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_07",
+      "type": "concept",
+      "title": "Ch.7 第 2 題 · 光子數",
+      "question": "2. How many photons are contained in a flash of green light ($525\\text{ nm}$) that contains $189\\text{ kJ}$ of energy?",
+      "meaning": "求閃光含多少光子。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "單色光的每顆光子能量相同。總能量除以單顆能量便是顆數。",
+      "logic_chain": [
+        "hc/(525 nm) ➔ 3.78×10⁻¹⁹ J",
+        "189000/(3.784×10⁻¹⁹) ➔ 5.00×10²³ 顆"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_08",
+      "type": "concept",
+      "title": "Ch.7 第 3 題 · 物質波",
+      "question": "3. Calculate the wavelength of an electron ($m = 9.11 \\times 10^{-28}\\text{ g}$) moving at $3.66 \\times 10^{6}\\text{ m/s}$.",
+      "meaning": "求運動電子的波長。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "低速粒子的動量為 mv。物質波波長與動量成反比。",
+      "logic_chain": [
+        "9.11×10⁻²⁸ g ➔ 9.11×10⁻³¹ kg",
+        "λ＝h/(mv) ➔ 1.99×10⁻¹⁰ m"
+      ],
+      "exam_trap": "質量由 g 換成 kg 要再乘 10⁻³。",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_09",
+      "type": "concept",
+      "title": "Ch.7 第 4 題 · 氫原子游離",
+      "question": "4. It is possible to determine the ionization energy for hydrogen using the Bohr equation. Calculate the ionization energy for an atom of hydrogen, making the assumption that ionization is the transition from $n = 1$ to $n = \\infty$.",
+      "meaning": "求基態氫原子游離能。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "氫原子能量為 $E_n=-13.6/n^2$ eV。無限遠的自由電子能量定為零。",
+      "logic_chain": [
+        "n＝1 ➔ −13.6 eV",
+        "0−(−13.6) ➔ 13.6 eV＝2.18×10⁻¹⁸ J"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_10",
+      "type": "concept",
+      "title": "Ch.8 A 第 1 題 · 軌域圖",
+      "question": "1. Choose the orbital diagram that represents the ground state of $\\text{N}$.",
+      "meaning": "選出氮原子基態軌域圖。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "同能量軌域先平行單占。每個軌域最多容納兩顆自旋相反的電子。",
+      "logic_chain": [
+        "7 電子 ➔ 1s² 2s² 2p³",
+        "1s [↑↓]、2s [↑↓] ➔ 2p [↑][↑][↑]"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_11",
+      "type": "concept",
+      "title": "Ch.8 A 第 2 題 · 完整組態",
+      "question": "2. Give the complete electronic configuration for $\\text{Mn}$.",
+      "meaning": "寫出 Mn 的完整電子組態。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "中性原子電子數等於原子序。按填入順序分配到副殼層。",
+      "logic_chain": [
+        "25 電子 ➔ [Ar] 4s² 3d⁵",
+        "展開 ➔ 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁵"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_12",
+      "type": "concept",
+      "title": "Ch.8 A 第 3 題 · Ti²⁺",
+      "question": "3. Choose the ground state electron configuration for $\\text{Ti}^{2+}$.",
+      "meaning": "求鈦離子的基態組態。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "過渡金屬形成陽離子先失去最外層 ns 電子。填入順序和移除順序不同。",
+      "logic_chain": [
+        "Ti ➔ [Ar] 3d² 4s²",
+        "移走兩顆 4s ➔ [Ar] 3d²"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_13",
+      "type": "concept",
+      "title": "Ch.8 A 第 4 題 · Zn²⁺",
+      "question": "4. Choose the ground state electron configuration for $\\text{Zn}^{2+}$.",
+      "meaning": "求鋅離子的基態組態。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "Zn 的 3d 已全滿。游離先移除外層 4s 電子。",
+      "logic_chain": [
+        "Zn ➔ [Ar] 3d¹⁰ 4s²",
+        "移走兩顆 4s ➔ [Ar] 3d¹⁰"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_14",
+      "type": "concept",
+      "title": "Ch.8 A 第 5 題 · Cr³⁺",
+      "question": "5. Choose the ground state electron configuration for $\\text{Cr}^{3+}$.",
+      "meaning": "求三價鉻的基態組態。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "中性 Cr 採半滿 3d⁵ 組態。先移除 4s，再扣 3d。",
+      "logic_chain": [
+        "Cr ➔ [Ar] 3d⁵ 4s¹",
+        "少一顆 4s、兩顆 3d ➔ [Ar] 3d³"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_15",
+      "type": "concept",
+      "title": "Ch.8 B 第 1 題 · Cd²⁺",
+      "question": "1. Give the ground state electron configuration for $\\text{Cd}^{2+}$.",
+      "meaning": "求二價鎘的基態組態。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "Cd 的最外層是 5s。二價離子仍保有全滿 4d。",
+      "logic_chain": [
+        "Cd ➔ [Kr] 4d¹⁰ 5s²",
+        "失去 5s² ➔ [Kr] 4d¹⁰"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_16",
+      "type": "concept",
+      "title": "Ch.8 B 第 2 題 · 未成對電子",
+      "question": "2. Number of unpaired electrons in $\\text{Cr}^{2+}$.",
+      "meaning": "求二價鉻未成對電子數。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "Cr 先失去一顆 4s 再失去一顆 3d。五個 d 軌域先各自單占。",
+      "logic_chain": [
+        "Cr²⁺ ➔ [Ar] 3d⁴",
+        "[↑][↑][↑][↑][ ] ➔ 4 顆"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_17",
+      "type": "concept",
+      "title": "Ch.8 B 第 3 題 · 金屬性",
+      "question": "3. Place the following in order of increasing metallic character:\n   $\\text{Br}$, $\\text{Cs}$, $\\text{Se}$",
+      "meaning": "按金屬性由小到大排列。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "金屬性反映失去電子的傾向。週期表中往左、往下通常增強。",
+      "logic_chain": [
+        "Se 在 Br 左方 ➔ Se 較強",
+        "Cs 位於左下 ➔ Br < Se < Cs"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_18",
+      "type": "concept",
+      "title": "Ch.8 B 第 4 題 · 第二電子親和力",
+      "question": "4. Please give the second electron affinity of $\\text{S}$?",
+      "meaning": "寫出 S 第二次得電子的反應並判斷吸放熱。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "第二顆電子加入帶負電的氣態離子。必須克服靜電排斥，因此吸熱。",
+      "logic_chain": [
+        "S⁻(g) + e⁻ → S²⁻(g)",
+        "以反應能量變化計 ➔ ΔE > 0"
+      ],
+      "exam_trap": "題目未給數值資料，勿套用第一次得電子的能量。",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_19",
+      "type": "concept",
+      "title": "Ch.8 B 第 5 題 · Se²⁻",
+      "question": "5. Give the ground state electron configuration for $\\text{Se}^{2-}$.",
+      "meaning": "求硒陰離子的基態組態。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "陰離子增加電子。新增電子補入未滿的 4p。",
+      "logic_chain": [
+        "34＋2 ➔ 36 電子",
+        "4p⁴ 補滿 ➔ [Ar] 3d¹⁰ 4s² 4p⁶＝[Kr]"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_20",
+      "type": "concept",
+      "title": "Ch.8 B 第 6 題 · 磁性",
+      "question": "6. How many of the following species are diamagnetic?\n   $\\text{Cs}$, $\\text{Zr}^{2+}$, $\\text{Al}^{3+}$, $\\text{Hg}^{2+}$",
+      "meaning": "數出逆磁性物種。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "所有電子成對才是逆磁性。只要有單占軌域就呈順磁性。",
+      "logic_chain": [
+        "Cs 6s¹、Zr²⁺ 4d² ➔ 順磁",
+        "Al³⁺ [Ne]、Hg²⁺ 5d¹⁰ ➔ 逆磁，共 2 種"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_21",
+      "type": "concept",
+      "title": "Ch.8 B 第 7 題 · 離子半徑",
+      "question": "7. Place the following in order of decreasing radius:\n   $\\text{Te}^{2-}$, $\\text{F}^{-}$, $\\text{O}^{2-}$",
+      "meaning": "將三個陰離子由大排到小。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "先看占據的主殼層。同電子數時，核電荷越大半徑越小。",
+      "logic_chain": [
+        "Te²⁻ 占至第五層 ➔ 最大",
+        "O²⁻ 與 F⁻ 均 10 電子 ➔ Te²⁻ > O²⁻ > F⁻"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_22",
+      "type": "concept",
+      "title": "Ch.8 B 第 8 題 · 等電子系列",
+      "question": "8. Place the following in order of increasing radius:\n   $\\text{Ca}^{2+}$, $\\text{S}^{2-}$, $\\text{Cl}^{-}$",
+      "meaning": "按離子半徑由小排到大。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "三者均有 18 電子。質子越多，電子雲束縛越強。",
+      "logic_chain": [
+        "核電荷 20、16、17 ➔ Ca 最大",
+        "半徑反向 ➔ Ca²⁺ < Cl⁻ < S²⁻"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_23",
+      "type": "concept",
+      "title": "Ch.9–10.1 第 1 題 · 晶格能",
+      "question": "1. Place the following in order of decreasing magnitude of lattice energy:\n   $\\text{K}_2\\text{O}$, $\\text{Rb}_2\\text{S}$, $\\text{Li}_2\\text{O}$",
+      "meaning": "按晶格能絕對值遞減排列。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "電荷乘積相同時，離子距離越短吸引越強。比較陽離子及陰離子半徑總和。",
+      "logic_chain": [
+        "Li⁺ 最小，S²⁻ 比 O²⁻ 大 ➔ Li₂O 最強",
+        "能量大小 ➔ Li₂O > K₂O > Rb₂S"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_24",
+      "type": "concept",
+      "title": "Ch.9–10.1 第 2 題 · 離子性",
+      "question": "2. Using periodic trends, place the following bonds in order of increasing ionic character:\n   $\\text{S-F}$, $\\text{Se-F}$, $\\text{O-F}$",
+      "meaning": "按鍵的離子性遞增排列。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "電負度差越大，電子分布越不平均。固定 F 後比較另一端的電負度。",
+      "logic_chain": [
+        "O > S > Se ➔ 與 F 的差距漸增",
+        "離子性 ➔ O–F < S–F < Se–F"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_25",
+      "type": "concept",
+      "title": "Ch.9–10.1 第 3 題 · BeF₂",
+      "question": "3. Draw the best Lewis structure for $\\text{BeF}_2$.",
+      "meaning": "畫出 BeF₂ 結構。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "先讓外側 F 滿八隅體。Be 可缺電子，不必強求八隅體。",
+      "logic_chain": [
+        "16 電子 ➔ 兩單鍵用 4 顆",
+        "F–Be–F ➔ Be 無孤對，兩 F 各 3 對"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_26",
+      "type": "concept",
+      "title": "Ch.9–10.1 第 4 題 · OCl₂",
+      "question": "4. Draw the best Lewis structure for $\\text{OCl}_2$.",
+      "meaning": "畫出 OCl₂ 結構。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "氧通常形成兩條鍵。剩下的價電子配到各原子補足八隅體。",
+      "logic_chain": [
+        "20 電子 ➔ 兩鍵與外圍用 16 顆",
+        "Cl–O–Cl ➔ O 有 2 孤對，兩 Cl 各 3 對"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_27",
+      "type": "concept",
+      "title": "Ch.9–10.1 第 5 題 · ICl₅",
+      "question": "5. Draw the best Lewis structure for $\\text{ICl}_5$.",
+      "meaning": "畫出 ICl₅ 結構。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "中心 I 可超過八電子。先完成五個外側 Cl 的八隅體。",
+      "logic_chain": [
+        "42−10−30 ➔ 剩 2 電子",
+        "I 接 5 個 Cl 單鍵 ➔ I 有 1 孤對，每 Cl 有 3 對"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_28",
+      "type": "concept",
+      "title": "Ch.9–10.1 第 6 題 · Cl₃⁻",
+      "question": "6. Draw the best Lewis structure for $\\text{Cl}_3^-$. What is the formal charge on the central $\\text{Cl}$ atom?",
+      "meaning": "畫結構並求中央 Cl 形式電荷。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "陰離子多一顆價電子。形式電荷以非鍵電子全計、鍵電子平分。",
+      "logic_chain": [
+        "22 電子 ➔ [Cl–Cl–Cl]⁻，各有 3 孤對",
+        "中心 Cl ➔ 7−6−2＝−1"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_29",
+      "type": "concept",
+      "title": "Ch.9–10.1 第 7 題 · 鍵能",
+      "question": "7. Use the bond energies provided to estimate $\\Delta H^\\circ_{\\text{rxn}}$ for the reaction below:\n   $$\n   \\text{CH}_3\\text{OH}(l) + \\frac{3}{2}\\text{O}_2(g) \\rightarrow \\text{CO}_2(g) + 2\\text{H}_2\\text{O}(g) \\qquad \\Delta H^\\circ_{\\text{rxn}} = \\text{?}\n   $$\n\n   | Bond | Bond Energy ($\\text{kJ/mol}$) | \n   | $\\text{C}-\\text{H}$ | $414$ | \n   | $\\text{C}-\\text{O}$ | $360$ | \n   | $\\text{C}=\\text{O}$ | $799$ | \n   | $\\text{O}=\\text{O}$ | $498$ | \n   | $\\text{O}-\\text{H}$ | $464$ |",
+      "meaning": "用鍵能估算甲醇燃燒焓。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "斷鍵吸熱，成鍵放熱。平均鍵能以氣相為準，液態甲醇僅作近似。",
+      "logic_chain": [
+        "斷鍵 ➔ 3×414＋360＋464＋1.5×498＝2813",
+        "成鍵 ➔ 2×799＋4×464＝3454",
+        "2813−3454 ➔ −641 kJ/mol"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_30",
+      "type": "concept",
+      "title": "Ch.9–10.1 第 8 題 · NO₂",
+      "question": "8. Draw the best Lewis structure for the free radical, $\\text{NO}_2$. What is the formal charge on the $\\text{N}$?",
+      "meaning": "畫自由基結構並求 N 的形式電荷。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "17 顆價電子無法全數配對。兩個等效共振式交換單雙鍵。",
+      "logic_chain": [
+        "O=N⁺·–O⁻ ↔ ⁻O–N⁺·=O",
+        "N 有 1 單電子 ➔ 5−1−3＝＋1"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_31",
+      "type": "concept",
+      "title": "Ch.9–10.1 第 9 題 · NO₃⁻",
+      "question": "9. Choose the best Lewis structure for $\\text{NO}_3^-$.",
+      "meaning": "選出硝酸根最佳結構。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "第二週期 N 不可超過八電子。雙鍵位置可在三個 O 之間交換。",
+      "logic_chain": [
+        "24 電子 ➔ [O=N⁺(–O⁻)–O⁻]⁻",
+        "三個等效共振式 ➔ 平均鍵級 4/3"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_32",
+      "type": "concept",
+      "title": "Ch.10.2–11 第 1 題 · CO₃²⁻",
+      "question": "1. Determine the electron geometry (eg) and molecular geometry (mg) of $\\text{CO}_3^{2-}$.",
+      "meaning": "求碳酸根電子域與分子幾何。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "共振不改變鍵的方向數。每個 C–O 都只占一域。",
+      "logic_chain": [
+        "3 鍵域、0 孤對 ➔ AX₃",
+        "兩種幾何相同 ➔ 平面三角形"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_33",
+      "type": "concept",
+      "title": "Ch.10.2–11 第 2 題 · CH₃⁺",
+      "question": "2. Determine the electron geometry (eg) and molecular geometry (mg) of $\\text{CH}_3^{+1}$.",
+      "meaning": "求甲基陽離子的兩種幾何。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "正電荷使總價電子少一顆。中央 C 只形成三個單鍵。",
+      "logic_chain": [
+        "4＋3−1＝6 ➔ 無孤對",
+        "AX₃ ➔ 電子域與分子皆平面三角形"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_34",
+      "type": "concept",
+      "title": "Ch.10.2–11 第 3 題 · 多中心幾何",
+      "question": "3. Consider the molecule below ($\\text{Cl}-\\text{C}(=\\text{O})-\\text{CH}_2-\\text{NH}_2$). Determine the molecular geometry at each of the 3 labeled atoms:\n\n   * Atom 1：羰基碳 $\\text{C}$（與 $\\text{O}$ 形成雙鍵，與 $\\text{Cl}$ 及 Atom 2 的 $\\text{C}$ 形成單鍵）\n\n   * Atom 2：亞甲基碳 $\\text{C}$（與 Atom 1 的 $\\text{C}$、Atom 3 的 $\\text{N}$ 及兩個 $\\text{H}$ 形成單鍵）\n\n   * Atom 3：胺基氮 $\\text{N}$（與 Atom 2 的 $\\text{C}$ 及兩個 $\\text{H}$ 形成單鍵，並帶有 1 對孤對電子）",
+      "meaning": "依序判定三個標記原子的分子幾何。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "各中心分開數鍵域和孤對。孤對影響排斥，命名分子形狀時不列入頂點。",
+      "logic_chain": [
+        "羰基 C 三域 ➔ 平面三角形",
+        "亞甲基 C 四鍵 ➔ 四面體",
+        "胺基 N 三鍵一孤對 ➔ 三角錐"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_35",
+      "type": "concept",
+      "title": "Ch.10.2–11 第 4 題 · 鍵角遞增",
+      "question": "4. Place the following in order of increasing $\\text{F-A-F}$ bond angle, where $\\text{A}$ represents the central atom in each molecule:\n   $\\text{PF}_3$, $\\text{OF}_2$, $\\text{PF}_4^+$",
+      "meaning": "將三種 F–A–F 鍵角由小排到大。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "三者都有四個電子域。跨元素比較還要考慮中心原子與鍵的電子分布。",
+      "logic_chain": [
+        "PF₃ 約 98°、OF₂ 約 103° ➔ PF₃ 更小",
+        "PF₄⁺ 約 109.5° ➔ PF₃ < OF₂ < PF₄⁺"
+      ],
+      "exam_trap": "只按孤對數會得到 OF₂ < PF₃ 的簡化預測，與實測不符。",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_36",
+      "type": "concept",
+      "title": "Ch.10.2–11 第 5 題 · 鍵角遞減",
+      "question": "5. Place the following in order of decreasing $\\text{X-A-X}$ bond angle, where $\\text{A}$ represents the central atom and $\\text{X}$ represents the outer atoms in each molecule:\n   $\\text{N}_2\\text{O}$, $\\text{NCl}_3$, $\\text{NO}_2^-$",
+      "meaning": "將 X–A–X 鍵角由大排到小。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "電子域數決定理想角。孤對再壓縮相鄰鍵角。",
+      "logic_chain": [
+        "N₂O 直線 ➔ 180°",
+        "NO₂⁻ 略低於 120°，NCl₃ 約 107° ➔ N₂O > NO₂⁻ > NCl₃"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_37",
+      "type": "concept",
+      "title": "Ch.10.2–11 第 6 題 · 極性",
+      "question": "6. How many of the following molecules are polar?\n   $\\text{XeCl}_2$, $\\text{COF}_2$, $\\text{PCl}_4\\text{F}$, $\\text{SF}_6$",
+      "meaning": "數出有極性的分子。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "分子偶極是各鍵偶極的向量和。對稱位置的配體也要相同才能完全抵消。",
+      "logic_chain": [
+        "XeCl₂ 直線、SF₆ 八面體 ➔ 無極性",
+        "COF₂、PCl₄F 配體不同 ➔ 極性共 2 種"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_38",
+      "type": "concept",
+      "title": "Ch.10.2–11 第 7 題 · HBrO₂",
+      "question": "7. Determine the electron geometry, molecular geometry and polarity of $\\text{HBrO}_2$.",
+      "meaning": "判斷中心幾何與極性。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "酸性 H 接在氧上。Br 的兩個孤對會改變分子形狀。",
+      "logic_chain": [
+        "H–O–Br=O ➔ Br 為 AX₂E₂",
+        "電子域四面體 ➔ 分子彎曲，有極性"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_39",
+      "type": "concept",
+      "title": "Ch.10.2–11 第 8 題 · BrO₄⁻",
+      "question": "8. Draw the Lewis structure for $\\text{BrO}_4^-$. What is the hybridization on the $\\text{Br}$ atom?",
+      "meaning": "畫結構並求 Br 混成。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "以形式電荷最小化畫共振式。多重鍵仍只算一個方向。",
+      "logic_chain": [
+        "32 電子 ➔ [⁻O–Br(=O)₃]，共四式",
+        "Br 四鍵域無孤對 ➔ sp³"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_40",
+      "type": "concept",
+      "title": "Ch.10.2–11 第 9 題 · BrF₄⁻",
+      "question": "9. Using the VSEPR model, the electron-domain geometry of the central atom in $\\text{BrF}_4^-$ is __________.",
+      "meaning": "判斷中心電子域幾何。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "四個鍵域之外要計入孤對。電子域幾何包含所有電子域。",
+      "logic_chain": [
+        "36−8−24＝4 ➔ 2 孤對",
+        "AX₄E₂ ➔ 八面體"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_41",
+      "type": "concept",
+      "title": "Ch.10.2–11 第 10 題 · XeF₄",
+      "question": "10. Using the VSEPR model, the molecular geometry of the central atom in $\\text{XeF}_4$ is?",
+      "meaning": "判斷分子形狀。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "六域中兩個孤對相對排列以減少排斥。四個 F 共平面。",
+      "logic_chain": [
+        "四鍵二孤對 ➔ 八面體電子域",
+        "去掉相對兩頂點 ➔ 平面正方形"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_42",
+      "type": "concept",
+      "title": "Ch.10.2–11 第 11 題 · NO₃⁻ 混成",
+      "question": "11. The hybrid orbital set used by the central atom in $\\text{NO}_3^-$ is __________.",
+      "meaning": "求中央 N 的混成。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "三條 σ 鍵需三個共平面混成軌域。剩下的 p 軌域參與離域 π 鍵。",
+      "logic_chain": [
+        "三鍵無孤對 ➔ 三域",
+        "平面三角形 ➔ sp²"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_43",
+      "type": "concept",
+      "title": "Ch.10.2–11 第 12 題 · 三鍵",
+      "question": "12. List the number of sigma bonds and pi bonds in a triple bond.",
+      "meaning": "計算三鍵中的 σ 和 π 鍵。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "沿核間軸正面重疊形成 σ 鍵。兩組互相垂直的側向重疊形成 π 鍵。",
+      "logic_chain": [
+        "第一條鍵 ➔ 1 σ",
+        "另外兩條 ➔ 2 π，共 1 σ、2 π"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_44",
+      "type": "concept",
+      "title": "Ch.10.2–11 第 13 題 · C₃H₄",
+      "question": "13. Draw the Lewis structure for the molecule $\\text{C}_3\\text{H}_4$. How many sigma and pi bonds does it contain?",
+      "meaning": "畫開鏈異構物並數鍵。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "同一對相連原子只有一條 σ 鍵。雙鍵多一條 π，三鍵多兩條 π。",
+      "logic_chain": [
+        "丙炔 CH₃–C≡CH 或丙二烯 CH₂=C=CH₂",
+        "4 個 C–H 加 2 個 C–C ➔ 6 σ、2 π"
+      ],
+      "exam_trap": "答案限定開鏈，分子式本身不能排除環狀異構物。",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_45",
+      "type": "concept",
+      "title": "Ch.10.2–11 第 14 題 · KrF₂",
+      "question": "14. The hybrid orbital set used by the central atom in $\\text{KrF}_2$ is __________.",
+      "meaning": "求 Kr 混成。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "依課堂混成模型，五個電子域對應三角雙錐。三個孤對占赤道位置。",
+      "logic_chain": [
+        "22 電子 ➔ AX₂E₃",
+        "五域 ➔ sp³d，分子直線"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_46",
+      "type": "concept",
+      "title": "Ch.10.2–11 第 15 題 · SF₅⁻",
+      "question": "15. What is the molecular geometry of $\\text{SF}_5^-$?",
+      "meaning": "判斷 SF₅⁻ 的分子形狀。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "中心 S 留一孤對。六域的八面體少一個可見頂點。",
+      "logic_chain": [
+        "42−10−30 ➔ 剩 2 電子",
+        "AX₅E ➔ 四方錐"
+      ],
+      "exam_trap": "",
+      "images": []
+    },
+    {
+      "id": "chem_quiz_47",
+      "type": "concept",
+      "title": "Ch.10.2–11 第 16 題 · MO Theory",
+      "question": "16. *(MO Theory 補充題)* Draw an MO energy diagram and determine the bond order for the $\\text{N}_2^+$, $\\text{N}_2$, $\\text{N}_2^-$ and $\\text{O}_2^+$, $\\text{O}_2$, $\\text{O}_2^-$.",
+      "meaning": "比較六種分子的能階填入、鍵級及磁性。",
+      "is_important": true,
+      "importance_reason": "🔥 必考小考原題",
+      "concept_explanation": "N₂ 的 π₂ₚ 低於 σ₂ₚ，O₂ 則 σ₂ₚ 低於 π₂ₚ。鍵級為成鍵與反鍵電子數之差除以二。簡併軌域先平行單占。",
+      "logic_chain": [
+        "各列省略共同 σ₂ₛ² σ*₂ₛ² ➔ 兩者鍵級抵消",
+        "由低至高填入 2p ➔ 陽離子移走最高電子，陰離子補入最低空位",
+        "π 括號分列兩軌域占有數 ➔ 有單占者為順磁"
+      ],
+      "exam_trap": "",
+      "images": [],
+      "comparison_table": {
+        "headers": [
+          "物種",
+          "2p 能階由低至高",
+          "鍵級",
+          "磁性"
+        ],
+        "rows": [
+          [
+            "N₂⁺",
+            "π(2,2) σ¹",
+            "2.5",
+            "順磁"
+          ],
+          [
+            "N₂",
+            "π(2,2) σ²",
+            "3",
+            "逆磁"
+          ],
+          [
+            "N₂⁻",
+            "π(2,2) σ² π*(1,0)",
+            "2.5",
+            "順磁"
+          ],
+          [
+            "O₂⁺",
+            "σ² π(2,2) π*(1,0)",
+            "2.5",
+            "順磁"
+          ],
+          [
+            "O₂",
+            "σ² π(2,2) π*(1,1)",
+            "2",
+            "順磁"
+          ],
+          [
+            "O₂⁻",
+            "σ² π(2,2) π*(2,1)",
+            "1.5",
+            "順磁"
+          ]
+        ]
+      }
+    }
+  ]
+}
