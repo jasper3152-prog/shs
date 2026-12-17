@@ -110,6 +110,16 @@
     .study-reading .reading-trap > div { width: 100%; }
     .study-reading article > :is(.reading-trap, .reading-traps) { margin-top: 24px; }
     .study-reading .reading-traps > div + div { margin-top: 12px; }
+    .nem-scroll { overflow: auto; max-height: 65vh; border: 1px solid #8885; border-radius: .6rem; }
+    .nem-scroll table { width: 100%; min-width: 1040px; border-collapse: separate; border-spacing: 0; table-layout: fixed; font-size: 14px; line-height: 1.65; }
+    .nem-scroll :is(th,td) { padding: 10px 12px; text-align: left; vertical-align: top; overflow-wrap: anywhere; border-bottom: 1px solid #8883; }
+    .nem-scroll thead th { position: sticky; top: 0; background: #16574f; color: white; z-index: 1; }
+    .nem-scroll tbody tr:nth-child(even) { background: #66998b14; }
+    .nem-scroll small { display: block; font-weight: 400; }
+    .nem-scroll mark { display: inline-block; margin-top: .35rem; padding: 1px 6px; border-radius: .4rem; font-size: 12px; background: #ffedd5; color: #9a3412; }
+    .nem-controls { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .nem-controls button { border: 1px solid #8886; padding: .45rem .7rem; border-radius: .5rem; font-size: 14px; }
+    .nem-controls button[aria-pressed=true] { background: #16574f; color: white; }
   </style>
 </head>
 <body class="bg-[#FBFBF9] text-[#2B2B28] dark:bg-[#191919] dark:text-[#E5E5E0] transition-colors duration-200">
@@ -2972,6 +2982,48 @@
     // -------------------------------------------------------------------------
     // 分頁五：🔥 考前複習專區（錨點＋強相關觀念群 High-Yield 總整理）
     // -------------------------------------------------------------------------
+    function NematodeTables({ item }) {
+      const [view, setView] = useState(0);
+      const [onlyFinal, setOnlyFinal] = useState(false);
+      const table = item.tables[view];
+      const rows = table.rows.filter(([name]) => !onlyFinal || item.exam_refs[name]);
+      const renderTable = (list, label) => (
+        <div className="nem-scroll" key={label} tabIndex={0} role="region" aria-label={label}>
+          <table aria-label={label}>
+            <thead><tr>{table.headers.map(h => <th scope="col" key={h}>{h}</th>)}</tr></thead>
+            <tbody>
+              {list.map(([name, ...cells]) => (
+                <tr key={name}>
+                  <th scope="row">{name}
+                    {item.exam_refs[name] && <><br /><mark>🎯 期末常考</mark><small>{item.exam_refs[name]}</small></>}
+                  </th>
+                  {cells.map((value, i) => <td key={table.headers[i + 1]}>{value}</td>)}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
+      return (
+        <>
+          <div className="nem-controls">
+            {item.tables.map((t, i) => (
+              <button key={t.title} type="button" aria-pressed={view === i} onClick={() => setView(i)}>{t.title}</button>
+            ))}
+            <button type="button" aria-pressed={onlyFinal} onClick={() => setOnlyFinal(v => !v)}>🎯 只看期末常考</button>
+          </div>
+          <p className="text-sm leading-relaxed">
+            <strong aria-live="polite">植寄 {rows.length}／{table.rows.length} 類</strong> · 排名採 2013 新十大代表種，「舊」為 1987 舊榜。期末題幹或附答曾具名即標記，未記載處以 — 表示。
+          </p>
+          {renderTable(rows, table.title)}
+          {!onlyFinal && <>
+            <h3 className="font-semibold">附表 · 模式、動物與蟲生對照線蟲</h3>
+            {renderTable(table.appendix, table.title + '附表')}
+          </>}
+        </>
+      );
+    }
+
     function ReviewTab({
       meta,
       selectedReviewId,
@@ -3158,7 +3210,7 @@
                         <FigureGallery images={item.images} onZoom={setLightboxImg} />
                       )}
 
-                      {item.tables?.map((table) => (
+                      {item.exam_refs ? <NematodeTables item={item} /> : item.tables?.map((table) => (
                         <div key={table.title || item.id}>
                           {table.title && <h3 className="text-sm font-semibold mb-2">{table.title}</h3>}
                           <ComparisonTable table={{ headers: reviewData.headers, rows: table.rows }}

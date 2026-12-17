@@ -1,6 +1,6 @@
 {
   "subject": "植物線蟲學",
-  "updated_at": "2026-12-17T21:06:02",
+  "updated_at": "2026-12-18T00:02:27",
   "chapters": [
     {
       "id": "ch01",
@@ -193,8 +193,9 @@
   "review": [
     {
       "id": "essence",
-      "title": "線蟲後半段精華總結",
-      "file": "essence.json"
+      "title": "植物線蟲雙表與跨章精華",
+      "file": "essence.json",
+      "item_count": 4
     }
   ]
 }
