@@ -1,0 +1,348 @@
+{
+  "id": "chem_ch11",
+  "title": "Ch.11 混成與分子軌域",
+  "source_file": "Principles of General Chemistry 2e By Martin Silberberg.pdf",
+  "blue_count": 26,
+  "groups": [
+    {
+      "topic": "混成軌域數",
+      "numbers": [
+        "1",
+        "3",
+        "5"
+      ]
+    },
+    {
+      "topic": "由結構判混成",
+      "numbers": [
+        "11",
+        "7",
+        "9"
+      ]
+    },
+    {
+      "topic": "混成占據圖",
+      "numbers": [
+        "15",
+        "17"
+      ]
+    },
+    {
+      "topic": "反應前後混成",
+      "numbers": [
+        "45",
+        "13"
+      ]
+    },
+    {
+      "topic": "重疊與旋轉",
+      "numbers": [
+        "20"
+      ]
+    },
+    {
+      "topic": "混成與鍵型",
+      "numbers": [
+        "21",
+        "23"
+      ]
+    },
+    {
+      "topic": "MO 數量與容量",
+      "numbers": [
+        "25",
+        "29"
+      ]
+    },
+    {
+      "topic": "成鍵與反鍵",
+      "numbers": [
+        "27",
+        "31",
+        "33"
+      ]
+    },
+    {
+      "topic": "鍵級與磁性",
+      "numbers": [
+        "35",
+        "37"
+      ]
+    },
+    {
+      "topic": "累積雙鍵",
+      "numbers": [
+        "50"
+      ]
+    },
+    {
+      "topic": "多中心結構讀圖",
+      "numbers": [
+        "56",
+        "41",
+        "43",
+        "46",
+        "51"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "chem_ch11_c01",
+      "type": "concept",
+      "page_ref": "PDF p.376",
+      "title": "11.1 · 混成軌域數",
+      "question": "依序配對平面三角、八面體、直線、四面體、三角雙錐的中心混成。",
+      "concept_explanation": "依課本價鍵模型，每個電子域對應一個混成軌域。混成前後軌域總數守恆。",
+      "logic_chain": [
+        "三域、六域 ➔ sp²、sp³d²",
+        "二域、四域 ➔ sp、sp³",
+        "五域 ➔ sp³d"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.2–11 第 14 題） · ⭐ 課本高頻題型（原章藍色習題共出現 3 題）"
+    },
+    {
+      "id": "chem_ch11_c02",
+      "type": "concept",
+      "page_ref": "PDF p.376",
+      "title": "11.11 · 由結構判混成",
+      "question": "SiClH₃ 與 CS₂ 的中心原子各用哪些原子軌域混成？",
+      "concept_explanation": "數中心的 σ 鍵和孤對。π 鍵使用未混成的 p 軌域。",
+      "logic_chain": [
+        "Si 四單鍵 ➔ 四面體",
+        "3s＋三個 3p ➔ 四個 sp³",
+        "S=C=S 直線 ➔ 2s＋一個 2p，形成兩個 sp"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.2–11 第 11 題） · ⭐ 課本高頻題型（原章藍色習題共出現 3 題）"
+    },
+    {
+      "id": "chem_ch11_c03",
+      "type": "concept",
+      "page_ref": "PDF p.376",
+      "title": "11.15 · 混成占據圖",
+      "question": "用局部軌域圖表示 GeCl₄、BCl₃、CH₃Cl 的中心混成。",
+      "concept_explanation": "依價鍵模型先把電子分配到足夠的單占軌域。混成後每個單占軌域可形成一條 σ 鍵。",
+      "logic_chain": [
+        "Ge：4s¹4p³ ➔ sp³ [↑][↑][↑][↑]",
+        "B：2s¹2p² ➔ sp² [↑][↑][↑]",
+        "C：2s¹2p³ ➔ sp³ [↑][↑][↑][↑]"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.2–11 第 8 題）"
+    },
+    {
+      "id": "chem_ch11_c04",
+      "type": "concept",
+      "page_ref": "PDF p.377",
+      "title": "11.45 · 反應前後混成",
+      "question": "比較 B、P、C、Si、S 在 BF₃→BF₄⁻、PCl₃→PCl₂⁺、乙炔→乙烯、SiF₄→SiF₆²⁻、SO₂→SO₃ 的混成變化。",
+      "concept_explanation": "先依電荷重畫中心的鍵與孤對。若總域數相同，混成可以不變。",
+      "logic_chain": [
+        "B 三域變四域 ➔ sp² → sp³",
+        "P 四域變三域 ➔ sp³ → sp²",
+        "C 二域變三域 ➔ sp → sp²",
+        "Si 四域變六域 ➔ sp³ → sp³d²",
+        "S 均三域 ➔ 仍為 sp²"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.2–11 第 11 題）"
+    },
+    {
+      "id": "chem_ch11_c05",
+      "type": "concept",
+      "page_ref": "PDF p.376",
+      "title": "11.20 · 重疊與旋轉",
+      "question": "判斷雙鍵由兩 σ、三鍵由一 π 兩 σ、s 成鍵為 σ、π 限制旋轉、π 有兩對電子、端對端重疊使電子在軸上下，並改正。",
+      "concept_explanation": "正面重疊使電子密度集中在軸上。側向重疊依賴平行 p 軌域，因此限制旋轉。",
+      "logic_chain": [
+        "a、b 錯 ➔ 雙鍵 1σ＋1π，三鍵 1σ＋2π",
+        "c、d 對 ➔ s 形成 σ，π 限制旋轉",
+        "e 錯 ➔ 一個 π 鍵只有一對電子",
+        "f 錯 ➔ 軸上下為側向重疊"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.2–11 第 12 題）"
+    },
+    {
+      "id": "chem_ch11_c06",
+      "type": "concept",
+      "page_ref": "PDF p.376",
+      "title": "11.21 · 混成與鍵型",
+      "question": "描述 NO₃⁻、CS₂、CH₂O 的中心混成與鍵型。",
+      "concept_explanation": "先用電子域數判混成。再看剩餘 p 軌域能形成幾個 π 鍵。",
+      "logic_chain": [
+        "NO₃⁻ ➔ N 為 sp²，3σ＋1 離域 π",
+        "CS₂ ➔ C 為 sp，2σ＋2π",
+        "CH₂O ➔ C 為 sp²，3σ＋1π"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.2–11 第 11 題）"
+    },
+    {
+      "id": "chem_ch11_c07",
+      "type": "concept",
+      "page_ref": "PDF p.376",
+      "title": "11.25 · MO 數量與容量",
+      "question": "兩原子各提供兩個 p 軌域，可形成幾個 MO？",
+      "concept_explanation": "線性組合保留軌域總數。相同數目的組合可分別對應成鍵與反鍵。",
+      "logic_chain": [
+        "第一原子 ➔ 2 個 AO",
+        "第二原子 ➔ 再加 2 個 AO",
+        "2＋2 ➔ 共 4 個 MO"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.2–11 第 16 題）"
+    },
+    {
+      "id": "chem_ch11_c08",
+      "type": "concept",
+      "page_ref": "PDF p.377",
+      "title": "11.27 · 成鍵與反鍵",
+      "question": "同一對 AO 形成的成鍵與反鍵 MO，能量、節面與核間密度有何差別？",
+      "concept_explanation": "同相重疊使波函數在核間增強。反相重疊在兩核間增加節面。",
+      "logic_chain": [
+        "成鍵 ➔ 核間密度增加",
+        "反鍵 ➔ 核間多一節面",
+        "穩定性不同 ➔ 成鍵能量較低"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.2–11 第 16 題） · ⭐ 課本高頻題型（原章藍色習題共出現 3 題）"
+    },
+    {
+      "id": "chem_ch11_c09",
+      "type": "concept",
+      "page_ref": "PDF p.377",
+      "title": "11.35 · 鍵級與磁性",
+      "question": "依 MO 圖判定 Be₂⁺ 是否穩定、是否逆磁，並寫出價電子組態。",
+      "concept_explanation": "先扣掉正電荷少的一電子。成鍵比反鍵多時，簡單模型預測可成鍵。",
+      "logic_chain": [
+        "4−1 ➔ 3 個價電子",
+        "低至高 ➔ σ₂ₛ[↑↓]、σ*₂ₛ[↑]",
+        "鍵級 (2−1)/2 ➔ 0.5，可成鍵",
+        "一個未成對 ➔ 順磁"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.2–11 第 16 題）"
+    },
+    {
+      "id": "chem_ch11_c10",
+      "type": "concept",
+      "page_ref": "PDF p.378",
+      "title": "11.50 · 累積雙鍵",
+      "question": "allene 的三個 C 各如何混成？說明 σ 骨架與兩組 π 的空間關係。",
+      "concept_explanation": "中心 C 有兩個未混成 p 軌域，方向互相垂直。兩端的 π 鍵各用其中一個。",
+      "logic_chain": [
+        "H₂C=C=CH₂ ➔ sp²、sp、sp²",
+        "直線碳骨架加四個 C–H ➔ 6σ",
+        "兩組側向重疊 ➔ 2π，兩端 CH₂ 平面垂直"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.2–11 第 13 題）"
+    },
+    {
+      "id": "chem_ch11_c11",
+      "type": "concept",
+      "page_ref": "PDF p.378",
+      "title": "11.56 · 多中心結構讀圖",
+      "question": "依圖判斷 aspirin 各 C、O 混成，局域 π 鍵數及平面三角與四面體 C 數。",
+      "concept_explanation": "依課本 Lewis 圖的局域電子域模型判斷。苯環的 π 電子離域，另計圖中的羰基 π 鍵。",
+      "logic_chain": [
+        "六個環 C 加兩個羰基 C ➔ 8 個 sp² 平面三角",
+        "甲基 C ➔ 1 個 sp³ 四面體",
+        "羰基 O ➔ sp²，兩個單鍵 O 依四域模型為 sp³",
+        "兩個 C=O ➔ 2 個局域 π 鍵"
+      ],
+      "images": [
+        {
+          "src": "assets/images/普化/ch11_56.webp",
+          "page": 378,
+          "caption": "Acetylsalicylic acid 的 Lewis 結構"
+        }
+      ],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.2–11 第 3 題） · ⭐ 課本高頻題型（原章藍色習題共出現 5 題）"
+    },
+    {
+      "id": "chem_ch11_s01",
+      "type": "summary",
+      "title": "公式與觀念速查",
+      "comparison_table": {
+        "headers": [
+          "觀念",
+          "判斷與公式",
+          "原始藍題數"
+        ],
+        "rows": [
+          [
+            "混成軌域數",
+            "域數依序對照軌域總數",
+            "3"
+          ],
+          [
+            "由結構判混成",
+            "多重鍵只計一域",
+            "3"
+          ],
+          [
+            "混成占據圖",
+            "箭頭代表混成後成鍵前的電子",
+            "2"
+          ],
+          [
+            "反應前後混成",
+            "重新數鍵域及孤對",
+            "2"
+          ],
+          [
+            "重疊與旋轉",
+            "π 的兩瓣屬同一軌域",
+            "1"
+          ],
+          [
+            "混成與鍵型",
+            "離域不可重複計數",
+            "2"
+          ],
+          [
+            "MO 數量與容量",
+            "每個 MO 最多 2 電子",
+            "2"
+          ],
+          [
+            "成鍵與反鍵",
+            "星號標示反鍵",
+            "3"
+          ],
+          [
+            "鍵級與磁性",
+            "鍵級＝成鍵與反鍵電子數之差除二",
+            "2"
+          ],
+          [
+            "累積雙鍵",
+            "累積雙鍵看垂直的 p 軌域",
+            "1"
+          ],
+          [
+            "多中心結構讀圖",
+            "區分環上離域與羰基局域",
+            "5"
+          ]
+        ]
+      }
+    }
+  ],
+  "edges": []
+}

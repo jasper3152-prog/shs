@@ -45,6 +45,15 @@
       "concept_count": 12,
       "summary_count": 1,
       "page_range": "351-354"
+    },
+    {
+      "id": "chem_ch11",
+      "title": "Ch.11 混成與分子軌域",
+      "file": "chem_ch11.json",
+      "source_file": "Principles of General Chemistry 2e By Martin Silberberg.pdf",
+      "concept_count": 11,
+      "summary_count": 1,
+      "page_range": "376-378"
     }
   ],
   "exams": [],
@@ -448,6 +457,83 @@
         "chapter_id": "chem_ch10",
         "chapter_title": "Ch.10 Lewis 結構與分子幾何",
         "page_ref": "PDF p.353"
+      },
+      {
+        "id": "chem_ch11_c01",
+        "title": "11.1 · 混成軌域數",
+        "chapter_id": "chem_ch11",
+        "chapter_title": "Ch.11 混成與分子軌域",
+        "page_ref": "PDF p.376"
+      },
+      {
+        "id": "chem_ch11_c02",
+        "title": "11.11 · 由結構判混成",
+        "chapter_id": "chem_ch11",
+        "chapter_title": "Ch.11 混成與分子軌域",
+        "page_ref": "PDF p.376"
+      },
+      {
+        "id": "chem_ch11_c03",
+        "title": "11.15 · 混成占據圖",
+        "chapter_id": "chem_ch11",
+        "chapter_title": "Ch.11 混成與分子軌域",
+        "page_ref": "PDF p.376"
+      },
+      {
+        "id": "chem_ch11_c04",
+        "title": "11.45 · 反應前後混成",
+        "chapter_id": "chem_ch11",
+        "chapter_title": "Ch.11 混成與分子軌域",
+        "page_ref": "PDF p.377"
+      },
+      {
+        "id": "chem_ch11_c05",
+        "title": "11.20 · 重疊與旋轉",
+        "chapter_id": "chem_ch11",
+        "chapter_title": "Ch.11 混成與分子軌域",
+        "page_ref": "PDF p.376"
+      },
+      {
+        "id": "chem_ch11_c06",
+        "title": "11.21 · 混成與鍵型",
+        "chapter_id": "chem_ch11",
+        "chapter_title": "Ch.11 混成與分子軌域",
+        "page_ref": "PDF p.376"
+      },
+      {
+        "id": "chem_ch11_c07",
+        "title": "11.25 · MO 數量與容量",
+        "chapter_id": "chem_ch11",
+        "chapter_title": "Ch.11 混成與分子軌域",
+        "page_ref": "PDF p.376"
+      },
+      {
+        "id": "chem_ch11_c08",
+        "title": "11.27 · 成鍵與反鍵",
+        "chapter_id": "chem_ch11",
+        "chapter_title": "Ch.11 混成與分子軌域",
+        "page_ref": "PDF p.377"
+      },
+      {
+        "id": "chem_ch11_c09",
+        "title": "11.35 · 鍵級與磁性",
+        "chapter_id": "chem_ch11",
+        "chapter_title": "Ch.11 混成與分子軌域",
+        "page_ref": "PDF p.377"
+      },
+      {
+        "id": "chem_ch11_c10",
+        "title": "11.50 · 累積雙鍵",
+        "chapter_id": "chem_ch11",
+        "chapter_title": "Ch.11 混成與分子軌域",
+        "page_ref": "PDF p.378"
+      },
+      {
+        "id": "chem_ch11_c11",
+        "title": "11.56 · 多中心結構讀圖",
+        "chapter_id": "chem_ch11",
+        "chapter_title": "Ch.11 混成與分子軌域",
+        "page_ref": "PDF p.378"
       }
     ],
     "edges": []
@@ -460,5 +546,5 @@
       "item_count": 47
     }
   ],
-  "updated_at": "2026-12-18T01:42:11"
+  "updated_at": "2026-12-18T01:43:40"
 }
