@@ -1,0 +1,332 @@
+{
+  "id": "essence",
+  "title": "線蟲後半段精華總結",
+  "source_file": "線蟲 ch01–ch03、手寫 p.11–17",
+  "headers": [
+    "類別",
+    "比較對象",
+    "關鍵配對或原理",
+    "判別線索"
+  ],
+  "items": [
+    {
+      "id": "essence_01",
+      "title": "複合病害與傳毒線蟲",
+      "page_ref": "ch01、ch03",
+      "intuition": "複合病害看病勢與搭載，傳毒看病毒屬與保留位置。",
+      "tables": [
+        {
+          "title": "複合病害速查",
+          "rows": [
+            [
+              "細菌",
+              "Meloidogyne",
+              "Ralstonia solanacearum",
+              "病程加快"
+            ],
+            [
+              "細菌",
+              "Aphelenchoides ritzemabosi",
+              "Rhodococcus fascians",
+              "草莓花椰菜狀畸形"
+            ],
+            [
+              "細菌",
+              "Anguina agrostis",
+              "Clavibacter／講義另記 Corynebacterium",
+              "rye grass、sheep staggers"
+            ],
+            [
+              "細菌",
+              "Criconemella xenoplax",
+              "Pseudomonas syringae",
+              "peach canker、流膠"
+            ],
+            [
+              "原蟲",
+              "Heterakis gallinarum",
+              "Histomonas meleagridis",
+              "家禽黑頭病"
+            ],
+            [
+              "真菌",
+              "Meloidogyne",
+              "Fusarium、Verticillium",
+              "Cotton wilt"
+            ],
+            [
+              "真菌",
+              "Radopholus similis",
+              "Fusarium",
+              "Banana wilt"
+            ],
+            [
+              "卵菌",
+              "Tylenchulus semipenetrans",
+              "Phytophthora citrophthora",
+              "Citrus root rot"
+            ]
+          ]
+        },
+        {
+          "title": "病毒屬、代表病毒與保留位置",
+          "rows": [
+            [
+              "Nepovirus",
+              "Xiphinema",
+              "Grapevine fanleaf、TRSV",
+              "odontophore、食道區"
+            ],
+            [
+              "Nepovirus",
+              "Longidorus",
+              "TBRV",
+              "前端 odontostyle"
+            ],
+            [
+              "Tobravirus",
+              "Trichodorus、Paratrichodorus",
+              "PEBV、TRV",
+              "onchiostyle、食道區"
+            ]
+          ]
+        }
+      ],
+      "mnemonics": [
+        "分根兩側仍發病，不能只靠傷口解釋。",
+        "Longidorus 看前端，Xiphinema 看較後方。",
+        "Tobravirus 記兩屬，Trichodorus 與 Paratrichodorus。"
+      ]
+    },
+    {
+      "id": "essence_02",
+      "title": "分子鑑定方法與目標區域",
+      "page_ref": "ch01、ch02",
+      "intuition": "鑑定先看要比較的層級，再決定要讀帶型、序列或位置。",
+      "tables": [
+        {
+          "title": "技術與適用情境",
+          "rows": [
+            [
+              "蛋白質",
+              "Isozyme profile",
+              "酵素帶型",
+              "M. javanica 參照尺"
+            ],
+            [
+              "蛋白質",
+              "2D-PAGE",
+              "等電點、分子量",
+              "分辨重疊蛋白"
+            ],
+            [
+              "DNA",
+              "PCR-RFLP",
+              "限制片段長度",
+              "近似種帶型"
+            ],
+            [
+              "DNA",
+              "Multiplex PCR",
+              "多組引子",
+              "多目標辨識"
+            ],
+            [
+              "DNA",
+              "RAPD",
+              "約 10 bp 隨機引子",
+              "差異片段、再現性差"
+            ],
+            [
+              "DNA",
+              "AFLP",
+              "選擇性擴增",
+              "多位點、族群分群"
+            ],
+            [
+              "定量",
+              "Real-time PCR／qPCR",
+              "螢光、Ct",
+              "估算目標含量"
+            ],
+            [
+              "定位",
+              "In situ hybridization",
+              "探針染色",
+              "食道腺體"
+            ]
+          ]
+        },
+        {
+          "title": "標記選擇",
+          "rows": [
+            [
+              "粒線體",
+              "CO1",
+              "條碼首選",
+              "約 600 nt"
+            ],
+            [
+              "核 rDNA",
+              "18S",
+              "較保守",
+              "遠緣比較、擴增確認"
+            ],
+            [
+              "核 rDNA",
+              "28S 的 D2／D3",
+              "參考序列多",
+              "Pratylenchus"
+            ],
+            [
+              "間隔區",
+              "ITS1／ITS2",
+              "高變異",
+              "Xiphinema 看 ITS1"
+            ]
+          ]
+        }
+      ],
+      "mnemonics": [
+        "看酵素帶型找 Isozyme，看組織位置找 In situ。",
+        "D3 屬 28S，ITS1 和 ITS2 夾著 5.8S。",
+        "正對照無訊號防偽陰，負對照有訊號防偽陽。"
+      ]
+    },
+    {
+      "id": "essence_03",
+      "title": "寄主、抗性耐久性與管理時序",
+      "page_ref": "ch01–ch03",
+      "intuition": "把族群增減與產量損失分開，才能評估抗性與管理效益。",
+      "tables": [
+        {
+          "title": "寄主五狀態",
+          "rows": [
+            [
+              "寄主狀態",
+              "Non-host",
+              "族群無法建立",
+              "產量維持"
+            ],
+            [
+              "寄主狀態",
+              "Resistant",
+              "增殖受限",
+              "產量多維持"
+            ],
+            [
+              "寄主狀態",
+              "Tolerant",
+              "仍可增殖",
+              "產量損失小"
+            ],
+            [
+              "寄主狀態",
+              "Susceptible",
+              "增殖明顯",
+              "典型案例減產"
+            ],
+            [
+              "寄主狀態",
+              "Intolerant",
+              "增殖可能受限",
+              "產量劇降"
+            ]
+          ]
+        },
+        {
+          "title": "三種耐久性風險",
+          "rows": [
+            [
+              "Potato",
+              "H1",
+              "UK 40 yr",
+              "G. pallida"
+            ],
+            [
+              "Peach",
+              "Nemaguard",
+              "45 yr、根砧約 85%",
+              "雜草干擾選汰"
+            ],
+            [
+              "Tomato",
+              "Mi",
+              "45 yr",
+              "M. hapla 原在抗性譜外"
+            ]
+          ]
+        },
+        {
+          "title": "耕作名詞",
+          "rows": [
+            [
+              "Fallow",
+              "Weed／Bare",
+              "有草／無草",
+              "雜草寄主風險"
+            ],
+            [
+              "Non-host",
+              "依田區種類選作物",
+              "不支持目標增殖",
+              "先鑑定"
+            ],
+            [
+              "Multiple cropping",
+              "多樣化種植",
+              "作物需求不同",
+              "管理成本"
+            ],
+            [
+              "Trap crops",
+              "誘入後移除",
+              "針對固著性",
+              "產卵前"
+            ],
+            [
+              "Cover crops",
+              "覆蓋、翻入土壤",
+              "增加肥力",
+              "常用豆科"
+            ],
+            [
+              "Antagonistic crops",
+              "產生抑制物質",
+              "拮抗作用",
+              "菊科"
+            ]
+          ]
+        },
+        {
+          "title": "三階段時序",
+          "rows": [
+            [
+              "Pre-plant",
+              "調查、健康種苗",
+              "前作殘株、苗床",
+              "植前風險"
+            ],
+            [
+              "At-planting",
+              "定植日、抗性根砧",
+              "M. incognita",
+              "18°C 活動門檻"
+            ],
+            [
+              "Post-harvest",
+              "root destruction",
+              "Degree day",
+              "卵到產卵的累積熱量"
+            ]
+          ]
+        }
+      ],
+      "mnemonics": [
+        "Pf/Pi 看增殖，Seinhorst 看產量降幅，RT < RI < ST < SI。",
+        "H1 記物種，Nemaguard 記雜草，Mi 記抗性譜。",
+        "Trap 看移除時點，Cover 看覆蓋增肥，Antagonistic 看抑制物質。"
+      ]
+    }
+  ]
+}

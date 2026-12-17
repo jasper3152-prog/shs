@@ -1,6 +1,6 @@
 {
   "subject": "植物線蟲學",
-  "updated_at": "2026-12-17T21:05:01",
+  "updated_at": "2026-12-17T21:06:02",
   "chapters": [
     {
       "id": "ch01",
@@ -189,5 +189,12 @@
         "teacher_note": "活動門檻和積熱需求影響管理時機。"
       }
     ]
-  }
+  },
+  "review": [
+    {
+      "id": "essence",
+      "title": "線蟲後半段精華總結",
+      "file": "essence.json"
+    }
+  ]
 }
