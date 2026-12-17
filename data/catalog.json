@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:33:04",
+  "generated_at": "2026-12-17T20:56:39",
   "subjects": [
     {
       "id": "生化",
@@ -16,6 +16,14 @@
       "chapter_count": 5,
       "exam_count": 4,
       "concept_count": 43
+    },
+    {
+      "id": "線蟲",
+      "name": "植物線蟲學",
+      "meta_path": "data/線蟲/meta.json",
+      "chapter_count": 1,
+      "exam_count": 0,
+      "concept_count": 3
     }
   ]
 }

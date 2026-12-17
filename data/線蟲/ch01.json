@@ -1,0 +1,274 @@
+{
+  "id": "ch01",
+  "chapter_title": "寄主分子反應與病原交互作用",
+  "total_pages": 3,
+  "page_range": "6-8",
+  "source_file": "2023植物線蟲學.docx",
+  "items": [
+    {
+      "id": "ch01_c01",
+      "type": "concept",
+      "title": "Mi、Gro1 與寄主防禦反應",
+      "slide_range": "p.6",
+      "page_ref": "p.6",
+      "intuition": "寄主能否辨識入侵，會影響取食點能否維持。",
+      "logic_chain": [
+        "**【辨識】**：NBS-LRR 蛋白參與辨識，LRR 位於 C 端。",
+        "**【局部反應】**：寄主辨識入侵 ➔ 觸發 HR ➔ 取食點附近的細胞死亡。",
+        "**【訊號】**：水楊酸 SA、NO 與 ethylene 參與防禦訊號調節。",
+        "**【細胞層次】**：Cellular modifications 通常侷限在被取食的細胞。",
+        "**【全株層次】**：傷口及遠端組織都可能出現氧化反應與基因表現改變。",
+        "**【觀察】**：reporter genes 如 TobRB7、cdc2p 可追蹤取食點表現。"
+      ],
+      "images": [],
+      "key_terms": [
+        "Mi-1.2",
+        "Gro1",
+        "NBS-LRR",
+        "HR"
+      ],
+      "exam_trap": "⚠️ 考點／防雷：手抄將 Mi-1.2 與 Mi-1.1 的功能寫反。「260 a.a.／差 40 a.a.」是原筆記記法，請與考卷標準核對。",
+      "comparison_table": {
+        "headers": [
+          "基因或材料",
+          "寄主或來源",
+          "抗性與限制"
+        ],
+        "rows": [
+          [
+            "Mi",
+            "Lycopersicon peruvianum",
+            "抗 M. incognita、M. javanica、M. arenaria"
+          ],
+          [
+            "Mi 抗性譜",
+            "Tomato",
+            "兼抗 Macrosiphum euphorbiae；不抗 M. hapla、M. enterolobii"
+          ],
+          [
+            "Mi-1.2／Mi-1.1",
+            "Tomato",
+            "前者具抗病功能，後者無此功能"
+          ],
+          [
+            "Gro1",
+            "Potato",
+            "抗 Globodera rostochiensis；筆記比較相差 29 a.a."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ch01_c02",
+      "type": "concept",
+      "title": "複合病害、分根試驗與菌根保護",
+      "slide_range": "p.6–7",
+      "page_ref": "p.6–7",
+      "intuition": "同一株植物的兩側根系可以透過全株反應彼此影響。",
+      "logic_chain": [
+        "**【試驗設計】**：將同一抗病植株的根分置兩側，讓線蟲與真菌接觸不同根區。",
+        "**【時間差】**：一側先有線蟲，兩週後另一側接觸真菌，仍可觀察到真菌病害。",
+        "**【因果推論】**：發病側與取食傷口分開，表示局部傷口並非發病的必要條件。",
+        "**【證據界線】**：結果支持寄主生理狀態改變，單靠此試驗無法指定是哪一種分泌物。",
+        "**【菌根互利】**：菌根菌利用根部分泌物，寄主則獲得水與無機養分。",
+        "**【物理保護】**：根表的菌絲包覆可阻隔接觸，外生菌根的菌鞘尤其明顯。",
+        "**【化學保護】**：菌根改變根部分泌物 ➔ 線蟲較難辨識寄主訊號。"
+      ],
+      "images": [
+        {
+          "src": "assets/images/線蟲/ch01_p07.webp",
+          "page": "p.7",
+          "caption": "分根示意。原圖左側為 Water／Weed VCT／Vegetable VCT，右側為 Meloidogyne incognita／Rotylenchulus reniformis。真菌與線蟲分置的課堂案例借用此隔離構造。"
+        }
+      ],
+      "key_terms": [
+        "Synergistic",
+        "Phoretic",
+        "Split-root experiment",
+        "菌根菌"
+      ],
+      "exam_trap": "⚠️ 考點／防雷：Phoretic 只表示搭載，Synergistic 才強調合併危害加重。外生菌根菌應寫 Ectomycorrhizae，原誤寫 Entomycorrhizae；與 Endomycorrhizae 區分。",
+      "comparison_table": {
+        "headers": [
+          "類別",
+          "線蟲或層級",
+          "關聯對象",
+          "辨識重點"
+        ],
+        "rows": [
+          [
+            "互利 1",
+            "intracellular",
+            "Xiphinema americanum／Candidatus Xiphinematobacter",
+            "細胞內"
+          ],
+          [
+            "互利 2",
+            "intraorganismal",
+            "Fergusobia／Fergusonina",
+            "個體內"
+          ],
+          [
+            "互利 3",
+            "interspecific",
+            "線蟲與攜帶昆蟲",
+            "種間"
+          ],
+          [
+            "互利 4",
+            "interpopulation",
+            "不同族群",
+            "族群間"
+          ],
+          [
+            "細菌",
+            "Meloidogyne",
+            "Ralstonia solanacearum",
+            "複合病害"
+          ],
+          [
+            "細菌",
+            "Aphelenchoides ritzemabosi",
+            "Rhodococcus fascians",
+            "gall"
+          ],
+          [
+            "細菌",
+            "Anguina agrostis",
+            "Corynebacterium",
+            "Sheep Staggers"
+          ],
+          [
+            "細菌",
+            "Criconemella xenoplax",
+            "Pseudomonas syringae",
+            "peach canker"
+          ],
+          [
+            "原蟲",
+            "Heterakis gallinarum",
+            "Histomonas meleagridis",
+            "家禽黑頭病"
+          ],
+          [
+            "真菌",
+            "根瘤線蟲",
+            "F. wilt",
+            "Cotton"
+          ],
+          [
+            "真菌",
+            "Radopholus similis",
+            "F. wilt",
+            "Banana wilt"
+          ],
+          [
+            "卵菌",
+            "Tylenchulus semipenetrans",
+            "Phytophthora citrophthora",
+            "Citrus root rot"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ch01_c03",
+      "type": "concept",
+      "title": "傳毒線蟲與病毒的專一性",
+      "slide_range": "p.8",
+      "page_ref": "p.8",
+      "intuition": "病毒能否被保留，取決於媒介與病毒的特定配對。",
+      "logic_chain": [
+        "**【辨認】**：先確認病毒屬，再核對線蟲屬與其取食器官的保留位置。",
+        "**【專一性】**：病毒外殼與特定表面結合，並非每一種線蟲都能攜帶同一病毒。",
+        "**【位置判讀】**：手抄的前端、中後段和全段，指取食器官的相對範圍。"
+      ],
+      "images": [],
+      "key_terms": [
+        "Nepovirus",
+        "Tobravirus",
+        "專一性"
+      ],
+      "exam_trap": "⚠️ 考點／防雷：原筆記 Tobavirus 應為 Tobravirus，且誤將 Longidorus 排在該列。PNRSV 不宜沿用為此配對的代表。",
+      "comparison_table": {
+        "headers": [
+          "病毒屬",
+          "線蟲屬",
+          "代表病毒",
+          "保留位置"
+        ],
+        "rows": [
+          [
+            "Nepovirus",
+            "Xiphinema",
+            "GFLV、TRSV",
+            "odontophore 與食道區"
+          ],
+          [
+            "Nepovirus",
+            "Longidorus",
+            "TBRV",
+            "前端 odontostyle 區"
+          ],
+          [
+            "Tobravirus",
+            "Trichodorus、Paratrichodorus",
+            "TRV、PEBV",
+            "取食器官內壁，含 onchiostyle 與食道區"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ch01_s01",
+      "type": "summary",
+      "title": "階段歸納：從證據判別交互作用",
+      "slide_range": "p.6–8",
+      "page_ref": "p.6–8",
+      "takeaway": "判讀交互作用時，先分清觀察到的是寄主、病勢或媒介的變化。",
+      "comparison_table": {
+        "headers": [
+          "觀察層次",
+          "關鍵證據",
+          "能回答的問題"
+        ],
+        "rows": [
+          [
+            "寄主辨識",
+            "抗性譜與 HR",
+            "不同病原是否引發相同防禦"
+          ],
+          [
+            "局部與全株",
+            "分根後另一側的病勢",
+            "是否必須共用傷口"
+          ],
+          [
+            "保護作用",
+            "根表障壁與分泌物",
+            "接觸或辨識是否受到干擾"
+          ],
+          [
+            "媒介專一性",
+            "病毒與保留部位",
+            "能否建立特定配對"
+          ]
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "ch01_c01",
+      "to": "ch01_c02",
+      "relation": "局部與全株",
+      "teacher_note": "分根試驗檢查防禦反應是否侷限在受害部位。"
+    },
+    {
+      "from": "ch01_c02",
+      "to": "ch01_c03",
+      "relation": "搭載與傳毒",
+      "teacher_note": "搭載現象還須配合病毒專一性，才能解釋傳毒差異。"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "subject": "植物線蟲學",
+  "updated_at": "2026-12-17T20:56:39",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "寄主分子反應與病原交互作用",
+      "file": "ch01.json",
+      "source_file": "2023植物線蟲學.docx",
+      "total_pages": 3,
+      "page_range": "6-8",
+      "concept_count": 3,
+      "summary_count": 1
+    }
+  ],
+  "exams": [],
+  "graph": {
+    "nodes": [
+      {
+        "chapter_id": "ch01",
+        "chapter_title": "寄主分子反應與病原交互作用",
+        "id": "ch01_c01",
+        "title": "Mi、Gro1 與寄主防禦反應",
+        "intuition": "寄主能否辨識入侵，會影響取食點能否維持。",
+        "slide_range": "p.6",
+        "page_ref": "p.6"
+      },
+      {
+        "chapter_id": "ch01",
+        "chapter_title": "寄主分子反應與病原交互作用",
+        "id": "ch01_c02",
+        "title": "複合病害、分根試驗與菌根保護",
+        "intuition": "同一株植物的兩側根系可以透過全株反應彼此影響。",
+        "slide_range": "p.6–7",
+        "page_ref": "p.6–7"
+      },
+      {
+        "chapter_id": "ch01",
+        "chapter_title": "寄主分子反應與病原交互作用",
+        "id": "ch01_c03",
+        "title": "傳毒線蟲與病毒的專一性",
+        "intuition": "病毒能否被保留，取決於媒介與病毒的特定配對。",
+        "slide_range": "p.8",
+        "page_ref": "p.8"
+      }
+    ],
+    "edges": [
+      {
+        "from": "ch01_c01",
+        "to": "ch01_c02",
+        "relation": "局部與全株",
+        "teacher_note": "分根試驗檢查防禦反應是否侷限在受害部位。"
+      },
+      {
+        "from": "ch01_c02",
+        "to": "ch01_c03",
+        "relation": "搭載與傳毒",
+        "teacher_note": "搭載現象還須配合病毒專一性，才能解釋傳毒差異。"
+      }
+    ]
+  }
+}
