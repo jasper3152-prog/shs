@@ -1,0 +1,426 @@
+{
+  "id": "chem_ch08",
+  "title": "Ch.8 電子組態與週期性",
+  "source_file": "Principles of General Chemistry 2e By Martin Silberberg.pdf",
+  "blue_count": 33,
+  "groups": [
+    {
+      "topic": "週期表排列",
+      "numbers": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "topic": "四個量子數",
+      "numbers": [
+        "5",
+        "18"
+      ]
+    },
+    {
+      "topic": "電子容量",
+      "numbers": [
+        "12",
+        "10"
+      ]
+    },
+    {
+      "topic": "遮蔽與有效核電荷",
+      "numbers": [
+        "8",
+        "33"
+      ]
+    },
+    {
+      "topic": "Hund 規則",
+      "numbers": [
+        "15",
+        "22",
+        "57"
+      ]
+    },
+    {
+      "topic": "組態與週期位置",
+      "numbers": [
+        "20",
+        "17",
+        "24",
+        "26",
+        "28",
+        "30"
+      ]
+    },
+    {
+      "topic": "原子大小",
+      "numbers": [
+        "40"
+      ]
+    },
+    {
+      "topic": "連續游離能",
+      "numbers": [
+        "44",
+        "35",
+        "46"
+      ]
+    },
+    {
+      "topic": "游離能與電子親和力",
+      "numbers": [
+        "38",
+        "42"
+      ]
+    },
+    {
+      "topic": "金屬性",
+      "numbers": [
+        "53",
+        "48",
+        "49"
+      ]
+    },
+    {
+      "topic": "離子組態與磁性",
+      "numbers": [
+        "59",
+        "55",
+        "61",
+        "70"
+      ]
+    },
+    {
+      "topic": "離子大小",
+      "numbers": [
+        "63"
+      ]
+    },
+    {
+      "topic": "含氧酸與氧化物",
+      "numbers": [
+        "67"
+      ]
+    },
+    {
+      "topic": "等電子推化學式",
+      "numbers": [
+        "69"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "chem_ch08_c01",
+      "type": "concept",
+      "page_ref": "PDF p.298",
+      "title": "8.1 · 週期表排列",
+      "question": "新元素可能排在 Sn 與 Sb 之間嗎？",
+      "concept_explanation": "現代週期表按原子序排列。質子數只能是整數。",
+      "logic_chain": [
+        "Sn ➔ 50",
+        "Sb ➔ 51",
+        "沒有中間整數 ➔ 不可能"
+      ],
+      "images": [],
+      "is_important": false,
+      "importance_reason": ""
+    },
+    {
+      "id": "chem_ch08_c02",
+      "type": "concept",
+      "page_ref": "PDF p.298",
+      "title": "8.5 · 四個量子數",
+      "question": "哪些量子數描述軌域，哪一個只描述電子？",
+      "concept_explanation": "前三個量子數指定電子所在的空間軌域。自旋則屬於電子本身。",
+      "logic_chain": [
+        "n ➔ 主殼層",
+        "ℓ、mℓ ➔ 形狀與方向",
+        "mₛ ➔ 電子自旋投影 ±½"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "章節核心支柱"
+    },
+    {
+      "id": "chem_ch08_c03",
+      "type": "concept",
+      "page_ref": "PDF p.298",
+      "title": "8.12 · 電子容量",
+      "question": "求 4p、指定單一 3p 軌域、n＝5 且 ℓ＝3 的最大電子數。",
+      "concept_explanation": "每個軌域可容兩個自旋相反的電子。固定磁量子數後只剩一個軌域。",
+      "logic_chain": [
+        "4p 三軌域 ➔ 6 顆",
+        "指定單一 3p ➔ 2 顆",
+        "5f 七軌域 ➔ 14 顆"
+      ],
+      "images": [],
+      "is_important": false,
+      "importance_reason": ""
+    },
+    {
+      "id": "chem_ch08_c04",
+      "type": "concept",
+      "page_ref": "PDF p.298",
+      "title": "8.8 · 遮蔽與有效核電荷",
+      "question": "定義遮蔽及有效核電荷並說明兩者關聯。",
+      "concept_explanation": "其他電子的排斥削弱核對目標電子的吸引力。相同核電荷下，遮蔽越強，有效吸引越弱。",
+      "logic_chain": [
+        "裸核電荷 ➔ Z",
+        "扣除遮蔽量 ➔ Z−S",
+        "S 增加 ➔ 有效核電荷下降"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "章節核心支柱"
+    },
+    {
+      "id": "chem_ch08_c05",
+      "type": "concept",
+      "page_ref": "PDF p.298",
+      "title": "8.15 · Hund 規則",
+      "question": "用氮原子軌域圖說明 Hund 規則。",
+      "concept_explanation": "同能軌域先以相同自旋分占。全部單占後才配對。",
+      "logic_chain": [
+        "氮有 7 電子 ➔ 1s² 2s² 2p³",
+        "2p 三軌域 ➔ [↑][↑][↑]",
+        "單占三格 ➔ 3 顆未成對"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.8 A 第 1 題） · ⭐ 課本高頻題型（原章藍色習題共出現 3 題）"
+    },
+    {
+      "id": "chem_ch08_c06",
+      "type": "concept",
+      "page_ref": "PDF p.298",
+      "title": "8.20 · 組態與週期位置",
+      "question": "寫 Rb、Ge、Ar 的完整基態組態。",
+      "concept_explanation": "中性原子按原子序分配電子。填完 4s 後再填 3d、4p。",
+      "logic_chain": [
+        "Rb ➔ 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁶ 5s¹",
+        "Ge ➔ 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p²",
+        "Ar ➔ 1s² 2s² 2p⁶ 3s² 3p⁶"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.8 A 第 2 題） · ⭐ 課本高頻題型（原章藍色習題共出現 6 題）"
+    },
+    {
+      "id": "chem_ch08_c07",
+      "type": "concept",
+      "page_ref": "PDF p.299",
+      "title": "8.40 · 原子大小",
+      "question": "由小至大排列 Rb/K/Cs、C/O/Be、Cl/K/S、Mg/K/Ca。",
+      "concept_explanation": "同族往下增加殼層。同週期往右有效核電荷增大，通常使原子縮小。",
+      "logic_chain": [
+        "同族 ➔ K < Rb < Cs",
+        "同週期 ➔ O < C < Be",
+        "跨週期 ➔ Cl < S < K",
+        "同族再同週期 ➔ Mg < Ca < K"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "章節核心支柱"
+    },
+    {
+      "id": "chem_ch08_c08",
+      "type": "concept",
+      "page_ref": "PDF p.299",
+      "title": "8.44 · 連續游離能",
+      "question": "第二週期元素的連續游離能為 801、2427、3659、25022、32822 kJ/mol，求組態。",
+      "concept_explanation": "移除價電子後，再移除內層電子需要更多能量。找最大突增前已移走的電子數。",
+      "logic_chain": [
+        "第三至第四次 ➔ 突增",
+        "三個價電子 ➔ 第二週期 B",
+        "五個電子 ➔ 1s² 2s² 2p¹"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "⭐ 課本高頻題型（原章藍色習題共出現 3 題） · 章節核心支柱"
+    },
+    {
+      "id": "chem_ch08_c09",
+      "type": "concept",
+      "page_ref": "PDF p.299",
+      "title": "8.38 · 游離能與電子親和力",
+      "question": "哪一族第一游離能高且第一電子親和力很負？常形成何種離子？",
+      "concept_explanation": "最外層距離全滿只少一顆時，接受電子常放熱。移走原有電子則需要較多能量。",
+      "logic_chain": [
+        "ns²np⁵ ➔ 第 17 族",
+        "增加一電子 ➔ ns²np⁶",
+        "電荷減一 ➔ X⁻"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.8 B 第 4 題）"
+    },
+    {
+      "id": "chem_ch08_c10",
+      "type": "concept",
+      "page_ref": "PDF p.299",
+      "title": "8.53 · 金屬性",
+      "question": "Ca/Rb、Mg/Ra、Br/I 各選較具金屬性者。",
+      "concept_explanation": "金屬性隨失電子傾向增強。同族往下外層電子較易移除。",
+      "logic_chain": [
+        "更靠左下 ➔ Rb",
+        "第 2 族較下 ➔ Ra",
+        "第 17 族較下 ➔ I"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.8 B 第 3 題） · ⭐ 課本高頻題型（原章藍色習題共出現 3 題）"
+    },
+    {
+      "id": "chem_ch08_c11",
+      "type": "concept",
+      "page_ref": "PDF p.299",
+      "title": "8.59 · 離子組態與磁性",
+      "question": "寫 V³⁺、Cd²⁺、Co³⁺、Ag⁺ 的簡式組態並判定順磁性。",
+      "concept_explanation": "過渡金屬先移除外層 s 電子。自由離子 d 軌域有單占就呈順磁。",
+      "logic_chain": [
+        "V³⁺ ➔ [Ar]3d²，順磁",
+        "Cd²⁺ ➔ [Kr]4d¹⁰，逆磁",
+        "Co³⁺ ➔ [Ar]3d⁶，順磁",
+        "Ag⁺ ➔ [Kr]4d¹⁰，逆磁"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.8 B 第 6 題） · ⭐ 課本高頻題型（原章藍色習題共出現 4 題）"
+    },
+    {
+      "id": "chem_ch08_c12",
+      "type": "concept",
+      "page_ref": "PDF p.300",
+      "title": "8.63 · 離子大小",
+      "question": "按半徑遞增排列 Li⁺/K⁺/Na⁺、Se²⁻/Rb⁺/Br⁻、O²⁻/F⁻/N³⁻。",
+      "concept_explanation": "先區分主殼層。等電子系列再依核電荷反向排列。",
+      "logic_chain": [
+        "殼層增加 ➔ Li⁺ < Na⁺ < K⁺",
+        "36 電子 ➔ Rb⁺ < Br⁻ < Se²⁻",
+        "10 電子 ➔ F⁻ < O²⁻ < N³⁻"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.8 B 第 8 題）"
+    },
+    {
+      "id": "chem_ch08_c13",
+      "type": "concept",
+      "page_ref": "PDF p.300",
+      "title": "8.67 · 含氧酸與氧化物",
+      "question": "8.67(a–d) 由 hypochlorous、chlorous、chloric、perchloric acid 反推氧化物。",
+      "concept_explanation": "氧化物加水時中心元素氧化數不變。兩分子一元酸扣除一分子水可得到對應式。",
+      "logic_chain": [
+        "2HClO−H₂O ➔ Cl₂O，dichlorine monoxide",
+        "2HClO₂−H₂O ➔ Cl₂O₃，dichlorine trioxide",
+        "2HClO₃−H₂O ➔ Cl₂O₅，dichlorine pentoxide",
+        "2HClO₄−H₂O ➔ Cl₂O₇，dichlorine heptoxide"
+      ],
+      "images": [],
+      "is_important": false,
+      "importance_reason": ""
+    },
+    {
+      "id": "chem_ch08_c14",
+      "type": "concept",
+      "page_ref": "PDF p.300",
+      "title": "8.69 · 等電子推化學式",
+      "question": "8.69(a–b) ＋2、−1 離子均與 Kr 等電子，另一組 ＋2、−2 均與 Ar 等電子，求化學式與名稱。",
+      "concept_explanation": "已知離子的電子數，加上帶符號的電荷即為原子序。化合物的總電荷必須為零。",
+      "logic_chain": [
+        "36＋2、36−1 ➔ Sr²⁺、Br⁻",
+        "配平 ➔ SrBr₂，strontium bromide",
+        "18＋2、18−2 ➔ Ca²⁺、S²⁻",
+        "配平 ➔ CaS，calcium sulfide"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.8 B 第 8 題）"
+    },
+    {
+      "id": "chem_ch08_s01",
+      "type": "summary",
+      "title": "公式與觀念速查",
+      "comparison_table": {
+        "headers": [
+          "觀念",
+          "判斷與公式",
+          "原始藍題數"
+        ],
+        "rows": [
+          [
+            "週期表排列",
+            "原子序＝質子數",
+            "2"
+          ],
+          [
+            "四個量子數",
+            "軌域三數，電子四數",
+            "2"
+          ],
+          [
+            "電子容量",
+            "副層容量 2(2ℓ＋1)",
+            "2"
+          ],
+          [
+            "遮蔽與有效核電荷",
+            "Zeff＝Z−S",
+            "2"
+          ],
+          [
+            "Hund 規則",
+            "先單占再配對",
+            "3"
+          ],
+          [
+            "組態與週期位置",
+            "上標和＝總電子數",
+            "6"
+          ],
+          [
+            "原子大小",
+            "半徑通常往左下增大",
+            "1"
+          ],
+          [
+            "連續游離能",
+            "突增前計數",
+            "3"
+          ],
+          [
+            "游離能與電子親和力",
+            "第一次得電子與第二次分開判斷",
+            "2"
+          ],
+          [
+            "金屬性",
+            "左下金屬性強",
+            "3"
+          ],
+          [
+            "離子組態與磁性",
+            "先去 ns，再看單占",
+            "4"
+          ],
+          [
+            "離子大小",
+            "等電子時 Z 大者小",
+            "1"
+          ],
+          [
+            "含氧酸與氧化物",
+            "以氧化數核對",
+            "1"
+          ],
+          [
+            "等電子推化學式",
+            "Z＝電子數＋電荷",
+            "1"
+          ]
+        ]
+      }
+    }
+  ],
+  "edges": []
+}

@@ -18,6 +18,15 @@
       "concept_count": 10,
       "summary_count": 1,
       "page_range": "264-267"
+    },
+    {
+      "id": "chem_ch08",
+      "title": "Ch.8 電子組態與週期性",
+      "file": "chem_ch08.json",
+      "source_file": "Principles of General Chemistry 2e By Martin Silberberg.pdf",
+      "concept_count": 14,
+      "summary_count": 1,
+      "page_range": "298-300"
     }
   ],
   "exams": [],
@@ -162,6 +171,104 @@
         "chapter_id": "chem_ch07",
         "chapter_title": "Ch.7 量子理論與原子結構",
         "page_ref": "PDF p.267"
+      },
+      {
+        "id": "chem_ch08_c01",
+        "title": "8.1 · 週期表排列",
+        "chapter_id": "chem_ch08",
+        "chapter_title": "Ch.8 電子組態與週期性",
+        "page_ref": "PDF p.298"
+      },
+      {
+        "id": "chem_ch08_c02",
+        "title": "8.5 · 四個量子數",
+        "chapter_id": "chem_ch08",
+        "chapter_title": "Ch.8 電子組態與週期性",
+        "page_ref": "PDF p.298"
+      },
+      {
+        "id": "chem_ch08_c03",
+        "title": "8.12 · 電子容量",
+        "chapter_id": "chem_ch08",
+        "chapter_title": "Ch.8 電子組態與週期性",
+        "page_ref": "PDF p.298"
+      },
+      {
+        "id": "chem_ch08_c04",
+        "title": "8.8 · 遮蔽與有效核電荷",
+        "chapter_id": "chem_ch08",
+        "chapter_title": "Ch.8 電子組態與週期性",
+        "page_ref": "PDF p.298"
+      },
+      {
+        "id": "chem_ch08_c05",
+        "title": "8.15 · Hund 規則",
+        "chapter_id": "chem_ch08",
+        "chapter_title": "Ch.8 電子組態與週期性",
+        "page_ref": "PDF p.298"
+      },
+      {
+        "id": "chem_ch08_c06",
+        "title": "8.20 · 組態與週期位置",
+        "chapter_id": "chem_ch08",
+        "chapter_title": "Ch.8 電子組態與週期性",
+        "page_ref": "PDF p.298"
+      },
+      {
+        "id": "chem_ch08_c07",
+        "title": "8.40 · 原子大小",
+        "chapter_id": "chem_ch08",
+        "chapter_title": "Ch.8 電子組態與週期性",
+        "page_ref": "PDF p.299"
+      },
+      {
+        "id": "chem_ch08_c08",
+        "title": "8.44 · 連續游離能",
+        "chapter_id": "chem_ch08",
+        "chapter_title": "Ch.8 電子組態與週期性",
+        "page_ref": "PDF p.299"
+      },
+      {
+        "id": "chem_ch08_c09",
+        "title": "8.38 · 游離能與電子親和力",
+        "chapter_id": "chem_ch08",
+        "chapter_title": "Ch.8 電子組態與週期性",
+        "page_ref": "PDF p.299"
+      },
+      {
+        "id": "chem_ch08_c10",
+        "title": "8.53 · 金屬性",
+        "chapter_id": "chem_ch08",
+        "chapter_title": "Ch.8 電子組態與週期性",
+        "page_ref": "PDF p.299"
+      },
+      {
+        "id": "chem_ch08_c11",
+        "title": "8.59 · 離子組態與磁性",
+        "chapter_id": "chem_ch08",
+        "chapter_title": "Ch.8 電子組態與週期性",
+        "page_ref": "PDF p.299"
+      },
+      {
+        "id": "chem_ch08_c12",
+        "title": "8.63 · 離子大小",
+        "chapter_id": "chem_ch08",
+        "chapter_title": "Ch.8 電子組態與週期性",
+        "page_ref": "PDF p.300"
+      },
+      {
+        "id": "chem_ch08_c13",
+        "title": "8.67 · 含氧酸與氧化物",
+        "chapter_id": "chem_ch08",
+        "chapter_title": "Ch.8 電子組態與週期性",
+        "page_ref": "PDF p.300"
+      },
+      {
+        "id": "chem_ch08_c14",
+        "title": "8.69 · 等電子推化學式",
+        "chapter_id": "chem_ch08",
+        "chapter_title": "Ch.8 電子組態與週期性",
+        "page_ref": "PDF p.300"
       }
     ],
     "edges": []
@@ -174,5 +281,5 @@
       "item_count": 47
     }
   ],
-  "updated_at": "2026-12-18T01:39:01"
+  "updated_at": "2026-12-18T01:40:05"
 }
