@@ -1,6 +1,6 @@
 {
   "subject": "植物線蟲學",
-  "updated_at": "2026-12-17T21:02:40",
+  "updated_at": "2026-12-17T21:05:01",
   "chapters": [
     {
       "id": "ch01",
@@ -20,6 +20,16 @@
       "total_pages": 4,
       "page_range": "12-15",
       "concept_count": 3,
+      "summary_count": 1
+    },
+    {
+      "id": "ch03",
+      "title": "寄主抗感性、抗病品種與 IPM／ICM 綜合管理",
+      "file": "ch03.json",
+      "source_file": "2023植物線蟲學.docx、p_1_17.md（p.14–17）、11_26 plant resistance and availability.pdf、12_3 IPM 綜合害物管理.pdf",
+      "total_pages": 5,
+      "page_range": "8-12",
+      "concept_count": 4,
       "summary_count": 1
     }
   ],
@@ -79,6 +89,42 @@
         "intuition": "活動減慢、發育停止與失去存活能力是不同結果。",
         "slide_range": "手寫 p.15、12/3 環境 p.1",
         "page_ref": "手寫 p.15、12/3 環境 p.1"
+      },
+      {
+        "chapter_id": "ch03",
+        "chapter_title": "寄主抗感性、抗病品種與 IPM／ICM 綜合管理",
+        "id": "ch03_c01",
+        "title": "寄主五狀態、Pf/Pi 與 Seinhorst function",
+        "intuition": "抗性看線蟲能否增殖，耐性看作物能否維持產量。",
+        "slide_range": "講義 p.8–9、手寫 p.14、11/26 p.1",
+        "page_ref": "講義 p.8–9、手寫 p.14、11/26 p.1"
+      },
+      {
+        "chapter_id": "ch03",
+        "chapter_title": "寄主抗感性、抗病品種與 IPM／ICM 綜合管理",
+        "id": "ch03_c02",
+        "title": "抗病品種的適用範圍、耐久性與育種",
+        "intuition": "選品種要同時確認抗性對象、田間持久性與商品性。",
+        "slide_range": "講義 p.9–11、手寫 p.14–16、11/26 p.2",
+        "page_ref": "講義 p.9–11、手寫 p.14–16、11/26 p.2"
+      },
+      {
+        "chapter_id": "ch03",
+        "chapter_title": "寄主抗感性、抗病品種與 IPM／ICM 綜合管理",
+        "id": "ch03_c03",
+        "title": "從 IPM 到 ICM：物理、化學與生物燻蒸",
+        "intuition": "管理目標是把損失控制在可接受範圍，兼顧作物與資源循環。",
+        "slide_range": "講義 p.11–12、手寫 p.16–17、12/3 IPM p.1",
+        "page_ref": "講義 p.11–12、手寫 p.16–17、12/3 IPM p.1"
+      },
+      {
+        "chapter_id": "ch03",
+        "chapter_title": "寄主抗感性、抗病品種與 IPM／ICM 綜合管理",
+        "id": "ch03_c04",
+        "title": "耕作、有機添加物與三階段管理",
+        "intuition": "依田間寄主、作物時程和線蟲發育期選擇管理措施。",
+        "slide_range": "講義 p.12、手寫 p.17、12/3 IPM p.1–2",
+        "page_ref": "講義 p.12、手寫 p.17、12/3 IPM p.1–2"
       }
     ],
     "edges": [
@@ -111,6 +157,36 @@
         "to": "ch02_c02",
         "relation": "媒介鑑別",
         "teacher_note": "談媒介專一性之前，先確認線蟲分類身分。"
+      },
+      {
+        "from": "ch03_c01",
+        "to": "ch03_c02",
+        "relation": "品種評估",
+        "teacher_note": "兼看增殖與產量才能衡量品種效益。"
+      },
+      {
+        "from": "ch03_c02",
+        "to": "ch03_c03",
+        "relation": "抗性持久性",
+        "teacher_note": "寄主專一性與選汰限制了單一品種的適用範圍。"
+      },
+      {
+        "from": "ch03_c03",
+        "to": "ch03_c04",
+        "relation": "時序整合",
+        "teacher_note": "不同方法須配合作物與線蟲的發育時期。"
+      },
+      {
+        "from": "ch01_c01",
+        "to": "ch03_c02",
+        "relation": "抗性譜",
+        "teacher_note": "Mi 的抗性範圍解釋為何田間族群組成可能改變。"
+      },
+      {
+        "from": "ch02_c03",
+        "to": "ch03_c04",
+        "relation": "環境與時序",
+        "teacher_note": "活動門檻和積熱需求影響管理時機。"
       }
     ]
   }

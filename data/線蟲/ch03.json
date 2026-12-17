@@ -1,0 +1,419 @@
+{
+  "id": "ch03",
+  "chapter_title": "寄主抗感性、抗病品種與 IPM／ICM 綜合管理",
+  "total_pages": 5,
+  "page_range": "8-12",
+  "source_file": "2023植物線蟲學.docx、p_1_17.md（p.14–17）、11_26 plant resistance and availability.pdf、12_3 IPM 綜合害物管理.pdf",
+  "items": [
+    {
+      "id": "ch03_c01",
+      "type": "concept",
+      "title": "寄主五狀態、Pf/Pi 與 Seinhorst function",
+      "slide_range": "講義 p.8–9、手寫 p.14、11/26 p.1",
+      "page_ref": "講義 p.8–9、手寫 p.14、11/26 p.1",
+      "intuition": "抗性看線蟲能否增殖，耐性看作物能否維持產量。",
+      "logic_chain": [
+        "**【族群比值】**：Pi 是初始族群量，Pf 是最終族群量。Pi 大於零時才可算 Pf/Pi。",
+        "**【增殖判讀】**：Pf/Pi 大於 1 表示淨增殖，等於 1 持平，小於 1 表示族群下降。",
+        "**【對數圖】**：log Pf 對 log Pi 的等值線代表兩者相等，線上方為增殖，下方為下降。",
+        "**【產量曲線】**：Seinhorst function 以初始密度的對數為橫軸，相對產量為縱軸。",
+        "**【斜率】**：降幅由緩至陡為 RT < RI < ST < SI，比的是下降斜率的絕對值。",
+        "**【經濟門檻】**：將預期產量損失換算成金額，與防治成本比較，再決定是否投入管理。",
+        "**【抗性基礎】**：Horizontal resistance 多由多基因控制，涵蓋較廣。",
+        "**【專一性】**：Vertical resistance 常由單一主效基因控制，對特定類型效果強。",
+        "**【毒力】**：以抗性寄主為準，能克服者為 Virulent，不能者為 Avirulent。"
+      ],
+      "images": [
+        {
+          "src": "assets/images/線蟲/ch03_p08a.webp",
+          "page": "p.8",
+          "caption": "五種寄主的產量與線蟲量。上方看產量，下方看線蟲量。"
+        },
+        {
+          "src": "assets/images/線蟲/ch03_p08b.webp",
+          "page": "p.8",
+          "caption": "橫軸 log Pi、縱軸 log Pf，等值線為 Pf/Pi＝1。S、MR、HR 標示不同族群反應。"
+        },
+        {
+          "src": "assets/images/線蟲/ch03_p09.webp",
+          "page": "p.9",
+          "caption": "Seinhorst function。橫軸為線蟲密度的對數，縱軸為相對產量；RT、RI、ST、SI 依下降幅度排列。"
+        }
+      ],
+      "key_terms": [
+        "Pf/Pi",
+        "Seinhorst function",
+        "RT",
+        "RI",
+        "ST",
+        "SI"
+      ],
+      "exam_trap": "⚠️ 考點／防雷：Pf/Pi 只反映族群淨變化。值低可能是非寄主、抗性或寄主嚴重受損，不能單憑比值判定耐性。",
+      "comparison_table": {
+        "headers": [
+          "寄主狀態",
+          "產量",
+          "線蟲族群",
+          "判讀關鍵"
+        ],
+        "rows": [
+          [
+            "Non-host",
+            "維持",
+            "無法建立",
+            "不適合作寄主"
+          ],
+          [
+            "Resistant",
+            "多維持",
+            "增殖受限",
+            "寄主抑制增殖"
+          ],
+          [
+            "Tolerant",
+            "維持或微降",
+            "可增加",
+            "能承受危害"
+          ],
+          [
+            "Susceptible",
+            "典型案例明顯降低",
+            "大幅增加",
+            "可支持繁殖"
+          ],
+          [
+            "Intolerant",
+            "劇降",
+            "案例中增加有限",
+            "寄主受損，連帶限制活體取食"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ch03_c02",
+      "type": "concept",
+      "title": "抗病品種的適用範圍、耐久性與育種",
+      "slide_range": "講義 p.9–11、手寫 p.14–16、11/26 p.2",
+      "page_ref": "講義 p.9–11、手寫 p.14–16、11/26 p.2",
+      "intuition": "選品種要同時確認抗性對象、田間持久性與商品性。",
+      "logic_chain": [
+        "**【優勢】**：low-input、易用，符合減藥需求。",
+        "**【背景】**：nematicide phase out 的例子是溴化甲烷。",
+        "**【取食點】**：地下固著內寄生與半內寄生常依賴固定取食點，較多抗病育種案例。",
+        "**【限制】**：遷移內寄生僅有部分案例，外寄生常以耐性評估，不能把耐性算作抗性。",
+        "**【花生組別】**：Spanish、Virginia、Runner 須比較粒型、風味與產量。",
+        "**【花生判讀】**：Virginia 顆粒大，Runner 風味與產量佳，風味也受含油量影響。",
+        "**【評估性狀】**：花生以莢重、sound mature kernel 與百粒重交叉評估。",
+        "**【耐久一】**：Potato  H1 在 UK 約 40 年，留意 G. pallida。",
+        "**【耐久二】**：Peach Nemaguard 約 45 年，根砧占比約 85%，雜草干擾選汰。",
+        "**【耐久三】**：Tomato Mi 約 45 年，未受抑制的 M. hapla 可相對增加。",
+        "**【種原一】**：Screening 從 germplasm 與 land races 開始。",
+        "**【種原二】**：比較 old cultivars、elite lines 與商用品種。",
+        "**【種原三】**：另查 wild relatives 與 primitive relatives。",
+        "**【篩選】**：種原廣篩 ➔ 確認抗性 ➔ 研究遺傳方式、抗性專一性與基因位置。",
+        "**【育種】**：確認標記與毒力遺傳 ➔ 選擇傳統育種或轉殖途徑 ➔ 評估商品性。",
+        "**【推廣】**：品種選擇也受地方風味與氣候限制，多年生作物可用嫁接搭配抗性根砧。",
+        "**【考量一】**：Disease complex 與 Heat stability 影響田間表現。",
+        "**【考量二】**：評估 Virulence and selection。",
+        "**【考量三】**：核對 Species and race，才能判斷抗性是否適用。"
+      ],
+      "images": [],
+      "key_terms": [
+        "Screening",
+        "land races",
+        "H1",
+        "Nemaguard",
+        "Mi"
+      ],
+      "exam_trap": "⚠️ 考點／防雷：馬鈴薯基因是 H1，手抄 Hi gene 誤將數字 1 寫成 i。Cowpea 原誤拼 Cowpa。案例年數為講義記錄，並非抗性保證期。",
+      "comparison_table": {
+        "headers": [
+          "作物群",
+          "作物",
+          "主要對象",
+          "例外或限制"
+        ],
+        "rows": [
+          [
+            "一年生",
+            "Beans",
+            "Meloidogyne",
+            "另列 Pratylenchus"
+          ],
+          [
+            "一年生",
+            "Cowpea、Cotton、Sweet potato、Tobacco、Tomato",
+            "Meloidogyne",
+            "按寄主分辨"
+          ],
+          [
+            "一年生",
+            "Potato",
+            "Globodera",
+            "需分種"
+          ],
+          [
+            "一年生",
+            "Soybean",
+            "Meloidogyne、Heterodera、Rotylenchulus",
+            "多個對象"
+          ],
+          [
+            "一年生",
+            "Small grain",
+            "Heterodera",
+            "另列 Ditylenchus"
+          ],
+          [
+            "多年生",
+            "Alfalfa",
+            "Meloidogyne",
+            "另列 Ditylenchus"
+          ],
+          [
+            "多年生",
+            "Citrus",
+            "Tylenchulus",
+            "半內寄生"
+          ],
+          [
+            "多年生",
+            "Apricot、Cherry、Grape、Walnut",
+            "Meloidogyne",
+            "Grape 對 Xiphinema index 僅列地方耐性"
+          ],
+          [
+            "多年生",
+            "Prunus、Almond、Nectarine、Peach、Plum",
+            "Meloidogyne",
+            "依根砧區分"
+          ],
+          [
+            "遷移型案例",
+            "red clover、Alfalfa、oat",
+            "Ditylenchus dipsaci",
+            "少數例外"
+          ],
+          [
+            "遷移型案例",
+            "peanuts",
+            "Pratylenchus brachyurus",
+            "少數例外"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ch03_c03",
+      "type": "concept",
+      "title": "從 IPM 到 ICM：物理、化學與生物燻蒸",
+      "slide_range": "講義 p.11–12、手寫 p.16–17、12/3 IPM p.1",
+      "page_ref": "講義 p.11–12、手寫 p.16–17、12/3 IPM p.1",
+      "intuition": "管理目標是把損失控制在可接受範圍，兼顧作物與資源循環。",
+      "logic_chain": [
+        "**【思維演進】**：從 1990 年的 IPM，從管理害物擴展到 ICM 的作物整體管理。",
+        "**【整合方式】**：物理、化學、耕作與生物方法互補，從 eradication 轉向可接受損失。",
+        "**【改變原因】**：輪作縮短、抗藥性與減藥需求，使單靠一種防治措施難以持續。",
+        "**【神經作用】**：有機磷與氨基甲酸鹽抑制 cholinesterase，造成神經訊號失調。",
+        "**【作用結果】**：肌肉抽搐 ➔ 移動和取食受阻 ➔ 可能因無法進食而死亡。",
+        "**【時期限制】**：接觸型處理主要影響侵染期，對卵和已在根內固著者作用有限。",
+        "**【生物燻蒸】**：十字花科殘體的硫代葡萄糖苷降解 ➔ 釋出異硫氰酸酯 ITCs 等產物。",
+        "**【觀念擴大】**：微生物產生燻蒸作用也納入 Bio-fumigant，作用來源不限於植物殘體。"
+      ],
+      "images": [],
+      "key_terms": [
+        "IPM",
+        "ICM",
+        "Bio-fumigant",
+        "ITCs"
+      ],
+      "exam_trap": "⚠️ 考點／防雷：淹水拼作 flooding，原手抄 floading 有誤。dazomet 屬多用途燻蒸劑，不能依講義換行位置歸入非燻蒸劑。",
+      "comparison_table": {
+        "headers": [
+          "類型",
+          "項目",
+          "區別"
+        ],
+        "rows": [
+          [
+            "物理熱處理",
+            "熱水、乾熱、土壤蒸氣、太陽能",
+            "熱源與處理對象不同"
+          ],
+          [
+            "物理環境",
+            "低溫、flooding",
+            "限制活動、缺氧"
+          ],
+          [
+            "物理輻射及光線",
+            "游離輻射、調光",
+            "食品處理、影響產孢"
+          ],
+          [
+            "Fumigant",
+            "1,3-D、dazomet",
+            "前者為 1,3-二氯丙烯，後者作用對象較廣"
+          ],
+          [
+            "Non-fumigant",
+            "有機磷、氨基甲酸鹽",
+            "ethoprop、fenamiphos／aldicarb、oxamyl"
+          ],
+          [
+            "其他非燻蒸類",
+            "Ether、Fluopyram",
+            "另列機制"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ch03_c04",
+      "type": "concept",
+      "title": "耕作、有機添加物與三階段管理",
+      "slide_range": "講義 p.12、手寫 p.17、12/3 IPM p.1–2",
+      "page_ref": "講義 p.12、手寫 p.17、12/3 IPM p.1–2",
+      "intuition": "依田間寄主、作物時程和線蟲發育期選擇管理措施。",
+      "logic_chain": [
+        "**【添加物一】**：Oil cakes、Agro-industrial wastes 如稻殼。",
+        "**【添加物二】**：Animal and urban waste、Plant residues。",
+        "**【植前】**：Pre-plant 先調查田區，再檢查健康種苗、苗床、前作殘株與土壤處理需求。",
+        "**【定植】**：At-planting 看溫度，M. incognita 活動門檻為 18°C。",
+        "**【生長期】**：菌根菌、抗性根砧與栽培管理可並用，輪作也需評估成本和主要病害。",
+        "**【採收後】**：Post-harvest 以 root destruction 減少殘根。",
+        "**【度日】**：當日積熱＝日平均溫度減去該線蟲的基礎生長溫度，只累計高於基準的部分。",
+        "**【週期】**：累計度日達到物種所需積熱時，可估算從卵到下一次產卵所需的天數。",
+        "**【抑制】**：Antibiosis 靠抑制物質，競爭則涉及空間與食物。",
+        "**【生物作用】**：parasitism 利用寄主，predation 直接獵食。"
+      ],
+      "images": [],
+      "key_terms": [
+        "Organic amendments",
+        "Trap crops",
+        "Degree day",
+        "root destruction"
+      ],
+      "exam_trap": "⚠️ 考點／防雷：18°C 是講義中 M. incognita 的活動門檻，不能直接套作所有物種計算度日的基礎溫度。",
+      "comparison_table": {
+        "headers": [
+          "耕作名詞",
+          "田間做法",
+          "辨識重點"
+        ],
+        "rows": [
+          [
+            "Weed fallow",
+            "休耕時保留雜草",
+            "根系固土，也可能維持寄主"
+          ],
+          [
+            "Bare fallow",
+            "休耕時不留植被",
+            "包含移除雜草"
+          ],
+          [
+            "Non-host crops",
+            "選用目標線蟲無法利用的作物",
+            "先認清田間種類"
+          ],
+          [
+            "Multiple cropping／mixed cultivars",
+            "多種作物或品種並用",
+            "多樣化，管理需求增加"
+          ],
+          [
+            "Trap crops",
+            "誘入固著後、產卵前移除",
+            "針對固著性線蟲"
+          ],
+          [
+            "Cover crops",
+            "覆蓋後翻入土壤",
+            "增加肥力與拮抗作用"
+          ],
+          [
+            "Antagonistic crops",
+            "利用作物產生抑制物質",
+            "如菊科"
+          ],
+          [
+            "Intercropping",
+            "抗病與感病植株交錯",
+            "空間配置"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ch03_s01",
+      "type": "summary",
+      "title": "階段歸納：從寄主評估到田間決策",
+      "slide_range": "講義 p.8–12、手寫 p.14–17",
+      "page_ref": "講義 p.8–12、手寫 p.14–17",
+      "takeaway": "將族群、產量和發育進度分開判讀，才能選對管理時機。",
+      "comparison_table": {
+        "headers": [
+          "決策問題",
+          "判讀依據",
+          "容易混淆之處"
+        ],
+        "rows": [
+          [
+            "能否增殖",
+            "比較初始與最終密度",
+            "不直接代表減產"
+          ],
+          [
+            "是否值得投入",
+            "估計損失與防治成本",
+            "產量開始下降不等於已達經濟門檻"
+          ],
+          [
+            "抗性是否適用",
+            "核對物種與品種",
+            "抗性與耐性分開評估"
+          ],
+          [
+            "何時管理",
+            "按發育進度與作物期別",
+            "積熱需求依物種而異"
+          ]
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "ch03_c01",
+      "to": "ch03_c02",
+      "relation": "品種評估",
+      "teacher_note": "兼看增殖與產量才能衡量品種效益。"
+    },
+    {
+      "from": "ch03_c02",
+      "to": "ch03_c03",
+      "relation": "抗性持久性",
+      "teacher_note": "寄主專一性與選汰限制了單一品種的適用範圍。"
+    },
+    {
+      "from": "ch03_c03",
+      "to": "ch03_c04",
+      "relation": "時序整合",
+      "teacher_note": "不同方法須配合作物與線蟲的發育時期。"
+    },
+    {
+      "from": "ch01_c01",
+      "to": "ch03_c02",
+      "relation": "抗性譜",
+      "teacher_note": "Mi 的抗性範圍解釋為何田間族群組成可能改變。"
+    },
+    {
+      "from": "ch02_c03",
+      "to": "ch03_c04",
+      "relation": "環境與時序",
+      "teacher_note": "活動門檻和積熱需求影響管理時機。"
+    }
+  ]
+}
