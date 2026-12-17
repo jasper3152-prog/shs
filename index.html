@@ -3005,7 +3005,14 @@
               {list.map(([name, ...cells]) => (
                 <tr key={name}>
                   <th scope="row">{name}
-                    {item.exam_refs[name] && <><br /><mark>🎯 期末常考</mark><small>{item.exam_refs[name]}</small></>}
+                    {item.exam_refs[name] && <>
+                      <br /><mark>🎯 期末常考</mark>
+                      {Object.entries(item.exam_refs[name]).map(([kind, refs]) => (
+                        <small key={kind}>
+                          <b>{kind}</b> {refs.map(ref => ref.replace("-", " 年 Q")).join("、")}
+                        </small>
+                      ))}
+                    </>}
                   </th>
                   {cells.map((value, i) => <td key={table.headers[i + 1]}>{value}</td>)}
                 </tr>
@@ -3023,8 +3030,15 @@
             <button type="button" aria-pressed={onlyFinal} onClick={() => setOnlyFinal(v => !v)}>🎯 只看期末常考</button>
           </div>
           <p className="text-sm leading-relaxed">
-            <strong aria-live="polite">植寄 {rows.length}／{table.rows.length} 類</strong> · 排名採 2013 新十大代表種，「舊」為 1987 舊榜。期末題幹或附答曾具名即標記，未記載處以 — 表示。
+            <strong aria-live="polite">植寄 {rows.length}／{table.rows.length} 類</strong> · 排名採 2013 新十大代表種，「舊」為 1987 舊榜。筆記未記載處以 — 表示。<br />
+            原題或原卷附答曾具名即標記，Q 對應考卷專區題號。選項暗示、參考解答和詳解不計入。
           </p>
+          <details className="text-sm leading-relaxed">
+            <summary className="cursor-pointer font-semibold">題號核對、附答補充與手抄勘誤</summary>
+            <ul className="list-disc pl-5 space-y-2 mt-2">
+              {item.exam_notes.map(note => <li key={note}>{note}</li>)}
+            </ul>
+          </details>
           {renderTable(rows, table.title)}
           {!onlyFinal && <>
             <h3 className="font-semibold">附表 · 模式、動物與蟲生對照線蟲</h3>

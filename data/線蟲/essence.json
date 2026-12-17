@@ -12,25 +12,137 @@
     {
       "id": "essence_04",
       "title": "全線蟲橫向比對",
-      "page_ref": "手寫第 1–17 頁",
+      "page_ref": "手寫第 1–17 頁、期末卷 88–114 年（8 份）",
       "intuition": "先看構造與生殖，再用寄生位置和取食方式辨別。",
       "exam_refs": {
-        "Meloidogyne spp. · 根瘤 #1": "90 題1 附答",
-        "Heterodera spp. · 胞囊 #2": "105 題1 附答",
-        "Pratylenchus spp. · 根腐 #3": "105 題1 附答",
-        "Radopholus similis · 穿孔 #4": "102 題8、109／110／114 配",
-        "Ditylenchus spp. · 莖 #5": "109／110／114 配",
-        "Bursaphelenchus xylophilus · 松材 #6": "102 題8",
-        "Rotylenchulus spp. · 腎形 #7": "109／110／114 配",
-        "Xiphinema spp. · 劍 #8": "105 題8 附答",
-        "Nacobbus aberrans · 假根瘤 #9": "105 題1 附答",
-        "Aphelenchoides spp. · 葉芽 #10": "102 題8、109／110／114 配",
-        "Tylenchulus semipenetrans · 柑橘 #舊 6": "88 題1、6",
-        "Helicotylenchus spp. · 螺旋 #舊 10": "105 題1 附答",
-        "Longidorus spp. · 針": "102 題8、109／110／114 配",
-        "Trichodorus／Paratrichodorus spp. · 殘根": "105 題8 附答",
-        "Anguina spp. · 小麥腫癭": "89 題1 附答",
-        "Rhadinaphelenchus sp. · 椰子紅輪": "89 題1 附答"
+        "Meloidogyne spp. · 根瘤 #1": {
+          "原題": [
+            "90-2",
+            "114-3"
+          ],
+          "附答": [
+            "90-1",
+            "105-1",
+            "105-7"
+          ]
+        },
+        "Heterodera spp. · 胞囊 #2": {
+          "附答": [
+            "105-1"
+          ]
+        },
+        "Pratylenchus spp. · 根腐 #3": {
+          "原題": [
+            "88-2"
+          ],
+          "附答": [
+            "105-1"
+          ]
+        },
+        "Radopholus similis · 穿孔 #4": {
+          "原題": [
+            "102-8",
+            "109-4",
+            "110-5",
+            "114-6"
+          ],
+          "附答": [
+            "105-1",
+            "105-2"
+          ]
+        },
+        "Ditylenchus spp. · 莖 #5": {
+          "原題": [
+            "109-4",
+            "110-4",
+            "110-5",
+            "114-6"
+          ],
+          "附答": [
+            "89-1"
+          ]
+        },
+        "Bursaphelenchus xylophilus · 松材 #6": {
+          "原題": [
+            "102-8"
+          ],
+          "附答": [
+            "89-1"
+          ]
+        },
+        "Rotylenchulus spp. · 腎形 #7": {
+          "原題": [
+            "109-4",
+            "110-5",
+            "114-6"
+          ],
+          "附答": [
+            "105-1"
+          ]
+        },
+        "Xiphinema spp. · 劍 #8": {
+          "附答": [
+            "105-8"
+          ]
+        },
+        "Nacobbus aberrans · 假根瘤 #9": {
+          "附答": [
+            "90-1",
+            "105-1"
+          ]
+        },
+        "Aphelenchoides spp. · 葉芽 #10": {
+          "原題": [
+            "102-8",
+            "109-4",
+            "110-5",
+            "114-6"
+          ],
+          "附答": [
+            "89-1"
+          ]
+        },
+        "Tylenchulus semipenetrans · 柑橘 #舊 6": {
+          "原題": [
+            "88-1",
+            "88-6"
+          ],
+          "附答": [
+            "90-1",
+            "105-1"
+          ]
+        },
+        "Helicotylenchus spp. · 螺旋 #舊 10": {
+          "附答": [
+            "105-1"
+          ]
+        },
+        "Longidorus spp. · 針": {
+          "原題": [
+            "102-8",
+            "109-4",
+            "110-5",
+            "114-6"
+          ],
+          "附答": [
+            "105-8"
+          ]
+        },
+        "Trichodorus／Paratrichodorus spp. · 殘根": {
+          "附答": [
+            "105-8"
+          ]
+        },
+        "Anguina spp. · 小麥腫癭": {
+          "附答": [
+            "89-1"
+          ]
+        },
+        "Rhadinaphelenchus sp. · 椰子紅輪": {
+          "附答": [
+            "89-1"
+          ]
+        }
       },
       "tables": [
         {
@@ -46,8 +158,8 @@
             [
               "Meloidogyne spp. · 根瘤 #1",
               "—",
-              "Amphimixis、Automixis、Apomixis",
-              "M. javanica 跑膠標尺",
+              "卵內首次蛻皮，J2 孵出；Amphimixis、Automixis、Apomixis",
+              "Isozyme profile：M. javanica 條帶間距大，作跑膠標尺",
               "M. incognita、M. javanica、M. arenaria"
             ],
             [
@@ -83,11 +195,11 @@
               "D. dipsaci 單卵巢、四側線、短口針、細尾",
               "Amphimixis，每季約 250 卵",
               "—",
-              "D. dipsaci、D. angustus、D. destructor"
+              "D. dipsaci、D. angustus（稻莖）、D. destructor（馬鈴薯莖腐敗）"
             ],
             [
               "Bursaphelenchus xylophilus · 松材 #6",
-              "細口針、大中部食道球、陰門蓋、T 型交接刺",
+              "細長小型、細口針、大中部食道球、陰門蓋、T 型交接刺、尾翼鑑別",
               "—",
               "—",
               "—"
@@ -95,15 +207,15 @@
             [
               "Rotylenchulus spp. · 腎形 #7",
               "—",
-              "部分族群無雄蟲",
+              "土中孵化，部分族群無雄蟲",
               "—",
               "R. reniformis、R. parvus"
             ],
             [
               "Xiphinema spp. · 劍 #8",
               "X. index 約 3 mm、長齒針、短尾有尾突",
-              "X. americanum 共生菌影響生殖",
-              "ITS1、D3，正負對照",
+              "X. americanum：共生菌影響卵巢，兩性轉孤雌生殖",
+              "ITS1 變異大、D3 較小，正負對照防偽陽／偽陰",
               "X. index、X. americanum"
             ],
             [
@@ -228,9 +340,9 @@
             [
               "Meloidogyne spp. · 根瘤 #1",
               "地下固著內寄生，J2 自延長部沿皮層侵入",
-              "每雌 5–12 個 Giant cells，洋桔梗矮化、小花",
-              "無寄主靠卵塊，耐饑約 30 天",
-              "Mi-1.2 有效，Mi-1.1 無效；Mi 不抗 M. hapla、M. enterolobii；Ralstonia、Fusarium、Verticillium"
+              "每雌 5–12 個 Giant cells，細胞增生與肥大；洋桔梗矮化、小花",
+              "無寄主靠卵塊，耐饑約 30 天；M. incognita 活動門檻 18°C",
+              "Mi-1.2 抗病、Mi-1.1 無功能；Mi 不抗 M. hapla、M. enterolobii；Ralstonia solanacearum、Cotton：Fusarium、Verticillium"
             ],
             [
               "Heterodera spp. · 胞囊 #2",
@@ -249,7 +361,7 @@
             [
               "Pratylenchus spp. · 根腐 #3",
               "多地下遷移內寄生，延長部",
-              "破壞細胞、根黑腐，部分寄主無典型病斑",
+              "破壞細胞、根黑腐，部分寄主無典型病斑；P. brachyurus 對應 peanuts",
               "—",
               "易繼發感染"
             ],
@@ -263,8 +375,8 @@
             [
               "Ditylenchus spp. · 莖 #5",
               "地上遷移內寄生，分生組織",
-              "莖膨大扭曲，potato、豆科、洋蔥；D. destructor 可食真菌",
-              "D. dipsaci L4，trehalose、無水休眠、線蟲球越冬",
+              "莖膨大扭曲，potato、豆科、洋蔥；D. angustus 稻莖彎曲，D. destructor 食真菌",
+              "D. dipsaci L4，Anhydrobiosis、trehalose、線蟲球越冬",
               "防檢疫重點，常伴 secondary pathogens"
             ],
             [
@@ -272,7 +384,7 @@
               "地上遷移內寄生",
               "松樹快速死亡，後食真菌",
               "—",
-              "Monochamus 傳播"
+              "松斑天牛（Monochamus）傳播"
             ],
             [
               "Rotylenchulus spp. · 腎形 #7",
@@ -286,7 +398,7 @@
               "地下遷移外寄生，分生組織或成熟部",
               "根尖膨大，X. index 危害葡萄",
               "—",
-              "Nepovirus，X. index 帶 GFLV 可達 4 年，不垂直傳播"
+              "Nepovirus；X. index 帶 GFLV 可達 4 年，odontophore 與pharynx，不垂直傳播"
             ],
             [
               "Nacobbus aberrans · 假根瘤 #9",
@@ -298,9 +410,9 @@
             [
               "Aphelenchoides spp. · 葉芽 #10",
               "地上遷移內寄生，氣孔侵入",
-              "葉片變色扭曲、水稻白尖病、山蘇油斑病",
-              "種子內存活",
-              "A. ritzemabosi ＋ Rhodococcus fascians，草莓"
+              "蕨類葉片變色扭曲、水稻白尖病與葉片縮短、山蘇油斑病",
+              "葉鞘藏身，種子存活與傳播",
+              "A. ritzemabosi ＋ Rhodococcus fascians，草莓葉似花椰菜"
             ],
             [
               "Tylenchulus semipenetrans · 柑橘 #舊 6",
@@ -321,12 +433,12 @@
               "地下遷移外寄生，可久留同處",
               "根尖膨大、蘿蔔分叉",
               "—",
-              "Nepovirus"
+              "Nepovirus，前端保留"
             ],
             [
               "Trichodorus／Paratrichodorus spp. · 殘根",
               "Trichodorus 地下遷移外寄生，分生組織",
-              "Trichodorus 根尖取食，Feeding tube、stubby root",
+              "Trichodorus 根尖取食，Feeding tube 留在植物，stubby root",
               "—",
               "兩屬均傳 Tobravirus，PEBV、TRV"
             ],
@@ -335,7 +447,7 @@
               "—",
               "A. tritici 小麥；A. agrostis 與 rye grass",
               "A. tritici 二齡幼蟲聚成線蟲球",
-              "A. agrostis ＋ Clavibacter，sheep staggers"
+              "A. agrostis ＋ Clavibacter（手寫）／Corynebacterium（講義），sheep staggers"
             ],
             [
               "Rhadinaphelenchus sp. · 椰子紅輪",
@@ -402,6 +514,17 @@
         "巨細胞看根瘤，合胞體看胞囊。",
         "假根瘤先遷移再固著，別只看成蟲。",
         "劍、針傳 Nepovirus，殘根兩屬傳 Tobravirus。"
+      ],
+      "exam_notes": [
+        "88 年 Q2「南方根腐」與附答 P. coffeae 對應根腐列。90 年 Q1 掃描附答另舉柑桔線蟲。",
+        "102 年 Q8 的 J-shape 是選項。手寫第 9 頁記松材交接刺為 T 型，配對待核對。",
+        "105 年 Q1 附答另列 Tylenchus、Tylenchorhynchus、Belonolaimus、Paratylenchus、Hemicycliophra、Hirschmanniella（原拼）。Q2 附答另見 Radopholus citrophilus，Q8 附答另列 Paralongidorus。僅作索引。",
+        "110 年 Q4 指稻莖線蟲。筆記未提供 deep water rice 與 upland rice 的定義。",
+        "114 年 Q3 問酶類。筆記僅以 M. javanica 作跑膠標尺，常用酶類與 NCBI 全稱待核對。",
+        "114 年 Q5 只問 root-lesion。根腐與穿孔兩屬見手寫第 8 頁和參考解答，不計原題具名。",
+        "114 年 Q6 的 sheep stagger 是選項。手寫第 11 頁對應 A. agrostis，不列為題幹具名。",
+        "勘誤：手抄將 Mi-1.2 與 Mi-1.1 功能記反。H1 原寫 Hi，Rotylenchulus 原誤拼 Rotylenchus。",
+        "傳毒勘誤：Longidorus 歸 Nepovirus。原記 Tobavirus 應為 Tobravirus，僅 Trichodorus、Paratrichodorus 傳播。"
       ]
     },
     {
