@@ -121,6 +121,10 @@
     .nem-controls button { border: 1px solid #8886; padding: .45rem .7rem; border-radius: .5rem; font-size: 14px; }
     .nem-controls button[aria-pressed=true] { background: #16574f; color: white; }
   </style>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+  <style>.katex-display { overflow-x: auto; overflow-y: hidden; padding: .4em 0; }</style>
 </head>
 <body class="bg-[#FBFBF9] text-[#2B2B28] dark:bg-[#191919] dark:text-[#E5E5E0] transition-colors duration-200">
   <div id="root"></div>
@@ -961,6 +965,47 @@
     // -------------------------------------------------------------------------
     // 主應用程式
     // -------------------------------------------------------------------------
+    function ChemMath({text}) {
+      const ref = useRef(null);
+      useEffect(() => {
+        ref.current.textContent = text;
+        window.renderMathInElement?.(ref.current, {
+          delimiters: [{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],
+          throwOnError:false
+        });
+      }, [text]);
+      return <div ref={ref} className="whitespace-pre-line overflow-x-auto leading-relaxed" />;
+    }
+
+    function Chemistry({data, chapters, select}) {
+      const [only,setOnly] = useState(false);
+      const items = data?.items || [];
+      const shown = items.filter(q => !only || q.is_important || q.type === "summary");
+      return <section className="max-w-4xl mx-auto space-y-5">
+        <div className="flex gap-2 flex-wrap">
+          {chapters.map(c => <button key={c.id} onClick={() => select(c.id)}
+            aria-pressed={data?.id===c.id} className={"rounded-lg border px-3 py-2 "+(data?.id===c.id?"bg-teal-800 text-white":"")}>{c.title}</button>)}
+        </div>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h1 className="font-bold text-xl">{data?.title || "載入中…"}</h1>
+          <button aria-pressed={only} className="rounded-full bg-orange-100 text-orange-900 px-4 py-2" onClick={()=>setOnly(!only)}>
+            {only?"全部顯示":"只看重要題目"} · {shown.filter(q=>q.type!=="summary").length} 題
+          </button>
+        </div>
+        {shown.map(q=><article key={q.id} className="space-y-4 rounded-xl border border-stone-300 dark:border-zinc-700 p-5 bg-white dark:bg-zinc-900">
+          <h2 className="font-bold text-lg">{q.title} {q.is_important && <span className="inline-block rounded bg-orange-700 text-white text-sm px-2 py-1">⭐ 重要</span>}</h2>
+          {q.importance_reason && <p className="text-sm text-orange-800 dark:text-orange-300">{q.importance_reason}</p>}
+          {q.question && <ChemMath text={q.question}/>}
+          {q.meaning && <p>{q.meaning}</p>}
+          {q.images?.map(im=><img key={im.src} src={im.src} alt={im.caption} className="max-h-80 max-w-full" />)}
+          {q.concept_explanation && <div className="rounded-lg p-4 bg-teal-50 text-teal-950"><strong>觀念解析</strong><ChemMath text={q.concept_explanation}/></div>}
+          {q.logic_chain?.map((line,i)=><div key={i} className="border-l-2 border-teal-600 pl-3"><ChemMath text={line}/></div>)}
+          {q.comparison_table && <ComparisonTable table={q.comparison_table}/>}
+          {q.exam_trap && <p className="rounded bg-amber-100 text-amber-950 p-3">⚠️ {q.exam_trap}</p>}
+        </article>)}
+      </section>;
+    }
+
     function App() {
       // 主題設定（白天 / 黑夜）
       const [darkMode, setDarkMode] = useState(() => {
@@ -1060,6 +1105,7 @@
             const data = await res.json();
             if (!cancelled) {
               setMeta({ ...data, _subjectId: currentSubjectId });
+              if (currentSubjectId === "普化") setActiveTab(data.chapters.length ? "lecture" : "review");
               setSelectedChapterId(data.chapters?.[0]?.id || "");
               setSelectedExamId(data.exams?.[0]?.id || "");
               setSelectedReviewId(data.review?.[0]?.id || "");
@@ -1265,13 +1311,16 @@
 
             {/* 功能分頁列 */}
             <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center gap-1 overflow-x-auto border-t border-stone-100 dark:border-zinc-800/80">
-              {[
+              {(currentSubjectId === "普化" ? [
+                { id: "review", label: "🔥 考前重點精華區", icon: "Flame" },
+                { id: "lecture", label: "📘 一般精華區", icon: "BookText" },
+              ] : [
                 { id: "lecture", label: "講義精讀與小總結", icon: "BookText" },
                 { id: "graph", label: "互動概念連線圖譜", icon: "Network" },
                 { id: "exam", label: "考卷與標準答案釋出", icon: "ClipboardCheck" },
                 { id: "matrix", label: "全範圍結構總拆解", icon: "Table2" },
                 { id: "review", label: meta?.review?.some(r => r.id === "essence") ? "精華區總結" : "🔥 考前複習專區", icon: "Flame" },
-              ].map((tab) => {
+              ]).map((tab) => {
                 const active = activeTab === tab.id;
                 return (
                   <button
@@ -1300,6 +1349,9 @@
               <div className="py-20 text-center text-sm text-stone-400 dark:text-zinc-500">
                 正在載入科目資料...
               </div>
+            ) : currentSubjectId === "普化" ? (
+              <Chemistry key={activeTab} data={activeTab === "review" ? currentReviewData : currentChapterData}
+                chapters={activeTab === "lecture" ? meta.chapters : []} select={setSelectedChapterId} />
             ) : (
               <>
                 {activeTab === "lecture" && (
