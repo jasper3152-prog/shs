@@ -1,6 +1,6 @@
 {
   "subject": "植物線蟲學",
-  "updated_at": "2026-12-17T20:58:58",
+  "updated_at": "2026-12-17T21:00:12",
   "chapters": [
     {
       "id": "ch01",
@@ -9,6 +9,16 @@
       "source_file": "2023植物線蟲學.docx、p_1_17.md（p.6、11–12）",
       "total_pages": 3,
       "page_range": "6-8",
+      "concept_count": 3,
+      "summary_count": 1
+    },
+    {
+      "id": "ch02",
+      "title": "分子系統分類鑑定與環境逆境存活",
+      "file": "ch02.json",
+      "source_file": "p_1_17.md",
+      "total_pages": 4,
+      "page_range": "12-15",
       "concept_count": 3,
       "summary_count": 1
     }
@@ -42,6 +52,33 @@
         "intuition": "病毒能否被保留，取決於媒介與病毒的特定配對。",
         "slide_range": "講義 p.8、手寫 p.12",
         "page_ref": "講義 p.8、手寫 p.12"
+      },
+      {
+        "chapter_id": "ch02",
+        "chapter_title": "分子系統分類鑑定與環境逆境存活",
+        "id": "ch02_c01",
+        "title": "物種概念與分子分類的證據",
+        "intuition": "外觀相似、能否交配與共同祖先是三種不同的判準。",
+        "slide_range": "p.12–13",
+        "page_ref": "p.12–13"
+      },
+      {
+        "chapter_id": "ch02",
+        "chapter_title": "分子系統分類鑑定與環境逆境存活",
+        "id": "ch02_c02",
+        "title": "DNA 鑑定與目標區域的選擇",
+        "intuition": "先決定要分辨的分類層級，再選變異度合適的區域。",
+        "slide_range": "p.13–14",
+        "page_ref": "p.13–14"
+      },
+      {
+        "chapter_id": "ch02",
+        "chapter_title": "分子系統分類鑑定與環境逆境存活",
+        "id": "ch02_c03",
+        "title": "環境限制與逆境存活",
+        "intuition": "活動減慢、發育停止與失去存活能力是不同結果。",
+        "slide_range": "p.15",
+        "page_ref": "p.15"
       }
     ],
     "edges": [
@@ -56,6 +93,24 @@
         "to": "ch01_c03",
         "relation": "搭載與傳毒",
         "teacher_note": "搭載現象還須配合病毒專一性，才能解釋傳毒差異。"
+      },
+      {
+        "from": "ch02_c01",
+        "to": "ch02_c02",
+        "relation": "分類依據",
+        "teacher_note": "分類問題決定需要比較的分子區域。"
+      },
+      {
+        "from": "ch02_c02",
+        "to": "ch02_c03",
+        "relation": "證據界線",
+        "teacher_note": "檢出 DNA 與確認個體存活是兩個不同問題。"
+      },
+      {
+        "from": "ch01_c03",
+        "to": "ch02_c02",
+        "relation": "媒介鑑別",
+        "teacher_note": "談媒介專一性之前，先確認線蟲分類身分。"
       }
     ]
   }
