@@ -1,12 +1,12 @@
 {
   "subject": "植物線蟲學",
-  "updated_at": "2026-12-17T20:56:39",
+  "updated_at": "2026-12-17T20:58:58",
   "chapters": [
     {
       "id": "ch01",
       "title": "寄主分子反應與病原交互作用",
       "file": "ch01.json",
-      "source_file": "2023植物線蟲學.docx",
+      "source_file": "2023植物線蟲學.docx、p_1_17.md（p.6、11–12）",
       "total_pages": 3,
       "page_range": "6-8",
       "concept_count": 3,
@@ -31,8 +31,8 @@
         "id": "ch01_c02",
         "title": "複合病害、分根試驗與菌根保護",
         "intuition": "同一株植物的兩側根系可以透過全株反應彼此影響。",
-        "slide_range": "p.6–7",
-        "page_ref": "p.6–7"
+        "slide_range": "講義 p.6–7、手寫 p.11–12",
+        "page_ref": "講義 p.6–7、手寫 p.11–12"
       },
       {
         "chapter_id": "ch01",
@@ -40,8 +40,8 @@
         "id": "ch01_c03",
         "title": "傳毒線蟲與病毒的專一性",
         "intuition": "病毒能否被保留，取決於媒介與病毒的特定配對。",
-        "slide_range": "p.8",
-        "page_ref": "p.8"
+        "slide_range": "講義 p.8、手寫 p.12",
+        "page_ref": "講義 p.8、手寫 p.12"
       }
     ],
     "edges": [

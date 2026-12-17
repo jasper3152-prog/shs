@@ -3,7 +3,7 @@
   "chapter_title": "寄主分子反應與病原交互作用",
   "total_pages": 3,
   "page_range": "6-8",
-  "source_file": "2023植物線蟲學.docx",
+  "source_file": "2023植物線蟲學.docx、p_1_17.md（p.6、11–12）",
   "items": [
     {
       "id": "ch01_c01",
@@ -53,7 +53,7 @@
           [
             "Gro1",
             "Potato",
-            "抗 Globodera rostochiensis；筆記比較相差 29 a.a."
+            "全株表現，抗 Globodera rostochiensis；與感病基因相差 29 a.a."
           ]
         ]
       }
@@ -62,11 +62,12 @@
       "id": "ch01_c02",
       "type": "concept",
       "title": "複合病害、分根試驗與菌根保護",
-      "slide_range": "p.6–7",
-      "page_ref": "p.6–7",
+      "slide_range": "講義 p.6–7、手寫 p.11–12",
+      "page_ref": "講義 p.6–7、手寫 p.11–12",
       "intuition": "同一株植物的兩側根系可以透過全株反應彼此影響。",
       "logic_chain": [
-        "**【試驗設計】**：將同一抗病植株的根分置兩側，讓線蟲與真菌接觸不同根區。",
+        "**【協同】**：Cotton 單獨為 15% 與 30%，合併達 80%，高於相加的 45%。",
+        "**【試驗設計】**：將同一抗 Fusarium 的植株的根分置兩側，讓線蟲與真菌接觸不同根區。",
         "**【時間差】**：一側先有線蟲，兩週後另一側接觸真菌，仍可觀察到真菌病害。",
         "**【因果推論】**：發病側與取食傷口分開，表示局部傷口並非發病的必要條件。",
         "**【證據界線】**：結果支持寄主生理狀態改變，單靠此試驗無法指定是哪一種分泌物。",
@@ -111,14 +112,20 @@
           [
             "互利 3",
             "interspecific",
-            "線蟲與攜帶昆蟲",
+            "講義配對 Bursaphelenchus xylophilus／digger bee",
             "種間"
           ],
           [
             "互利 4",
             "interpopulation",
-            "不同族群",
-            "族群間"
+            "手寫另記 Intrapopulational",
+            "族群層級"
+          ],
+          [
+            "協同",
+            "Steinernema",
+            "Xenorhabdus",
+            "昆蟲死亡"
           ],
           [
             "細菌",
@@ -130,13 +137,13 @@
             "細菌",
             "Aphelenchoides ritzemabosi",
             "Rhodococcus fascians",
-            "gall"
+            "草莓葉呈花椰菜狀"
           ],
           [
             "細菌",
             "Anguina agrostis",
-            "Corynebacterium",
-            "Sheep Staggers"
+            "講義 Corynebacterium，手寫 Clavibacter",
+            "rye grass、Sheep Staggers"
           ],
           [
             "細菌",
@@ -152,8 +159,8 @@
           ],
           [
             "真菌",
-            "根瘤線蟲",
-            "F. wilt",
+            "Meloidogyne",
+            "Fusarium wilt、Verticillium",
             "Cotton"
           ],
           [
@@ -175,13 +182,14 @@
       "id": "ch01_c03",
       "type": "concept",
       "title": "傳毒線蟲與病毒的專一性",
-      "slide_range": "p.8",
-      "page_ref": "p.8",
+      "slide_range": "講義 p.8、手寫 p.12",
+      "page_ref": "講義 p.8、手寫 p.12",
       "intuition": "病毒能否被保留，取決於媒介與病毒的特定配對。",
       "logic_chain": [
         "**【辨認】**：先確認病毒屬，再核對線蟲屬與其取食器官的保留位置。",
         "**【專一性】**：病毒外殼與特定表面結合，並非每一種線蟲都能攜帶同一病毒。",
-        "**【位置判讀】**：手抄的前端、中後段和全段，指取食器官的相對範圍。"
+        "**【位置判讀】**：手抄的前端、中後段和全段，指取食器官的相對範圍。",
+        "**【病毒辨識】**：Cherry leaf roll（CLRV）另列，媒介待區分。"
       ],
       "images": [],
       "key_terms": [
@@ -201,19 +209,19 @@
           [
             "Nepovirus",
             "Xiphinema",
-            "GFLV、TRSV",
+            "Grapevine fanleaf（GFLV，筆記 GFV）、Tobacco ringspot（TRSV）",
             "odontophore 與食道區"
           ],
           [
             "Nepovirus",
             "Longidorus",
-            "TBRV",
+            "Tomato black ring（TBRV）",
             "前端 odontostyle 區"
           ],
           [
             "Tobravirus",
             "Trichodorus、Paratrichodorus",
-            "TRV、PEBV",
+            "Tobacco rattle virus（TRV）、Pea early browning（PEBV）",
             "取食器官內壁，含 onchiostyle 與食道區"
           ]
         ]
