@@ -9,6 +9,15 @@
       "concept_count": 10,
       "summary_count": 1,
       "page_range": "232-236"
+    },
+    {
+      "id": "chem_ch07",
+      "title": "Ch.7 量子理論與原子結構",
+      "file": "chem_ch07.json",
+      "source_file": "Principles of General Chemistry 2e By Martin Silberberg.pdf",
+      "concept_count": 10,
+      "summary_count": 1,
+      "page_range": "264-267"
     }
   ],
   "exams": [],
@@ -83,6 +92,76 @@
         "chapter_id": "chem_ch06",
         "chapter_title": "Ch.6 熱化學",
         "page_ref": "PDF p.234"
+      },
+      {
+        "id": "chem_ch07_c01",
+        "title": "7.2 · 電磁波排序",
+        "chapter_id": "chem_ch07",
+        "chapter_title": "Ch.7 量子理論與原子結構",
+        "page_ref": "PDF p.264"
+      },
+      {
+        "id": "chem_ch07_c02",
+        "title": "7.4 · 能量量子化",
+        "chapter_id": "chem_ch07",
+        "chapter_title": "Ch.7 量子理論與原子結構",
+        "page_ref": "PDF p.264"
+      },
+      {
+        "id": "chem_ch07_c03",
+        "title": "7.7 · 波動與光速",
+        "chapter_id": "chem_ch07",
+        "chapter_title": "Ch.7 量子理論與原子結構",
+        "page_ref": "PDF p.265"
+      },
+      {
+        "id": "chem_ch07_c04",
+        "title": "7.19 · 氫光譜與躍遷",
+        "chapter_id": "chem_ch07",
+        "chapter_title": "Ch.7 量子理論與原子結構",
+        "page_ref": "PDF p.265"
+      },
+      {
+        "id": "chem_ch07_c05",
+        "title": "7.31 · 物質波",
+        "chapter_id": "chem_ch07",
+        "chapter_title": "Ch.7 量子理論與原子結構",
+        "page_ref": "PDF p.265"
+      },
+      {
+        "id": "chem_ch07_c06",
+        "title": "7.35 · 質能等價",
+        "chapter_id": "chem_ch07",
+        "chapter_title": "Ch.7 量子理論與原子結構",
+        "page_ref": "PDF p.265"
+      },
+      {
+        "id": "chem_ch07_c07",
+        "title": "7.40 · 量子數與軌域",
+        "chapter_id": "chem_ch07",
+        "chapter_title": "Ch.7 量子理論與原子結構",
+        "page_ref": "PDF p.266"
+      },
+      {
+        "id": "chem_ch07_c08",
+        "title": "7.50 · 光電效應",
+        "chapter_id": "chem_ch07",
+        "chapter_title": "Ch.7 量子理論與原子結構",
+        "page_ref": "PDF p.266"
+      },
+      {
+        "id": "chem_ch07_c09",
+        "title": "7.62 · 光子數與總能量",
+        "chapter_id": "chem_ch07",
+        "chapter_title": "Ch.7 量子理論與原子結構",
+        "page_ref": "PDF p.267"
+      },
+      {
+        "id": "chem_ch07_c10",
+        "title": "7.68 · 吸光度定量",
+        "chapter_id": "chem_ch07",
+        "chapter_title": "Ch.7 量子理論與原子結構",
+        "page_ref": "PDF p.267"
       }
     ],
     "edges": []
@@ -95,5 +174,5 @@
       "item_count": 47
     }
   ],
-  "updated_at": "2026-12-18T01:37:24"
+  "updated_at": "2026-12-18T01:39:01"
 }

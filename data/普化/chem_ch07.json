@@ -1,0 +1,321 @@
+{
+  "id": "chem_ch07",
+  "title": "Ch.7 量子理論與原子結構",
+  "source_file": "Principles of General Chemistry 2e By Martin Silberberg.pdf",
+  "blue_count": 30,
+  "groups": [
+    {
+      "topic": "電磁波排序",
+      "numbers": [
+        "2",
+        "11"
+      ]
+    },
+    {
+      "topic": "能量量子化",
+      "numbers": [
+        "4",
+        "9",
+        "14",
+        "66"
+      ]
+    },
+    {
+      "topic": "波動與光速",
+      "numbers": [
+        "7",
+        "58"
+      ]
+    },
+    {
+      "topic": "氫光譜與躍遷",
+      "numbers": [
+        "19",
+        "17",
+        "21",
+        "23",
+        "25",
+        "53"
+      ]
+    },
+    {
+      "topic": "物質波",
+      "numbers": [
+        "31",
+        "29",
+        "33"
+      ]
+    },
+    {
+      "topic": "質能等價",
+      "numbers": [
+        "35"
+      ]
+    },
+    {
+      "topic": "量子數與軌域",
+      "numbers": [
+        "40",
+        "39",
+        "42",
+        "44",
+        "46",
+        "48"
+      ]
+    },
+    {
+      "topic": "光電效應",
+      "numbers": [
+        "50",
+        "56",
+        "64"
+      ]
+    },
+    {
+      "topic": "光子數與總能量",
+      "numbers": [
+        "62",
+        "72"
+      ]
+    },
+    {
+      "topic": "吸光度定量",
+      "numbers": [
+        "68"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "chem_ch07_c01",
+      "type": "concept",
+      "page_ref": "PDF p.264",
+      "title": "7.2 · 電磁波排序",
+      "question": "按波長、頻率與能量排列微波、紫外線、無線電波、紅外線、X 光及可見光。",
+      "concept_explanation": "真空光速固定，波長越長頻率越低。光子能量與頻率同向。",
+      "logic_chain": [
+        "短至長 ➔ X 光、紫外線、可見光",
+        "接續 ➔ 紅外線、微波、無線電波",
+        "頻率及能量遞增 ➔ 反轉上述全序列"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.7 第 1 題）"
+    },
+    {
+      "id": "chem_ch07_c02",
+      "type": "concept",
+      "page_ref": "PDF p.264",
+      "title": "7.4 · 能量量子化",
+      "question": "Planck 用哪個新想法解釋黑體輻射？",
+      "concept_explanation": "振子的能量交換有最小份量。每份大小取決於振動頻率。",
+      "logic_chain": [
+        "指定頻率 ν ➔ 單份 hν",
+        "一次交換 n 份 ➔ nhν",
+        "n 為整數 ➔ 能量不連續"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.7 第 1 題） · ⭐ 課本高頻題型（原章藍色習題共出現 4 題）"
+    },
+    {
+      "id": "chem_ch07_c03",
+      "type": "concept",
+      "page_ref": "PDF p.265",
+      "title": "7.7 · 波動與光速",
+      "question": "950 kHz 電台的波長是多少 m、nm 與 Å？",
+      "concept_explanation": "電磁波在空氣中的速率近似真空光速。用光速除以每秒週期數就得到每周期距離。",
+      "logic_chain": [
+        "950 kHz ➔ 9.50×10⁵ Hz",
+        "λ＝c/ν ➔ 約 316 m",
+        "長度換算 ➔ 3.16×10¹¹ nm＝3.16×10¹² Å"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.7 第 1 題）"
+    },
+    {
+      "id": "chem_ch07_c04",
+      "type": "concept",
+      "page_ref": "PDF p.265",
+      "title": "7.19 · 氫光譜與躍遷",
+      "question": "氫原子從 n＝5 跳至 n＝2，求放出光子的波長。",
+      "concept_explanation": "氫原子能階隨主量子數升高而靠攏。放光時用較低能階的倒平方減較高者。",
+      "logic_chain": [
+        "1/4−1/25 ➔ 0.21",
+        "1/λ＝1.097×10⁷×0.21 ➔ 2.30×10⁶ m⁻¹",
+        "取倒數 ➔ 約 434 nm"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.7 第 4 題） · ⭐ 課本高頻題型（原章藍色習題共出現 6 題）"
+    },
+    {
+      "id": "chem_ch07_c05",
+      "type": "concept",
+      "page_ref": "PDF p.265",
+      "title": "7.31 · 物質波",
+      "question": "232 lb 球員以 19.8 ± 0.1 mi/h 奔跑，求物質波波長。",
+      "concept_explanation": "粒子動量越大，波長越短。宏觀物體的質量使波長小到難以觀察。",
+      "logic_chain": [
+        "232×0.4536 ➔ 105.2 kg",
+        "19.8×0.44704 ➔ 8.85 m/s",
+        "h/(105.2×8.85) ➔ 7.1×10⁻³⁷ m"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.7 第 3 題） · ⭐ 課本高頻題型（原章藍色習題共出現 3 題）"
+    },
+    {
+      "id": "chem_ch07_c06",
+      "type": "concept",
+      "page_ref": "PDF p.265",
+      "title": "7.35 · 質能等價",
+      "question": "589 nm 鈉黃光單一光子的等效質量為何？",
+      "concept_explanation": "能量除以光速平方得到等效質量。光子靜止質量仍是零。",
+      "logic_chain": [
+        "589 nm ➔ 5.89×10⁻⁷ m",
+        "E＝hc/λ ➔ 3.37×10⁻¹⁹ J",
+        "E/c² ➔ 3.75×10⁻³⁶ kg"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.7 第 1 題）"
+    },
+    {
+      "id": "chem_ch07_c07",
+      "type": "concept",
+      "page_ref": "PDF p.266",
+      "title": "7.40 · 量子數與軌域",
+      "question": "1s、4d、3p、n＝3 各有幾個軌域？",
+      "concept_explanation": "固定 ℓ 時磁量子數從 −ℓ 到 ＋ℓ。整個主殼層則要加總所有副殼層。",
+      "logic_chain": [
+        "s、d、p ➔ ℓ＝0、2、1",
+        "2ℓ＋1 ➔ 1、5、3 個",
+        "n＝3 ➔ 1＋3＋5＝9 個"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "⭐ 課本高頻題型（原章藍色習題共出現 6 題） · 章節核心支柱"
+    },
+    {
+      "id": "chem_ch07_c08",
+      "type": "concept",
+      "page_ref": "PDF p.266",
+      "title": "7.50 · 光電效應",
+      "question": "讀圖解釋兩線為何不過原點、起點不同、哪種金屬需要較短波長，以及斜率為何相同。",
+      "concept_explanation": "入射能量先支付逸出功，剩餘才變成動能。金屬不同會改變門檻，不改變 Planck 常數。",
+      "logic_chain": [
+        "動能為零 ➔ ν₀＝Φ/h",
+        "Ag 起點偏右 ➔ 需要較短的臨界波長",
+        "動能對頻率作圖 ➔ 斜率皆為 h"
+      ],
+      "images": [
+        {
+          "src": "assets/images/普化/ch07_50.webp",
+          "page": 266,
+          "caption": "K 與 Ag 的光電子動能和頻率"
+        }
+      ],
+      "is_important": true,
+      "importance_reason": "⭐ 課本高頻題型（原章藍色習題共出現 3 題） · 章節核心支柱"
+    },
+    {
+      "id": "chem_ch07_c09",
+      "type": "concept",
+      "page_ref": "PDF p.267",
+      "title": "7.62 · 光子數與總能量",
+      "question": "252 g 水從 20°C 升至 98°C，吸收多少波長 1.55×10⁻² m 的微波光子？",
+      "concept_explanation": "吸收能量由水的溫升決定。再用總能量除以每個光子的能量。",
+      "logic_chain": [
+        "252×4.184×78 ➔ 8.22×10⁴ J",
+        "hc/λ ➔ 1.28×10⁻²³ J",
+        "兩者相除 ➔ 約 6.4×10²⁷ 顆"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.7 第 2 題）"
+    },
+    {
+      "id": "chem_ch07_c10",
+      "type": "concept",
+      "page_ref": "PDF p.267",
+      "title": "7.68 · 吸光度定量",
+      "question": "維生素 A 於 329 nm 測定。魚肝油 0.1232 g 配為 500 mL，吸光度 0.724。標準品 1.67 mg 配為 250 mL，吸光度 1.018。求波段、選波原因與含量。",
+      "concept_explanation": "相同光程與波長下，稀溶液吸光度與濃度成正比。選吸收強的紫外波段可提高靈敏度。",
+      "logic_chain": [
+        "標準濃度 ➔ 6.68 mg/L",
+        "乘 0.724/1.018 ➔ 4.75 mg/L",
+        "乘 0.500 L 再除以 123.2 mg ➔ 質量分率 1.93%"
+      ],
+      "images": [],
+      "is_important": false,
+      "importance_reason": ""
+    },
+    {
+      "id": "chem_ch07_s01",
+      "type": "summary",
+      "title": "公式與觀念速查",
+      "comparison_table": {
+        "headers": [
+          "觀念",
+          "判斷與公式",
+          "原始藍題數"
+        ],
+        "rows": [
+          [
+            "電磁波排序",
+            "E＝hc/λ",
+            "2"
+          ],
+          [
+            "能量量子化",
+            "ΔE＝nhν",
+            "4"
+          ],
+          [
+            "波動與光速",
+            "c＝λν",
+            "2"
+          ],
+          [
+            "氫光譜與躍遷",
+            "1/λ＝RΔ(1/n²)",
+            "6"
+          ],
+          [
+            "物質波",
+            "λ＝h/mv",
+            "3"
+          ],
+          [
+            "質能等價",
+            "m 等效＝h/(λc)",
+            "1"
+          ],
+          [
+            "量子數與軌域",
+            "副層 2ℓ＋1，整層 n²",
+            "6"
+          ],
+          [
+            "光電效應",
+            "Kmax＝hν−Φ",
+            "3"
+          ],
+          [
+            "光子數與總能量",
+            "N＝qλ/(hc)",
+            "2"
+          ],
+          [
+            "吸光度定量",
+            "A＝εbc",
+            "1"
+          ]
+        ]
+      }
+    }
+  ],
+  "edges": []
+}

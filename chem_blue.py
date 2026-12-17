@@ -7,7 +7,7 @@ import pymupdf as fitz
 
 root = Path("raw_materials/普化")
 doc = fitz.open(next(root.glob("Principles of General Chemistry 2e*.pdf")))
-ranges = [(232,236),(264,267),(298,300),(325,327),(350,354),(376,378)]
+ranges = [(232,236),(264,267),(298,300),(325,327),(351,354),(376,378)]
 blue = set()
 for chapter, (first, last) in enumerate(ranges, 6):
     starts, text = {}, []
@@ -21,6 +21,8 @@ for chapter, (first, last) in enumerate(ranges, 6):
                     pos = (page,col,round(y),x)
                     value = span["text"].strip()
                     m = re.fullmatch(fr"{chapter}\.(\d+)", value)
+                    if page == 264 and y < 480:  # Chapter Review Guide repeats exercise numbers
+                        continue
                     if m and span["font"]=="Futura-Bold" and x < (78 if not col else 346):
                         starts[int(m[1])] = (pos,span["color"])
                     if y>42 and y<729:
@@ -45,5 +47,5 @@ for chapter, (first, last) in enumerate(ranges, 6):
     data = Path(f"data/普化/chem_ch{chapter:02}.json")
     if data.exists():
         groups = json.loads(data.read_text(encoding="utf8"))["groups"]
-        assert Counter(n for g in groups for n in g["numbers"]) == Counter(out.keys())
+        assert Counter(n for g in groups for n in g["numbers"]) == Counter(map(str,out))
         print({g["topic"]:len(g["numbers"]) for g in groups})
