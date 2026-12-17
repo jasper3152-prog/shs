@@ -1,0 +1,344 @@
+{
+  "id": "chem_ch09",
+  "title": "Ch.9 化學鍵結",
+  "source_file": "Principles of General Chemistry 2e By Martin Silberberg.pdf",
+  "blue_count": 33,
+  "groups": [
+    {
+      "topic": "金屬性",
+      "numbers": [
+        "4",
+        "1"
+      ]
+    },
+    {
+      "topic": "鍵結分類",
+      "numbers": [
+        "6",
+        "42",
+        "51"
+      ]
+    },
+    {
+      "topic": "Lewis 點符號",
+      "numbers": [
+        "8",
+        "10"
+      ]
+    },
+    {
+      "topic": "離子電荷與族別",
+      "numbers": [
+        "18",
+        "16"
+      ]
+    },
+    {
+      "topic": "晶格能",
+      "numbers": [
+        "20",
+        "13",
+        "58"
+      ]
+    },
+    {
+      "topic": "平衡鍵長",
+      "numbers": [
+        "23"
+      ]
+    },
+    {
+      "topic": "鍵長與鍵強",
+      "numbers": [
+        "28",
+        "24",
+        "30",
+        "33",
+        "65"
+      ]
+    },
+    {
+      "topic": "鍵能估算反應熱",
+      "numbers": [
+        "36",
+        "35",
+        "38",
+        "39",
+        "57",
+        "63",
+        "68",
+        "70"
+      ]
+    },
+    {
+      "topic": "電負度",
+      "numbers": [
+        "45",
+        "40"
+      ]
+    },
+    {
+      "topic": "鍵極性與方向",
+      "numbers": [
+        "53",
+        "47",
+        "49"
+      ]
+    },
+    {
+      "topic": "光子斷鍵",
+      "numbers": [
+        "62",
+        "59"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "chem_ch09_c01",
+      "type": "concept",
+      "page_ref": "PDF p.325",
+      "title": "9.4 · 金屬性",
+      "question": "Na/Cs、Mg/Rb、As/N 各選較具金屬性者。",
+      "concept_explanation": "同族往下原子尺寸增加。價電子通常更容易失去。",
+      "logic_chain": [
+        "Cs 比 Na 靠下 ➔ Cs",
+        "Rb 比 Mg 靠左下 ➔ Rb",
+        "As 比 N 靠下 ➔ As"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.8 B 第 3 題）"
+    },
+    {
+      "id": "chem_ch09_c02",
+      "type": "concept",
+      "page_ref": "PDF p.325",
+      "title": "9.6 · 鍵結分類",
+      "question": "CsF(s)、N₂(g)、H₂S(g) 各屬離子或共價鍵？",
+      "concept_explanation": "先辨認組成元素和粒子類型。非金屬間共享電子，金屬與非金屬電負度差大時常形成離子。",
+      "logic_chain": [
+        "Cs⁺ 與 F⁻ ➔ 離子",
+        "N 與 N 等量共享 ➔ 共價",
+        "H 與 S 共享 ➔ 共價"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.9 第 2 題） · ⭐ 課本高頻題型（原章藍色習題共出現 3 題）"
+    },
+    {
+      "id": "chem_ch09_c03",
+      "type": "concept",
+      "page_ref": "PDF p.325",
+      "title": "9.8 · Lewis 點符號",
+      "question": "畫 Rb、Si、I 的 Lewis 點符號。",
+      "concept_explanation": "主族價電子各以一點代表。四周先各放一點再配對。",
+      "logic_chain": [
+        "Rb 一價電子 ➔ Rb·",
+        "Si 四價電子 ➔ 上下左右各一點",
+        "I 七價電子 ➔ 三對加一單點"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.1 第 3 題）"
+    },
+    {
+      "id": "chem_ch09_c04",
+      "type": "concept",
+      "page_ref": "PDF p.325",
+      "title": "9.18 · 離子電荷與族別",
+      "question": "X₂O₃、XCO₃、Na₂X 中的 X 各屬哪個主族？",
+      "concept_explanation": "整個化合物必須電中性。由已知陰陽離子反推未知離子常見電荷。",
+      "logic_chain": [
+        "3 個 O²⁻ ➔ X³⁺，第 13 族",
+        "CO₃²⁻ ➔ X²⁺，第 2 族",
+        "2 個 Na⁺ ➔ X²⁻，第 16 族"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "章節核心支柱"
+    },
+    {
+      "id": "chem_ch09_c05",
+      "type": "concept",
+      "page_ref": "PDF p.325",
+      "title": "9.20 · 晶格能",
+      "question": "CaS/BaS 與 NaF/MgO 各選晶格能絕對值較低者。",
+      "concept_explanation": "電荷乘積越大，吸引越強。電荷相同時再比較離子距離。",
+      "logic_chain": [
+        "Ca²⁺ 比 Ba²⁺ 小 ➔ CaS 較強",
+        "第一組較低 ➔ BaS",
+        "電荷乘積 1 比 4 ➔ 第二組 NaF 較低"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.9 第 1 題） · ⭐ 課本高頻題型（原章藍色習題共出現 3 題）"
+    },
+    {
+      "id": "chem_ch09_c06",
+      "type": "concept",
+      "page_ref": "PDF p.325",
+      "title": "9.23 · 平衡鍵長",
+      "question": "兩個 Cl 接近形成 Cl₂ 時，哪些作用決定鍵長與穩定性？",
+      "concept_explanation": "每個原子核都吸引對方電子。距離過短時，核與核及電子間排斥使能量升高。",
+      "logic_chain": [
+        "遠距離 ➔ 作用弱",
+        "逐漸靠近 ➔ 位能降低",
+        "吸引排斥平衡 ➔ 位能最低，得到鍵長"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "章節核心支柱"
+    },
+    {
+      "id": "chem_ch09_c07",
+      "type": "concept",
+      "page_ref": "PDF p.326",
+      "title": "9.28 · 鍵長與鍵強",
+      "question": "依鍵強遞增排列鹵素單鍵 Br₂、Cl₂、I₂，S–H、S–Br、S–Cl 及三種 C、N 鍵。",
+      "concept_explanation": "相似的單鍵通常越短越強。同一對元素則鍵級越高越強。",
+      "logic_chain": [
+        "鹵素尺寸遞減 ➔ I₂ < Br₂ < Cl₂",
+        "比較單鍵 ➔ S–Br < S–Cl < S–H",
+        "比較鍵級 ➔ C–N < C=N < C≡N"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.9 第 7 題） · ⭐ 課本高頻題型（原章藍色習題共出現 5 題）"
+    },
+    {
+      "id": "chem_ch09_c08",
+      "type": "concept",
+      "page_ref": "PDF p.326",
+      "title": "9.36 · 鍵能估算反應熱",
+      "question": "CH₂=CH₂＋Cl₂ → ClCH₂–CH₂Cl，用表 9.2 估算反應熱。",
+      "concept_explanation": "抵消不變的 C–H 鍵。雙鍵變成單鍵時，要同時計入舊鍵和新鍵。",
+      "logic_chain": [
+        "斷 C=C、Cl–Cl ➔ 614＋243＝857",
+        "成 C–C、兩 C–Cl ➔ 347＋678＝1025",
+        "857−1025 ➔ −168 kJ/mol"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.9 第 7 題） · ⭐ 課本高頻題型（原章藍色習題共出現 8 題）"
+    },
+    {
+      "id": "chem_ch09_c09",
+      "type": "concept",
+      "page_ref": "PDF p.326",
+      "title": "9.45 · 電負度",
+      "question": "按電負度遞增排列 S/O/Si、Mg/P/As。",
+      "concept_explanation": "同週期往右，原子通常更吸引共享電子。同族往下，鍵結電子距核更遠。",
+      "logic_chain": [
+        "Si 位於 S 左方 ➔ Si < S",
+        "O 在 S 上方 ➔ Si < S < O",
+        "Mg 最弱、P 高於 As ➔ Mg < As < P"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.9 第 2 題）"
+    },
+    {
+      "id": "chem_ch09_c10",
+      "type": "concept",
+      "page_ref": "PDF p.326",
+      "title": "9.53 · 鍵極性與方向",
+      "question": "按離子性遞增排列 HBr/HCl/HI、H₂O/CH₄/HF、SCl₂/PCl₃/SiCl₄，標出負端。",
+      "concept_explanation": "電負度差越大，離子性越強。極性箭頭朝向電負度較高的一端。",
+      "logic_chain": [
+        "HI < HBr < HCl ➔ 指向鹵素",
+        "CH₄ < H₂O < HF ➔ 依序指向 C、O、F",
+        "SCl₂ < PCl₃ < SiCl₄ ➔ 皆指向 Cl"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.9 第 2 題） · ⭐ 課本高頻題型（原章藍色習題共出現 3 題）"
+    },
+    {
+      "id": "chem_ch09_c11",
+      "type": "concept",
+      "page_ref": "PDF p.327",
+      "title": "9.62 · 光子斷鍵",
+      "question": "估算可斷 C–Cl 與 O₂ 鍵的最長光波長。",
+      "concept_explanation": "先把每莫耳鍵能換成每個分子的能量。單一光子的能量至少要達斷鍵門檻。",
+      "logic_chain": [
+        "λmax＝hcNₐ/D ➔ D 用 kJ/mol 時分子常數約 119626",
+        "C–Cl ➔ 119626/339＝353 nm",
+        "O₂ ➔ 119626/498＝240 nm"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.7 第 1 題）"
+    },
+    {
+      "id": "chem_ch09_s01",
+      "type": "summary",
+      "title": "公式與觀念速查",
+      "comparison_table": {
+        "headers": [
+          "觀念",
+          "判斷與公式",
+          "原始藍題數"
+        ],
+        "rows": [
+          [
+            "金屬性",
+            "金屬性往左下增強",
+            "2"
+          ],
+          [
+            "鍵結分類",
+            "看電子轉移或共享",
+            "3"
+          ],
+          [
+            "Lewis 點符號",
+            "點數＝價電子數",
+            "2"
+          ],
+          [
+            "離子電荷與族別",
+            "Σ電荷＝0",
+            "2"
+          ],
+          [
+            "晶格能",
+            "大小約正比於電荷乘積除以距離",
+            "3"
+          ],
+          [
+            "平衡鍵長",
+            "平衡處合力為零",
+            "1"
+          ],
+          [
+            "鍵長與鍵強",
+            "相同元素對先看鍵級",
+            "5"
+          ],
+          [
+            "鍵能估算反應熱",
+            "斷鍵總能減成鍵總能",
+            "8"
+          ],
+          [
+            "電負度",
+            "通常右上較大",
+            "2"
+          ],
+          [
+            "鍵極性與方向",
+            "先比差值再標負端",
+            "3"
+          ],
+          [
+            "光子斷鍵",
+            "短於門檻波長才有足夠能量（含等號）",
+            "2"
+          ]
+        ]
+      }
+    }
+  ],
+  "edges": []
+}

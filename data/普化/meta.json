@@ -27,6 +27,15 @@
       "concept_count": 14,
       "summary_count": 1,
       "page_range": "298-300"
+    },
+    {
+      "id": "chem_ch09",
+      "title": "Ch.9 化學鍵結",
+      "file": "chem_ch09.json",
+      "source_file": "Principles of General Chemistry 2e By Martin Silberberg.pdf",
+      "concept_count": 11,
+      "summary_count": 1,
+      "page_range": "325-327"
     }
   ],
   "exams": [],
@@ -269,6 +278,83 @@
         "chapter_id": "chem_ch08",
         "chapter_title": "Ch.8 電子組態與週期性",
         "page_ref": "PDF p.300"
+      },
+      {
+        "id": "chem_ch09_c01",
+        "title": "9.4 · 金屬性",
+        "chapter_id": "chem_ch09",
+        "chapter_title": "Ch.9 化學鍵結",
+        "page_ref": "PDF p.325"
+      },
+      {
+        "id": "chem_ch09_c02",
+        "title": "9.6 · 鍵結分類",
+        "chapter_id": "chem_ch09",
+        "chapter_title": "Ch.9 化學鍵結",
+        "page_ref": "PDF p.325"
+      },
+      {
+        "id": "chem_ch09_c03",
+        "title": "9.8 · Lewis 點符號",
+        "chapter_id": "chem_ch09",
+        "chapter_title": "Ch.9 化學鍵結",
+        "page_ref": "PDF p.325"
+      },
+      {
+        "id": "chem_ch09_c04",
+        "title": "9.18 · 離子電荷與族別",
+        "chapter_id": "chem_ch09",
+        "chapter_title": "Ch.9 化學鍵結",
+        "page_ref": "PDF p.325"
+      },
+      {
+        "id": "chem_ch09_c05",
+        "title": "9.20 · 晶格能",
+        "chapter_id": "chem_ch09",
+        "chapter_title": "Ch.9 化學鍵結",
+        "page_ref": "PDF p.325"
+      },
+      {
+        "id": "chem_ch09_c06",
+        "title": "9.23 · 平衡鍵長",
+        "chapter_id": "chem_ch09",
+        "chapter_title": "Ch.9 化學鍵結",
+        "page_ref": "PDF p.325"
+      },
+      {
+        "id": "chem_ch09_c07",
+        "title": "9.28 · 鍵長與鍵強",
+        "chapter_id": "chem_ch09",
+        "chapter_title": "Ch.9 化學鍵結",
+        "page_ref": "PDF p.326"
+      },
+      {
+        "id": "chem_ch09_c08",
+        "title": "9.36 · 鍵能估算反應熱",
+        "chapter_id": "chem_ch09",
+        "chapter_title": "Ch.9 化學鍵結",
+        "page_ref": "PDF p.326"
+      },
+      {
+        "id": "chem_ch09_c09",
+        "title": "9.45 · 電負度",
+        "chapter_id": "chem_ch09",
+        "chapter_title": "Ch.9 化學鍵結",
+        "page_ref": "PDF p.326"
+      },
+      {
+        "id": "chem_ch09_c10",
+        "title": "9.53 · 鍵極性與方向",
+        "chapter_id": "chem_ch09",
+        "chapter_title": "Ch.9 化學鍵結",
+        "page_ref": "PDF p.326"
+      },
+      {
+        "id": "chem_ch09_c11",
+        "title": "9.62 · 光子斷鍵",
+        "chapter_id": "chem_ch09",
+        "chapter_title": "Ch.9 化學鍵結",
+        "page_ref": "PDF p.327"
       }
     ],
     "edges": []
@@ -281,5 +367,5 @@
       "item_count": 47
     }
   ],
-  "updated_at": "2026-12-18T01:40:05"
+  "updated_at": "2026-12-18T01:41:04"
 }
