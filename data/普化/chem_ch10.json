@@ -1,0 +1,382 @@
+{
+  "id": "chem_ch10",
+  "title": "Ch.10 Lewis 結構與分子幾何",
+  "source_file": "Principles of General Chemistry 2e By Martin Silberberg.pdf",
+  "blue_count": 35,
+  "groups": [
+    {
+      "topic": "八隅體與例外",
+      "numbers": [
+        "3",
+        "1",
+        "17",
+        "19",
+        "21"
+      ]
+    },
+    {
+      "topic": "Lewis 結構",
+      "numbers": [
+        "5",
+        "7",
+        "24",
+        "57",
+        "77"
+      ]
+    },
+    {
+      "topic": "共振式",
+      "numbers": [
+        "9",
+        "11"
+      ]
+    },
+    {
+      "topic": "形式電荷",
+      "numbers": [
+        "13",
+        "15"
+      ]
+    },
+    {
+      "topic": "電子域與分子形狀",
+      "numbers": [
+        "33",
+        "26",
+        "28",
+        "31",
+        "35",
+        "37",
+        "39"
+      ]
+    },
+    {
+      "topic": "多中心鍵角",
+      "numbers": [
+        "41",
+        "43",
+        "47",
+        "58"
+      ]
+    },
+    {
+      "topic": "鍵角排序",
+      "numbers": [
+        "45"
+      ]
+    },
+    {
+      "topic": "五配位與相變",
+      "numbers": [
+        "50",
+        "74"
+      ]
+    },
+    {
+      "topic": "分子偶極",
+      "numbers": [
+        "52",
+        "54",
+        "56",
+        "79"
+      ]
+    },
+    {
+      "topic": "氣液焓修正",
+      "numbers": [
+        "68"
+      ]
+    },
+    {
+      "topic": "滴定與結構",
+      "numbers": [
+        "70"
+      ]
+    },
+    {
+      "topic": "自由基與逐步斷鍵",
+      "numbers": [
+        "72"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "chem_ch10_c01",
+      "type": "concept",
+      "page_ref": "PDF p.351",
+      "title": "10.3 · 八隅體與例外",
+      "question": "依圖判斷哪些 X 符合八隅體規則。",
+      "concept_explanation": "判斷八隅體時，共享電子對要全算入。每條鍵線和每一孤對各占兩個電子。",
+      "logic_chain": [
+        "四對 ➔ a、b、d、e、f、h 符合",
+        "c 有五對 ➔ 10 電子",
+        "g 有三對 ➔ 6 電子"
+      ],
+      "images": [
+        {
+          "src": "assets/images/普化/ch10_03.webp",
+          "page": 351,
+          "caption": "八種 X 的鍵與孤對配置 a 至 h"
+        }
+      ],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.1 第 3 題） · ⭐ 課本高頻題型（原章藍色習題共出現 5 題）"
+    },
+    {
+      "id": "chem_ch10_c02",
+      "type": "concept",
+      "page_ref": "PDF p.351",
+      "title": "10.5 · Lewis 結構",
+      "question": "畫 SiF₄、SeCl₂ 與以 C 為中心的 COF₂。",
+      "concept_explanation": "先排單鍵和外端孤對，再檢查中心八隅體。若中心缺電子，可把外端孤對改成共用電子對。",
+      "logic_chain": [
+        "SiF₄ ➔ Si 四單鍵，F 各三孤對",
+        "SeCl₂ ➔ Cl–Se–Cl，Se 兩孤對，Cl 各三對",
+        "COF₂ ➔ F–C(=O)–F，O 兩孤對，F 各三對"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.1 第 4 題） · ⭐ 課本高頻題型（原章藍色習題共出現 5 題）"
+    },
+    {
+      "id": "chem_ch10_c03",
+      "type": "concept",
+      "page_ref": "PDF p.351",
+      "title": "10.9 · 共振式",
+      "question": "畫出 NO₂⁻ 和 NO₂F 的主要共振式，N 為中心。",
+      "concept_explanation": "原子位置固定，只調整電子。單鍵氧帶負電，雙鍵氧中性。",
+      "logic_chain": [
+        "NO₂⁻ ➔ O=N–O⁻ ↔ ⁻O–N=O",
+        "N 有一孤對 ➔ 形式電荷零",
+        "NO₂F ➔ O=N⁺(F)–O⁻ ↔ ⁻O–N⁺(F)=O"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.1 第 9 題）"
+    },
+    {
+      "id": "chem_ch10_c04",
+      "type": "concept",
+      "page_ref": "PDF p.351",
+      "title": "10.13 · 形式電荷",
+      "question": "畫 IF₅ 和 AlH₄⁻，計算每個原子的形式電荷。",
+      "concept_explanation": "形式電荷由價電子扣除非鍵電子和鍵線數。全體相加要等於淨電荷。",
+      "logic_chain": [
+        "IF₅ 五單鍵，I 一孤對 ➔ 7−2−5＝0",
+        "各 F 三孤對 ➔ 7−6−1＝0",
+        "AlH₄⁻ 四單鍵 ➔ Al 為 3−4＝−1",
+        "每個 H ➔ 1−1＝0"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.1 第 6 題）"
+    },
+    {
+      "id": "chem_ch10_c05",
+      "type": "concept",
+      "page_ref": "PDF p.352",
+      "title": "10.33 · 電子域與分子形狀",
+      "question": "判定 O₃、H₃O⁺、NF₃ 的電子域、分子形狀和理想角。",
+      "concept_explanation": "電子域包括鍵和孤對，分子形狀只描述原子位置。理想角取自電子域排列。",
+      "logic_chain": [
+        "O₃ ➔ AX₂E，平面三角形、彎曲、120°",
+        "H₃O⁺ ➔ AX₃E，四面體、三角錐、109.5°",
+        "NF₃ ➔ AX₃E，四面體、三角錐、109.5°"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.2–11 第 1 題） · ⭐ 課本高頻題型（原章藍色習題共出現 7 題）"
+    },
+    {
+      "id": "chem_ch10_c06",
+      "type": "concept",
+      "page_ref": "PDF p.352",
+      "title": "10.41 · 多中心鍵角",
+      "question": "分析 CH₃OH 與 O₂N–NO₂ 各中心的形狀和鍵角偏差。",
+      "concept_explanation": "每個中心獨立計算電子域。孤對或電子密度高的鍵會改變相鄰鍵角。",
+      "logic_chain": [
+        "CH₃OH 的 C ➔ 四面體，約 109.5°",
+        "O 兩孤對 ➔ 彎曲，預期壓縮 C–O–H",
+        "N₂O₄ 各 N ➔ 平面三角形",
+        "N–O 電子域排斥較強 ➔ O–N–O 大於 120°"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.2–11 第 3 題） · ⭐ 課本高頻題型（原章藍色習題共出現 4 題）"
+    },
+    {
+      "id": "chem_ch10_c07",
+      "type": "concept",
+      "page_ref": "PDF p.352",
+      "title": "10.45 · 鍵角排序",
+      "question": "依 VSEPR 將 BF₃、BeF₂、CF₄、NF₃、OF₂ 的 F–A–F 理想趨勢由小排到大。",
+      "concept_explanation": "基礎模型先看電子域數，再考慮孤對壓縮。不同元素的實測角度可能偏離這個簡化預測。",
+      "logic_chain": [
+        "四域依孤對數預測 ➔ OF₂ < NF₃ < CF₄",
+        "三域與二域 ➔ BF₃ 120°、BeF₂ 180°",
+        "模型順序 ➔ OF₂ < NF₃ < CF₄ < BF₃ < BeF₂"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.2–11 第 4 題）"
+    },
+    {
+      "id": "chem_ch10_c08",
+      "type": "concept",
+      "page_ref": "PDF p.352",
+      "title": "10.50 · 五配位與相變",
+      "question": "氣態 PCl₅ 凝固為 PCl₄⁺ 和 PCl₆⁻，形狀和角度怎樣變？",
+      "concept_explanation": "中心配位數隨離子形成而改變。三者的 P 都沒有孤對。",
+      "logic_chain": [
+        "PCl₅ ➔ 三角雙錐，90°、120°、180°",
+        "PCl₄⁺ ➔ 四面體，109.5°",
+        "PCl₆⁻ ➔ 八面體，90°、180°"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.2–11 第 6 題）"
+    },
+    {
+      "id": "chem_ch10_c09",
+      "type": "concept",
+      "page_ref": "PDF p.352",
+      "title": "10.52 · 分子偶極",
+      "question": "SCl₂、F₂、CS₂、CF₄、BrCl 何者鍵最極性？哪些有分子偶極？",
+      "concept_explanation": "鍵極性看電負度差。分子極性取決於所有鍵偶極能否相消。",
+      "logic_chain": [
+        "C–F 差最大 ➔ CF₄ 鍵最極性",
+        "CF₄、CS₂ 對稱，F₂ 同核 ➔ 無淨偶極",
+        "SCl₂ 彎曲、BrCl 異核 ➔ 有偶極"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.2–11 第 6 題） · ⭐ 課本高頻題型（原章藍色習題共出現 4 題）"
+    },
+    {
+      "id": "chem_ch10_c10",
+      "type": "concept",
+      "page_ref": "PDF p.353",
+      "title": "10.68 · 氣液焓修正",
+      "question": "10.68(a–b) 估算氣態乙醇燃燒生成水蒸氣的焓變，再用汽化焓 40.5 kJ/mol 修正成液態乙醇。",
+      "concept_explanation": "平均鍵能針對氣體。從液體出發要先加上汽化所需能量。",
+      "logic_chain": [
+        "斷鍵 ➔ 5×413＋347＋358＋467＋3×498＝4731",
+        "成鍵 ➔ 4×799＋6×467＝5998",
+        "氣態 ➔ −1267 kJ/mol",
+        "液態 ➔ −1267＋40.5＝−1226.5 kJ/mol"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.9 第 7 題）"
+    },
+    {
+      "id": "chem_ch10_c11",
+      "type": "concept",
+      "page_ref": "PDF p.353",
+      "title": "10.70 · 滴定與結構",
+      "question": "1.00 mmol 酸需 50.0 mL 的 0.040 M NaOH。H、C、O 質量百分比分別為 2.24、26.7、71.1，推 Lewis 結構。",
+      "concept_explanation": "滴定量決定每個酸分子能提供的質子數。質量百分比換算原子比後，尋找符合兩個酸性氫的最簡結構。",
+      "logic_chain": [
+        "50.0×0.040 ➔ 2.0 mmol OH⁻，二元酸",
+        "各除原子量 ➔ H:C:O＝1:1:2",
+        "取兩個 H ➔ H₂C₂O₄",
+        "兩個羧基 ➔ HO–C(=O)–C(=O)–OH，各 O 兩孤對"
+      ],
+      "images": [],
+      "is_important": false,
+      "importance_reason": ""
+    },
+    {
+      "id": "chem_ch10_c12",
+      "type": "concept",
+      "page_ref": "PDF p.353",
+      "title": "10.72 · 自由基與逐步斷鍵",
+      "question": "OH(g) 生成焓 39.0 kJ/mol。說明電子特例，求 OH 斷鍵能及水的第一個 O–H 斷鍵能。",
+      "concept_explanation": "OH 有七個價電子，屬自由基。水的兩次斷鍵能之和等於兩倍平均鍵能。",
+      "logic_chain": [
+        "拆半莫耳 H₂、O₂ ➔ (432＋498)/2＝465",
+        "扣除 OH 生成焓 ➔ 426 kJ/mol",
+        "水的首次斷鍵 ➔ 2×467−426＝508 kJ/mol"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.10.1 第 8 題）"
+    },
+    {
+      "id": "chem_ch10_s01",
+      "type": "summary",
+      "title": "公式與觀念速查",
+      "comparison_table": {
+        "headers": [
+          "觀念",
+          "判斷與公式",
+          "原始藍題數"
+        ],
+        "rows": [
+          [
+            "八隅體與例外",
+            "鍵線數＋孤對數＝4",
+            "5"
+          ],
+          [
+            "Lewis 結構",
+            "先配外端再檢查中心",
+            "5"
+          ],
+          [
+            "共振式",
+            "等效共振使 N–O 等長",
+            "2"
+          ],
+          [
+            "形式電荷",
+            "FC＝價電子−非鍵電子−鍵線數",
+            "2"
+          ],
+          [
+            "電子域與分子形狀",
+            "域數＝鍵結方向數＋孤對數",
+            "7"
+          ],
+          [
+            "多中心鍵角",
+            "逐中心判讀",
+            "4"
+          ],
+          [
+            "鍵角排序",
+            "實測 NF₃ 約 102.5°，略小於 OF₂ 約 103°",
+            "1"
+          ],
+          [
+            "五配位與相變",
+            "先依電荷重算價電子",
+            "2"
+          ],
+          [
+            "分子偶極",
+            "偶極按向量相加",
+            "4"
+          ],
+          [
+            "氣液焓修正",
+            "先汽化再燃燒",
+            "1"
+          ],
+          [
+            "滴定與結構",
+            "先求當量再配原子",
+            "1"
+          ],
+          [
+            "自由基與逐步斷鍵",
+            "平均鍵能與逐次斷鍵能不同",
+            "1"
+          ]
+        ]
+      }
+    }
+  ],
+  "edges": []
+}

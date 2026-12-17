@@ -36,6 +36,15 @@
       "concept_count": 11,
       "summary_count": 1,
       "page_range": "325-327"
+    },
+    {
+      "id": "chem_ch10",
+      "title": "Ch.10 Lewis 結構與分子幾何",
+      "file": "chem_ch10.json",
+      "source_file": "Principles of General Chemistry 2e By Martin Silberberg.pdf",
+      "concept_count": 12,
+      "summary_count": 1,
+      "page_range": "351-354"
     }
   ],
   "exams": [],
@@ -355,6 +364,90 @@
         "chapter_id": "chem_ch09",
         "chapter_title": "Ch.9 化學鍵結",
         "page_ref": "PDF p.327"
+      },
+      {
+        "id": "chem_ch10_c01",
+        "title": "10.3 · 八隅體與例外",
+        "chapter_id": "chem_ch10",
+        "chapter_title": "Ch.10 Lewis 結構與分子幾何",
+        "page_ref": "PDF p.351"
+      },
+      {
+        "id": "chem_ch10_c02",
+        "title": "10.5 · Lewis 結構",
+        "chapter_id": "chem_ch10",
+        "chapter_title": "Ch.10 Lewis 結構與分子幾何",
+        "page_ref": "PDF p.351"
+      },
+      {
+        "id": "chem_ch10_c03",
+        "title": "10.9 · 共振式",
+        "chapter_id": "chem_ch10",
+        "chapter_title": "Ch.10 Lewis 結構與分子幾何",
+        "page_ref": "PDF p.351"
+      },
+      {
+        "id": "chem_ch10_c04",
+        "title": "10.13 · 形式電荷",
+        "chapter_id": "chem_ch10",
+        "chapter_title": "Ch.10 Lewis 結構與分子幾何",
+        "page_ref": "PDF p.351"
+      },
+      {
+        "id": "chem_ch10_c05",
+        "title": "10.33 · 電子域與分子形狀",
+        "chapter_id": "chem_ch10",
+        "chapter_title": "Ch.10 Lewis 結構與分子幾何",
+        "page_ref": "PDF p.352"
+      },
+      {
+        "id": "chem_ch10_c06",
+        "title": "10.41 · 多中心鍵角",
+        "chapter_id": "chem_ch10",
+        "chapter_title": "Ch.10 Lewis 結構與分子幾何",
+        "page_ref": "PDF p.352"
+      },
+      {
+        "id": "chem_ch10_c07",
+        "title": "10.45 · 鍵角排序",
+        "chapter_id": "chem_ch10",
+        "chapter_title": "Ch.10 Lewis 結構與分子幾何",
+        "page_ref": "PDF p.352"
+      },
+      {
+        "id": "chem_ch10_c08",
+        "title": "10.50 · 五配位與相變",
+        "chapter_id": "chem_ch10",
+        "chapter_title": "Ch.10 Lewis 結構與分子幾何",
+        "page_ref": "PDF p.352"
+      },
+      {
+        "id": "chem_ch10_c09",
+        "title": "10.52 · 分子偶極",
+        "chapter_id": "chem_ch10",
+        "chapter_title": "Ch.10 Lewis 結構與分子幾何",
+        "page_ref": "PDF p.352"
+      },
+      {
+        "id": "chem_ch10_c10",
+        "title": "10.68 · 氣液焓修正",
+        "chapter_id": "chem_ch10",
+        "chapter_title": "Ch.10 Lewis 結構與分子幾何",
+        "page_ref": "PDF p.353"
+      },
+      {
+        "id": "chem_ch10_c11",
+        "title": "10.70 · 滴定與結構",
+        "chapter_id": "chem_ch10",
+        "chapter_title": "Ch.10 Lewis 結構與分子幾何",
+        "page_ref": "PDF p.353"
+      },
+      {
+        "id": "chem_ch10_c12",
+        "title": "10.72 · 自由基與逐步斷鍵",
+        "chapter_id": "chem_ch10",
+        "chapter_title": "Ch.10 Lewis 結構與分子幾何",
+        "page_ref": "PDF p.353"
       }
     ],
     "edges": []
@@ -367,5 +460,5 @@
       "item_count": 47
     }
   ],
-  "updated_at": "2026-12-18T01:41:04"
+  "updated_at": "2026-12-18T01:42:11"
 }
