@@ -3,7 +3,7 @@
   "chapter_title": "寄主分子反應與病原交互作用",
   "total_pages": 3,
   "page_range": "6-8",
-  "source_file": "2023植物線蟲學.docx、p_1_17.md（p.6、11–12）",
+  "source_file": "2023植物線蟲學.docx、p_1_17.md（p.6、11–12）、11_12 nematode interaction with other pathogens.pdf",
   "items": [
     {
       "id": "ch01_c01",
@@ -62,15 +62,16 @@
       "id": "ch01_c02",
       "type": "concept",
       "title": "複合病害、分根試驗與菌根保護",
-      "slide_range": "講義 p.6–7、手寫 p.11–12",
-      "page_ref": "講義 p.6–7、手寫 p.11–12",
+      "slide_range": "講義 p.6–7、手寫 p.11–12、11/12 p.1–3",
+      "page_ref": "講義 p.6–7、手寫 p.11–12、11/12 p.1–3",
       "intuition": "同一株植物的兩側根系可以透過全株反應彼此影響。",
       "logic_chain": [
         "**【協同】**：Cotton 單獨為 15% 與 30%，合併達 80%，高於相加的 45%。",
         "**【試驗設計】**：將同一抗 Fusarium 的植株的根分置兩側，讓線蟲與真菌接觸不同根區。",
         "**【時間差】**：一側先有線蟲，兩週後另一側接觸真菌，仍可觀察到真菌病害。",
         "**【因果推論】**：發病側與取食傷口分開，表示局部傷口並非發病的必要條件。",
-        "**【證據界線】**：結果支持寄主生理狀態改變，單靠此試驗無法指定是哪一種分泌物。",
+        "**【分根延伸】**：只加入入侵相關的調節物質，原抗病株仍發病，支持寄主防禦受抑的解釋。",
+        "**【證據界線】**：分根結果本身無法指定是哪一種分泌物。",
         "**【菌根互利】**：菌根菌利用根部分泌物，寄主則獲得水與無機養分。",
         "**【物理保護】**：根表的菌絲包覆可阻隔接觸，外生菌根的菌鞘尤其明顯。",
         "**【化學保護】**：菌根改變根部分泌物 ➔ 線蟲較難辨識寄主訊號。"
@@ -107,18 +108,18 @@
             "互利 2",
             "intraorganismal",
             "Fergusobia／Fergusonina",
-            "個體內"
+            "桃金孃科誘導蟲癭"
           ],
           [
             "互利 3",
             "interspecific",
-            "講義配對 Bursaphelenchus xylophilus／digger bee",
+            "Bursaphelenchus seani／digger bee",
             "種間"
           ],
           [
             "互利 4",
             "interpopulation",
-            "手寫另記 Intrapopulational",
+            "11/12 講義 interpopulational",
             "族群層級"
           ],
           [
@@ -149,13 +150,13 @@
             "細菌",
             "Criconemella xenoplax",
             "Pseudomonas syringae",
-            "peach canker"
+            "peach canker、流膠"
           ],
           [
             "原蟲",
             "Heterakis gallinarum",
             "Histomonas meleagridis",
-            "家禽黑頭病"
+            "家禽黑頭病、雞異刺線蟲與火雞組織滴蟲"
           ],
           [
             "真菌",
@@ -189,6 +190,7 @@
         "**【辨認】**：先確認病毒屬，再核對線蟲屬與其取食器官的保留位置。",
         "**【專一性】**：病毒外殼與特定表面結合，並非每一種線蟲都能攜帶同一病毒。",
         "**【位置判讀】**：手抄的前端、中後段和全段，指取食器官的相對範圍。",
+        "**【外形】**：Nepovirus 呈球形，Tobravirus 呈棒狀。",
         "**【病毒辨識】**：Cherry leaf roll（CLRV）另列，媒介待區分。"
       ],
       "images": [],
