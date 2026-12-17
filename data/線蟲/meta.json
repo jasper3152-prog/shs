@@ -1,6 +1,6 @@
 {
   "subject": "植物線蟲學",
-  "updated_at": "2026-12-17T21:01:58",
+  "updated_at": "2026-12-17T21:02:40",
   "chapters": [
     {
       "id": "ch01",
@@ -16,7 +16,7 @@
       "id": "ch02",
       "title": "分子系統分類鑑定與環境逆境存活",
       "file": "ch02.json",
-      "source_file": "p_1_17.md",
+      "source_file": "p_1_17.md、11_19 nematodes molecular systematic分生.pdf、12_3 Environment factor and survival.pdf、Trophic ecology.pdf",
       "total_pages": 4,
       "page_range": "12-15",
       "concept_count": 3,
@@ -59,8 +59,8 @@
         "id": "ch02_c01",
         "title": "物種概念與分子分類的證據",
         "intuition": "外觀相似、能否交配與共同祖先是三種不同的判準。",
-        "slide_range": "p.12–13",
-        "page_ref": "p.12–13"
+        "slide_range": "手寫 p.12–13、11/19 p.1",
+        "page_ref": "手寫 p.12–13、11/19 p.1"
       },
       {
         "chapter_id": "ch02",
@@ -68,8 +68,8 @@
         "id": "ch02_c02",
         "title": "DNA 鑑定與目標區域的選擇",
         "intuition": "先決定要分辨的分類層級，再選變異度合適的區域。",
-        "slide_range": "p.13–14",
-        "page_ref": "p.13–14"
+        "slide_range": "手寫 p.13–14、11/19 p.1–2",
+        "page_ref": "手寫 p.13–14、11/19 p.1–2"
       },
       {
         "chapter_id": "ch02",
@@ -77,8 +77,8 @@
         "id": "ch02_c03",
         "title": "環境限制與逆境存活",
         "intuition": "活動減慢、發育停止與失去存活能力是不同結果。",
-        "slide_range": "p.15",
-        "page_ref": "p.15"
+        "slide_range": "手寫 p.15、12/3 環境 p.1",
+        "page_ref": "手寫 p.15、12/3 環境 p.1"
       }
     ],
     "edges": [

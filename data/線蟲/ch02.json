@@ -3,18 +3,19 @@
   "chapter_title": "分子系統分類鑑定與環境逆境存活",
   "total_pages": 4,
   "page_range": "12-15",
-  "source_file": "p_1_17.md",
+  "source_file": "p_1_17.md、11_19 nematodes molecular systematic分生.pdf、12_3 Environment factor and survival.pdf、Trophic ecology.pdf",
   "items": [
     {
       "id": "ch02_c01",
       "type": "concept",
       "title": "物種概念與分子分類的證據",
-      "slide_range": "p.12–13",
-      "page_ref": "p.12–13",
+      "slide_range": "手寫 p.12–13、11/19 p.1",
+      "page_ref": "手寫 p.12–13、11/19 p.1",
       "intuition": "外觀相似、能否交配與共同祖先是三種不同的判準。",
       "logic_chain": [
         "**【分子優勢】**：形態相近或缺乏鑑別特徵時，分子資料提供另一組可比較的性狀。",
-        "**【可遺傳】**：分子性狀具有 heritable 特性，可比較不同世代。",
+        "**【分群例】**：Globodera 與 Heterodera 同列 Clade 12。",
+        "**【可遺傳】**：分子性狀遺傳穩定，可比較不同世代。",
         "**【同源性】**：比對相應序列有助判斷性狀的 homologies。",
         "**【變化規律】**：部分分子性狀的演化較規律，有利比較支系。",
         "**【性狀數量】**：序列提供大量可比較位置，能補充形態特徵不足。"
@@ -57,17 +58,17 @@
           [
             "Cladistics",
             "共有衍徵",
-            "推論分支關係"
+            "檢驗單系群"
           ],
           [
             "Isozyme profile",
-            "酵素帶型與相對移動位置",
+            "Native PAGE 的酵素帶型",
             "區分 G. rostochiensis 與 G. pallida"
           ],
           [
             "2D-PAGE",
             "等電點、分子量",
-            "比較蛋白質斑點分布"
+            "蛋白質極性與大小"
           ]
         ]
       }
@@ -76,8 +77,8 @@
       "id": "ch02_c02",
       "type": "concept",
       "title": "DNA 鑑定與目標區域的選擇",
-      "slide_range": "p.13–14",
-      "page_ref": "p.13–14",
+      "slide_range": "手寫 p.13–14、11/19 p.1–2",
+      "page_ref": "手寫 p.13–14、11/19 p.1–2",
       "intuition": "先決定要分辨的分類層級，再選變異度合適的區域。",
       "logic_chain": [
         "**【保守區】**：18S rDNA 通常較保守，適合先比對較遠的親緣關係。",
@@ -87,7 +88,8 @@
         "**【種例】**：Pratylenchus 約 89 種，形態差異細微，D3 資料庫較完整。",
         "**【擴增判讀】**：ITS 可用 PCR-RFLP 比較，另看 18S 確認擴增是否成功。",
         "**【正對照】**：已知陽性若未顯訊號，就不能直接把待測樣本判成陰性。",
-        "**【負對照】**：無模板對照若有訊號，需考慮污染導致的偽陽性。"
+        "**【負對照】**：無模板對照若有訊號，需考慮污染導致的偽陽性。",
+        "**【形態線索】**：核對唇環、尾端、後部子宮支與側線數，避免僅憑 ITS 訊號誤判。"
       ],
       "images": [],
       "key_terms": [
@@ -119,17 +121,17 @@
           [
             "RAPD",
             "隨機片段帶型",
-            "約 10 bp 引子，再現性差"
+            "約 10 bp 引子，再現性差，可找差異片段"
           ],
           [
             "AFLP",
             "限制片段的選擇性擴增帶型",
-            "多位點比較"
+            "多位點比較，再現性優於 RAPD"
           ],
           [
             "Real-time PCR／qPCR",
             "螢光隨循環的變化",
-            "追蹤目標訊號"
+            "以 Ct 和標準曲線估算含量"
           ],
           [
             "In situ hybridization",
@@ -143,8 +145,8 @@
       "id": "ch02_c03",
       "type": "concept",
       "title": "環境限制與逆境存活",
-      "slide_range": "p.15",
-      "page_ref": "p.15",
+      "slide_range": "手寫 p.15、12/3 環境 p.1",
+      "page_ref": "手寫 p.15、12/3 環境 p.1",
       "intuition": "活動減慢、發育停止與失去存活能力是不同結果。",
       "logic_chain": [
         "**【溫度】**：15°C 以下活動力下降，南極 −2°C 與特殊條件下 −80°C 仍有存活紀錄。",
@@ -160,7 +162,7 @@
         "Anhydrobiosis",
         "Dauer larva"
       ],
-      "exam_trap": "⚠️ 考點／防雷：手寫另記 Root-knot 約 30 天、Heterodera schachtii 幼蟲 2 年、特定休眠態可達 30 年。最後一項原註 Hookworm egg／特定休眠態，歸屬未明，不當作一般卵期壽命。",
+      "exam_trap": "⚠️ 考點／防雷：手寫另記 Root-knot J2 無食物約 30 天、Heterodera schachtii 幼蟲 2 年、12/3 講義將土中 30 年列在 Hook worm eggs 下。此為課堂原記，並非一般耐饑上限。",
       "comparison_table": {
         "headers": [
           "物種",
@@ -178,7 +180,7 @@
           [
             "G. rostochiensis",
             "胞囊內的卵、Diapause",
-            "host factors 參與孵化刺激",
+            "根分泌物等 host factors 刺激孵化",
             "未孵化期間另計"
           ],
           [
@@ -191,7 +193,7 @@
             "C. elegans",
             "Dauer larva",
             "缺食或擁擠",
-            "不取食、食道萎縮"
+            "不取食、食道萎縮、開口關閉"
           ]
         ]
       }
