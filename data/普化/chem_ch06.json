@@ -1,0 +1,320 @@
+{
+  "id": "chem_ch06",
+  "title": "Ch.6 熱化學",
+  "source_file": "Principles of General Chemistry 2e By Martin Silberberg.pdf",
+  "blue_count": 33,
+  "groups": [
+    {
+      "topic": "熱與功",
+      "numbers": [
+        "5"
+      ]
+    },
+    {
+      "topic": "能量換算",
+      "numbers": [
+        "7"
+      ]
+    },
+    {
+      "topic": "焓圖與吸放熱",
+      "numbers": [
+        "11",
+        "10",
+        "13",
+        "15",
+        "17",
+        "33",
+        "34"
+      ]
+    },
+    {
+      "topic": "比熱量熱",
+      "numbers": [
+        "22",
+        "20",
+        "24"
+      ]
+    },
+    {
+      "topic": "熱平衡",
+      "numbers": [
+        "28",
+        "26"
+      ]
+    },
+    {
+      "topic": "熱化學計量",
+      "numbers": [
+        "35",
+        "37",
+        "39",
+        "41",
+        "59",
+        "84"
+      ]
+    },
+    {
+      "topic": "Hess 定律",
+      "numbers": [
+        "44",
+        "46",
+        "70",
+        "78",
+        "82"
+      ]
+    },
+    {
+      "topic": "標準生成式",
+      "numbers": [
+        "51",
+        "49",
+        "50"
+      ]
+    },
+    {
+      "topic": "反推生成焓",
+      "numbers": [
+        "55",
+        "53",
+        "58"
+      ]
+    },
+    {
+      "topic": "定壓膨脹",
+      "numbers": [
+        "60",
+        "81"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "chem_ch06_c01",
+      "type": "concept",
+      "page_ref": "PDF p.232",
+      "title": "6.5 · 熱與功",
+      "question": "系統吸熱 425 J，對外做功 425 J，求內能變化。",
+      "concept_explanation": "流入系統的能量記正。熱和功可互相抵消。",
+      "logic_chain": [
+        "吸熱 ➔ q＝425 J",
+        "對外做功 ➔ w＝−425 J",
+        "ΔE＝q＋w ➔ 0 J"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "章節核心支柱"
+    },
+    {
+      "id": "chem_ch06_c02",
+      "type": "concept",
+      "page_ref": "PDF p.232",
+      "title": "6.7 · 能量換算",
+      "question": "燃煤釋出 6.6×10¹⁰ J，換算 kJ、kcal、Btu。",
+      "concept_explanation": "換算不改變熱量。將焦耳除以每單位對應的焦耳數。",
+      "logic_chain": [
+        "除以 1000 ➔ 6.6×10⁷ kJ",
+        "除以 4184 ➔ 1.6×10⁷ kcal",
+        "除以 1055 ➔ 6.3×10⁷ Btu"
+      ],
+      "images": [],
+      "is_important": false,
+      "importance_reason": ""
+    },
+    {
+      "id": "chem_ch06_c03",
+      "type": "concept",
+      "page_ref": "PDF p.232",
+      "title": "6.11 · 焓圖與吸放熱",
+      "question": "畫一般放熱反應的焓圖並標示正負。",
+      "concept_explanation": "縱軸為焓，橫軸為反應進程。定壓放熱使產物的焓較低。",
+      "logic_chain": [
+        "左側高位 ➔ 反應物",
+        "右側低位 ➔ 產物",
+        "由高指向低 ➔ ΔH < 0"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.6 第 5 題） · ⭐ 課本高頻題型（原章藍色習題共出現 7 題）"
+    },
+    {
+      "id": "chem_ch06_c04",
+      "type": "concept",
+      "page_ref": "PDF p.232",
+      "title": "6.22 · 比熱量熱",
+      "question": "22.0 g 水由 25°C 升到 100°C，求 q。",
+      "concept_explanation": "無相變時熱量與溫差成正比。水的比熱取 4.184 J/(g·K)。",
+      "logic_chain": [
+        "100−25 ➔ 75 K",
+        "q＝22.0×4.184×75 ➔ 6904 J",
+        "水吸熱 ➔ ＋6.9 kJ"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.6 第 5 題） · ⭐ 課本高頻題型（原章藍色習題共出現 3 題）"
+    },
+    {
+      "id": "chem_ch06_c05",
+      "type": "concept",
+      "page_ref": "PDF p.233",
+      "title": "6.28 · 熱平衡",
+      "question": "155 mL、26°C 的水和 75 mL、85°C 的水絕熱混合，求終溫。",
+      "concept_explanation": "冷水吸熱等於熱水放熱。兩者比熱相同，可用質量加權。",
+      "logic_chain": [
+        "密度 1.00 ➔ 155 g、75 g",
+        "155(T−26)＝75(85−T) ➔ 230T＝10405",
+        "T ➔ 約 45°C"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.6 第 4 題）"
+    },
+    {
+      "id": "chem_ch06_c06",
+      "type": "concept",
+      "page_ref": "PDF p.233",
+      "title": "6.35 · 熱化學計量",
+      "question": "⅛ S₈＋H₂ → H₂S，ΔH＝−20.2 kJ。判斷方向並求 2.6 mol 或 25.0 g S₈ 的熱效應。",
+      "concept_explanation": "焓變隨反應量成比例。式中硫的係數是八分之一。",
+      "logic_chain": [
+        "正向放熱 ➔ 逆向＋20.2 kJ",
+        "2.6×8×(−20.2) ➔ −4.2×10² kJ",
+        "25.0/256.5×8×(−20.2) ➔ −15.8 kJ"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.6 第 3 題） · ⭐ 課本高頻題型（原章藍色習題共出現 6 題）"
+    },
+    {
+      "id": "chem_ch06_c07",
+      "type": "concept",
+      "page_ref": "PDF p.233",
+      "title": "6.44 · Hess 定律",
+      "question": "Ca 氧化成 CaO 放熱 635.1 kJ，CaCO₃ 分解成 CaO 和 CO₂ 吸熱 178.3 kJ。求 Ca＋½O₂＋CO₂ → CaCO₃ 的焓變。",
+      "concept_explanation": "焓變與路徑無關。中間物的係數須彼此抵消。",
+      "logic_chain": [
+        "保留氧化式 ➔ −635.1 kJ",
+        "分解式反向 ➔ −178.3 kJ",
+        "消去 CaO ➔ −813.4 kJ"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.6 第 2 題） · ⭐ 課本高頻題型（原章藍色習題共出現 5 題）"
+    },
+    {
+      "id": "chem_ch06_c08",
+      "type": "concept",
+      "page_ref": "PDF p.234",
+      "title": "6.51 · 標準生成式",
+      "question": "寫 CaCl₂、NaHCO₃、CCl₄、HNO₃ 的標準生成式。",
+      "concept_explanation": "反應物使用元素標準態。每式只生成一莫耳指定物質。",
+      "logic_chain": [
+        "Ca(s)＋Cl₂(g) ➔ CaCl₂(s)",
+        "Na(s)＋½H₂(g)＋C(石墨)＋1.5O₂(g) ➔ NaHCO₃(s)",
+        "C(石墨)＋2Cl₂(g) ➔ CCl₄(l)",
+        "½H₂(g)＋½N₂(g)＋1.5O₂(g) ➔ HNO₃(l)"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.6 第 1 題） · ⭐ 課本高頻題型（原章藍色習題共出現 3 題）"
+    },
+    {
+      "id": "chem_ch06_c09",
+      "type": "concept",
+      "page_ref": "PDF p.234",
+      "title": "6.55 · 反推生成焓",
+      "question": "Cu₂O＋½O₂ → 2CuO，反應焓 −146.0 kJ，Cu₂O 生成焓 −168.6 kJ/mol，求 CuO 生成焓。",
+      "concept_explanation": "生成焓依係數加權再相減。未知物的係數會乘在未知量前。",
+      "logic_chain": [
+        "設生成焓 x ➔ O₂ 項為零",
+        "2x−(−168.6)＝−146.0 ➔ 2x＝−314.6",
+        "除以 2 ➔ −157.3 kJ/mol"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "🔥 小考必考觀念（對應小考 Ch.6 第 1 題） · ⭐ 課本高頻題型（原章藍色習題共出現 3 題）"
+    },
+    {
+      "id": "chem_ch06_c10",
+      "type": "concept",
+      "page_ref": "PDF p.234",
+      "title": "6.60 · 定壓膨脹",
+      "question": "1 mol He 在 1 atm 由 15°C 升至 30°C。求體積、ΔE、w、q、ΔH。",
+      "concept_explanation": "單原子理想氣體內能只依溫度變化。定壓且只有體積功時 q＝ΔH。",
+      "logic_chain": [
+        "V＝RT/P ➔ 23.6 L 至 24.9 L",
+        "ΔE＝1.5R×15 ➔ 187 J",
+        "w＝−R×15 ➔ −125 J",
+        "q＝ΔE−w ➔ ΔH＝312 J"
+      ],
+      "images": [],
+      "is_important": true,
+      "importance_reason": "章節核心支柱"
+    },
+    {
+      "id": "chem_ch06_s01",
+      "type": "summary",
+      "title": "公式與觀念速查",
+      "comparison_table": {
+        "headers": [
+          "觀念",
+          "判斷與公式",
+          "原始藍題數"
+        ],
+        "rows": [
+          [
+            "熱與功",
+            "ΔE＝q＋w",
+            "1"
+          ],
+          [
+            "能量換算",
+            "1 kcal＝4184 J",
+            "1"
+          ],
+          [
+            "焓圖與吸放熱",
+            "ΔH＝終態−初態",
+            "7"
+          ],
+          [
+            "比熱量熱",
+            "q＝mcΔT",
+            "3"
+          ],
+          [
+            "熱平衡",
+            "Σq＝0",
+            "2"
+          ],
+          [
+            "熱化學計量",
+            "按係數縮放",
+            "6"
+          ],
+          [
+            "Hess 定律",
+            "反向變號，加總消項",
+            "5"
+          ],
+          [
+            "標準生成式",
+            "元素標準態生成焓為零",
+            "3"
+          ],
+          [
+            "反推生成焓",
+            "產物總和減反應物總和",
+            "3"
+          ],
+          [
+            "定壓膨脹",
+            "w＝−PΔV",
+            "2"
+          ]
+        ]
+      }
+    }
+  ],
+  "edges": []
+}

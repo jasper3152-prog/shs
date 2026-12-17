@@ -1,9 +1,90 @@
 {
   "subject": "🧪 普通化學",
-  "chapters": [],
+  "chapters": [
+    {
+      "id": "chem_ch06",
+      "title": "Ch.6 熱化學",
+      "file": "chem_ch06.json",
+      "source_file": "Principles of General Chemistry 2e By Martin Silberberg.pdf",
+      "concept_count": 10,
+      "summary_count": 1,
+      "page_range": "232-236"
+    }
+  ],
   "exams": [],
   "graph": {
-    "nodes": [],
+    "nodes": [
+      {
+        "id": "chem_ch06_c01",
+        "title": "6.5 · 熱與功",
+        "chapter_id": "chem_ch06",
+        "chapter_title": "Ch.6 熱化學",
+        "page_ref": "PDF p.232"
+      },
+      {
+        "id": "chem_ch06_c02",
+        "title": "6.7 · 能量換算",
+        "chapter_id": "chem_ch06",
+        "chapter_title": "Ch.6 熱化學",
+        "page_ref": "PDF p.232"
+      },
+      {
+        "id": "chem_ch06_c03",
+        "title": "6.11 · 焓圖與吸放熱",
+        "chapter_id": "chem_ch06",
+        "chapter_title": "Ch.6 熱化學",
+        "page_ref": "PDF p.232"
+      },
+      {
+        "id": "chem_ch06_c04",
+        "title": "6.22 · 比熱量熱",
+        "chapter_id": "chem_ch06",
+        "chapter_title": "Ch.6 熱化學",
+        "page_ref": "PDF p.232"
+      },
+      {
+        "id": "chem_ch06_c05",
+        "title": "6.28 · 熱平衡",
+        "chapter_id": "chem_ch06",
+        "chapter_title": "Ch.6 熱化學",
+        "page_ref": "PDF p.233"
+      },
+      {
+        "id": "chem_ch06_c06",
+        "title": "6.35 · 熱化學計量",
+        "chapter_id": "chem_ch06",
+        "chapter_title": "Ch.6 熱化學",
+        "page_ref": "PDF p.233"
+      },
+      {
+        "id": "chem_ch06_c07",
+        "title": "6.44 · Hess 定律",
+        "chapter_id": "chem_ch06",
+        "chapter_title": "Ch.6 熱化學",
+        "page_ref": "PDF p.233"
+      },
+      {
+        "id": "chem_ch06_c08",
+        "title": "6.51 · 標準生成式",
+        "chapter_id": "chem_ch06",
+        "chapter_title": "Ch.6 熱化學",
+        "page_ref": "PDF p.234"
+      },
+      {
+        "id": "chem_ch06_c09",
+        "title": "6.55 · 反推生成焓",
+        "chapter_id": "chem_ch06",
+        "chapter_title": "Ch.6 熱化學",
+        "page_ref": "PDF p.234"
+      },
+      {
+        "id": "chem_ch06_c10",
+        "title": "6.60 · 定壓膨脹",
+        "chapter_id": "chem_ch06",
+        "chapter_title": "Ch.6 熱化學",
+        "page_ref": "PDF p.234"
+      }
+    ],
     "edges": []
   },
   "review": [
@@ -14,5 +95,5 @@
       "item_count": 47
     }
   ],
-  "updated_at": "2026-12-18T01:36:11"
+  "updated_at": "2026-12-18T01:37:24"
 }
