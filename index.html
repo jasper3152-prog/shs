@@ -977,6 +977,29 @@
       return <div ref={ref} className="whitespace-pre-line overflow-x-auto leading-relaxed" />;
     }
 
+    function ChemQuestion({text}) {
+      const start = text.search(/\n[ \t]*\|/);
+      if (start < 0) return <ChemMath text={text}/>;
+      const rows = text.slice(start).trim().split("\n").map(line =>
+        line.trim().slice(1, -1).split("|").map(cell => cell.trim())
+      );
+      return <>
+        <ChemMath text={text.slice(0, start)}/>
+        <div className="overflow-x-auto">
+          <table className="w-full text-left text-sm">
+            <thead className="bg-teal-800 text-white">
+              <tr>{rows[0].map(cell => <th className="p-3" key={cell}><ChemMath text={cell}/></th>)}</tr>
+            </thead>
+            <tbody>{rows.slice(1).map(row => (
+              <tr className="border-b even:bg-stone-100 dark:even:bg-zinc-800" key={row[0]}>
+                {row.map((cell,i) => <td className="p-3" key={i}><ChemMath text={cell}/></td>)}
+              </tr>
+            ))}</tbody>
+          </table>
+        </div>
+      </>;
+    }
+
     function Chemistry({data, chapters, select}) {
       const [only,setOnly] = useState(false);
       const items = data?.items || [];
@@ -995,7 +1018,7 @@
         {shown.map(q=><article key={q.id} className="space-y-4 rounded-xl border border-stone-300 dark:border-zinc-700 p-5 bg-white dark:bg-zinc-900">
           <h2 className="font-bold text-lg">{q.title} {q.is_important && <span className="inline-block rounded bg-orange-700 text-white text-sm px-2 py-1">⭐ 重要</span>}</h2>
           {q.importance_reason && <p className="text-sm text-orange-800 dark:text-orange-300">{q.importance_reason}</p>}
-          {q.question && <ChemMath text={q.question}/>}
+          {q.question && <ChemQuestion text={q.question}/>}
           {q.meaning && <p>{q.meaning}</p>}
           {q.images?.map(im=><img key={im.src} src={im.src} alt={im.caption} className="max-h-80 max-w-full" />)}
           {q.concept_explanation && <div className="rounded-lg p-4 bg-teal-50 text-teal-950"><strong>觀念解析</strong><ChemMath text={q.concept_explanation}/></div>}
