@@ -1,0 +1,111 @@
+{
+  "id": "exam05",
+  "title": "105 年植物線蟲學期末考",
+  "source_file": "105植物線蟲學期末考.docx",
+  "questions": [
+    {
+      "id": "exam05_q01",
+      "number": 1,
+      "question": "1. 線蟲之寄生情形(內寄生,半內寄生&外寄生；固著性&遷移性)。各舉出兩例(屬名即可)。",
+      "options": [],
+      "answer": "原卷附答｜外寄生遷移性─Tylenchus, Helicotylenchus(螺旋), Tylenchorhynchus(矮化), Belonolaimus(刺)\n外寄生固著性─Paratylenchus(釘), Hemicycliophra(鞘),\n內寄生固著性─(根瘤), Heterodera(包囊), Nacobbus(假根瘤)\n內寄生遷移性─Pratylenchus(根腐), Radopholus(穿孔), Hirschmanniella(水稻穿根)\n半內寄生─Rotylenchulus reniformis (腎形), Tylenchulus semipenetrans (駝,加種名為柑桔線蟲)",
+      "key_trigger": "內外寄生及移動性",
+      "explanation": "附答拼字照錄。手寫第 10 頁補充 Nacobbus 幼期遷移、長大固著。Rotylenchulus 原手抄誤拼 Rotylenchus。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam05_q02",
+      "number": 2,
+      "question": "2. species　Subspecies 亞種　Adaption 適應　Race, pathotype, biotype 生理小種、病原型、生物型　New species　Speciation 種化",
+      "options": [],
+      "answer": "原卷附答｜舉例：Radopholus similis。Citrus race：Banana、Citrus；Banana race：Banana。圖中另列 Radopholus citrophilus。",
+      "key_trigger": "種化圖式",
+      "explanation": "原卷以寄主範圍對比兩個 race，未另列完整問句。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c01",
+      "linked_page_ref": "手寫 p.12–13、11/19 p.1"
+    },
+    {
+      "id": "exam05_q03",
+      "number": 3,
+      "question": "3. 低感受性、中感受性、高感受性、耐性、抗性",
+      "options": [],
+      "answer": "原卷附答｜完全不感染／稍微感染。圖式對照：生活史短至長、產卵數少至多、根瘤指數低至高。",
+      "key_trigger": "感受性與耐性",
+      "explanation": "講義以線蟲量與產量判別，耐性寄主的產量變化小，線蟲仍可增加。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c01",
+      "linked_page_ref": "講義 p.8–9、手寫 p.14、11/26 p.1"
+    },
+    {
+      "id": "exam05_q04",
+      "number": 4,
+      "question": "4. 病害三角環(舉出兩例)",
+      "options": [],
+      "answer": "原卷附答｜Susceptible host 有感受性的寄主、Favorable environment 適宜的環境、Virulent pathogen 具病原性的病原 ➔ Disease。兩例：⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "病害三角環",
+      "explanation": "附圖列出三個要素，沒有提供兩組完整實例。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam05_q05",
+      "number": 5,
+      "question": "5.溫度對線蟲族群發展的影響",
+      "options": [],
+      "answer": "原卷附答｜營養來源：根、葉、芽。\n卵的孵化\n幼蟲之泳動性\n感染率(infectivity rate)\n繁殖(gall 的形成、卵的數量)\n存活",
+      "key_trigger": "溫度與族群",
+      "explanation": "附答依孵化、活動、感染、繁殖與存活分列影響。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c03",
+      "linked_page_ref": "手寫 p.15、12/3 環境 p.1"
+    },
+    {
+      "id": "exam05_q06",
+      "number": 6,
+      "question": "6.台灣作物線蟲病衍因",
+      "options": [],
+      "answer": "原卷附答｜精緻農業、水稻田轉作、專業區模式建立、線蟲病連作障害、種苗流通、發展鄉鎮特產作物、新興作物引進",
+      "key_trigger": "臺灣農業變遷",
+      "explanation": "原圖把生產模式及種苗流通連到線蟲病與連作障害。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c04",
+      "linked_page_ref": "講義 p.12、手寫 p.17、12/3 IPM p.1–2"
+    },
+    {
+      "id": "exam05_q07",
+      "number": 7,
+      "question": "7.連作障害嚴重原因",
+      "options": [],
+      "answer": "原卷附答｜多在熱帶地區,可生長時間長\n根瘤線蟲寄主廣泛",
+      "key_trigger": "連作與寄主",
+      "explanation": "長生長期與多種可利用寄主讓病害較容易延續。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c04",
+      "linked_page_ref": "講義 p.12、手寫 p.17、12/3 IPM p.1–2"
+    },
+    {
+      "id": "exam05_q08",
+      "number": 8,
+      "question": "8.列出會傳播病毒的線蟲X5",
+      "options": [],
+      "answer": "原卷附答｜Xiphinema(熱帶)、Paralongidorus(熱)、Paratrichodorus(熱)、Longidorus(溫)、Trichodorus(溫)",
+      "key_trigger": "五個傳毒屬",
+      "explanation": "Longidorus 歸 Nepovirus。原手抄誤列於 Tobavirus，正拼 Tobravirus，僅 Trichodorus、Paratrichodorus 傳播。附答的地區標示照錄。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c03",
+      "linked_page_ref": "講義 p.8、手寫 p.12"
+    }
+  ]
+}

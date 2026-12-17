@@ -1,0 +1,129 @@
+{
+  "id": "exam07",
+  "title": "110 年植物線蟲學期末考",
+  "source_file": "110年線蟲期末考.docx",
+  "questions": [
+    {
+      "id": "exam07_q01",
+      "number": 1,
+      "question": "【問答題】定義seinhorst function並說明其功能",
+      "options": [],
+      "answer": "參考解答｜Seinhorst function 描述初始線蟲密度與相對產量的關係，可用來評估產量損失與管理門檻。",
+      "key_trigger": "線蟲密度與相對產量",
+      "explanation": "講義以線蟲密度對數和產量百分比作圖，手寫第 14 頁用於判斷是否投入管理資源。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c01",
+      "linked_page_ref": "講義 p.8–9、手寫 p.14、11/26 p.1"
+    },
+    {
+      "id": "exam07_q02",
+      "number": 2,
+      "question": "【問答題】定義綠肥、抗性寄主、intolerant、agricultural waste。",
+      "options": [],
+      "answer": "參考解答｜resistant：線蟲族群不增加，寄主產量受影響小。intolerant：線蟲量增加不多，寄主產量卻嚴重下降。綠肥與 Agricultural waste 的完整定義：⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "寄主反應與有機添加物",
+      "explanation": "講義區分抗性和耐性。手寫第 17 頁列 Agro-industrial wastes，未給出題中兩個農業名詞的完整定義。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c01",
+      "linked_page_ref": "講義 p.8–9、手寫 p.14、11/26 p.1"
+    },
+    {
+      "id": "exam07_q03",
+      "number": 3,
+      "question": "【問答題】如何調查外寄生線蟲和寄主的關係？",
+      "options": [],
+      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "外寄生線蟲與寄主關係",
+      "explanation": "講義有寄主判定指標，未列外寄生調查的完整設計。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c01",
+      "linked_page_ref": "講義 p.8–9、手寫 p.14、11/26 p.1"
+    },
+    {
+      "id": "exam07_q04",
+      "number": 4,
+      "question": "【問答題】在第六組的報告中，提到深水稻會被稻莖線蟲感染，請定義deep water rice和upland rice。",
+      "options": [],
+      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "第六組報告",
+      "explanation": "手寫第 9 頁提及稻莖線蟲，未定義這兩種 rice。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam07_q05",
+      "number": 5,
+      "question": "配對題\nDitylenchus\nRadopholus\nRotylenchulus\nLongidorus\nAphelenchoides\n(a) tail has mucros\n(b) has metacorpus\n(c) odontal stylet\n(d) virus vector\n(e) high quarantine risk\n(f) strawberry cabbage disease\n(g) parasitizes above ground\n(h) semi-endoparasitic",
+      "options": [],
+      "answer": "參考解答｜筆記可支持的部分配對：Ditylenchus (e)(g)、Rotylenchulus (h)、Longidorus (c)(d)、Aphelenchoides (f)(g)。Radopholus 對應選項 ⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "配對｜只列有依據的項目",
+      "explanation": "Longidorus 歸 Nepovirus。原手抄誤列於 Tobavirus，正拼 Tobravirus，僅 Trichodorus、Paratrichodorus 傳播。Rotylenchulus 原手抄誤拼 Rotylenchus，屬半內寄生。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c03",
+      "linked_page_ref": "講義 p.8、手寫 p.12"
+    },
+    {
+      "id": "exam07_q06",
+      "number": 6,
+      "question": "【選擇題】以下哪隻線蟲沒有在各組的論文報告中出現過？",
+      "options": [],
+      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "未出現的線蟲",
+      "explanation": "原卷未附選項，兩份筆記亦無該年度各組論文報告紀錄。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam07_q07",
+      "number": 7,
+      "question": "【選擇題】以下哪隻線蟲在各組的論文報告中出現頻率最高？(主角線蟲，報告中順便提到的不算)",
+      "options": [],
+      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "主角出現頻率",
+      "explanation": "原卷未附選項，兩份筆記亦無該年度各組論文報告紀錄。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam07_q08",
+      "number": 8,
+      "question": "【選擇題】下列哪隻細菌在論文報告中用於生物防治，並用光譜儀測定其殺線蟲物質？",
+      "options": [],
+      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "光譜儀與生物防治",
+      "explanation": "原卷未附選項，兩份筆記亦無該年度各組論文報告紀錄。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam07_q09",
+      "number": 9,
+      "question": "【選擇題】下列何者不是線蟲的殘存策略？",
+      "options": [
+        "A. diapause",
+        "B. dauer larva",
+        "C. anhydrobiosis",
+        "D. 以上皆非"
+      ],
+      "answer": "D",
+      "key_trigger": "殘存策略",
+      "explanation": "手寫第 15 頁將 diapause、dauer larva 和 anhydrobiosis 均列為殘存策略。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c03",
+      "linked_page_ref": "手寫 p.15、12/3 環境 p.1"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "exam06",
+  "title": "109 年植物線蟲學期末考",
+  "source_file": "109年植物線蟲學期末考.docx",
+  "questions": [
+    {
+      "id": "exam06_q01",
+      "number": 1,
+      "question": "【一、問答題】定義Sein horst及說明其功能",
+      "options": [],
+      "answer": "參考解答｜Seinhorst function 描述初始線蟲密度與相對產量的關係，可用來評估產量損失與管理門檻。",
+      "key_trigger": "線蟲密度與相對產量",
+      "explanation": "講義以線蟲密度對數和產量百分比作圖，手寫第 14 頁用於判斷是否投入管理資源。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c01",
+      "linked_page_ref": "講義 p.8–9、手寫 p.14、11/26 p.1"
+    },
+    {
+      "id": "exam06_q02",
+      "number": 2,
+      "question": "【一、問答題】定義(1)綠肥 (2)resistant (3)Agricutrural waste",
+      "options": [],
+      "answer": "參考解答｜resistant：線蟲族群不增加，寄主產量受影響小。綠肥與 Agricultural waste 的完整定義：⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "寄主反應與有機添加物",
+      "explanation": "講義區分抗性和耐性。手寫第 17 頁列 Agro-industrial wastes，未給出題中兩個農業名詞的完整定義。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c01",
+      "linked_page_ref": "講義 p.8–9、手寫 p.14、11/26 p.1"
+    },
+    {
+      "id": "exam06_q03",
+      "number": 3,
+      "question": "【一、問答題】如何調查外寄生線蟲與寄主的關係",
+      "options": [],
+      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "外寄生線蟲與寄主關係",
+      "explanation": "講義有寄主判定指標，未列外寄生調查的完整設計。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c01",
+      "linked_page_ref": "講義 p.8–9、手寫 p.14、11/26 p.1"
+    },
+    {
+      "id": "exam06_q04",
+      "number": 4,
+      "question": "二、填充題\n__________Ditylenchus\n__________Radopholus\n__________Rotylenchulus\n__________Longidorus\n__________Aphelenchoides\n(a) tail has mucros\n(b) has metacorpus\n(c) odontal stylet\n(d) nepovirus vector\n(e) quarantinc risk\n(f) strawberry cabbage disease\n(g) parasitizes above ground\n(h) synergetic with Fursarium wilt",
+      "options": [],
+      "answer": "參考解答｜筆記可支持的部分配對：Ditylenchus (e)(g)、Radopholus (h)、Longidorus (c)(d)、Aphelenchoides (f)(g)。Rotylenchulus 對應選項 ⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "配對｜只列有依據的項目",
+      "explanation": "Longidorus 歸 Nepovirus。原手抄誤列於 Tobavirus，正拼 Tobravirus，僅 Trichodorus、Paratrichodorus 傳播。Rotylenchulus 原手抄誤拼 Rotylenchus，屬半內寄生。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c03",
+      "linked_page_ref": "講義 p.8、手寫 p.12"
+    },
+    {
+      "id": "exam06_q05",
+      "number": 5,
+      "question": "【三、選擇題】(   ) 下列何者不是線蟲的殘存策略？",
+      "options": [
+        "A. diapause",
+        "B. dauer larva",
+        "C. anhydrobiosis",
+        "D. 以上皆非"
+      ],
+      "answer": "D",
+      "key_trigger": "殘存策略",
+      "explanation": "手寫第 15 頁將 diapause、dauer larva 和 anhydrobiosis 均列為殘存策略。原卷另註「其餘考題為當年度小組論文報告及採集報告內容」，未附題目。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c03",
+      "linked_page_ref": "手寫 p.15、12/3 環境 p.1"
+    }
+  ]
+}

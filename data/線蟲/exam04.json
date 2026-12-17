@@ -1,0 +1,111 @@
+{
+  "id": "exam04",
+  "title": "102 年植物線蟲學期末考（Total 120）",
+  "source_file": "88~90,102植物線蟲學期末考.docx",
+  "questions": [
+    {
+      "id": "exam04_q01",
+      "number": 1,
+      "question": "線蟲寄生方式(15%)",
+      "options": [],
+      "answer": "參考解答｜內寄生、半內寄生、外寄生，另依移動性分固著與遷移，依部位分地上與地下。",
+      "key_trigger": "三個分類軸",
+      "explanation": "講義 By mobility 與手寫第 8 頁簡表可交叉判定，例如根腐線蟲多為地下遷移內寄生。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam04_q02",
+      "number": 2,
+      "question": "線蟲檢疫方式(10%)",
+      "options": [],
+      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "檢疫方式",
+      "explanation": "講義提到 quarantine，未完整列出本題要求的方式。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c04",
+      "linked_page_ref": "講義 p.12、手寫 p.17、12/3 IPM p.1–2"
+    },
+    {
+      "id": "exam04_q03",
+      "number": 3,
+      "question": "植物病原線蟲之檢疫樣品(20%)",
+      "options": [],
+      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "檢疫樣品",
+      "explanation": "傳播途徑不能直接替代正式檢疫樣品清單。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam04_q04",
+      "number": 4,
+      "question": "請述世界重大線蟲5隻(20%)",
+      "options": [],
+      "answer": "參考解答｜Meloidogyne spp.、Heterodera spp.、Pratylenchus spp.、Radopholus similis、Ditylenchus dipsaci。",
+      "key_trigger": "列舉五例",
+      "explanation": "依手寫第 8 頁新十大舉例。原題未指明榜單年份。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam04_q05",
+      "number": 5,
+      "question": "NC test 種的鑑定(5%)",
+      "options": [],
+      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "NC test",
+      "explanation": "手寫第 12–14 頁未交代 NC test 的種別判讀。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c01",
+      "linked_page_ref": "手寫 p.12–13、11/19 p.1"
+    },
+    {
+      "id": "exam04_q06",
+      "number": 6,
+      "question": "從species如何變到 new species (10%)",
+      "options": [],
+      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "species 與 new species",
+      "explanation": "手寫第 12 頁有物種概念，未完整說明種化過程。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c01",
+      "linked_page_ref": "手寫 p.12–13、11/19 p.1"
+    },
+    {
+      "id": "exam04_q07",
+      "number": 7,
+      "question": "Probit9的意思(10%)",
+      "options": [],
+      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "Probit9",
+      "explanation": "兩份筆記未見此詞的定義。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam04_q08",
+      "number": 8,
+      "question": "配合題(20%):\n(a) male with J-shape spicule\n(b) metacorpus\n(c) above ground\n(d) odontal stylet\n(e) …..strawberry……\n(f) vector of Nepoviruses\n(g) sexiual dimorphism   (雌雄異型)\n(h) …….Fusarium wilt……\n松材線蟲: ______________\n穿孔線蟲: ______________\nAphelenchoides sp. : __________\nLongidorus sp.",
+      "options": [],
+      "answer": "參考解答｜可核對的配對：穿孔 (g)(h)、Aphelenchoides (c)(e)、Longidorus (d)(f)。松材 (b)(c)，(a) ⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "配合題｜形態、寄生部位與病原",
+      "explanation": "手寫第 9 頁記松材交接刺為 T 型，與選項 J-shape 有出入。Longidorus 歸 Nepovirus。原手抄誤列於 Tobavirus，正拼 Tobravirus，僅 Trichodorus、Paratrichodorus 傳播。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c03",
+      "linked_page_ref": "講義 p.8、手寫 p.12"
+    }
+  ]
+}

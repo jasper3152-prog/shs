@@ -1,0 +1,98 @@
+{
+  "id": "exam03",
+  "title": "90 年植物線蟲學期末考",
+  "source_file": "88~90,102植物線蟲學期末考.docx",
+  "questions": [
+    {
+      "id": "exam03_q01",
+      "number": 1,
+      "question": "1. 植物病原線蟲在寄生植物根系，有哪些寄生方式，各產生何種根系病徵？",
+      "options": [],
+      "answer": "原卷附答｜固著內寄生：巨型化、瘤腫或根瘤，附答列 Meloidogyne、Nacobbus、鞘線蟲。\n遷移內寄生：壞疽斑、根腐，嚴重可全株死亡。\n外寄生：傷口、二次感染。\n半內寄生：黑褐色壞疽，嚴重時根黑、皮層與中柱脫離。",
+      "key_trigger": "根瘤與壞疽斑",
+      "explanation": "手寫第 5–6、10 頁區分根瘤線蟲的 Giant cells、胞囊線蟲的 Syncytium，以及假根瘤線蟲不同齡期的移動性。附答列舉不代表取食構造相同。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam03_q02",
+      "number": 2,
+      "question": "2. 花卉根瘤線蟲病害之傳播方式為何？其發生時如何預防及治療？請以非洲菫（盆栽）與非洲菊（田間栽培）為例說明之。",
+      "options": [],
+      "answer": "原卷附答｜非洲菊：感染根系及周圍土壤、塊莖、塊根和芽苞。非洲菫：盆內根域集中，線蟲與卵塊隨澆水或水膜移動。\n防治細節：⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "盆栽與田間",
+      "explanation": "附答認為盆內族群累積較快、危害較重，未列兩種花卉各自的治療方法。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam03_q03",
+      "number": 3,
+      "question": "3. 殺線蟲劑之植前與植後處理方法為何？請分別說明之。",
+      "options": [],
+      "answer": "原卷附答｜植前用燻蒸。植後：⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "植前與植後",
+      "explanation": "附答只寫植前，不能據此補出植後用藥。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c03",
+      "linked_page_ref": "講義 p.11–12、手寫 p.16–17、12/3 IPM p.1"
+    },
+    {
+      "id": "exam03_q04",
+      "number": 4,
+      "question": "4. 請說明植物線蟲大致構造？哪兩種系統較完備？",
+      "options": [],
+      "answer": "原卷附答｜消化系統、生殖系統、神經系統、排泄系統。附答推測消化與生殖較完備，⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "構造系統",
+      "explanation": "原卷以「感覺好像」註記後半答案，循環呼吸一項已劃掉。手寫第 1–4 頁可核對構造。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam03_q05",
+      "number": 5,
+      "question": "5. 請任舉一種植物寄生性線蟲之生活史。",
+      "options": [],
+      "answer": "參考解答｜Meloidogyne：卵內第一次蛻皮 ➔ 土中 J2 ➔ 侵入幼根並誘導巨細胞 ➔ 再蛻皮三次 ➔ 雌蟲產卵於卵囊。",
+      "key_trigger": "根瘤線蟲生活史",
+      "explanation": "手寫第 5 頁的侵入期為 J2，第一次蛻皮在卵內完成。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam03_q06",
+      "number": 6,
+      "question": "6. 植物寄生性線蟲之傳播方式有哪些？請分別就地上部和地下部寄生種類說明之。",
+      "options": [],
+      "answer": "原卷附答｜地上部：昆蟲媒介、灌溉水源。地下部：灌溉水源、種苗、土壤、農機具及動物足蹄。",
+      "key_trigger": "地上與地下傳播",
+      "explanation": "兩組共有灌溉水源，其他途徑依附答分列。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam03_q07",
+      "number": 7,
+      "question": "7. 請列出實習課中，所看到之所有線蟲。",
+      "options": [],
+      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "實習觀察清單",
+      "explanation": "兩份筆記未列該年度實習所見的完整名單。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    }
+  ]
+}

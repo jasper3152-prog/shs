@@ -1,6 +1,6 @@
 {
   "subject": "植物線蟲學",
-  "updated_at": "2026-12-18T00:02:27",
+  "updated_at": "2026-12-18T01:23:33",
   "chapters": [
     {
       "id": "ch01",
@@ -33,7 +33,64 @@
       "summary_count": 1
     }
   ],
-  "exams": [],
+  "exams": [
+    {
+      "id": "exam01",
+      "title": "88 年植物線蟲學期末考",
+      "source_file": "88~90,102植物線蟲學期末考.docx",
+      "file": "exam01.json",
+      "question_count": 8
+    },
+    {
+      "id": "exam02",
+      "title": "89 年植物線蟲學期末考",
+      "source_file": "88~90,102植物線蟲學期末考.docx",
+      "file": "exam02.json",
+      "question_count": 7
+    },
+    {
+      "id": "exam03",
+      "title": "90 年植物線蟲學期末考",
+      "source_file": "88~90,102植物線蟲學期末考.docx",
+      "file": "exam03.json",
+      "question_count": 7
+    },
+    {
+      "id": "exam04",
+      "title": "102 年植物線蟲學期末考（Total 120）",
+      "source_file": "88~90,102植物線蟲學期末考.docx",
+      "file": "exam04.json",
+      "question_count": 8
+    },
+    {
+      "id": "exam05",
+      "title": "105 年植物線蟲學期末考",
+      "source_file": "105植物線蟲學期末考.docx",
+      "file": "exam05.json",
+      "question_count": 8
+    },
+    {
+      "id": "exam06",
+      "title": "109 年植物線蟲學期末考",
+      "source_file": "109年植物線蟲學期末考.docx",
+      "file": "exam06.json",
+      "question_count": 5
+    },
+    {
+      "id": "exam07",
+      "title": "110 年植物線蟲學期末考",
+      "source_file": "110年線蟲期末考.docx",
+      "file": "exam07.json",
+      "question_count": 9
+    },
+    {
+      "id": "exam08",
+      "title": "114 年植物線蟲學期末考（陳珮臻老師）",
+      "source_file": "114植物線蟲學期末考 陳珮臻老師.pdf",
+      "file": "exam08.json",
+      "question_count": 10
+    }
+  ],
   "graph": {
     "nodes": [
       {

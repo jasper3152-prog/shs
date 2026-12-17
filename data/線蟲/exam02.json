@@ -1,0 +1,98 @@
+{
+  "id": "exam02",
+  "title": "89 年植物線蟲學期末考",
+  "source_file": "88~90,102植物線蟲學期末考.docx",
+  "questions": [
+    {
+      "id": "exam02_q01",
+      "number": 1,
+      "question": "1. 植物地上部寄生性線蟲有哪些種類，請舉例說明之。",
+      "options": [],
+      "answer": "原卷附答｜內寄生遷移型例有葉芽線蟲（Aphelenchoides spp.）、松材線蟲（Bursaphelenchus xylophilus）。另列 Anguina tritici、Rhadinaphelenchus cocophilus、Ditylenchus dipsaci、Aphelenchoides ritzemabosi。",
+      "key_trigger": "地上部寄生種類",
+      "explanation": "附答亦將葉芽線蟲列於外寄生遷移型。手寫第 7–8 頁列為地上遷移內寄生，外寄生部分⚠️ 筆記未涵蓋／待核對。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam02_q02",
+      "number": 2,
+      "question": "2. 植物地上部寄生性線蟲有哪些寄生方式，請舉例說明之。",
+      "options": [],
+      "answer": "原卷附答｜內寄生或外寄生，於葉、芽、花苞或葉鞘內取食。",
+      "key_trigger": "寄生方式與部位",
+      "explanation": "手寫第 7 頁以葉芽線蟲為例，從氣孔侵入後可引起葉片變色或扭曲。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam02_q03",
+      "number": 3,
+      "question": "3. 中華民國植物檢疫限制輸入規定之危害植物寄生性線蟲有哪些限制規定，請全部列出。",
+      "options": [],
+      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "限制輸入規定",
+      "explanation": "手寫第 9 頁僅指出 Ditylenchus 是防檢疫重點，無當年度完整規定。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam02_q04",
+      "number": 4,
+      "question": "4. 如何自土壤及植物體中分離並檢出植物寄生性線蟲？",
+      "options": [],
+      "answer": "原卷附答｜改良式柏門氏漏斗、離心懸浮法、懸浮過篩技術。",
+      "key_trigger": "檢出對象",
+      "explanation": "附答將離心法對應可移動及外寄生線蟲，過篩技術對應體形較大的土壤線蟲。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam02_q05",
+      "number": 5,
+      "question": "5. 台灣作物線蟲病連作障害發生之衍因為合，請舉例兩例說明之。",
+      "options": [],
+      "answer": "原卷附答｜定時定點栽培、關鍵病蟲寄主範圍大、危害潛勢高、感受性作物高頻種植。",
+      "key_trigger": "連作障害成因",
+      "explanation": "可選固定地點反覆栽培、頻繁種植感受性作物兩項。題幹「為合」沿用掃描卷。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c04",
+      "linked_page_ref": "講義 p.12、手寫 p.17、12/3 IPM p.1–2"
+    },
+    {
+      "id": "exam02_q06",
+      "number": 6,
+      "question": "6. 台灣作物線蟲病連作障害之對策為何？請舉例。",
+      "options": [],
+      "answer": "原卷附答｜慎選健康種苗及抗線蟲砧木、輪作非寄主作物、添加有機質、生物防治及太陽能／尿素土壤消毒。",
+      "key_trigger": "連作障害對策",
+      "explanation": "健康種苗可減少帶入，非寄主輪作則中斷寄主供應。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c04",
+      "linked_page_ref": "講義 p.12、手寫 p.17、12/3 IPM p.1–2"
+    },
+    {
+      "id": "exam02_q07",
+      "number": 7,
+      "question": "7. 植物寄生性線蟲之分類及鑑定之目的為何？其方法有哪些？",
+      "options": [],
+      "answer": "原卷附答｜分類比較不同線蟲的差異。鑑定確認目標線蟲種類，並比較形態與分子層次的變異。方法有檢索表、季曼公式、分生技術。",
+      "key_trigger": "分類與鑑定",
+      "explanation": "附答將檢索表、公式與分子技術並列，手寫第 12–13 頁另有分子分類依據。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c01",
+      "linked_page_ref": "手寫 p.12–13、11/19 p.1"
+    }
+  ]
+}

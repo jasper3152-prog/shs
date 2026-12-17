@@ -1,0 +1,152 @@
+{
+  "id": "exam08",
+  "title": "114 年植物線蟲學期末考（陳珮臻老師）",
+  "source_file": "114植物線蟲學期末考 陳珮臻老師.pdf",
+  "questions": [
+    {
+      "id": "exam08_q01",
+      "number": 1,
+      "question": "問答題 作答請用原子筆並抄寫題號\n一、請定義 seinhorst function 並寫出它的功能(10%)",
+      "options": [],
+      "answer": "參考解答｜Seinhorst function 描述初始線蟲密度與相對產量的關係，可用來評估產量損失與管理門檻。",
+      "key_trigger": "線蟲密度與相對產量",
+      "explanation": "講義以線蟲密度對數和產量百分比作圖，手寫第 14 頁用於判斷是否投入管理資源。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c01",
+      "linked_page_ref": "講義 p.8–9、手寫 p.14、11/26 p.1"
+    },
+    {
+      "id": "exam08_q02",
+      "number": 2,
+      "question": "【問答題】二、請定義intolerant(5%)，cover crop (5%)、Agricultural waste(5%)。",
+      "options": [],
+      "answer": "參考解答｜intolerant：線蟲量增加不多，寄主產量卻嚴重下降。Cover crop：翻入土中以增加土壤肥力。Agricultural waste 定義：⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "寄主耐性與耕作管理",
+      "explanation": "手寫第 17 頁列農產品加工廢物，未明訂 Agricultural waste 的範圍。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c04",
+      "linked_page_ref": "講義 p.12、手寫 p.17、12/3 IPM p.1–2"
+    },
+    {
+      "id": "exam08_q03",
+      "number": 3,
+      "question": "【問答題】三、什麼是同功異構酶(5%)？哪類同功異構酶最常被用來鑒定根瘤線蟲(5%)？\nNCBI 的全稱？(5%)",
+      "options": [],
+      "answer": "參考解答｜筆記列 Isozyme profile 作為分類依據。精確定義、根瘤線蟲常用酶類與 NCBI 全稱：⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "Isozyme profile",
+      "explanation": "手寫第 13 頁的 M. javanica 是跑膠標尺，並非酶名。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c01",
+      "linked_page_ref": "手寫 p.12–13、11/19 p.1"
+    },
+    {
+      "id": "exam08_q04",
+      "number": 4,
+      "question": "【問答題】四、溫度和線蟲生長的關係為何？如何用溫度應用於防治線蟲？(10%)",
+      "options": [],
+      "answer": "參考解答｜低於 15°C 活動力下降。可利用熱水、乾熱、蒸氣、太陽能或低溫防治。",
+      "key_trigger": "活動力與溫度",
+      "explanation": "手寫第 15–17 頁另以度日估算繁殖週期，低溫抑制活動不等於全部死亡。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c03",
+      "linked_page_ref": "手寫 p.15、12/3 環境 p.1"
+    },
+    {
+      "id": "exam08_q05",
+      "number": 5,
+      "question": "【問答題】五、寫出十大線蟲中兩個屬可以造成根腐(root-lesion)病徵？",
+      "options": [],
+      "answer": "參考解答｜Pratylenchus、Radopholus。",
+      "key_trigger": "root-lesion",
+      "explanation": "手寫第 8 頁把根腐與穿孔並列為地下遷移內寄生，兩者都可形成病斑。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam08_q06",
+      "number": 6,
+      "question": "配合題 5% each, 25% total (請於線蟲名稱前將選項寫出)\n＿＿＿ 莖線蟲\n＿＿＿ 穿孔線蟲\n＿＿＿ Rotylenchulus\n＿＿＿ Longidorus\n＿＿＿ 葉芽線蟲\n(a) tail has mucros\n(b) has metacorpus\n(c) odontal stylet\n(d) Nepovirus vector\n(e) quarantic high risk\n(f) cause sheep stagger\n(g) parasitizes the above ground plant parts\n(h) important species parasitize banana",
+      "options": [],
+      "answer": "參考解答｜筆記可支持的部分配對：莖線蟲 (e)(g)、穿孔線蟲 (h)、Longidorus (c)(d)、葉芽線蟲 (g)。Rotylenchulus 對應選項 ⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "配對｜只列有依據的項目",
+      "explanation": "Longidorus 歸 Nepovirus。原手抄誤列於 Tobavirus，正拼 Tobravirus，僅 Trichodorus、Paratrichodorus 傳播。Rotylenchulus 原手抄誤拼 Rotylenchus，屬半內寄生。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c03",
+      "linked_page_ref": "講義 p.8、手寫 p.12"
+    },
+    {
+      "id": "exam08_q07",
+      "number": 7,
+      "question": "選擇題（老師說單選複選皆有可能）5% each, 15% total\n1. 下面何種線蟲防治方法可能達到最大的成效？",
+      "options": [
+        "A. 檢疫法規及健康種苗認證",
+        "B. 生物防治",
+        "C. 輪作",
+        "D. 燻蒸型殺線蟲劑"
+      ],
+      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "防治成效",
+      "explanation": "講義列出多種管理方法，未提供這四項的成效排名。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c03",
+      "linked_page_ref": "講義 p.11–12、手寫 p.16–17、12/3 IPM p.1"
+    },
+    {
+      "id": "exam08_q08",
+      "number": 8,
+      "question": "選擇題（老師說單選複選皆有可能）5% each, 15% total\n2. 以下哪些為植物寄生性線蟲常見的鑑定基因？",
+      "options": [
+        "A. ITS 區間",
+        "B. D2D3 區間",
+        "C. shock heat 基因",
+        "D. 以上皆是"
+      ],
+      "answer": "參考解答｜A、B 有筆記依據。C、D：⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "鑑定區域",
+      "explanation": "手寫第 13 頁列 ITS 與含 D2/D3 的 28S，未確認 shock heat 選項。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c02",
+      "linked_page_ref": "手寫 p.13–14、11/19 p.1–2"
+    },
+    {
+      "id": "exam08_q09",
+      "number": 9,
+      "question": "選擇題（老師說單選複選皆有可能）5% each, 15% total\n3. 下列何種不是線蟲的殘存策略？",
+      "options": [
+        "A. diapause",
+        "B. duava larva",
+        "C. anhydrophobic",
+        "D. 以上皆非"
+      ],
+      "answer": "參考解答｜若 B、C 分別指 Dauer larva、Anhydrobiosis，則選 D。原卷拼字：⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "原卷拼字",
+      "explanation": "手寫第 15 頁將三者列為殘存策略。B、C 沿用原卷拼字，無法確定是否為刻意設計。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c03",
+      "linked_page_ref": "手寫 p.15、12/3 環境 p.1"
+    },
+    {
+      "id": "exam08_q10",
+      "number": 10,
+      "question": "Bonus: 你最喜歡哪一隻植物寄生線蟲？為什麼？10%",
+      "options": [],
+      "answer": "參考解答｜開放題，可自行選擇一種並說明理由。",
+      "key_trigger": "個人選擇",
+      "explanation": "例如手寫第 10 頁的 Nacobbus aberrans，幼期遷移而成蟲固著。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    }
+  ]
+}

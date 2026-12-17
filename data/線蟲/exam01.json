@@ -1,0 +1,111 @@
+{
+  "id": "exam01",
+  "title": "88 年植物線蟲學期末考",
+  "source_file": "88~90,102植物線蟲學期末考.docx",
+  "questions": [
+    {
+      "id": "exam01_q01",
+      "number": 1,
+      "question": "1. 柑桔線蟲在柑桔植株上造成之地上部及地下部病徵為何？請說明原因。",
+      "options": [],
+      "answer": "原卷附答｜地下部：雌蟲頭部固定於皮層內取食，侵入路徑及附近組織受損，根變黑、皮層和中柱脫離而腐敗。黏附土壤的根不易洗淨。\n地上部：枝葉稀疏、黃化（chlorosis）、落葉、枝梢乾枯（die back）。",
+      "key_trigger": "根系吸收與地上部病徵",
+      "explanation": "根受損後，水分和礦物質吸收與運輸下降，地上部出現近似缺水或營養不足的症狀。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam01_q02",
+      "number": 2,
+      "question": "2. 為何南方根腐線蟲病害在本省作物上普遍發生？請就台灣作物栽培方式、氣候條件及線蟲本身生態行為說明之。",
+      "options": [],
+      "answer": "原卷附答｜專業區長期連作、高密度集約栽培，種苗、水與土壤流通。亞熱帶氣候、同區頻繁耕作與永久性栽植，利於 P. coffeae 延續。",
+      "key_trigger": "栽培方式、氣候、線蟲生態",
+      "explanation": "原卷另提及無寄主時的存活與受污染的菌苗、土壤及水流，說明田區間傳播。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c04",
+      "linked_page_ref": "講義 p.12、手寫 p.17、12/3 IPM p.1–2"
+    },
+    {
+      "id": "exam01_q03",
+      "number": 3,
+      "question": "3. 殺線蟲劑有哪些種類？化學方法防治作物線蟲病害有何優點？",
+      "options": [],
+      "answer": "原卷附答｜依土壤中的移行方式分燻蒸性殺蟲劑（Fumigant nematicides）與非燻蒸性殺蟲劑（Nonfumigant nematicides）。優點為省錢、省時、有效率。",
+      "key_trigger": "土壤移行方式",
+      "explanation": "原卷另提物理、化學及生物特性也能作為分類依據。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c03",
+      "linked_page_ref": "講義 p.11–12、手寫 p.16–17、12/3 IPM p.1"
+    },
+    {
+      "id": "exam01_q04",
+      "number": 4,
+      "question": "4. 植物線蟲生物防治劑如何研發，其程序為何？",
+      "options": [],
+      "answer": "原卷附答｜尋找具專一性且能適應當地的拮抗生物 ➔ 初步試驗及溫室評估 ➔ 配方與保存評估 ➔ 田間試驗。",
+      "key_trigger": "四階段評估",
+      "explanation": "原卷由形態、生理、生態及拮抗機制，逐步延伸到環境適應性、製劑與田間效果。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam01_q05",
+      "number": 5,
+      "question": "5. 有機質線蟲生物防治施用後對植物線蟲有何影響？",
+      "options": [],
+      "answer": "原卷附答｜分解產物直接殺蟲、增加天敵數量、改變線蟲與寄主關係、產生氨氣、產生熱度。",
+      "key_trigger": "有機質分解",
+      "explanation": "區分分解產物的直接影響，以及天敵和寄主關係的間接影響。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c04",
+      "linked_page_ref": "講義 p.12、手寫 p.17、12/3 IPM p.1–2"
+    },
+    {
+      "id": "exam01_q06",
+      "number": 6,
+      "question": "6. 評估一種線蟲在特定作物上建立族群與否，有哪三個指標，請以柑桔線蟲在葡萄根系上之寄生為例，說明之。",
+      "options": [],
+      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "族群建立的三項指標",
+      "explanation": "手寫第 14 頁可查 Pf/Pi，但未列本題要求的三項指標及葡萄案例。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c01",
+      "linked_page_ref": "講義 p.8–9、手寫 p.14、11/26 p.1"
+    },
+    {
+      "id": "exam01_q07",
+      "number": 7,
+      "question": "7. 分離線蟲拮抗生物之方法有哪些？各方法之目的為何？",
+      "options": [],
+      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "key_trigger": "拮抗生物的分離",
+      "explanation": "筆記提及生物交互作用，未列各分離方法與目的。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam01_q08",
+      "number": 8,
+      "question": "8. 閣下對本課程有何心得或意見。",
+      "options": [],
+      "answer": "參考解答｜開放題，依個人修課經驗作答。",
+      "key_trigger": "課程回饋",
+      "explanation": "原卷未提供固定答案。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    }
+  ]
+}
