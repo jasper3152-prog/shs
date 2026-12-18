@@ -158,9 +158,9 @@
             [
               "Meloidogyne spp.（根瘤線蟲）",
               "Stomatostylet",
-              "M. incognita、M. javanica、M. arenaria",
+              "M. incognita、M. javanica、M. arenaria、M. hapla、M. enterolobii",
               "Isozyme profile：M. javanica 條帶間距大，作跑膠標尺",
-              "卵內首次蛻皮，J2 孵出；Amphimixis、Automixis、Apomixis"
+              "卵內首蛻、J2 孵出；Amphimixis 雙性、Automixis 減數孤雌、Apomixis 有絲孤雌"
             ],
             [
               "Heterodera spp.（胞囊線蟲）",
@@ -185,7 +185,7 @@
             ],
             [
               "Rotylenchulus spp.（腎形線蟲）",
-              "取食後尾端膨大，陰門偏前",
+              "陰門相較柑橘線蟲較靠前（仍在體後段、雙卵巢）；mature female 呈腎形",
               "R. reniformis、R. parvus",
               "—",
               "7–9 日產 40–100 卵，部分族群無雄蟲"
@@ -200,8 +200,8 @@
             [
               "Pratylenchus spp.（根腐線蟲）",
               "lip annules、tail terminus、後部子宮、側線",
-              "約 89 種，P. brachyurus、P. vulnus",
-              "ITS、28S rDNA D2–D3、18S 對照",
+              "約 89 種，P. brachyurus、P. vulnus、P. coffeae",
+              "ITS PCR-RFLP、28S D2–D3（D3 資料庫最多）、18S 擴增確認對照",
               "—"
             ],
             [
@@ -250,7 +250,7 @@
               "Xiphinema spp.（劍線蟲）",
               "X. index 約 3 mm、長齒針、短尾有尾突",
               "X. index、X. americanum",
-              "ITS1 變異大、D3 較小，正負對照防偽陽／偽陰",
+              "ITS1 變異大，可分辨近緣種；D3 變異較小；正負對照",
               "X. americanum：共生菌影響卵巢，兩性轉孤雌生殖"
             ],
             [
@@ -320,7 +320,7 @@
             ],
             [
               "Mermithidae sp.",
-              "—",
+              "無直腸",
               "—",
               "—",
               "食物多時雌蟲比例較高"
@@ -341,8 +341,8 @@
               "Meloidogyne spp.（根瘤線蟲）",
               "地下固著內寄生，J2 自延長部沿皮層侵入",
               "每雌 5–12 個 Giant cells，細胞增生與肥大；洋桔梗矮化、小花",
-              "無寄主靠卵塊，耐饑約 30 天；M. incognita 活動門檻 18°C",
-              "Mi-1.2 抗病、Mi-1.1 無功能；Mi 不抗 M. hapla、M. enterolobii；Ralstonia solanacearum、Cotton：Fusarium、Verticillium"
+              "無寄主靠卵塊存活；J2 幼蟲耐饑約 30 天；M. incognita 活動門檻 18°C",
+              "Mi 不抗 M. hapla、M. enterolobii；兼抗 Macrosiphum euphorbiae；高溫可失效（Heat stability）"
             ],
             [
               "Heterodera spp.（胞囊線蟲）",
@@ -356,7 +356,7 @@
               "地下固著內寄生，延長部",
               "Syncytium，馬鈴薯",
               "G. rostochiensis 卵／胞囊 Diapause，host factors 促孵化",
-              "Gro1 抗 G. rostochiensis；H1 英國 40 年，留意 G. pallida"
+              "gene-for-gene；Gro1 抗 G. rostochiensis；H1 對 G. pallida 有失效風險"
             ],
             [
               "Nacobbus aberrans（假根瘤線蟲）",
@@ -368,7 +368,7 @@
             [
               "Rotylenchulus spp.（腎形線蟲）",
               "地下固著半內寄生，年輕雌蟲侵入",
-              "僅年輕雌蟲取食，nurse cell／syncytium",
+              "土中 J2、侵入前幼雌不取食；幼雌定著後形成 nurse cell／syncytium",
               "gelatinous matrix 保護卵",
               "—"
             ],
@@ -382,9 +382,9 @@
             [
               "Pratylenchus spp.（根腐線蟲）",
               "多地下遷移內寄生，延長部",
-              "破壞細胞、根黑腐，部分寄主無典型病斑；P. brachyurus 對應 peanuts",
+              "破壞細胞、根黑腐，部分寄主無典型病斑",
               "—",
-              "易繼發感染"
+              "花生對 P. brachyurus 具抗病品種；易繼發感染"
             ],
             [
               "Radopholus similis（穿孔線蟲）",
@@ -491,7 +491,7 @@
               "fly 體內",
               "真菌",
               "—",
-              "Fergusonina，Intraorganismal"
+              "Fergusonina（造癭蠅）互利，Intraorganismal"
             ],
             [
               "Steinernema sp.",
@@ -502,7 +502,7 @@
             ],
             [
               "Mermithidae sp.",
-              "—",
+              "蟲生性",
               "—",
               "—",
               "—"
@@ -513,22 +513,16 @@
       "mnemonics": [
         "巨細胞看根瘤，合胞體看胞囊。",
         "假根瘤先遷移再固著，別只看成蟲。",
-        "劍、針傳 Nepovirus，殘根兩屬傳 Tobravirus。"
+        "線蟲球看蟲齡：D. dipsaci（L4）與 A. tritici（J2）。"
       ],
       "exam_notes": [
-        "期中依四份原卷判讀。114 年 C2 涵蓋新十大，C3 對應 Anguina tritici，109 年 B4 家禽黑頭病對應 Heterakis gallinarum。手寫轉錄未見明確期中分界。",
-        "期末包含題幹及原卷附答。Q 為考卷專區題號，另撰參考解答不計。",
+        "期中依四份原卷推定，109 年 B4 家禽黑頭病對應 Heterakis gallinarum。",
+        "期末含原題、原卷附答，Q 為網站題號，另撰參考解答不計。",
         "88 年 Q2「南方根腐」與附答 P. coffeae 對應根腐列。90 年 Q1 掃描附答另舉柑桔線蟲。",
-        "松材交接刺以 10/22 講義 J 型為準（手寫第 9 頁記 T 型），對照 102 年 Q8。",
-        "105 年 Q1 附答另列 Tylenchus、Tylenchorhynchus、Belonolaimus、Paratylenchus、Hemicycliophra、Hirschmanniella（原拼）。Q2 附答另見 Radopholus citrophilus，Q8 附答另列 Paralongidorus。僅作索引。",
         "110 年 Q4 指稻莖線蟲。筆記未提供 deep water rice 與 upland rice 的定義。",
-        "114 年 Q3 問酶類。筆記僅以 M. javanica 作跑膠標尺，常用酶類與 NCBI 全稱待核對。",
+        "114-Q3：筆記未列酶類，M. javanica 是跑膠標尺。學界常用參考為 EST、MDH。",
         "114 年 Q5 只問 root-lesion。根腐與穿孔兩屬見手寫第 8 頁和參考解答，不計原題具名。",
-        "114 年 Q6 的 sheep stagger 是選項。手寫第 11 頁對應 A. agrostis，不列為題幹具名。",
-        "勘誤：手抄將 Mi-1.2 與 Mi-1.1 功能記反。H1 原寫 Hi，Rotylenchulus 原誤拼 Rotylenchus。",
-        "傳毒勘誤：Longidorus 歸 Nepovirus。原記 Tobavirus 應為 Tobravirus，僅 Trichodorus、Paratrichodorus 傳播。",
-        "穿孔雌蟲未受精 50 日後，10/22 講義記孤雌生殖，手寫第 8 頁記雌雄同體，機制待核對。",
-        "Ectomycorrhizae（原誤寫 Entomycorrhizae）。"
+        "114 年 Q6 的 sheep stagger 是選項。手寫第 11 頁對應 A. agrostis，不列為題幹具名。"
       ],
       "groups": [
         {
@@ -582,7 +576,23 @@
         "Bursaphelenchus xylophilus（松材線蟲）": "（新#6）",
         "Xiphinema spp.（劍線蟲）": "（新#8／舊#7）",
         "Helicotylenchus spp.（螺旋線蟲）": "（舊#10）"
-      }
+      },
+      "taiwan": [
+        "Meloidogyne spp.（根瘤線蟲）",
+        "Pratylenchus spp.（根腐線蟲）",
+        "Aphelenchoides spp.（葉芽線蟲）",
+        "Bursaphelenchus xylophilus（松材線蟲）",
+        "Rhadinaphelenchus sp.（椰子紅輪線蟲）"
+      ],
+      "stylets": "三種口針總覽：Stomatostylet（中空＋基部球）／Odontostylet（可動長齒針＋導環與基部鍔）／Onchiostyle（彎曲實心牙針）",
+      "corrections": [
+        "Mi-1.2 抗病，Mi-1.1 無抗病功能（原手抄顛倒）。",
+        "Longidorus 傳 Nepovirus（課堂另記 Longidorus → PNRSV，供核對老師答案）。",
+        "Tobravirus 僅由 Trichodorus／Paratrichodorus 傳播（原拼 Tobavirus）。",
+        "H1（原寫 Hi）、Rotylenchulus（原拼 Rotylenchus）、Ectomycorrhizae（原拼 Entomycorrhizae）。",
+        "松材交接刺以 10/22 講義 J 型為準（手寫第 9 頁記 T 型），對照 102 年 Q8。",
+        "穿孔雌蟲未受精 50 日後，10/22 講義記孤雌生殖，手寫第 8 頁記雌雄同體，機制待核對。"
+      ]
     },
     {
       "id": "essence_01",
@@ -641,6 +651,12 @@
               "Phytophthora citrophthora",
               "Citrus root rot"
             ]
+          ],
+          "headers": [
+            "病原類群",
+            "線蟲",
+            "交互作用對象",
+            "病害與寄主"
           ]
         },
         {
@@ -649,7 +665,7 @@
             [
               "Nepovirus",
               "Xiphinema",
-              "Grapevine fanleaf、TRSV",
+              "Grapevine fanleaf、CLRV、TRSV",
               "odontophore、食道區"
             ],
             [
@@ -662,8 +678,14 @@
               "Tobravirus",
               "Trichodorus、Paratrichodorus",
               "PEBV、TRV",
-              "onchiostyle、食道區"
+              "食道／咽喉內襯（onchiostyle 後方）"
             ]
+          ],
+          "headers": [
+            "病毒屬",
+            "傳毒線蟲",
+            "代表病毒",
+            "保留位置"
           ]
         }
       ],
@@ -730,6 +752,12 @@
               "探針染色",
               "食道腺體"
             ]
+          ],
+          "headers": [
+            "類別",
+            "鑑定技術",
+            "判讀依據",
+            "適用情境"
           ]
         },
         {
@@ -759,6 +787,12 @@
               "高變異",
               "Xiphinema 看 ITS1"
             ]
+          ],
+          "headers": [
+            "基因區域",
+            "標記",
+            "特性",
+            "鑑定用途"
           ]
         }
       ],
@@ -804,8 +838,72 @@
             [
               "寄主狀態",
               "Intolerant",
-              "增殖可能受限",
-              "產量劇降"
+              "活體寄生者失去取食來源",
+              "寄主重損，雙方發育受抑"
+            ]
+          ],
+          "headers": [
+            "分類",
+            "寄主狀態",
+            "線蟲增殖",
+            "產量反應"
+          ]
+        },
+        {
+          "title": "族群與產量讀圖",
+          "headers": [
+            "模型",
+            "橫軸",
+            "縱軸",
+            "判讀"
+          ],
+          "rows": [
+            [
+              "Pf/Pi（Pi > 0）",
+              "log Pi（初始族群）",
+              "log Pf（最終族群）",
+              "比值 > 1 增殖、＝ 1 持平、< 1 下降"
+            ],
+            [
+              "Seinhorst function",
+              "log Pi（初始密度）",
+              "相對產量（%）",
+              "降幅由緩至陡，斜率絕對值 RT < RI < ST < SI"
+            ]
+          ]
+        },
+        {
+          "title": "抗性與耐性組合",
+          "headers": [
+            "代號",
+            "抗感性",
+            "耐受性",
+            "降幅排序"
+          ],
+          "rows": [
+            [
+              "RT",
+              "Resistant",
+              "Tolerant",
+              "1"
+            ],
+            [
+              "RI",
+              "Resistant",
+              "Intolerant",
+              "2"
+            ],
+            [
+              "ST",
+              "Susceptible",
+              "Tolerant",
+              "3"
+            ],
+            [
+              "SI",
+              "Susceptible",
+              "Intolerant",
+              "4"
             ]
           ]
         },
@@ -830,6 +928,12 @@
               "45 yr",
               "M. hapla 原在抗性譜外"
             ]
+          ],
+          "headers": [
+            "作物",
+            "抗性來源",
+            "使用紀錄",
+            "耐久性風險"
           ]
         },
         {
@@ -861,9 +965,9 @@
             ],
             [
               "Cover crops",
-              "覆蓋、翻入土壤",
-              "增加肥力",
-              "常用豆科"
+              "通常為 non-host",
+              "翻入土壤增肥",
+              "增加拮抗菌"
             ],
             [
               "Antagonistic crops",
@@ -871,6 +975,12 @@
               "拮抗作用",
               "菊科"
             ]
+          ],
+          "headers": [
+            "耕作方式",
+            "操作要點",
+            "主要作用",
+            "判別重點"
           ]
         },
         {
@@ -892,13 +1002,54 @@
               "Post-harvest",
               "root destruction",
               "Degree day",
-              "卵到產卵的累積熱量"
+              "∑(日均溫 - 基礎生長溫度)，累積至卵到產卵所需熱量"
+            ]
+          ],
+          "headers": [
+            "時期",
+            "管理措施",
+            "關鍵對象",
+            "判斷依據"
+          ]
+        },
+        {
+          "title": "物理、化學與生物燻蒸",
+          "headers": [
+            "類型",
+            "代表方法或材料",
+            "作用重點",
+            "限制或辨別"
+          ],
+          "rows": [
+            [
+              "物理防治",
+              "熱水、乾熱、蒸氣、太陽能",
+              "高溫處理",
+              "另有低溫、淹水、游離輻射、調光"
+            ],
+            [
+              "化學：燻蒸劑",
+              "1,3-D、dazomet",
+              "氣體在土壤中擴散",
+              "植前處理"
+            ],
+            [
+              "化學：非燻蒸劑",
+              "有機磷、氨基甲酸鹽",
+              "抑制膽鹼酯酶 → 抽筋、無法取食而餓死",
+              "課堂所列類型針對活動期，對卵無效"
+            ],
+            [
+              "生物燻蒸",
+              "十字花科",
+              "硫代葡萄糖苷分解 → ITCs",
+              "植物材料釋出揮發物"
             ]
           ]
         }
       ],
       "mnemonics": [
-        "Pf/Pi 看增殖，Seinhorst 看產量降幅，RT < RI < ST < SI。",
+        "抗性看族群，耐性看產量；經濟門檻還要比較損失與防治成本。",
         "H1 記物種，Nemaguard 記雜草，Mi 記抗性譜。",
         "Trap 看移除時點，Cover 看覆蓋增肥，Antagonistic 看抑制物質。"
       ]

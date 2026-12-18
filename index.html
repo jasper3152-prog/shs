@@ -3073,11 +3073,18 @@
       });
       if (!onlyFinal) groups.push({title:"附表｜模式、動物與蟲生對照（6 類）", rows:table.appendix});
       return <>
+        {item.corrections?.length > 0 && (
+          <section className="border border-stone-200 dark:border-zinc-700 rounded-md p-3 text-sm leading-relaxed">
+            <h3 className="font-semibold">必看勘誤與陷阱</h3>
+            <ul className="list-disc pl-5">{item.corrections.map(note => <li key={note}>{note}</li>)}</ul>
+          </section>
+        )}
         <div className="nem-controls">
           {item.tables.map((t,i) => <button type="button" key={t.title} aria-pressed={i===view} onClick={()=>setView(i)}>{t.title}</button>)}
           <button type="button" aria-pressed={onlyFinal} onClick={()=>setOnlyFinal(!onlyFinal)}>僅看期末考題範圍</button>
         </div>
         <p className="text-sm">圖例：名稱右上角 * ＝期中考範圍｜〔期末〕＝期末考卷實際出題｜新#／舊#＝2013／1987 十大線蟲排名</p>
+        {view === 0 && item.stylets && <p className="text-sm leading-relaxed">{item.stylets}</p>}
         <div className="nem-scroll" key={view} tabIndex={0} role="region" aria-label={table.title}>
           <table aria-label={table.title}>
             <thead><tr>{table.headers.map(h=><th key={h} scope="col">{h}</th>)}</tr></thead>
@@ -3091,6 +3098,7 @@
                     <th scope="row">{name}{item.midterm.includes(name) && <sup>*</sup>}
                       {refs && <small><b>〔期末〕</b></small>}
                       <small>{item.ranks[name]}</small>
+                      {item.taiwan?.includes(name) && <small className="block">臺灣五大重要線蟲</small>}
                       {refs && Object.entries(refs).map(([kind,ids])=>
                         <small className="block" key={kind}>{kind} {ids.map(id=>id.replace("-", " 年 Q")).join("、")}</small>)}
                     </th>
@@ -3102,7 +3110,7 @@
           </table>
         </div>
         <details className="text-sm leading-relaxed">
-          <summary className="cursor-pointer">範圍依據、題號與手抄勘誤</summary>
+          <summary className="cursor-pointer">題號附註</summary>
           <ul className="list-disc pl-5">{item.exam_notes.map(note=><li key={note}>{note}</li>)}</ul>
         </details>
       </>;
@@ -3300,7 +3308,7 @@
                       {item.groups && item.exam_refs ? <NematodeTables item={item} /> : item.tables?.map((table) => (
                         <div key={table.title || item.id}>
                           {table.title && <h3 className="text-sm font-semibold mb-2">{table.title}</h3>}
-                          <ComparisonTable table={{ headers: reviewData.headers, rows: table.rows }}
+                          <ComparisonTable table={{ headers: table.headers ?? reviewData.headers, rows: table.rows }}
                             scrollLabel={table.title || item.title} />
                         </div>
                       ))}
