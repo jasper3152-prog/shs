@@ -113,13 +113,14 @@
     .nem-scroll { overflow: auto; max-height: 65vh; border: 1px solid #8885; border-radius: .6rem; }
     .nem-scroll table { width: 100%; min-width: 1040px; border-collapse: separate; border-spacing: 0; table-layout: fixed; font-size: 14px; line-height: 1.65; }
     .nem-scroll :is(th,td) { padding: 10px 12px; text-align: left; vertical-align: top; overflow-wrap: anywhere; border-bottom: 1px solid #8883; }
-    .nem-scroll thead th { position: sticky; top: 0; background: #16574f; color: white; z-index: 1; }
-    .nem-scroll tbody tr:nth-child(even) { background: #66998b14; }
-    .nem-scroll small { display: block; font-weight: 400; }
-    .nem-scroll mark { display: inline-block; margin-top: .35rem; padding: 1px 6px; border-radius: .4rem; font-size: 12px; background: #ffedd5; color: #9a3412; }
+    .nem-scroll thead th { position: sticky; top: 0; z-index: 1; }
+    .nem-scroll thead th, .nem-group { background: #eee; font-weight: bold; }
+    .dark .nem-scroll thead th, .dark .nem-group { background: #333; }
+    .nem-scroll small { font-weight: normal; }
+    .nem-scroll sup { font-size: .8em; }
     .nem-controls { display: flex; flex-wrap: wrap; gap: .5rem; }
     .nem-controls button { border: 1px solid #8886; padding: .45rem .7rem; border-radius: .5rem; font-size: 14px; }
-    .nem-controls button[aria-pressed=true] { background: #16574f; color: white; }
+    .nem-controls button[aria-pressed=true] { font-weight: bold; text-decoration: underline; border-color: currentColor; }
   </style>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"></script>
@@ -1514,7 +1515,7 @@
                       <span
                         className={`shrink-0 mt-0.5 px-1.5 py-0.5 rounded text-[10px] font-mono border ${
                           item.type === "summary"
-                            ? "border-amber-300/70 dark:border-amber-700/60 text-amber-700 dark:text-amber-300"
+                            ? grouped ? "border-current font-bold" : "border-amber-300/70 dark:border-amber-700/60 text-amber-700 dark:text-amber-300"
                             : "border-stone-200 dark:border-zinc-700 text-stone-500 dark:text-zinc-400"
                         }`}
                       >
@@ -3071,56 +3072,47 @@
       const [view, setView] = useState(0);
       const [onlyFinal, setOnlyFinal] = useState(false);
       const table = item.tables[view];
-      const rows = table.rows.filter(([name]) => !onlyFinal || item.exam_refs[name]);
-      const renderTable = (list, label) => (
-        <div className="nem-scroll" key={label} tabIndex={0} role="region" aria-label={label}>
-          <table aria-label={label}>
-            <thead><tr>{table.headers.map(h => <th scope="col" key={h}>{h}</th>)}</tr></thead>
-            <tbody>
-              {list.map(([name, ...cells]) => (
-                <tr key={name}>
-                  <th scope="row">{name}
-                    {item.exam_refs[name] && <>
-                      <br /><mark>🎯 期末常考</mark>
-                      {Object.entries(item.exam_refs[name]).map(([kind, refs]) => (
-                        <small key={kind}>
-                          <b>{kind}</b> {refs.map(ref => ref.replace("-", " 年 Q")).join("、")}
-                        </small>
-                      ))}
-                    </>}
-                  </th>
-                  {cells.map((value, i) => <td key={table.headers[i + 1]}>{value}</td>)}
-                </tr>
-              ))}
-            </tbody>
+      let offset = 0;
+      const groups = item.groups.map(({title, count}, i) => {
+        const rows = table.rows.slice(offset, offset + count);
+        offset += count;
+        return {title: "群組 " + (i+1) + "｜" + title, rows};
+      });
+      if (!onlyFinal) groups.push({title:"附表｜模式、動物與蟲生對照（6 類）", rows:table.appendix});
+      return <>
+        <div className="nem-controls">
+          {item.tables.map((t,i) => <button type="button" key={t.title} aria-pressed={i===view} onClick={()=>setView(i)}>{t.title}</button>)}
+          <button type="button" aria-pressed={onlyFinal} onClick={()=>setOnlyFinal(!onlyFinal)}>僅看期末考題範圍</button>
+        </div>
+        <p className="text-sm">圖例：名稱右上角 * ＝期中考範圍｜〔期末〕＝期末考卷實際出題｜新#／舊#＝2013／1987 十大線蟲排名</p>
+        <div className="nem-scroll" key={view} tabIndex={0} role="region" aria-label={table.title}>
+          <table aria-label={table.title}>
+            <thead><tr>{table.headers.map(h=><th key={h} scope="col">{h}</th>)}</tr></thead>
+            {groups.map(group=>{
+              const rows = group.rows.filter(([name])=>!onlyFinal || item.exam_refs[name]);
+              return rows.length ? <tbody key={group.title}>
+                <tr><th className="nem-group" scope="rowgroup" colSpan={5}>{group.title}</th></tr>
+                {rows.map(([name,...cells])=>{
+                  const refs = item.exam_refs[name];
+                  return <tr key={name}>
+                    <th scope="row">{name}{item.midterm.includes(name) && <sup>*</sup>}
+                      {refs && <small><b>〔期末〕</b></small>}
+                      <small>{item.ranks[name]}</small>
+                      {refs && Object.entries(refs).map(([kind,ids])=>
+                        <small className="block" key={kind}>{kind} {ids.map(id=>id.replace("-", " 年 Q")).join("、")}</small>)}
+                    </th>
+                    {cells.map((value,i)=><td key={table.headers[i+1]}>{value}</td>)}
+                  </tr>;
+                })}
+              </tbody> : null;
+            })}
           </table>
         </div>
-      );
-      return (
-        <>
-          <div className="nem-controls">
-            {item.tables.map((t, i) => (
-              <button key={t.title} type="button" aria-pressed={view === i} onClick={() => setView(i)}>{t.title}</button>
-            ))}
-            <button type="button" aria-pressed={onlyFinal} onClick={() => setOnlyFinal(v => !v)}>🎯 只看期末常考</button>
-          </div>
-          <p className="text-sm leading-relaxed">
-            <strong aria-live="polite">植寄 {rows.length}／{table.rows.length} 類</strong> · 排名採 2013 新十大代表種，「舊」為 1987 舊榜。筆記未記載處以 — 表示。<br />
-            原題或原卷附答曾具名即標記，Q 對應考卷專區題號。選項暗示、參考解答和詳解不計入。
-          </p>
-          <details className="text-sm leading-relaxed">
-            <summary className="cursor-pointer font-semibold">題號核對、附答補充與手抄勘誤</summary>
-            <ul className="list-disc pl-5 space-y-2 mt-2">
-              {item.exam_notes.map(note => <li key={note}>{note}</li>)}
-            </ul>
-          </details>
-          {renderTable(rows, table.title)}
-          {!onlyFinal && <>
-            <h3 className="font-semibold">附表 · 模式、動物與蟲生對照線蟲</h3>
-            {renderTable(table.appendix, table.title + '附表')}
-          </>}
-        </>
-      );
+        <details className="text-sm leading-relaxed">
+          <summary className="cursor-pointer">範圍依據、題號與手抄勘誤</summary>
+          <ul className="list-disc pl-5">{item.exam_notes.map(note=><li key={note}>{note}</li>)}</ul>
+        </details>
+      </>;
     }
 
     function ReviewTab({
@@ -3137,6 +3129,7 @@
 
       const [lightboxImg, setLightboxImg] = useState(null);
       const items = reviewData?.items || [];
+      const grouped = items.some(item => item.groups && item.exam_refs);
       const activeMeta = reviews.find((r) => r.id === selectedReviewId) || reviews[0];
 
       const scrollToReviewItem = (id) => {
@@ -3156,7 +3149,7 @@
           <aside className="lg:col-span-4 xl:col-span-3 lg:sticky lg:top-28 space-y-4">
             <div className="border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] p-3">
               <div className="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-zinc-400 px-2 mb-2 flex items-center gap-1.5">
-                <Icon name="Flame" className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
+                {!grouped && <Icon name="Flame" className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />}
                 考前複習模組 ({reviews.length})
               </div>
               <div className="space-y-1.5">
@@ -3199,7 +3192,7 @@
                       <span
                         className={`shrink-0 mt-0.5 px-1.5 py-0.5 rounded text-[10px] font-mono border ${
                           item.type === "summary"
-                            ? "border-amber-300/70 dark:border-amber-700/60 text-amber-700 dark:text-amber-300"
+                            ? grouped ? "border-current font-bold" : "border-amber-300/70 dark:border-amber-700/60 text-amber-700 dark:text-amber-300"
                             : item.is_anchor
                             ? "border-rose-300/80 dark:border-rose-700/60 text-rose-700 dark:text-rose-300"
                             : "border-stone-200 dark:border-zinc-700 text-stone-500 dark:text-zinc-400"
@@ -3230,9 +3223,9 @@
               <>
                 <div className="border-b border-stone-200 dark:border-zinc-800 pb-4 space-y-1.5">
                   <div className="flex flex-wrap items-center gap-2 text-xs text-stone-500 dark:text-zinc-400">
-                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-amber-100/80 dark:bg-amber-900/40 text-amber-800 dark:text-amber-200 font-semibold">
+                    {grouped ? <span>考前複習專區</span> : <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-amber-100/80 dark:bg-amber-900/40 text-amber-800 dark:text-amber-200 font-semibold">
                       🔥 考前複習專區
-                    </span>
+                    </span>}
                     {reviewData.source_file && <span>來源：{reviewData.source_file}</span>}
                     {reviewData.anchor_pages && (
                       <span className="font-mono">・核心錨點：{reviewData.anchor_pages}</span>
@@ -3309,7 +3302,7 @@
                         <FigureGallery images={item.images} onZoom={setLightboxImg} />
                       )}
 
-                      {item.exam_refs ? <NematodeTables item={item} /> : item.tables?.map((table) => (
+                      {item.groups && item.exam_refs ? <NematodeTables item={item} /> : item.tables?.map((table) => (
                         <div key={table.title || item.id}>
                           {table.title && <h3 className="text-sm font-semibold mb-2">{table.title}</h3>}
                           <ComparisonTable table={{ headers: reviewData.headers, rows: table.rows }}
@@ -3318,7 +3311,7 @@
                       ))}
                       {item.mnemonics && (
                         <div className="text-sm leading-relaxed space-y-1">
-                          <h3 className="font-semibold">⚠️ 同屬秒分口訣</h3>
+                          <h3 className="font-semibold">{item.groups ? "辨別口訣" : "⚠️ 同屬秒分口訣"}</h3>
                           <ul className="list-disc pl-5 space-y-1">
                             {item.mnemonics.map((tip) => <li key={tip}>{tip}</li>)}
                           </ul>
