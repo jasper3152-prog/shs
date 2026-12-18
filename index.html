@@ -1001,33 +1001,30 @@
       </>;
     }
 
-    function Chemistry({data, chapters, select}) {
-      const [only,setOnly] = useState(false);
-      const items = data?.items || [];
-      const shown = items.filter(q => !only || q.is_important || q.type === "summary");
-      return <section className="max-w-4xl mx-auto space-y-5">
-        <div className="flex gap-2 flex-wrap">
-          {chapters.map(c => <button key={c.id} onClick={() => select(c.id)}
-            aria-pressed={data?.id===c.id} className={"rounded-lg border px-3 py-2 "+(data?.id===c.id?"bg-teal-800 text-white":"")}>{c.title}</button>)}
+    function useReadingItems(data) {
+      const [only, setOnly] = useState(false);
+      const all = data?.items || [];
+      const enabled = all.some(item => typeof item.is_important === "boolean");
+      const items = enabled && only ? all.filter(item => item.is_important || item.type === "summary") : all;
+      const filter = enabled && (
+        <button type="button" className="text-sm rounded-md border border-stone-300 dark:border-zinc-700 px-3 py-1.5"
+          aria-pressed={only} onClick={() => setOnly(!only)}>
+          {only ? "全部顯示" : "只看重要題目"} · {items.filter(item => item.type !== "summary").length} 題
+        </button>
+      );
+      return { items, filter };
+    }
+
+    function QuestionIntro({ item }) {
+      return <>
+        {item.importance_reason && <p className="text-sm text-orange-800 dark:text-orange-300">{item.importance_reason}</p>}
+        <ChemQuestion text={item.question}/>
+        {item.meaning && <p className="text-sm">{item.meaning}</p>}
+        <div className="reading-summary border border-stone-200 dark:border-zinc-800 rounded-md bg-[#FBFBF9] dark:bg-[#1C1C1C] px-3.5 py-2.5 text-sm">
+          <strong>觀念解析</strong>
+          <ChemMath text={item.concept_explanation}/>
         </div>
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <h1 className="font-bold text-xl">{data?.title || "載入中…"}</h1>
-          <button aria-pressed={only} className="rounded-full bg-orange-100 text-orange-900 px-4 py-2" onClick={()=>setOnly(!only)}>
-            {only?"全部顯示":"只看重要題目"} · {shown.filter(q=>q.type!=="summary").length} 題
-          </button>
-        </div>
-        {shown.map(q=><article key={q.id} className="space-y-4 rounded-xl border border-stone-300 dark:border-zinc-700 p-5 bg-white dark:bg-zinc-900">
-          <h2 className="font-bold text-lg">{q.title} {q.is_important && <span className="inline-block rounded bg-orange-700 text-white text-sm px-2 py-1">⭐ 重要</span>}</h2>
-          {q.importance_reason && <p className="text-sm text-orange-800 dark:text-orange-300">{q.importance_reason}</p>}
-          {q.question && <ChemQuestion text={q.question}/>}
-          {q.meaning && <p>{q.meaning}</p>}
-          {q.images?.map(im=><img key={im.src} src={im.src} alt={im.caption} className="max-h-80 max-w-full" />)}
-          {q.concept_explanation && <div className="rounded-lg p-4 bg-teal-50 text-teal-950"><strong>觀念解析</strong><ChemMath text={q.concept_explanation}/></div>}
-          {q.logic_chain?.map((line,i)=><div key={i} className="border-l-2 border-teal-600 pl-3"><ChemMath text={line}/></div>)}
-          {q.comparison_table && <ComparisonTable table={q.comparison_table}/>}
-          {q.exam_trap && <p className="rounded bg-amber-100 text-amber-950 p-3">⚠️ {q.exam_trap}</p>}
-        </article>)}
-      </section>;
+      </>;
     }
 
     function App() {
@@ -1335,16 +1332,13 @@
 
             {/* 功能分頁列 */}
             <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center gap-1 overflow-x-auto border-t border-stone-100 dark:border-zinc-800/80">
-              {(currentSubjectId === "普化" ? [
-                { id: "lecture", label: "名師精讀區", icon: "BookText" },
-                { id: "review", label: "🔥 考前複習專區", icon: "Flame" },
-              ] : [
+              {[
                 { id: "lecture", label: "講義精讀與小總結", icon: "BookText" },
                 { id: "graph", label: "互動概念連線圖譜", icon: "Network" },
                 { id: "exam", label: "考卷與標準答案釋出", icon: "ClipboardCheck" },
                 { id: "matrix", label: "全範圍結構總拆解", icon: "Table2" },
                 { id: "review", label: meta?.review?.some(r => r.id === "essence") ? "精華區總結" : "🔥 考前複習專區", icon: "Flame" },
-              ]).map((tab) => {
+              ].filter(tab => currentSubjectId !== "普化" || ["lecture", "review"].includes(tab.id)).map((tab) => {
                 const active = activeTab === tab.id;
                 return (
                   <button
@@ -1366,16 +1360,13 @@
 
           {/* 主內容區 */}
           <main className={`flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 ${
-            (activeTab === "lecture" && currentSubjectId === "生化") ||
+            (activeTab === "lecture" && ["生化", "普化"].includes(currentSubjectId)) ||
             (activeTab === "review" && selectedReviewId !== "essence") ? "study-reading" : ""
           }`}>
             {loadingMeta || !meta ? (
               <div className="py-20 text-center text-sm text-stone-400 dark:text-zinc-500">
                 正在載入科目資料...
               </div>
-            ) : currentSubjectId === "普化" ? (
-              <Chemistry key={activeTab} data={activeTab === "review" ? currentReviewData : currentChapterData}
-                chapters={activeTab === "lecture" ? meta.chapters : []} select={setSelectedChapterId} />
             ) : (
               <>
                 {activeTab === "lecture" && (
@@ -1460,7 +1451,7 @@
       }
 
       const [lightboxImg, setLightboxImg] = useState(null);
-      const items = chapterData?.items || [];
+      const { items, filter } = useReadingItems(chapterData);
 
       const scrollToItem = (id) => {
         const el = document.getElementById(`item-${id}`);
@@ -1543,10 +1534,11 @@
                     {chapterData.page_range && <span>・頁碼範圍：{chapterData.page_range}</span>}
                   </div>
                   <h1 className="text-xl sm:text-2xl font-bold tracking-tight">
-                    {chapterData.chapter_title}
+                    {chapterData.chapter_title || chapterData.title}
                   </h1>
                 </div>
 
+                {filter}
                 {items.map((item) => {
                   const isHighlighted = highlightItemId === item.id;
                   if (item.type === "summary") {
@@ -1617,17 +1609,18 @@
                               #{item.id}
                             </span>
                           </div>
-                          <h2 className="text-lg font-bold leading-snug"><InlineMarkdown text={item.title} /></h2>
+                          <h2 className="text-lg font-bold leading-snug"><InlineMarkdown text={item.title} />{item.is_important && <span className="ml-2 inline-block rounded bg-orange-700 text-white text-xs px-2 py-1">⭐ 重要</span>}</h2>
                         </div>
 
-                        <button
+                        {meta._subjectId !== "普化" && <button
                           onClick={() => onJumpToGraph(item.id, selectedChapterId)}
                           className="shrink-0 inline-flex items-center gap-1 text-xs font-medium px-2.5 py-1.5 rounded-md border border-stone-200 dark:border-zinc-700 hover:bg-stone-100 dark:hover:bg-zinc-800 text-stone-600 dark:text-zinc-300 transition-colors"
                         >
                           <span>查看此概念連線圖 ↗</span>
-                        </button>
+                        </button>}
                       </div>
 
+                      {item.question && item.concept_explanation && <QuestionIntro item={item} />}
                       {/* 一句話白話破題 */}
                       {item.intuition && (
                         <div className="reading-summary border border-stone-200/80 dark:border-zinc-800 rounded-md bg-[#FBFBF9] dark:bg-[#1C1C1C] px-3.5 py-2.5">
@@ -1646,7 +1639,7 @@
                         <div>
                           <div className="text-xs font-semibold text-stone-500 dark:text-zinc-400 mb-2 flex items-center gap-1.5">
                             <Icon name="GitCommitHorizontal" className="w-3.5 h-3.5" />
-                            完整因果邏輯鏈
+                            {item.question ? "解題步驟" : "完整因果邏輯鏈"}
                           </div>
                           <ol className="reading-list space-y-1.5 pl-1">
                             {logicSteps.map((step, sIdx) => (
@@ -3128,7 +3121,7 @@
       }
 
       const [lightboxImg, setLightboxImg] = useState(null);
-      const items = reviewData?.items || [];
+      const { items, filter } = useReadingItems(reviewData);
       const grouped = items.some(item => item.groups && item.exam_refs);
       const activeMeta = reviews.find((r) => r.id === selectedReviewId) || reviews[0];
 
@@ -3241,6 +3234,7 @@
                   )}
                 </div>
 
+                {filter}
                 {items.map((item) => {
                   const bullets = Array.isArray(item.bullets)
                     ? item.bullets
@@ -3286,9 +3280,10 @@
                             </span>
                           )}
                         </div>
-                        <h2 className="text-lg font-bold leading-snug"><InlineMarkdown text={item.title} /></h2>
+                        <h2 className="text-lg font-bold leading-snug"><InlineMarkdown text={item.title} />{item.is_important && <span className="ml-2 inline-block rounded bg-orange-700 text-white text-xs px-2 py-1">⭐ 重要</span>}</h2>
                       </div>
 
+                      {item.question && item.concept_explanation && <QuestionIntro item={item} />}
                       {(item.intuition || item.takeaway) && (
                         <div className="reading-summary border border-stone-200/80 dark:border-zinc-800 rounded-md bg-[#FBFBF9] dark:bg-[#1C1C1C] px-3.5 py-2.5 text-sm font-medium text-stone-800 dark:text-zinc-100 leading-relaxed">
                           <span className="text-xs font-semibold text-stone-500 dark:text-zinc-400 mr-2">
