@@ -1,0 +1,340 @@
+{
+  "id": "bac_review_04",
+  "title": "04. 壞死病斑、潰瘍與火傷病",
+  "source_file": "Part 9 Necrotizing bacteria.pdf",
+  "anchor_pages": "p.1–29",
+  "scope_note": "Part 9｜依寄主和病斑位置判讀，再比較試驗證據與致病因子。",
+  "items": [
+    {
+      "id": "bac_review_04_c01",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "番茄與辣椒的細菌性斑點病",
+      "page_ref": "p.1–5、11–13",
+      "intuition": "相似的斑點病徵可能對應不同的黃單胞菌。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r04_p04a.webp",
+          "page": 4,
+          "caption": "葉片壞死斑與果面病斑"
+        },
+        {
+          "src": "assets/images/細菌/review/r04_p05b.webp",
+          "page": 5,
+          "caption": "番茄斑點病的病害循環與種子傳播"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【病徵】**：葉片出現壞死斑 ➔ 嚴重時提早落葉，花與幼果也可能脫落。",
+        "**【預防】**：帶菌種子與飛濺水都是傳播來源 ➔ 優先採健康種苗並減少濺水。"
+      ],
+      "traps": [
+        "「主要」與「僅列」是講義中的紀錄差異，不代表絕對寄主限制。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "病原",
+          "講義所列寄主",
+          "共同入口"
+        ],
+        "rows": [
+          [
+            "*X. euvesicatoria* pv. *euvesicatoria*",
+            "番茄、辣椒",
+            "氣孔"
+          ],
+          [
+            "*X. hortorum* pv. *gardneri*",
+            "番茄、辣椒",
+            "氣孔"
+          ],
+          [
+            "*X. vesicatoria*",
+            "以番茄為主",
+            "氣孔"
+          ],
+          [
+            "*X. euvesicatoria* pv. *perforans*",
+            "講義僅列番茄",
+            "氣孔"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_04_c02",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "芒果黑斑與柑橘潰瘍",
+      "page_ref": "p.6–8",
+      "intuition": "辨認隆起病斑時，要先區分寄主與發病器官。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r04_p06a.webp",
+          "page": 6,
+          "caption": "芒果果實與葉片的暗色病斑"
+        },
+        {
+          "src": "assets/images/細菌/review/r04_p07b.webp",
+          "page": 7,
+          "caption": "柑橘不同器官上的隆起病斑"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【發展】**：初期水浸狀 ➔ 後期病斑顏色加深，柑橘病斑可呈木栓化。",
+        "**【預防】**：風雨造成傷口且能帶動病菌 ➔ 減少枝葉受傷並清除病組織。"
+      ],
+      "traps": [
+        "菌落黏稠與黃色是兩種性狀，xanthan gum 和 xanthomonadin 不可互換。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "病原",
+          "主要寄主",
+          "侵入線索",
+          "鑑別重點"
+        ],
+        "rows": [
+          [
+            "*X. citri* pv. *mangiferaeindicae*",
+            "芒果",
+            "傷口、果實亦可直接受侵",
+            "黑斑、不產黃色素"
+          ],
+          [
+            "*X. citri* subsp. *citri*",
+            "柑橘",
+            "自然開口、傷口",
+            "葉斑有黃暈、莖斑無黃暈"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_04_c03",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "水稻白葉枯與細菌性條斑",
+      "page_ref": "p.9–13",
+      "intuition": "先看斑紋沿葉緣伸展或受限於葉脈之間。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r04_p09b.webp",
+          "page": 9,
+          "caption": "白葉枯病斑在葉片上的延伸方向"
+        },
+        {
+          "src": "assets/images/細菌/review/r04_p10a.webp",
+          "page": 10,
+          "caption": "細菌性條斑受限於葉脈間的外觀"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【存活】**：雜草根際可保留白葉枯病菌 ➔ 田間管理要一併留意替代寄主。",
+        "**【判讀】**：田間病斑縮小鑑別範圍 ➔ 表型與分子證據相互核對病原身分。"
+      ],
+      "traps": [
+        "講義未單列 Xoc 入口。種子帶有白葉枯病菌，不代表長出的幼苗一定顯症。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "病原",
+          "入口",
+          "定殖部位",
+          "水稻病徵"
+        ],
+        "rows": [
+          [
+            "*X. oryzae* pv. *oryzae*（Xoo）",
+            "水孔、傷口",
+            "維管束",
+            "葉緣黃化、白葉枯"
+          ],
+          [
+            "*X. oryzae* pv. *oryzicola*（Xoc）",
+            "—",
+            "葉肉細胞間隙",
+            "脈間水浸狀細條斑"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_04_c04",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "梨與蘋果的火傷病",
+      "page_ref": "p.13–18、28–29",
+      "intuition": "花部病徵、枝梢彎曲和菌泥共同提示火傷病。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r04_p14a.webp",
+          "page": 14,
+          "caption": "幼果黑斑與果枝基部的菌泥"
+        },
+        {
+          "src": "assets/images/細菌/review/r04_p15a.webp",
+          "page": 15,
+          "caption": "枝梢和葉片枯黑的外觀"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【病程】**：花柱頭表生 ➔ 花部感染後壞死 ➔ 幼嫩枝梢呈牧羊杖狀彎曲。",
+        "**【管理】**：枝條潰瘍可越冬 ➔ 清除病枝並清潔修剪工具，減少跨株傳播。"
+      ],
+      "traps": [
+        "Bacterial ooze 是病徵判讀線索，不能單靠菌泥確認菌種。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "觀察項目",
+          "*Erwinia amylovora*",
+          "軟腐病原"
+        ],
+        "rows": [
+          [
+            "組織變化",
+            "焦黑、枝梢枯死",
+            "軟化、浸解"
+          ],
+          [
+            "主要線索",
+            "amylovoran、菌泥",
+            "果膠分解酵素"
+          ],
+          [
+            "寄主例",
+            "梨、蘋果",
+            "馬鈴薯"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_04_c05",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "假單胞菌與瓜類果斑病",
+      "page_ref": "p.19–25",
+      "intuition": "同為革蘭氏陰性桿菌，螢光反應可以不同。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r04_p24b.webp",
+          "page": 24,
+          "caption": "瓜類葉片與果面水浸狀病斑"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【冰核】**：霜害使組織受傷 ➔ 果樹潰瘍的風險隨之增加，須區分凍害與感染。",
+        "**【瓜類】**：種子可帶菌 ➔ 幼苗猝倒或果實出現水浸斑，預防從健康種苗開始。"
+      ],
+      "traps": [
+        "LOPAT 依序是 Levan、Oxidase、Potato rot、Arginine dihydrolase、Tobacco HR。破折號表示本表未列。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "病原",
+          "寄主或病害",
+          "King’s B 螢光",
+          "鑑別重點"
+        ],
+        "rows": [
+          [
+            "*Pseudomonas syringae* pv. *syringae*",
+            "逾 180 種寄主",
+            "＋",
+            "LOPAT ＋－－－＋"
+          ],
+          [
+            "*P. syringae* pv. *tabaci*",
+            "菸草野火病",
+            "—",
+            "tabtoxin"
+          ],
+          [
+            "*P. syringae* pv. *tomato*",
+            "番茄",
+            "—",
+            "bacterial speck"
+          ],
+          [
+            "*P. cichorii*",
+            "芹菜、向日葵",
+            "—",
+            "臺灣病例"
+          ],
+          [
+            "*P. aeruginosa*",
+            "貯藏洋蔥",
+            "—",
+            "貯藏期"
+          ],
+          [
+            "*Paracidovorax citrulli*",
+            "瓜類果斑病",
+            "－",
+            "舊屬 *Acidovorax*、41°C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_04_c06",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "毒素與寄主辨識",
+      "page_ref": "p.26–29",
+      "intuition": "同樣造成壞死，受影響的細胞功能可能不同。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r04_p27a.webp",
+          "page": 27,
+          "caption": "四組寄主與病原組合的果實反應"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【辨識】**：寄主的 R 蛋白辨識相應效應蛋白 ➔ 誘發防禦反應，限制病害發展。",
+        "**【例外】**：基因對基因模型中，缺少對應辨識 ➔ 其餘三種組合可呈相容反應。"
+      ],
+      "traps": [
+        "效應蛋白可能引起寄主辨識，不能把所有效應蛋白都當成毒素。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "因子",
+          "類別",
+          "作用對象"
+        ],
+        "rows": [
+          [
+            "syringomycin",
+            "成孔毒素",
+            "細胞膜"
+          ],
+          [
+            "tabtoxin、phaseolotoxin",
+            "antimetabolites",
+            "胺基酸生合成"
+          ],
+          [
+            "T3SS",
+            "分泌系統",
+            "輸送效應蛋白"
+          ]
+        ]
+      }
+    }
+  ]
+}

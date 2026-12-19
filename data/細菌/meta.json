@@ -1,6 +1,6 @@
 {
   "subject": "細菌",
-  "updated_at": "2026-12-19T23:20:07",
+  "updated_at": "2026-12-19T23:21:42",
   "review": [
     {
       "id": "essence",
@@ -27,6 +27,13 @@
       "source_file": "Part 8 Fastidious bacteria (Spiroplasma and Xylella and more).pdf",
       "file": "bac_review_03.json",
       "anchor_pages": "p.1–31"
+    },
+    {
+      "id": "bac_review_04",
+      "title": "04. 壞死病斑、潰瘍與火傷病",
+      "source_file": "Part 9 Necrotizing bacteria.pdf",
+      "file": "bac_review_04.json",
+      "anchor_pages": "p.1–29"
     }
   ],
   "chapters": [
