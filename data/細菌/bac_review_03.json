@@ -1,0 +1,257 @@
+{
+  "id": "bac_review_03",
+  "title": "03. 螺旋菌質體與木質部病害",
+  "source_file": "Part 8 Fastidious bacteria (Spiroplasma and Xylella and more).pdf",
+  "anchor_pages": "p.1–31",
+  "scope_note": "Part 8｜辨認螺旋外形、導管阻塞、葉緣焦枯與臺灣梨病案例。",
+  "items": [
+    {
+      "id": "bac_review_03_c01",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "螺旋外形與糖分運輸",
+      "page_ref": "p.1–5",
+      "intuition": "螺旋菌質體無細胞壁，仍能維持螺旋外形。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r03_p01a.webp",
+          "page": 1,
+          "caption": "顯微鏡下的螺旋構造"
+        },
+        {
+          "src": "assets/images/細菌/review/r03_p03b.webp",
+          "page": 3,
+          "caption": "玉米矮化病的株高與果穗對照"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【代謝】**：果糖遭消耗 ➔ 伴細胞的糖分代謝受到干擾，影響養分運輸。",
+        "**【生理】**：來源葉累積葡萄糖 ➔ 光合作用相關基因表現下降，生長受限。"
+      ],
+      "traps": [
+        "殺雄是部分種或菌株的表型，不適用於整個屬。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "代表種",
+          "主要寄主",
+          "特徵"
+        ],
+        "rows": [
+          [
+            "*Spiroplasma citri*",
+            "柑橘",
+            "頑固病、果實畸形"
+          ],
+          [
+            "*S. kunkelii*",
+            "玉米",
+            "矮化、葉色異常"
+          ],
+          [
+            "*S. mirum*",
+            "乳鼠",
+            "白內障"
+          ],
+          [
+            "*S. melliferum*、*S. apis*",
+            "蜜蜂",
+            "昆蟲相關"
+          ],
+          [
+            "*S. taiwanense*",
+            "蚊",
+            "昆蟲相關"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_03_c02",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "木質部阻塞與寄主重疊",
+      "page_ref": "p.6–12",
+      "intuition": "同樣的葉緣焦枯可以出現在不同寄主上。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r03_p07a.webp",
+          "page": 7,
+          "caption": "細胞壁由波紋狀、過渡型到平滑型的形態差異"
+        },
+        {
+          "src": "assets/images/細菌/review/r03_p12a.webp",
+          "page": 12,
+          "caption": "柑橘葉片與果實的斑駁黃化病徵"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【移動】**：木質部內的 twitching motility 可逆蒸散流方向移動。",
+        "**【阻塞】**：導管內菌體聚集形成生物膜 ➔ 供水受阻 ➔ 葉緣逐漸焦枯。"
+      ],
+      "traps": [
+        "almond 出現在兩個亞種的寄主名單，僅憑寄主無法定亞種。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "*Xylella fastidiosa* 亞種",
+          "講義寄主例",
+          "辨識線索"
+        ],
+        "rows": [
+          [
+            "subsp. *fastidiosa*",
+            "Grape、almond、alfalfa",
+            "葡萄皮爾斯病"
+          ],
+          [
+            "subsp. *multiplex*",
+            "Peach、plum、almond",
+            "核果類"
+          ],
+          [
+            "subsp. *pauca*",
+            "Citrus",
+            "Citrus variegated chlorosis"
+          ],
+          [
+            "subsp. *sandyi*",
+            "Oleander、金針花",
+            "夾竹桃葉焦"
+          ],
+          [
+            "subsp. *tashke*",
+            "*Chitalpa tashkentensis*",
+            "梓柳"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_03_c03",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "葡萄皮爾斯病的田間判讀",
+      "page_ref": "p.12–25",
+      "intuition": "果粒轉色時局部枝條的葉緣焦枯值得追查。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r03_p12b.webp",
+          "page": 12,
+          "caption": "葡萄皮爾斯病的葉緣、葉柄和枝條"
+        },
+        {
+          "src": "assets/images/細菌/review/r03_p15a.webp",
+          "page": 15,
+          "caption": "葉蟬前腸的位置與菌體附著區"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【媒介】**：葉蟬取食木質部 ➔ 菌體留在前腸，屬非循環卻可持續帶菌的特例。",
+        "**【鑑別】**：零星植株先有少數枝條受害 ➔ 比對園區分布與生理障礙的差別。",
+        "**【管理】**：媒介及替代寄主可維持田間風險 ➔ 監測園區並移除病株和雜草。"
+      ],
+      "traps": [
+        "非循環不等於短暫帶菌。菌體能在前腸增殖，若蟲蛻皮會失去前腸附著的菌體。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "證據",
+          "觀察重點",
+          "判讀界線"
+        ],
+        "rows": [
+          [
+            "葉片",
+            "落葉後葉柄留存",
+            "病徵線索"
+          ],
+          [
+            "枝條",
+            "成熟不均、嚴重時枯死",
+            "受害範圍"
+          ],
+          [
+            "ELISA",
+            "抗原",
+            "血清學證據"
+          ],
+          [
+            "PCR",
+            "核酸",
+            "分子證據"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_03_c04",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "臺灣梨葉緣焦枯與其他難養菌",
+      "page_ref": "p.25–31",
+      "intuition": "區分維管束病害要合看寄主、棲位和傳播來源。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r03_p25b.webp",
+          "page": 25,
+          "caption": "梨葉焦枯由葉緣向內延伸的外觀"
+        },
+        {
+          "src": "assets/images/細菌/review/r03_p26b.webp",
+          "page": 26,
+          "caption": "梨葉緣焦枯病例的電泳條帶"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【梨樹】**：梨葉邊緣乾枯 ➔ 對照講義的分子證據，避免直接套用葡萄病名。",
+        "**【管理】**：病材可隨繁殖作業移動 ➔ 選用健康材料並移除受感染的枝條。"
+      ],
+      "traps": [
+        "臺灣梨病原是獨立種，不能列為葡萄病原的第六個亞種。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "病原",
+          "棲位",
+          "代表病徵",
+          "辨別線索"
+        ],
+        "rows": [
+          [
+            "*Xylella taiwanensis*",
+            "木質部",
+            "梨葉緣焦枯",
+            "講義條帶 416 bp"
+          ],
+          [
+            "Ca. *Phlomobacter fragariae*",
+            "篩管",
+            "草莓邊緣黃化",
+            "γ 綱"
+          ],
+          [
+            "Ca. *Arsenophonus phytopathogenicus*",
+            "篩管",
+            "basses richesses、糖分降低",
+            "*Pentastiridius leporinus*"
+          ],
+          [
+            "*Leifsonia xyli* subsp. *xyli*",
+            "木質部",
+            "甘蔗宿根矮化",
+            "G+、汁液機械傳播"
+          ]
+        ]
+      }
+    }
+  ]
+}

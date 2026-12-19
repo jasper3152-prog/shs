@@ -1,6 +1,6 @@
 {
   "subject": "細菌",
-  "updated_at": "2026-12-19T23:19:11",
+  "updated_at": "2026-12-19T23:20:07",
   "review": [
     {
       "id": "essence",
@@ -20,6 +20,13 @@
       "source_file": "Part 7 Fastidious bacteria (Phytoplasma).pdf",
       "file": "bac_review_02.json",
       "anchor_pages": "p.1–14"
+    },
+    {
+      "id": "bac_review_03",
+      "title": "03. 螺旋菌質體與木質部病害",
+      "source_file": "Part 8 Fastidious bacteria (Spiroplasma and Xylella and more).pdf",
+      "file": "bac_review_03.json",
+      "anchor_pages": "p.1–31"
     }
   ],
   "chapters": [
