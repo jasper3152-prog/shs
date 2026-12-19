@@ -231,9 +231,13 @@
     // -------------------------------------------------------------------------
     // High-Yield Markdown（**粗體**、`行內碼`、表格）、圖表畫廊與燈箱元件
     // -------------------------------------------------------------------------
-    function renderInlineCodeSegments(text, keyPrefix) {
-      const parts = String(text).split(/(`[^`\n]+?`)/g);
+    const BacteriaReview = React.createContext(false);
+    function renderInlineCodeSegments(text, keyPrefix, scientific) {
+      const parts = String(text).split(scientific ? /(`[^`\n]+?`|\*[A-Za-z][A-Za-z. -]*\*)/g : /(`[^`\n]+?`)/g);
       return parts.map((part, idx) => {
+        if (scientific && /^\*[A-Za-z][A-Za-z. -]*\*$/.test(part)) {
+          return <i key={`${keyPrefix}-i-${idx}`}>{part.slice(1, -1)}</i>;
+        }
         if (part.startsWith("`") && part.endsWith("`") && part.length >= 2) {
           return (
             <code
@@ -249,6 +253,7 @@
     }
 
     function InlineMarkdown({ text }) {
+      const scientific = React.useContext(BacteriaReview);
       if (text == null || text === "") return null;
       const parts = String(text).split(/(\*\*[^*\n]+?\*\*)/g);
       return (
@@ -257,11 +262,11 @@
             if (part.startsWith("**") && part.endsWith("**") && part.length >= 4) {
               return (
                 <strong key={`b-${idx}`} className="font-semibold text-stone-900 dark:text-zinc-100">
-                  {renderInlineCodeSegments(part.slice(2, -2), `b-${idx}`)}
+                  {renderInlineCodeSegments(part.slice(2, -2), `b-${idx}`, scientific)}
                 </strong>
               );
             }
-            return <React.Fragment key={`p-${idx}`}>{renderInlineCodeSegments(part, `p-${idx}`)}</React.Fragment>;
+            return <React.Fragment key={`p-${idx}`}>{renderInlineCodeSegments(part, `p-${idx}`, scientific)}</React.Fragment>;
           })}
         </>
       );
@@ -462,6 +467,7 @@
     }
 
     function ConceptTrapBox({ text }) {
+      const scientific = React.useContext(BacteriaReview);
       if (!text) return null;
       const raw = String(text).trim();
       const isHighYieldTrap = raw.startsWith("考點／防雷");
@@ -471,7 +477,7 @@
         return (
           <div className="reading-trap rounded-md border border-amber-300/70 dark:border-amber-700/50 bg-amber-50/70 dark:bg-amber-950/25 px-3.5 py-2.5 flex items-start gap-2.5 text-sm">
             <span className="shrink-0 inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded bg-amber-200/70 dark:bg-amber-900/60 text-amber-900 dark:text-amber-200 mt-0.5">
-              考點／防雷
+              {scientific ? "⚠️ 考點／防雷" : "考點／防雷"}
             </span>
             <div className="text-stone-800 dark:text-zinc-200 leading-relaxed min-w-0 flex-1">
               <RichContent text={cleaned} />
@@ -1227,6 +1233,9 @@
       }, [hasDirectory, toggleDirectory]);
       const [selectedChapterId, setSelectedChapterId] = useState("");
       const [selectedReviewId, setSelectedReviewId] = useState("");
+      const studyUnits = meta?.review?.filter(r => r.id !== "essence") || [];
+      const separateReview = currentSubjectId === "細菌" && studyUnits.length > 0;
+      const showStudy = separateReview && selectedReviewId !== "essence";
       const [highlightItemId, setHighlightItemId] = useState(null);
 
       // 圖譜互動狀態
@@ -1514,19 +1523,24 @@
                 { id: "exam", label: "考卷與標準答案釋出", icon: "ClipboardCheck" },
                 { id: "matrix", label: "全範圍結構總拆解", icon: "Table2" },
                 { id: "review", label: meta?.review?.some(r => r.id === "essence") ? "精華區總結" : "考前複習專區", icon: "Flame" },
+                ...(separateReview ? [{ id: "study", label: "🔥 考前複習專區" }] : []),
               ].filter(tab => currentSubjectId !== "普化" || ["lecture", "review"].includes(tab.id)).map((tab) => {
-                const active = activeTab === tab.id;
+                const active = (activeTab === "review" && showStudy ? "study" : activeTab) === tab.id;
                 return (
                   <button
                     key={tab.id}
-                    onClick={() => setActiveTab(tab.id)}
+                    onClick={() => {
+                      if (separateReview && tab.id === "review") setSelectedReviewId("essence");
+                      if (tab.id === "study" && !showStudy) setSelectedReviewId(studyUnits[0].id);
+                      setActiveTab(tab.id === "study" ? "review" : tab.id);
+                    }}
                     className={`flex items-center gap-1.5 px-3 py-2.5 text-sm whitespace-nowrap border-b-2 transition-colors ${
                       active
                         ? "border-stone-800 dark:border-zinc-100 font-semibold text-stone-900 dark:text-zinc-100"
                         : "border-transparent text-stone-500 dark:text-zinc-400 hover:text-stone-800 dark:hover:text-zinc-200"
                     }`}
                   >
-                    <Icon name={tab.icon} className="w-4 h-4" />
+                    {tab.icon && <Icon name={tab.icon} className="w-4 h-4" />}
                     <span>{tab.label}</span>
                   </button>
                 );
@@ -1595,13 +1609,15 @@
                   />
                 )}
                 {activeTab === "review" && (
+                  <BacteriaReview.Provider value={showStudy}>
                   <ReviewTab
-                    meta={meta}
+                    meta={separateReview ? {...meta, review: showStudy ? studyUnits : meta.review.filter(r => r.id === "essence")} : meta}
                     selectedReviewId={selectedReviewId}
                     setSelectedReviewId={setSelectedReviewId}
                     reviewData={currentReviewData}
                     reviewState={currentReviewState}
                   />
+                  </BacteriaReview.Provider>
                 )}
               </>
             )}

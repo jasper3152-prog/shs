@@ -1,11 +1,18 @@
 {
   "subject": "細菌",
-  "updated_at": "2026-12-19T15:36:42",
+  "updated_at": "2026-12-19T23:18:30",
   "review": [
     {
       "id": "essence",
       "title": "精華區總結｜九大病原分組",
       "file": "essence.json"
+    },
+    {
+      "id": "bac_review_01",
+      "title": "01. 難養菌與韌皮部病害",
+      "source_file": "Part 6 Fastidious bacteria (Introduction and Liberibacters).pdf",
+      "file": "bac_review_01.json",
+      "anchor_pages": "p.1–24"
     }
   ],
   "chapters": [

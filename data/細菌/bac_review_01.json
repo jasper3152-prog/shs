@@ -1,0 +1,210 @@
+{
+  "id": "bac_review_01",
+  "title": "01. 難養菌與韌皮部病害",
+  "source_file": "Part 6 Fastidious bacteria (Introduction and Liberibacters).pdf",
+  "anchor_pages": "p.1–24",
+  "scope_note": "Part 6｜先辨棲位與媒介，再比較黃龍病和斑馬紋病。",
+  "items": [
+    {
+      "id": "bac_review_01_c01",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "難養菌的棲位與媒介",
+      "page_ref": "p.2–7",
+      "intuition": "難養程度、細胞壁和棲位是三個不同的判斷依據。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r01_p07a.webp",
+          "page": 7,
+          "caption": "媒介消化道、血腔與唾腺的相對位置"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【棲位】**：刺吸式口器接觸不同維管組織 ➔ 取食位置能協助縮小病原範圍。",
+        "**【帶菌】**：媒介體內能否增殖與能否傳給子代，必須分開判讀證據。"
+      ],
+      "traps": [
+        "Fastidious 包含需特殊營養的類群，不能一律判為無法培養。",
+        "Transstadial 指跨齡期保留，transovarial 才是經卵傳遞。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "組織",
+          "汁液 pH",
+          "運輸方向",
+          "病原例"
+        ],
+        "rows": [
+          [
+            "韌皮部",
+            "8.0–8.4",
+            "雙向",
+            "Ca. *Liberibacter*、*Spiroplasma*"
+          ],
+          [
+            "木質部",
+            "5.2–6.5",
+            "根至葉",
+            "*Xylella*、*Leifsonia*"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_01_c02",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "柑橘黃龍病的診斷線索",
+      "page_ref": "p.8–15、18",
+      "intuition": "葉片斑駁和歪果是辨認黃龍病的兩個線索。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r01_p13a.webp",
+          "page": 13,
+          "caption": "葉片斑駁與澱粉反應的分布"
+        },
+        {
+          "src": "assets/images/細菌/review/r01_p14a.webp",
+          "page": 14,
+          "caption": "柑橘橫切後的果形不對稱"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【病徵】**：韌皮部功能受影響 ➔ 地上部澱粉堆積 ➔ 葉片不均勻黃化。",
+        "**【判讀】**：澱粉檢測提供初篩線索 ➔ PCR 或 qPCR 補足病原證據。",
+        "**【基因組】**：CLas 基因組約 1.23 Mb，GC 含量為 36.5%。"
+      ],
+      "traps": [
+        "CLas 有運動相關基因，尚不能據此推論有鞭毛。講義也指出缺少 T3SS。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "黃龍病相關種",
+          "簡稱",
+          "講義主要木蝨媒介"
+        ],
+        "rows": [
+          [
+            "Ca. *L. africanus*",
+            "CLaf",
+            "*Trioza erytreae*"
+          ],
+          [
+            "Ca. *L. asiaticus*",
+            "CLas",
+            "*Diaphorina citri*"
+          ],
+          [
+            "Ca. *L. americanus*",
+            "CLam",
+            "*Diaphorina citri*"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_01_c03",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "木蝨與內共生菌",
+      "page_ref": "p.16–22",
+      "intuition": "媒介體內的共生菌各有分工，未必是植物病原。",
+      "images": [],
+      "transcription_notes": [],
+      "bullets": [
+        "**【行為】**：病株氣味可吸引木蝨 ➔ 後續轉移取食使健康植株也面臨風險。",
+        "**【防治】**：果園外有帶菌木蝨移入風險 ➔ 防風林配合天敵管理降低危害。"
+      ],
+      "traps": [
+        "寄生蜂 *Tamarixia radiata* 是木蝨天敵，防治成效有地區差異。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "木蝨內共生菌",
+          "講義線索",
+          "可能角色"
+        ],
+        "rows": [
+          [
+            "*Wolbachia*",
+            "wDi",
+            "內共生菌"
+          ],
+          [
+            "Ca. *Carsonella ruddii*",
+            "營養代謝",
+            "營養供應"
+          ],
+          [
+            "Ca. *Profftella armatura*",
+            "diaphorin",
+            "防禦"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_01_c04",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "斑馬紋病與同屬例外",
+      "page_ref": "p.22–24",
+      "intuition": "斑馬紋病的黑紋在馬鈴薯油炸後格外明顯。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r01_p23a.webp",
+          "page": 23,
+          "caption": "斑馬紋病的地上部與塊莖切面"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【病徵】**：老葉變紫、幼葉捲曲黃化 ➔ 再看節間膨大與空中塊莖。",
+        "**【黑紋】**：塊莖澱粉轉為水溶性糖 ➔ 油炸後切面出現深色條紋。"
+      ],
+      "traps": [
+        "HLB 的重點是澱粉堆積，勿把兩種病害的糖代謝方向寫反。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "類群",
+          "寄主例",
+          "媒介或特例"
+        ],
+        "rows": [
+          [
+            "Lso A／B",
+            "馬鈴薯、番茄、椒類",
+            "*Bactericera cockerelli*"
+          ],
+          [
+            "Lso C",
+            "胡蘿蔔",
+            "*Trioza apicalis*"
+          ],
+          [
+            "Lso D／E",
+            "胡蘿蔔、芹菜",
+            "*Bactericera trigonica*"
+          ],
+          [
+            "Ca. *L. europaeus*",
+            "梨、蘋果",
+            "可無病徵"
+          ],
+          [
+            "*Liberibacter crescens*",
+            "Mountain papaya",
+            "可培養、不冠 Candidatus"
+          ]
+        ]
+      }
+    }
+  ]
+}
