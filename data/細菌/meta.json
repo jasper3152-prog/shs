@@ -1,6 +1,6 @@
 {
   "subject": "細菌",
-  "updated_at": "2026-12-19T23:18:30",
+  "updated_at": "2026-12-19T23:19:11",
   "review": [
     {
       "id": "essence",
@@ -13,6 +13,13 @@
       "source_file": "Part 6 Fastidious bacteria (Introduction and Liberibacters).pdf",
       "file": "bac_review_01.json",
       "anchor_pages": "p.1–24"
+    },
+    {
+      "id": "bac_review_02",
+      "title": "02. 植物菌質體與發育異常",
+      "source_file": "Part 7 Fastidious bacteria (Phytoplasma).pdf",
+      "file": "bac_review_02.json",
+      "anchor_pages": "p.1–14"
     }
   ],
   "chapters": [

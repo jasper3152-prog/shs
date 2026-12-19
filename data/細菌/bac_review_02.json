@@ -1,0 +1,169 @@
+{
+  "id": "bac_review_02",
+  "title": "02. 植物菌質體與發育異常",
+  "source_file": "Part 7 Fastidious bacteria (Phytoplasma).pdf",
+  "anchor_pages": "p.1–14",
+  "scope_note": "Part 7｜從花器、枝條和媒介判讀病徵，再分辨檢測與分群證據。",
+  "items": [
+    {
+      "id": "bac_review_02_c01",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "無細胞壁的篩管居民",
+      "page_ref": "p.1–5、13",
+      "intuition": "植物菌質體的寄主範圍常受媒介限制。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r02_p01a.webp",
+          "page": 1,
+          "caption": "植物菌質體的多形性與螺旋菌質體的外形對比"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【棲位】**：缺乏細胞壁 ➔ 外形可變，不能沿用一般桿菌的形態判準。",
+        "**【分群】**：講義以 1.25 kb 的 16S rDNA 片段與 17 種限制酶分群。",
+        "**【防治】**：帶病繁殖材料與媒介都是傳播源 ➔ 健康種苗搭配媒介管理。"
+      ],
+      "traps": [
+        "講義引述的 33 群、逾 100 亞群是 2016 年統計，不能當成物種數。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "證據",
+          "辨識對象",
+          "判讀用途"
+        ],
+        "rows": [
+          [
+            "超薄切片",
+            "篩管內菌體",
+            "位置與構造"
+          ],
+          [
+            "ELISA",
+            "抗原",
+            "血清學檢測"
+          ],
+          [
+            "PCR／qPCR",
+            "核酸",
+            "檢出／定量"
+          ],
+          [
+            "RFLP",
+            "片段組合",
+            "群與亞群"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_02_c02",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "從花色、器官和枝條分辨病徵",
+      "page_ref": "p.6–9、14",
+      "intuition": "先辨認變化的是顏色、器官身分還是生長位置。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r02_p08a.webp",
+          "page": 8,
+          "caption": "繡球花與美國石竹的綠化"
+        },
+        {
+          "src": "assets/images/細菌/review/r02_p08b.webp",
+          "page": 8,
+          "caption": "翠菊等花器呈葉狀的葉化"
+        },
+        {
+          "src": "assets/images/細菌/review/r02_p14a.webp",
+          "page": 14,
+          "caption": "一品紅分枝與株型差異"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【生理】**：韌皮部運輸與賀爾蒙平衡改變 ➔ 植株可能同時黃化和矮化。",
+        "**【應用】**：一品紅的 PoiBI 促進分枝 ➔ 生產上可利用這種外觀變化。"
+      ],
+      "traps": [
+        "同株可以同時綠化和葉化，花瓣變綠本身不足以判定葉化。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "病徵",
+          "判斷焦點",
+          "辨別線索"
+        ],
+        "rows": [
+          [
+            "Virescence 綠化",
+            "顏色",
+            "花器轉綠"
+          ],
+          [
+            "Phyllody 葉化",
+            "器官",
+            "花器呈葉狀"
+          ],
+          [
+            "Witches’ broom 叢枝",
+            "枝條",
+            "多枝自同一點萌生"
+          ],
+          [
+            "Big bud 大芽",
+            "花萼",
+            "花萼膨大、內輪敗育"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_02_c03",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "篩管內的效應蛋白",
+      "page_ref": "p.9–12",
+      "intuition": "病徵可同時改變植物發育與媒介取食環境。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r02_p11b.webp",
+          "page": 11,
+          "caption": "SAP11 與植物防禦訊息、昆蟲後代的關係"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【分泌】**：菌體位於活篩管細胞內 ➔ 效應蛋白可經 SecA 相關途徑分泌。",
+        "**【推論】**：嫩枝增加可能吸引媒介 ➔ 這是解釋病徵效益的假說之一。"
+      ],
+      "traps": [
+        "OY 的 0.86 Mb 指基因組大小。篩管胞內分泌不必依賴 T3SS。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "來源",
+          "效應蛋白",
+          "關鍵變化"
+        ],
+        "rows": [
+          [
+            "Ca. *Phytoplasma asteris* OY",
+            "TENGU",
+            "auxin、JA 訊息受抑，叢枝矮化"
+          ],
+          [
+            "AY-WB",
+            "SAP11",
+            "CIN-TCP 不穩定，傷後 JA 減少，媒介後代增加"
+          ]
+        ]
+      }
+    }
+  ]
+}
