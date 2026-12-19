@@ -157,6 +157,29 @@
       .table-bar div { justify-content:space-between; gap:.2rem; }
       .table-bar button { padding:.4rem; }
     }
+    .bac-lecture article { overflow-wrap:anywhere; }
+    .bac-lecture article > * + * { margin-top:18px !important; }
+    .bac-lecture article > .reading-table { margin-top:6px !important; }
+    .bac-lecture .reading-list > li {
+      margin:0 0 14px;
+      padding:8px 12px;
+      border-inline-start:2px solid #bbb;
+    }
+    .dark .bac-lecture .reading-list > li { border-color:#555; }
+    .bac-lecture .reading-list > li:last-child { margin-bottom:0; }
+    .bac-lecture article :is(li, p, .leading-relaxed, .reading-trap) { line-height:1.85; }
+    .bac-lecture .reading-trap > div { min-width:0; }
+    .bac-lecture .reading-trap p + p { margin-top:8px; }
+    .bac-lecture .reading-list p:first-child { margin-bottom:6px; }
+    .bac-lecture .bac-detail { padding-inline-start:1.5em; text-indent:-1em; }
+    .bac-lecture .bac-next { padding-inline-start:2.5em; text-indent:-1.3em; }
+    .bac-lecture .reading-table { overflow-x:auto; }
+    .bac-lecture .reading-table td { min-width:10rem; padding:10px 12px; }
+    .bac-cell { white-space:pre-line; }
+    @media (max-width:640px) {
+      .bac-lecture .reading-trap { flex-direction:column; }
+      .bac-lecture .reading-list > li { gap:4px; }
+    }
     .reading-layout {
       display:grid;
       grid-template-columns:minmax(0,1fr);
@@ -232,6 +255,7 @@
     // High-Yield Markdown（**粗體**、`行內碼`、表格）、圖表畫廊與燈箱元件
     // -------------------------------------------------------------------------
     const BacteriaReview = React.createContext(false);
+    const BacteriaLecture = React.createContext(false);
     function renderInlineCodeSegments(text, keyPrefix, scientific) {
       const parts = String(text).split(scientific ? /(`[^`\n]+?`|\*[A-Za-z][A-Za-z. -]*\*)/g : /(`[^`\n]+?`)/g);
       return parts.map((part, idx) => {
@@ -253,7 +277,9 @@
     }
 
     function InlineMarkdown({ text }) {
-      const scientific = React.useContext(BacteriaReview);
+      const review = React.useContext(BacteriaReview);
+      const lecture = React.useContext(BacteriaLecture);
+      const scientific = review || lecture;
       if (text == null || text === "") return null;
       const parts = String(text).split(/(\*\*[^*\n]+?\*\*)/g);
       return (
@@ -389,7 +415,7 @@
                         cIdx === 0 ? "font-medium text-stone-900 dark:text-zinc-100" : ""
                       }`}
                     >
-                      <InlineMarkdown text={cell} />
+                      <TableCellText text={cell} />
                     </td>
                   ))}
                 </tr>
@@ -400,7 +426,14 @@
       );
     }
 
+    function TableCellText({ text }) {
+      const lecture = React.useContext(BacteriaLecture);
+      const content = <InlineMarkdown text={text} />;
+      return lecture ? <span className="bac-cell">{content}</span> : content;
+    }
+
     function RichContent({ text }) {
+      const lecture = React.useContext(BacteriaLecture);
       if (text == null || text === "") return null;
       const str = String(text);
       if (!str.includes("\n")) {
@@ -450,7 +483,8 @@
             return (
               <div key={`txt-${bIdx}`} className="space-y-1">
                 {nonEmpty.map((l, lIdx) => (
-                  <p key={lIdx} className="leading-relaxed">
+                  <p key={lIdx} className={lecture && l.startsWith("↳ ") ? "bac-next" :
+                    lecture && /^(?:•|\d+\.) /.test(l) ? "bac-detail" : "leading-relaxed"}>
                     <InlineMarkdown text={l} />
                   </p>
                 ))}
@@ -1560,6 +1594,7 @@
             ) : (
               <>
                 {activeTab === "lecture" && (
+                  <BacteriaLecture.Provider value={currentSubjectId === "細菌"}>
                   <LectureTab
                     meta={meta}
                     selectedChapterId={selectedChapterId}
@@ -1568,6 +1603,7 @@
                     highlightItemId={highlightItemId}
                     onJumpToGraph={jumpToConceptInGraph}
                   />
+                  </BacteriaLecture.Provider>
                 )}
                 {activeTab === "graph" && (
                   <GraphTab
@@ -1638,6 +1674,7 @@
       onJumpToGraph,
     }) {
       const chapters = meta.chapters || [];
+      const bacteria = React.useContext(BacteriaLecture);
       if (chapters.length === 0) {
         return <EmptyState icon="FileX" message="此科目尚未建立任何講義資料。" />;
       }
@@ -1651,7 +1688,7 @@
       };
 
       return (
-        <div className="reading-layout">
+        <div className={bacteria ? "reading-layout bac-lecture" : "reading-layout"}>
           {/* 左側：章節與頁碼微目錄 */}
           <aside id="reading-directory" className="lg:sticky lg:top-28 space-y-4">
             <div className="border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] p-3">
@@ -1756,7 +1793,7 @@
                           </div>
                         </div>
 
-                        <h2 className="text-lg font-bold">{item.title}</h2>
+                        <h2 className="text-lg font-bold">{bacteria ? <InlineMarkdown text={item.title}/> : item.title}</h2>
 
                         {item.takeaway && (
                           <div className="text-sm text-stone-700 dark:text-zinc-300 leading-relaxed bg-white dark:bg-[#262626] border border-stone-200/80 dark:border-zinc-800 rounded-md px-3.5 py-2.5">
@@ -1777,11 +1814,16 @@
                   }
 
                   // type === "concept"
-                  const logicSteps = Array.isArray(item.logic_chain)
+                  const steps = Array.isArray(item.logic_chain)
                     ? item.logic_chain
                     : item.logic_chain
                     ? [item.logic_chain]
                     : [];
+                  const logicSteps = bacteria ? steps.reduce((groups, step) => {
+                    if (groups.length && /^[•↳] /.test(step)) groups[groups.length - 1] += "\n" + step;
+                    else groups.push(step);
+                    return groups;
+                  }, []) : steps;
 
                   return (
                     <article
@@ -1854,6 +1896,12 @@
                       )}
 
                       {/* 原講義圖表錨定 */}
+                      {bacteria && item.comparison_table?.sections?.map((table, idx) => (
+                        <div key={idx} className="space-y-2">
+                          <h3 className="font-semibold"><InlineMarkdown text={table.title}/></h3>
+                          <ComparisonTable table={table} />
+                        </div>
+                      ))}
                       {item.images && item.images.length > 0 && (
                         <FigureGallery images={item.images} onZoom={setLightboxImg} />
                       )}
@@ -1869,7 +1917,7 @@
                               key={kIdx}
                               className="text-[11px] px-2 py-0.5 rounded bg-stone-100 dark:bg-zinc-800 text-stone-600 dark:text-zinc-400"
                             >
-                              {kw}
+                              {bacteria ? <InlineMarkdown text={kw}/> : kw}
                             </span>
                           ))}
                         </div>
