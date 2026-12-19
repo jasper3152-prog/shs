@@ -1,0 +1,331 @@
+{
+  "id": "bac_review_05",
+  "title": "05. 冠癭、毛根與跨屬總複習",
+  "source_file": "Part 10  Hyperplastic overgrowth diseases.pdf",
+  "anchor_pages": "p.1–9",
+  "scope_note": "Part 10｜比較異常增生的型態，末兩表另整合 Part 6–9。破折號表示教材未列或本表不作推定。",
+  "items": [
+    {
+      "id": "bac_review_05_c01",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "冠癭病的寄主與病程",
+      "page_ref": "p.2–4",
+      "intuition": "根頸附近的不規則腫塊是冠癭病的重要線索。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r05_p02a.webp",
+          "page": 2,
+          "caption": "杏、榆、蘋果砧木與葡萄的冠癭位置"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【病程】**：土壤與根表菌可從移植傷口進入 ➔ 局部組織增生，植株可能矮化。",
+        "**【防治】**：帶病種苗和灌溉水都能傳播 ➔ 把關繁殖材料並減少移植傷害。"
+      ],
+      "traps": [
+        "講義列出超過 93 科可感病，出現腫瘤不一定代表有顯著經濟損失。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "病原",
+          "主要寄主線索",
+          "典型病徵"
+        ],
+        "rows": [
+          [
+            "*Agrobacterium tumefaciens* species complex",
+            "多種木本及草本植物",
+            "根、根頸腫瘤"
+          ],
+          [
+            "*Allorhizobium vitis*",
+            "葡萄",
+            "葡萄冠癭"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_05_c02",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "Ti 質體與異常生長",
+      "page_ref": "p.5–7",
+      "intuition": "冠癭細胞的生長調節受到外來遺傳訊息影響。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r05_p06a.webp",
+          "page": 6,
+          "caption": "冠癭病中 Ti 質體、T-DNA 與植物細胞核的相對位置"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【構造】**：Ti 質體約 200 kb，T-DNA 只是其中轉入植物的一段。",
+        "**【病徵】**：植物細胞的賀爾蒙平衡改變 ➔ 細胞持續增生，形成局部腫瘤。"
+      ],
+      "traps": [
+        "表型欄指功能缺失時的表現。Opine 的合成與利用分屬不同功能。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "講義標記",
+          "涉及的功能",
+          "講義表型名稱"
+        ],
+        "rows": [
+          [
+            "tms",
+            "auxin",
+            "Shooty tumors"
+          ],
+          [
+            "tmr",
+            "cytokinin",
+            "Rooty tumors"
+          ],
+          [
+            "tml",
+            "腫瘤生長調節",
+            "Large, undifferentiated tumors"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_05_c03",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "毛根、瘤結與帶化",
+      "page_ref": "p.7–9",
+      "intuition": "同樣是異常增生，根、莖和芽的外觀各有線索。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r05_p07b.webp",
+          "page": 7,
+          "caption": "毛根細密分枝與生長方向"
+        },
+        {
+          "src": "assets/images/細菌/review/r05_p08a.webp",
+          "page": 8,
+          "caption": "橄欖和夾竹桃的瘤結"
+        },
+        {
+          "src": "assets/images/細菌/review/r05_p09a.webp",
+          "page": 9,
+          "caption": "帶化與密生葉芽的外觀"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【辨識】**：先看增生的是密集細根或局部瘤結 ➔ 再以寄主與發病器官比對。",
+        "**【預防】**：帶化病可藉插穗、種子或工具傳播 ➔ 排除帶病母株並清潔工具。"
+      ],
+      "traps": [
+        "毛根病原也曾歸入 *Agrobacterium*。假單胞菌也有引起瘤結的特例。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "病原",
+          "寄主或器官",
+          "病徵或特例"
+        ],
+        "rows": [
+          [
+            "*Rhizobium rhizogenes*",
+            "雙子葉植物",
+            "Ri 質體、毛根非完全向地性"
+          ],
+          [
+            "*Pseudomonas savastanoi* pv. *savastanoi*",
+            "橄欖",
+            "瘤結"
+          ],
+          [
+            "*P. savastanoi* pv. *nerii*",
+            "夾竹桃",
+            "瘤結"
+          ],
+          [
+            "*Pantoea agglomerans*",
+            "滿天星",
+            "癭，舊名 *Erwinia herbicola*"
+          ],
+          [
+            "*Rhodococcus fascians*",
+            "芽、莖",
+            "緞帶狀帶化，舊名 *Corynebacterium fascians*"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_05_c04",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "跨屬鑑別總表",
+      "page_ref": "Part 6 p.2–4、Part 9 p.1–25、Part 10 p.1–3",
+      "intuition": "先用細胞壁和病徵分流，再判斷哪些試驗有辨別力。",
+      "images": [],
+      "transcription_notes": [],
+      "bullets": [
+        "**【鑑別】**：田間病徵或菌泥 ➔ 核對染色與形態 ➔ 再比較血清或分子證據。",
+        "**【限制】**：黃單胞菌近緣種的 16S 序列相似 ➔ 可參照 MLSA 與專一性檢測。"
+      ],
+      "traps": [
+        "KOH 與 TZC 的判讀未見於這五份講義。好氧或兼性厭氧也不能直接代填 O-F 試驗結果。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "類群或代表種",
+          "Gram",
+          "鞭毛",
+          "試驗或外觀",
+          "機制線索",
+          "代表病徵"
+        ],
+        "rows": [
+          [
+            "*Xanthomonas*",
+            "陰性",
+            "單極生",
+            "YDC 黏液狀",
+            "xanthan gum",
+            "斑點、潰瘍"
+          ],
+          [
+            "*Pseudomonas syringae*",
+            "陰性",
+            "極生",
+            "King’s B 螢光＋",
+            "T3SS、毒素",
+            "壞死、潰瘍"
+          ],
+          [
+            "*Erwinia amylovora*",
+            "陰性",
+            "周生",
+            "兼性厭氧",
+            "amylovoran",
+            "火傷"
+          ],
+          [
+            "*Ralstonia solanacearum*",
+            "陰性",
+            "—",
+            "—",
+            "木質部 EPS",
+            "番茄萎凋"
+          ],
+          [
+            "*Pectobacterium*",
+            "陰性",
+            "—",
+            "組織浸解",
+            "T2SS",
+            "軟腐、黑腳"
+          ],
+          [
+            "*Dickeya*",
+            "陰性",
+            "—",
+            "γ 綱",
+            "—",
+            "—"
+          ],
+          [
+            "*Agrobacterium*",
+            "陰性",
+            "—",
+            "根頸腫塊",
+            "T4SS",
+            "冠癭"
+          ],
+          [
+            "*Clavibacter*",
+            "陽性",
+            "—",
+            "部分難養",
+            "—",
+            "馬鈴薯環腐"
+          ],
+          [
+            "*Streptomyces*",
+            "陽性",
+            "—",
+            "Actinobacteria",
+            "—",
+            "—"
+          ],
+          [
+            "Mollicutes",
+            "無細胞壁",
+            "—",
+            "多形或螺旋",
+            "篩管內寄生例",
+            "叢枝、矮化"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_05_c05",
+      "type": "concept",
+      "is_anchor": true,
+      "title": "分泌系統與組織反應",
+      "page_ref": "Part 7 p.10、Part 9 p.1–2、26、Part 10 p.1、5–6",
+      "intuition": "比較各系統時，先辨認作用的是酵素、蛋白或遺傳物質。",
+      "images": [
+        {
+          "src": "assets/images/細菌/review/r05_p01b.webp",
+          "page": 1,
+          "caption": "不同植物細菌病害機制與病徵的對照"
+        }
+      ],
+      "transcription_notes": [],
+      "bullets": [
+        "**【判斷】**：組織軟化、局部壞死與異常增生 ➔ 先分辨受影響的是結構或調控。",
+        "**【例外】**：維管束供水受阻也能導致萎凋 ➔ 不宜把所有萎凋都歸因於毒素。"
+      ],
+      "traps": [
+        "EPS 是胞外多醣，與分解細胞壁的 CWDE 功能不同。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "系統",
+          "講義代表",
+          "作用線索"
+        ],
+        "rows": [
+          [
+            "T2SS",
+            "*Pectobacterium*",
+            "CWDE、果膠分解"
+          ],
+          [
+            "T3SS",
+            "*Pseudomonas*",
+            "效應蛋白與寄主辨識"
+          ],
+          [
+            "T4SS",
+            "*Agrobacterium*",
+            "T-DNA 轉移"
+          ],
+          [
+            "SecA 相關途徑",
+            "植物菌質體",
+            "篩管胞內的蛋白分泌"
+          ]
+        ]
+      }
+    }
+  ]
+}

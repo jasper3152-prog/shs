@@ -1,6 +1,6 @@
 {
   "subject": "細菌",
-  "updated_at": "2026-12-19T23:21:42",
+  "updated_at": "2026-12-19T23:23:19",
   "review": [
     {
       "id": "essence",
@@ -34,6 +34,13 @@
       "source_file": "Part 9 Necrotizing bacteria.pdf",
       "file": "bac_review_04.json",
       "anchor_pages": "p.1–29"
+    },
+    {
+      "id": "bac_review_05",
+      "title": "05. 冠癭、毛根與跨屬總複習",
+      "source_file": "Part 10  Hyperplastic overgrowth diseases.pdf",
+      "file": "bac_review_05.json",
+      "anchor_pages": "p.1–9"
     }
   ],
   "chapters": [
