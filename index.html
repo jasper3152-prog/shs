@@ -157,6 +157,35 @@
       .table-bar div { justify-content:space-between; gap:.2rem; }
       .table-bar button { padding:.4rem; }
     }
+    .reading-layout {
+      display:grid;
+      grid-template-columns:minmax(0,1fr);
+      align-items:start;
+      gap:1.5rem;
+    }
+    .reading-layout > aside, .reading-layout > section { min-width:0; }
+    .focus-reading .reading-layout > aside { display:none; }
+    .focus-reading .reading-layout article:not(:has(table)) {
+      max-width:56rem;
+      margin-inline:auto;
+    }
+    @media (min-width:1024px) {
+      .reading-layout { grid-template-columns:1fr 2fr; }
+      .focus-reading .reading-layout { grid-template-columns:0fr 2fr; column-gap:0; }
+      .focus-reading .reading-layout > aside {
+        display:block;
+        visibility:hidden;
+        height:0;
+        overflow:hidden;
+      }
+    }
+    @media (min-width:1280px) {
+      .reading-layout { grid-template-columns:1fr 3fr; }
+      .focus-reading .reading-layout { grid-template-columns:0fr 3fr; }
+    }
+    @media (min-width:1024px) and (prefers-reduced-motion:no-preference) {
+      .reading-layout { transition:grid-template-columns .22s ease, column-gap .22s ease; }
+    }
   </style>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"></script>
@@ -1168,6 +1197,35 @@
 
       // 分頁與導覽狀態
       const [activeTab, setActiveTab] = useState("lecture"); // lecture | graph | exam | matrix | review
+      const hasDirectory = !loadingMeta && (activeTab === "lecture"
+        ? !!meta?.chapters?.length : activeTab === "review" && !!meta?.review?.length);
+      const [directoryHidden, setDirectoryHidden] = useState(
+        () => localStorage.getItem("shs_sidebar_hidden") === "true"
+      );
+      const toggleDirectory = useCallback(() => {
+        setDirectoryHidden(hidden => !hidden);
+        if (directoryHidden && window.matchMedia("(max-width:1023px)").matches) {
+          window.scrollTo(0, 0);
+        }
+      }, [directoryHidden]);
+
+      useEffect(() => {
+        localStorage.setItem("shs_sidebar_hidden", String(directoryHidden));
+      }, [directoryHidden]);
+
+      useEffect(() => {
+        if (!hasDirectory) return;
+        const onKey = event => {
+          if (event.key !== "\\" || event.repeat || event.isComposing || event.defaultPrevented ||
+              event.ctrlKey || event.metaKey || event.altKey || event.target.isContentEditable ||
+              event.target.closest?.("input, textarea, select") ||
+              document.querySelector('dialog[open], [role="dialog"]')) return;
+          event.preventDefault();
+          toggleDirectory();
+        };
+        window.addEventListener("keydown", onKey);
+        return () => window.removeEventListener("keydown", onKey);
+      }, [hasDirectory, toggleDirectory]);
       const [selectedChapterId, setSelectedChapterId] = useState("");
       const [selectedReviewId, setSelectedReviewId] = useState("");
       const [highlightItemId, setHighlightItemId] = useState(null);
@@ -1388,19 +1446,26 @@
           <header className="sticky top-0 z-30 border-b border-stone-200 dark:border-zinc-800 bg-[#FBFBF9]/90 dark:bg-[#191919]/90 backdrop-blur-md">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
               {/* 左側：品牌與科目切換 */}
-              <div className="flex items-center gap-3 min-w-0">
-                <div className="flex items-center gap-2 font-semibold text-sm sm:text-base tracking-tight shrink-0">
+              <div className="flex items-center gap-2 sm:gap-3 min-w-0">
+                {hasDirectory && (
+                  <button type="button" aria-controls="reading-directory" aria-expanded={!directoryHidden}
+                    onClick={toggleDirectory} title="切換目錄（反斜線）"
+                    className="shrink-0 rounded border border-stone-400 dark:border-zinc-500 text-stone-800 dark:text-zinc-100 hover:bg-stone-100 dark:hover:bg-zinc-800 px-2.5 py-1.5 text-sm">
+                    {directoryHidden ? "顯示目錄" : "隱藏目錄"}
+                  </button>
+                )}
+                <div className="hidden sm:flex items-center gap-2 font-semibold text-sm sm:text-base tracking-tight shrink-0">
                   <span className="w-7 h-7 rounded-md border border-stone-300 dark:border-zinc-700 flex items-center justify-center bg-white dark:bg-zinc-900">
                     <Icon name="BookOpenCheck" className="w-4 h-4 text-stone-700 dark:text-zinc-200" />
                   </span>
                   <span className="hidden sm:inline">名師精讀圖譜</span>
                 </div>
 
-                <span className="text-stone-300 dark:text-zinc-700">/</span>
+                <span className="hidden sm:inline text-stone-300 dark:text-zinc-700">/</span>
 
                 {/* 科目切換下拉選單 */}
                 {catalog && (
-                  <div className="relative flex items-center">
+                  <div className="relative flex items-center min-w-0">
                     <select
                       value={currentSubjectId}
                       onChange={(e) => setCurrentSubjectId(e.target.value)}
@@ -1471,7 +1536,7 @@
           </header>
 
           {/* 主內容區 */}
-          <main className={`flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 ${
+          <main className={`flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 ${hasDirectory && directoryHidden ? "focus-reading" : ""} ${
             (activeTab === "lecture" && ["生化", "普化"].includes(currentSubjectId)) ||
             (activeTab === "review" && selectedReviewId !== "essence") ? "study-reading" : ""
           }`}>
@@ -1571,9 +1636,9 @@
       };
 
       return (
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div className="reading-layout">
           {/* 左側：章節與頁碼微目錄 */}
-          <aside className="lg:col-span-4 xl:col-span-3 lg:sticky lg:top-28 space-y-4">
+          <aside id="reading-directory" className="lg:sticky lg:top-28 space-y-4">
             <div className="border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] p-3">
               <div className="text-xs font-semibold uppercase tracking-wider text-stone-400 dark:text-zinc-500 px-2 mb-2">
                 章節目錄
@@ -1635,7 +1700,7 @@
           </aside>
 
           {/* 右側：知識點卡片與階段小總結 */}
-          <section className="lg:col-span-8 xl:col-span-9 space-y-5">
+          <section className="space-y-5">
             {!chapterData ? (
               <div className="py-16 text-center text-sm text-stone-400">載入章節內容中...</div>
             ) : (
@@ -3260,9 +3325,9 @@
       };
 
       return (
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div className="reading-layout">
           {/* 左側：考前複習單元與微目錄 */}
-          <aside className="lg:col-span-4 xl:col-span-3 lg:sticky lg:top-28 space-y-4">
+          <aside id="reading-directory" className="lg:sticky lg:top-28 space-y-4">
             <div className="border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] p-3">
               <div className="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-zinc-400 px-2 mb-2 flex items-center gap-1.5">
                 {!grouped && <Icon name="Flame" className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />}
@@ -3327,7 +3392,7 @@
           </aside>
 
           {/* 右側：高密度複習卡片區 */}
-          <section className="min-w-0 lg:col-span-8 xl:col-span-9 space-y-5">
+          <section className="space-y-5">
             {reviewState === "missing" ? (
               <EmptyState
                 icon="Clock"
