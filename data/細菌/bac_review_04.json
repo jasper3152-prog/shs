@@ -10,7 +10,7 @@
       "type": "concept",
       "is_anchor": true,
       "title": "番茄與辣椒的細菌性斑點病",
-      "page_ref": "p.1–5、11–13",
+      "page_ref": "p.1–5、11–13｜114 Q7、Q22–23",
       "intuition": "相似的斑點病徵可能對應不同的黃單胞菌。",
       "images": [
         {
@@ -30,7 +30,8 @@
         "**【預防】**：帶菌種子與飛濺水都是傳播來源 ➔ 優先採健康種苗並減少濺水。"
       ],
       "traps": [
-        "「主要」與「僅列」是講義中的紀錄差異，不代表絕對寄主限制。"
+        "「主要」與「僅列」是講義中的紀錄差異，不代表絕對寄主限制。",
+        "講義列 27 種、約 400 種寄主，是全屬合計。種內可分多個 pathovar，舊名 *X. perforans* 對應表中第四列。"
       ],
       "key_terms": [],
       "comparison_table": {
@@ -68,7 +69,7 @@
       "type": "concept",
       "is_anchor": true,
       "title": "芒果黑斑與柑橘潰瘍",
-      "page_ref": "p.6–8",
+      "page_ref": "p.6–8｜Part 9 p.3，109 Q5",
       "intuition": "辨認隆起病斑時，要先區分寄主與發病器官。",
       "images": [
         {
@@ -88,7 +89,8 @@
         "**【預防】**：風雨造成傷口且能帶動病菌 ➔ 減少枝葉受傷並清除病組織。"
       ],
       "traps": [
-        "菌落黏稠與黃色是兩種性狀，xanthan gum 和 xanthomonadin 不可互換。"
+        "菌落黏稠與黃色是兩種性狀，xanthan gum 和 xanthomonadin 不可互換。",
+        "柑橘潰瘍病舊名包括 *X. axonopodis* pv. *citri*、*X. campestris* pv. *citri* 與 *Pseudomonas citri*。"
       ],
       "key_terms": [],
       "comparison_table": {
@@ -136,10 +138,11 @@
       "transcription_notes": [],
       "bullets": [
         "**【存活】**：雜草根際可保留白葉枯病菌 ➔ 田間管理要一併留意替代寄主。",
-        "**【判讀】**：田間病斑縮小鑑別範圍 ➔ 表型與分子證據相互核對病原身分。"
+        "**【判讀】**：田間病斑縮小鑑別範圍 ➔ 表型與分子證據相互核對病原身分。",
+        "**【潛伏】**：白葉枯病菌可留在土壤與種子，不能只憑幼苗外觀判斷是否帶菌。"
       ],
       "traps": [
-        "講義未單列 Xoc 入口。種子帶有白葉枯病菌，不代表長出的幼苗一定顯症。"
+        "講義未單列 Xoc 入口。葉脈間的狹長條斑後期可由黃橘轉褐。"
       ],
       "key_terms": [],
       "comparison_table": {
@@ -152,7 +155,7 @@
         "rows": [
           [
             "*X. oryzae* pv. *oryzae*（Xoo）",
-            "水孔、傷口",
+            "水孔等自然開口、傷口",
             "維管束",
             "葉緣黃化、白葉枯"
           ],
@@ -170,7 +173,7 @@
       "type": "concept",
       "is_anchor": true,
       "title": "梨與蘋果的火傷病",
-      "page_ref": "p.13–18、28–29",
+      "page_ref": "p.13–18、28–29｜108 Q2，114 Q4",
       "intuition": "花部病徵、枝梢彎曲和菌泥共同提示火傷病。",
       "images": [
         {
@@ -187,10 +190,13 @@
       "transcription_notes": [],
       "bullets": [
         "**【病程】**：花柱頭表生 ➔ 花部感染後壞死 ➔ 幼嫩枝梢呈牧羊杖狀彎曲。",
-        "**【管理】**：枝條潰瘍可越冬 ➔ 清除病枝並清潔修剪工具，減少跨株傳播。"
+        "**【管理】**：移除擴展中的病枝並清潔修剪工具 ➔ 減少修剪造成的跨株傳播。",
+        "**【初始來源】**：越冬潰瘍是次年初始感染源，菌泥可隨訪花昆蟲或雨水移動。"
       ],
       "traps": [
-        "Bacterial ooze 是病徵判讀線索，不能單靠菌泥確認菌種。"
+        "Bacterial ooze 是病徵判讀線索，不能單靠菌泥確認菌種。",
+        "火傷病屬非軟腐型。講義列薔薇科至少 32 屬、約 200 種感病植物，並非只感染梨與蘋果。",
+        "114 年 Q4 把火傷病菌列為臺灣常見病原，原卷判錯。這是當年考題的地域判斷。"
       ],
       "key_terms": [],
       "comparison_table": {
@@ -223,7 +229,7 @@
       "type": "concept",
       "is_anchor": true,
       "title": "假單胞菌與瓜類果斑病",
-      "page_ref": "p.19–25",
+      "page_ref": "p.19–25｜108、109 Q6，114 Q24、Q27",
       "intuition": "同為革蘭氏陰性桿菌，螢光反應可以不同。",
       "images": [
         {
@@ -238,7 +244,10 @@
         "**【瓜類】**：種子可帶菌 ➔ 幼苗猝倒或果實出現水浸斑，預防從健康種苗開始。"
       ],
       "traps": [
-        "LOPAT 依序是 Levan、Oxidase、Potato rot、Arginine dihydrolase、Tobacco HR。破折號表示本表未列。"
+        "LOPAT 依序是 Levan、Oxidase、Potato rot、Arginine dihydrolase、Tobacco HR。破折號表示本表未列。",
+        "瓜類果斑病舊名有 *Acidovorax citrulli*、*A. avenae* subsp. *citrulli*、*Pseudomonas pseudoalcaligenes* subsp. *citrulli*。",
+        "番茄 bacterial speck 與黃單胞菌的 bacterial spot 英文不同。冰核活性可加重 Frost injury，霜害本身屬非生物傷害。",
+        "114 年 Q24 誤植 Paracidovorce，正拼 *Paracidovorax*。寄主是葫蘆科瓜類，並非茄科。"
       ],
       "key_terms": [],
       "comparison_table": {
@@ -293,7 +302,7 @@
       "type": "concept",
       "is_anchor": true,
       "title": "毒素與寄主辨識",
-      "page_ref": "p.26–29",
+      "page_ref": "p.26–29｜108、109 Q10，114 Q21",
       "intuition": "同樣造成壞死，受影響的細胞功能可能不同。",
       "images": [
         {
@@ -324,14 +333,234 @@
             "細胞膜"
           ],
           [
-            "tabtoxin、phaseolotoxin",
-            "antimetabolites",
-            "胺基酸生合成"
+            "tabtoxin",
+            "antimetabolite",
+            "麩醯胺酸代謝、黃暈"
+          ],
+          [
+            "phaseolotoxin",
+            "antimetabolite",
+            "鳥胺酸代謝、失綠"
           ],
           [
             "T3SS",
             "分泌系統",
             "輸送效應蛋白"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_04_c07",
+      "type": "concept",
+      "is_anchor": false,
+      "title": "十字花科黑腐與柑橘潰瘍的縮寫",
+      "page_ref": "108、109 Q4，112 Q11，114 Q7｜Part 9 p.3、11–13",
+      "intuition": "只寫 Xcc 可能讓兩種病原混在一起。",
+      "images": [],
+      "transcription_notes": [],
+      "bullets": [
+        "**【識別】**：屬名、種小名及致病型名稱用斜體，階級標記 pv. 與 subsp. 用正體。",
+        "**【防治】**：黑腐病的初始來源包括帶菌種子與病殘體 ➔ 選用健康種子並清園。"
+      ],
+      "traps": [
+        "YDC 的黏液外觀來自 xanthan gum。黃單胞菌有 T3SS，少數菌株不產黃色素。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "學名",
+          "寄主",
+          "判別線索"
+        ],
+        "rows": [
+          [
+            "*Xanthomonas campestris* pv. *campestris*",
+            "十字花科",
+            "水孔、葉緣 V 形黃化、葉脈變黑"
+          ],
+          [
+            "*Xanthomonas citri* subsp. *citri*",
+            "柑橘",
+            "局部隆起的木栓化潰瘍"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_04_c08",
+      "type": "concept",
+      "is_anchor": false,
+      "title": "梨樹潰瘍與軟腐的例外",
+      "page_ref": "108、109 Q2，114 Q25、Q29｜考卷補充",
+      "intuition": "病名或屬名相似，不一定表示感染同一類寄主。",
+      "images": [],
+      "transcription_notes": [],
+      "bullets": [
+        "**【判讀】**：梨的花器焦枯與枝幹滲液須分開辨認 ➔ 再核對受害器官及病程。",
+        "**【來源】**：染病繁殖材料與潰瘍病組織都可能帶菌 ➔ 核對苗源並做好田間衛生。"
+      ],
+      "traps": [
+        "114 年是非題的陷阱是把葫蘆科換成茄科。昆蟲媒介也不限於半翅目。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "病原",
+          "主要寄主",
+          "識別線索"
+        ],
+        "rows": [
+          [
+            "*Dickeya fangzhongdai*",
+            "梨／蝴蝶蘭",
+            "出血性潰瘍／軟腐"
+          ],
+          [
+            "*Erwinia amylovora*",
+            "梨、蘋果",
+            "火傷病、花器與枝梢焦黑"
+          ],
+          [
+            "*Erwinia tracheiphila*",
+            "葫蘆科",
+            "瓜類細菌性萎凋"
+          ],
+          [
+            "*Pantoea stewartii* subsp. *stewartii*",
+            "玉米",
+            "Stewart’s wilt、玉米跳甲"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_04_c09",
+      "type": "concept",
+      "is_anchor": false,
+      "title": "馬鈴薯萎凋的三種病因",
+      "page_ref": "109 Q11，108 Q11，112 Q13–14，114 Q9、Q17｜考卷補充",
+      "intuition": "同樣萎凋，先區分維管束病變與莖基部腐爛。",
+      "images": [],
+      "transcription_notes": [],
+      "bullets": [
+        "**【番茄】**：青枯病影響木質部供水，軟腐病則以果膠分解及組織崩解為主。",
+        "**【有機管理】**：排水不良與作業傷口會增加風險 ➔ 改善排水並清潔農具。"
+      ],
+      "traps": [
+        "環腐病菌舊名 *Clavibacter michiganensis* subsp. *sepedonicus*。108 年番茄題的軟腐病菌為 *Pectobacterium carotovorum* subsp. *carotovorum*。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "馬鈴薯病原",
+          "病害",
+          "病徵差異"
+        ],
+        "rows": [
+          [
+            "*Ralstonia solanacearum* 複合群",
+            "青枯／褐腐",
+            "維管束褐化、乳白菌泥"
+          ],
+          [
+            "*Clavibacter sepedonicus*",
+            "環腐",
+            "維管束環黃白乳酪狀、G+"
+          ],
+          [
+            "*Pectobacterium atrosepticum*",
+            "黑腳",
+            "莖基部黑腐、組織浸解"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_04_c10",
+      "type": "concept",
+      "is_anchor": false,
+      "title": "青枯病複合群的分類變動",
+      "page_ref": "112 Q13–14，114 Q9、Q17｜考卷補充",
+      "intuition": "不同年份的青枯病題可能採用不同分類範圍。",
+      "images": [],
+      "transcription_notes": [],
+      "bullets": [
+        "**【讀題】**：先看題目問的是傳統病名或現行物種，再判斷是否限定臺灣病例。"
+      ],
+      "traps": [
+        "112 年 Q13 採傳統名稱。Q14 的 TTC 與 109 年 Q11 的 TZC 均涉及四唑鹽顯色，考卷以白邊、粉紅至紅色中心描述。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "現行物種",
+          "Phylotype",
+          "題目線索"
+        ],
+        "rows": [
+          [
+            "*R. pseudosolanacearum*",
+            "I、III",
+            "114 年臺灣常見題對應 I"
+          ],
+          [
+            "*R. solanacearum* 狹義",
+            "II",
+            "保留原種名"
+          ],
+          [
+            "*R. syzygii*",
+            "IV",
+            "複合群另一物種"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_04_c11",
+      "type": "concept",
+      "is_anchor": false,
+      "title": "馬鈴薯瘡痂的形態與拼字",
+      "page_ref": "108、109 Q3，112 Q2、Q15–16，114 Q16、Q28｜考卷補充",
+      "intuition": "瘡痂主要看塊莖表皮，地上部常無特異病徵。",
+      "images": [],
+      "transcription_notes": [],
+      "bullets": [
+        "**【病徵】**：塊莖皮孔或傷口是受害部位 ➔ 表皮形成木栓化的瘡痂病斑。",
+        "**【來源】**：帶菌種薯與土中病殘體都可能是初始來源 ➔ 健康種薯仍須配合田間管理。"
+      ],
+      "traps": [
+        "寄主不限馬鈴薯。不要把一般瘡痂病的酸鹼反應套到所有致病鏈黴菌。",
+        "108、109 年肥料填空選酸性。這是普通瘡痂病考題的答案，不能延伸成所有地塊的施肥建議。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "辨識面向",
+          "正確配對",
+          "考題陷阱"
+        ],
+        "rows": [
+          [
+            "病原",
+            "*Streptomyces scabiei*",
+            "舊拼法 *S. scabies*"
+          ],
+          [
+            "形態",
+            "G+、絲狀、螺旋孢子鏈",
+            "不是螺旋形菌體"
+          ],
+          [
+            "毒素",
+            "thaxtomin A",
+            "抑制纖維素合成"
+          ],
+          [
+            "土壤",
+            "pH < 5.2 通常較難發病",
+            "*S. acidiscabies* 耐酸"
           ]
         ]
       }

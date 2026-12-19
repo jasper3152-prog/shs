@@ -10,7 +10,7 @@
       "type": "concept",
       "is_anchor": true,
       "title": "冠癭病的寄主與病程",
-      "page_ref": "p.2–4",
+      "page_ref": "p.2–4｜114 Q10、Q15",
       "intuition": "根頸附近的不規則腫塊是冠癭病的重要線索。",
       "images": [
         {
@@ -25,7 +25,8 @@
         "**【防治】**：帶病種苗和灌溉水都能傳播 ➔ 把關繁殖材料並減少移植傷害。"
       ],
       "traps": [
-        "講義列出超過 93 科可感病，出現腫瘤不一定代表有顯著經濟損失。"
+        "講義列出超過 93 科可感病，出現腫瘤不一定代表有顯著經濟損失。",
+        "Atsc 是冠癭病菌複合群的縮寫，為 G− 桿菌，約 1 × 3 µm。冠癭也可見於地上部，不能把根頸當成唯一發病位置。"
       ],
       "key_terms": [],
       "comparison_table": {
@@ -53,7 +54,7 @@
       "type": "concept",
       "is_anchor": true,
       "title": "Ti 質體與異常生長",
-      "page_ref": "p.5–7",
+      "page_ref": "p.5–7｜112 填充 Q1，114 Q12、Q18",
       "intuition": "冠癭細胞的生長調節受到外來遺傳訊息影響。",
       "images": [
         {
@@ -64,18 +65,21 @@
       ],
       "transcription_notes": [],
       "bullets": [
-        "**【構造】**：Ti 質體約 200 kb，T-DNA 只是其中轉入植物的一段。",
-        "**【病徵】**：植物細胞的賀爾蒙平衡改變 ➔ 細胞持續增生，形成局部腫瘤。"
+        "**【構造】**：Ti 質體為約 200 kb 的環狀雙股 DNA，只有部分區段轉入植物。",
+        "**【病徵】**：植物細胞的賀爾蒙平衡改變 ➔ 細胞持續增生，形成局部腫瘤。",
+        "**【分工】**：植物腫瘤細胞合成 Opine，利用它的基因則留在細菌端。"
       ],
       "traps": [
-        "表型欄指功能缺失時的表現。Opine 的合成與利用分屬不同功能。"
+        "Opine 是細菌可利用的營養來源。腫瘤形成與 auxin、cytokinin 失衡有關。",
+        "112 年三格依序填 IV、Ti、T。114 年的陷阱是整個質體連同 vir 區一起轉移，應判錯。",
+        "Nopaline、Octopine、Agrocinopine 都屬 Opine，不能和誘導腫瘤的賀爾蒙混為一談。"
       ],
       "key_terms": [],
       "comparison_table": {
         "headers": [
           "講義標記",
           "涉及的功能",
-          "講義表型名稱"
+          "功能缺失時的表型"
         ],
         "rows": [
           [
@@ -126,7 +130,8 @@
         "**【預防】**：帶化病可藉插穗、種子或工具傳播 ➔ 排除帶病母株並清潔工具。"
       ],
       "traps": [
-        "毛根病原也曾歸入 *Agrobacterium*。假單胞菌也有引起瘤結的特例。"
+        "毛根病原也曾歸入 *Agrobacterium*。假單胞菌也有引起瘤結的特例。",
+        "毛根病原的舊組合為 *Agrobacterium rhizogenes*。橄欖瘤病原也可危害梣樹。"
       ],
       "key_terms": [],
       "comparison_table": {
@@ -169,7 +174,7 @@
       "type": "concept",
       "is_anchor": true,
       "title": "跨屬鑑別總表",
-      "page_ref": "Part 6 p.2–4、Part 9 p.1–25、Part 10 p.1–3",
+      "page_ref": "Part 6 p.2–4、Part 9 p.1–25、Part 10 p.1–3｜109 Q2、Q11，112 Q16–17，114 Q13、Q28",
       "intuition": "先用細胞壁和病徵分流，再判斷哪些試驗有辨別力。",
       "images": [],
       "transcription_notes": [],
@@ -178,7 +183,7 @@
         "**【限制】**：黃單胞菌近緣種的 16S 序列相似 ➔ 可參照 MLSA 與專一性檢測。"
       ],
       "traps": [
-        "KOH 與 TZC 的判讀未見於這五份講義。好氧或兼性厭氧也不能直接代填 O-F 試驗結果。"
+        "好氧性與 O-F 糖代謝判讀不同。KOH 拉絲未見於這五份講義及四份考卷。"
       ],
       "key_terms": [],
       "comparison_table": {
@@ -219,7 +224,7 @@
             "*Ralstonia solanacearum*",
             "陰性",
             "—",
-            "—",
+            "TTC／TZC，詳見第 4 單元",
             "木質部 EPS",
             "番茄萎凋"
           ],
@@ -232,12 +237,12 @@
             "軟腐、黑腳"
           ],
           [
-            "*Dickeya*",
+            "*Dickeya fangzhongdai*",
             "陰性",
-            "—",
-            "γ 綱",
-            "—",
-            "—"
+            "周生",
+            "兼性厭氧",
+            "果膠分解",
+            "梨出血性潰瘍、軟腐"
           ],
           [
             "*Agrobacterium*",
@@ -248,20 +253,20 @@
             "冠癭"
           ],
           [
-            "*Clavibacter*",
+            "*Clavibacter sepedonicus*",
             "陽性",
-            "—",
-            "部分難養",
-            "—",
+            "無",
+            "不運動",
+            "維管束受害",
             "馬鈴薯環腐"
           ],
           [
-            "*Streptomyces*",
+            "*Streptomyces scabiei*",
             "陽性",
             "—",
-            "Actinobacteria",
-            "—",
-            "—"
+            "絲狀、螺旋孢子鏈",
+            "thaxtomin A",
+            "馬鈴薯瘡痂"
           ],
           [
             "Mollicutes",
@@ -279,7 +284,7 @@
       "type": "concept",
       "is_anchor": true,
       "title": "分泌系統與組織反應",
-      "page_ref": "Part 7 p.10、Part 9 p.1–2、26、Part 10 p.1、5–6",
+      "page_ref": "Part 7 p.10、Part 9 p.1–2、26、Part 10 p.1、5–6｜108、109 Q10、Q13",
       "intuition": "比較各系統時，先辨認作用的是酵素、蛋白或遺傳物質。",
       "images": [
         {
@@ -291,19 +296,25 @@
       "transcription_notes": [],
       "bullets": [
         "**【判斷】**：組織軟化、局部壞死與異常增生 ➔ 先分辨受影響的是結構或調控。",
-        "**【例外】**：維管束供水受阻也能導致萎凋 ➔ 不宜把所有萎凋都歸因於毒素。"
+        "**【例外】**：木質部供水受阻也會引起萎凋，不能將所有萎凋都歸因於毒素。"
       ],
       "traps": [
-        "EPS 是胞外多醣，與分解細胞壁的 CWDE 功能不同。"
+        "EPS 是胞外多醣，與分解細胞壁的 CWDE 功能不同。",
+        "化學物質題分四類記。毒素連到壞死或失綠，酵素連到軟腐，EPS 連到萎凋，賀爾蒙連到增生。"
       ],
       "key_terms": [],
       "comparison_table": {
         "headers": [
           "系統",
-          "講義代表",
+          "代表或結構線索",
           "作用線索"
         ],
         "rows": [
+          [
+            "T1SS",
+            "ABC transporter、TolC",
+            "一步跨雙膜"
+          ],
           [
             "T2SS",
             "*Pectobacterium*",
@@ -320,9 +331,249 @@
             "T-DNA 轉移"
           ],
           [
+            "T5SS",
+            "Autotransporter",
+            "經周質與外膜"
+          ],
+          [
+            "T6SS",
+            "倒置噬菌體尾部樣構造",
+            "接觸依賴、菌間競爭"
+          ],
+          [
             "SecA 相關途徑",
             "植物菌質體",
             "篩管胞內的蛋白分泌"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_05_c06",
+      "type": "concept",
+      "is_anchor": false,
+      "title": "農桿菌改名與分類證據",
+      "page_ref": "108、109 Q1｜Part 10 p.2–3",
+      "intuition": "親緣接近不等於兩株菌有相同的生態功能。",
+      "images": [],
+      "transcription_notes": [],
+      "bullets": [
+        "**【改名】**：題幹把 *A. tumefaciens* 改稱 *R. tumefaciens*。",
+        "**【判讀】**：先區分染色體親緣和質體功能 ➔ 再說明單一基因的解析度限制。"
+      ],
+      "traps": [
+        "題中的兩個屬是 *Agrobacterium* 與 *Rhizobium*。不能只靠 16S 或單一質體判定是否同種。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "證據",
+          "回答的問題",
+          "判讀要點"
+        ],
+        "rows": [
+          [
+            "16S rDNA",
+            "屬間親緣",
+            "題幹改名依據"
+          ],
+          [
+            "MLSA",
+            "近緣菌分群",
+            "多個基因座"
+          ],
+          [
+            "ANI、dDDH",
+            "基因組相似度",
+            "全基因組比較"
+          ],
+          [
+            "Ti／Ri 與 Sym 質體",
+            "生態功能",
+            "冠癭／毛根與共生結瘤"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_05_c07",
+      "type": "concept",
+      "is_anchor": false,
+      "title": "病害、傷害與營養型",
+      "page_ref": "108、109 Q5–8、Q14｜考卷補充",
+      "intuition": "名詞題要說清楚比較的是時間、程度還是營養來源。",
+      "images": [],
+      "transcription_notes": [],
+      "bullets": [
+        "**【時序】**：先看損害是短暫事件或持續發展，再檢查是否有生物性病因。"
+      ],
+      "traps": [
+        "非生物因子也可能造成持續性病害，不能單靠有無傳染性區分 disease 和 injury。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "比較軸",
+          "第一種",
+          "第二種"
+        ],
+        "rows": [
+          [
+            "病程",
+            "Disease：生理失調持續發展",
+            "Injury：一次性傷害，如霜害"
+          ],
+          [
+            "病原能力",
+            "Pathogenicity：能否致病",
+            "Virulence：致病程度"
+          ],
+          [
+            "營養型",
+            "Biotroph：取自活細胞",
+            "Necrotroph：先致死再取養分"
+          ],
+          [
+            "病徵",
+            "Canker：局部組織壞死病斑",
+            "Witches’ broom：同點密生枝條"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_05_c08",
+      "type": "concept",
+      "is_anchor": false,
+      "title": "系統性抗性的兩條線索",
+      "page_ref": "108 Q9、109 Q9｜考卷補充",
+      "intuition": "兩者都能讓遠離刺激部位的組織提高防禦能力。",
+      "images": [],
+      "transcription_notes": [],
+      "bullets": [
+        "**【辨識】**：先找誘發來源 ➔ 再看訊息路徑，以及後續防禦反應是否更快。"
+      ],
+      "traps": [
+        "這是考卷的典型配對。SAR 與 ISR 都是寄主反應，不是細菌分泌系統。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "典型比較",
+          "SAR",
+          "ISR"
+        ],
+        "rows": [
+          [
+            "全稱",
+            "Systemic Acquired Resistance",
+            "Induced Systemic Resistance"
+          ],
+          [
+            "刺激來源",
+            "局部感染",
+            "根圈有益微生物"
+          ],
+          [
+            "訊息線索",
+            "水楊酸 SA",
+            "JA、ethylene"
+          ],
+          [
+            "反應",
+            "PR proteins 表現上升",
+            "priming"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_05_c09",
+      "type": "concept",
+      "is_anchor": false,
+      "title": "基因組大小與檢測數字",
+      "page_ref": "Part 6 p.14–15、Part 7 p.12、Part 9 p.12｜112 Q20、Q22，114 Q14",
+      "intuition": "基因組長度、序列相似度與樣本中的 DNA 量要分開看。",
+      "images": [],
+      "transcription_notes": [],
+      "bullets": [
+        "**【定量】**：相同條件與效率下，起始模板越多 ➔ 越早跨過閾值，Ct 越低。",
+        "**【分種】**：黃單胞菌的 16S 序列相似度可達 99.93–100%，不易單獨分種。"
+      ],
+      "traps": [
+        "講義以舊拼法 *S. scabies* 標示。表內數字限所列菌株，不能當成整個屬的固定值。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "講義菌株或類群",
+          "基因組大小"
+        ],
+        "rows": [
+          [
+            "植物菌質體 OY",
+            "0.86 Mb"
+          ],
+          [
+            "CLas",
+            "1.23 Mb"
+          ],
+          [
+            "*Escherichia coli* MG1655",
+            "4.6 Mb"
+          ],
+          [
+            "*Dickeya dadantii* 3937",
+            "4.92 Mb"
+          ],
+          [
+            "*X. campestris* pv. *campestris* 8004",
+            "5.15 Mb"
+          ],
+          [
+            "*Streptomyces scabiei* 87.22",
+            "10.15 Mb"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bac_review_05_c10",
+      "type": "concept",
+      "is_anchor": false,
+      "title": "新病害的證據怎麼判讀",
+      "page_ref": "108、109 Q15｜考卷補充",
+      "intuition": "檢出某種細菌與證實它是病因需要不同證據。",
+      "images": [],
+      "transcription_notes": [],
+      "bullets": [
+        "**【題意】**：水稻新病害與梨樹花苞枯萎兩題，都要區分鑑定與因果推論。"
+      ],
+      "traps": [
+        "只得到 PCR 陽性仍不能排除共存菌。難養菌題須說明傳統純培養證據的限制。"
+      ],
+      "key_terms": [],
+      "comparison_table": {
+        "headers": [
+          "證據",
+          "能回答的問題",
+          "不能單獨證明"
+        ],
+        "rows": [
+          [
+            "症狀與分布",
+            "何處受害",
+            "菌種身分"
+          ],
+          [
+            "形態、生化與分子證據",
+            "檢出何種細菌",
+            "是否致病"
+          ],
+          [
+            "Koch’s postulates",
+            "病因與症狀是否一致",
+            "所有病原都可純培養"
           ]
         ]
       }
