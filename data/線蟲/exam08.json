@@ -21,26 +21,36 @@
       "number": 2,
       "question": "【問答題】二、請定義intolerant(5%)，cover crop (5%)、Agricultural waste(5%)。",
       "options": [],
-      "answer": "參考解答｜intolerant：線蟲量增加不多，寄主產量卻嚴重下降。Cover crop：翻入土中以增加土壤肥力。Agricultural waste 定義：⚠️ 筆記未涵蓋／待核對",
+      "answer": "參考解答｜Cover crop 以覆蓋保護土壤為主，可兼作綠肥。Intolerant 指遭寄生後生長或產量明顯受損。Agricultural waste 是農業生產或加工的剩餘物，如稻稈、果渣，可作土壤有機添加物。",
       "key_trigger": "寄主耐性與耕作管理",
-      "explanation": "手寫第 17 頁列農產品加工廢物，未明訂 Agricultural waste 的範圍。",
+      "explanation": "覆蓋作物不一定翻入土中，農業廢棄物也不限於綠肥。",
       "distractor_analysis": [],
       "linked_chapter_id": "ch03",
       "linked_concept_id": "ch03_c04",
-      "linked_page_ref": "講義 p.12、手寫 p.17、12/3 IPM p.1–2"
+      "linked_page_ref": "講義 p.12、手寫 p.17、12/3 IPM p.1–2",
+      "references": [
+        "https://edis.ifas.ufl.edu/publication/VH037",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8472902/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6080554/"
+      ]
     },
     {
       "id": "exam08_q03",
       "number": 3,
       "question": "【問答題】三、什麼是同功異構酶(5%)？哪類同功異構酶最常被用來鑒定根瘤線蟲(5%)？\nNCBI 的全稱？(5%)",
       "options": [],
-      "answer": "參考解答｜筆記列 Isozyme profile 作為分類依據。精確定義、根瘤線蟲常用酶類與 NCBI 全稱：⚠️ 筆記未涵蓋／待核對",
+      "answer": "參考解答｜同功異構酶是催化相同反應、分子形式不同的酵素。根瘤線蟲常用 EST（esterase）與 MDH（malate dehydrogenase）。NCBI 全稱 National Center for Biotechnology Information。",
       "key_trigger": "Isozyme profile",
-      "explanation": "手寫第 13 頁的 M. javanica 是跑膠標尺，並非酶名。",
+      "explanation": "EST 是常用的分種依據，MDH 可輔助比對。M. javanica 是跑膠參照。",
       "distractor_analysis": [],
       "linked_chapter_id": "ch02",
       "linked_concept_id": "ch02_c01",
-      "linked_page_ref": "手寫 p.12–13、11/19 p.1"
+      "linked_page_ref": "手寫 p.12–13、11/19 p.1",
+      "references": [
+        "https://www.ncbi.nlm.nih.gov/mesh/D007527",
+        "https://pubmed.ncbi.nlm.nih.gov/19294051/",
+        "https://www.ncbi.nlm.nih.gov/core/ncbi_index/"
+      ]
     },
     {
       "id": "exam08_q04",
@@ -73,13 +83,21 @@
       "number": 6,
       "question": "配合題 5% each, 25% total (請於線蟲名稱前將選項寫出)\n＿＿＿ 莖線蟲\n＿＿＿ 穿孔線蟲\n＿＿＿ Rotylenchulus\n＿＿＿ Longidorus\n＿＿＿ 葉芽線蟲\n(a) tail has mucros\n(b) has metacorpus\n(c) odontal stylet\n(d) Nepovirus vector\n(e) quarantic high risk\n(f) cause sheep stagger\n(g) parasitizes the above ground plant parts\n(h) important species parasitize banana",
       "options": [],
-      "answer": "參考解答｜筆記可支持的部分配對：莖線蟲 (e)(g)、穿孔線蟲 (h)、Longidorus (c)(d)、葉芽線蟲 (g)。Rotylenchulus 對應選項 ⚠️ 筆記未涵蓋／待核對",
+      "answer": "參考解答｜莖線蟲 (e)(g)、穿孔線蟲 (b)(e)(h)、Rotylenchulus (b)、Longidorus (c)(d)、葉芽線蟲 (a)(b)(g)。",
       "key_trigger": "配對｜只列有依據的項目",
-      "explanation": "Longidorus 歸 Nepovirus。原手抄誤列於 Tobavirus，正拼 Tobravirus，僅 Trichodorus、Paratrichodorus 傳播。Rotylenchulus 原手抄誤拼 Rotylenchus，屬半內寄生。",
+      "explanation": "Rotylenchulus 有中食道球（原手抄誤拼 Rotylenchus）。部分 Aphelenchoides 尾端具 mucro。Longidorus 傳 Nepovirus，手抄誤列的 Tobavirus 正拼 Tobravirus，由 Trichodorus／Paratrichodorus 傳播。 (f) 是干擾項。舊文獻以 Anguina agrostis 廣義群記載，羊蹣跚與種癭內細菌產毒有關。",
       "distractor_analysis": [],
       "linked_chapter_id": "ch01",
       "linked_concept_id": "ch01_c03",
-      "linked_page_ref": "講義 p.8、手寫 p.12"
+      "linked_page_ref": "講義 p.8、手寫 p.12",
+      "references": [
+        "https://nemaplex.ucdavis.edu/Taxadata/G116s2.aspx",
+        "https://edis.ifas.ufl.edu/publication/IN1279/pdf#page=2",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7266020/",
+        "https://gd.eppo.int/taxon/RADOSI/datasheet",
+        "https://gd.eppo.int/taxon/LONGDI/download/datasheet_pdf#page=3",
+        "https://nemaplex.ucdavis.edu/Taxadata/G006S1.aspx"
+      ]
     },
     {
       "id": "exam08_q07",
@@ -91,13 +109,16 @@
         "C. 輪作",
         "D. 燻蒸型殺線蟲劑"
       ],
-      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "answer": "A",
       "key_trigger": "防治成效",
-      "explanation": "講義列出多種管理方法，未提供這四項的成效排名。",
+      "explanation": "以未受侵染的產區為前提，檢疫法規與健康種苗認證可優先阻斷傳入。已建立族群的田區仍須綜合管理。",
       "distractor_analysis": [],
       "linked_chapter_id": "ch03",
       "linked_concept_id": "ch03_c03",
-      "linked_page_ref": "講義 p.11–12、手寫 p.16–17、12/3 IPM p.1"
+      "linked_page_ref": "講義 p.11–12、手寫 p.16–17、12/3 IPM p.1",
+      "references": [
+        "https://edis.ifas.ufl.edu/publication/IN469/pdf#page=7"
+      ]
     },
     {
       "id": "exam08_q08",
@@ -109,13 +130,17 @@
         "C. shock heat 基因",
         "D. 以上皆是"
       ],
-      "answer": "參考解答｜A、B 有筆記依據。C、D：⚠️ 筆記未涵蓋／待核對",
+      "answer": "參考解答｜A、B（依原題「常見」判讀）",
       "key_trigger": "鑑定區域",
-      "explanation": "手寫第 13 頁列 ITS 與含 D2/D3 的 28S，未確認 shock heat 選項。",
+      "explanation": "ITS 與 28S rDNA 的 D2/D3 是常用區域。C 的 shock heat 並非標準基因名。若指 heat shock protein 90（hsp90），確有輔助鑑定實例，但不足以認定命題者要選 D。",
       "distractor_analysis": [],
       "linked_chapter_id": "ch02",
       "linked_concept_id": "ch02_c02",
-      "linked_page_ref": "手寫 p.13–14、11/19 p.1–2"
+      "linked_page_ref": "手寫 p.13–14、11/19 p.1–2",
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/28883648/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8226564/"
+      ]
     },
     {
       "id": "exam08_q09",
@@ -127,13 +152,18 @@
         "C. anhydrophobic",
         "D. 以上皆非"
       ],
-      "answer": "參考解答｜若 B、C 分別指 Dauer larva、Anhydrobiosis，則選 D。原卷拼字：⚠️ 筆記未涵蓋／待核對",
+      "answer": "D",
       "key_trigger": "原卷拼字",
-      "explanation": "手寫第 15 頁將三者列為殘存策略。B、C 沿用原卷拼字，無法確定是否為刻意設計。",
+      "explanation": "按課堂用語，B 的 duava larva 應為 Dauer larva，C 的 anhydrophobic 應為 Anhydrobiosis。兩者與 diapause 均屬殘存策略，故選以上皆非。",
       "distractor_analysis": [],
       "linked_chapter_id": "ch02",
       "linked_concept_id": "ch02_c03",
-      "linked_page_ref": "手寫 p.15、12/3 環境 p.1"
+      "linked_page_ref": "手寫 p.15、12/3 環境 p.1",
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4748719/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2735354/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3592362/"
+      ]
     },
     {
       "id": "exam08_q10",

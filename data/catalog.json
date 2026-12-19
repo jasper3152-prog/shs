@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:55:40",
+  "generated_at": "2026-12-19T15:36:42",
   "subjects": [
     {
       "id": "生化",
@@ -27,7 +27,7 @@
     },
     {
       "id": "普化",
-      "name": "🧪 普通化學",
+      "name": "普通化學",
       "meta_path": "data/普化/meta.json",
       "chapter_count": 6,
       "exam_count": 0,

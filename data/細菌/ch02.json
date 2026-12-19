@@ -38,7 +38,7 @@
           "caption": "柔膜菌綱經典「油煎蛋狀（fried egg）」與衛星菌落外觀，及青黴素抗性／四環黴素敏感特性。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 為什麼柔膜菌綱對**青黴素（Penicillin）有抗性**？因為青黴素作用標的為**肽聚醣細胞壁**，而 Mollicutes **缺乏真正細胞壁**！② 別把兩個植物病原屬的目名搞混：**`Phytoplasma` 在 `Acholeplasmatales`**，**`Spiroplasma` 在 `Entomoplasmatales`**！",
+      "exam_trap": "考點／防雷：① 為什麼柔膜菌綱對**青黴素（Penicillin）有抗性**？因為青黴素作用標的為**肽聚醣細胞壁**，而 Mollicutes **缺乏真正細胞壁**！② 別把兩個植物病原屬的目名搞混：**`Phytoplasma` 在 `Acholeplasmatales`**，**`Spiroplasma` 在 `Entomoplasmatales`**！",
       "key_terms": [
         "Tenericutes / Mollicutes",
         "175–250 nm / 無細胞壁",
@@ -76,7 +76,7 @@
           "caption": "菌質體蟲媒傳播循環（Oshima et al., 2011）：獲毒取食 ➔ 潛伏期與增殖抵唾腺 ➔ 接種取食（Circulative, persistent, propagative）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：數字必背四連發：**`1.25 kb` 16S rRNA 片段**、**`17` 種限制酶**、**`33` 群／`>100` 亞群**、**`>700` 種植物**！且蟲媒傳播必含**潛伏期（Latency period）與蟲體內增殖**（對照 `Xylella` 沒有潛伏增殖也無經齡期）。",
+      "exam_trap": "考點／防雷：數字必背四連發：**`1.25 kb` 16S rRNA 片段**、**`17` 種限制酶**、**`33` 群／`>100` 亞群**、**`>700` 種植物**！且蟲媒傳播必含**潛伏期（Latency period）與蟲體內增殖**（對照 `Xylella` 沒有潛伏增殖也無經齡期）。",
       "key_terms": [
         "1.25 kb 16S rRNA / 17 限制酶 RFLP",
         "33 群 / >100 亞群 / >700 植物",
@@ -108,7 +108,7 @@
           "caption": "菟絲子（Dodder）以吸器（Haustorium）連通相鄰植物韌皮部篩管進行菌質體傳播之示意與實景。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 申論關鍵句：**「Phytoplasma host range is often vector-dependent」**（多食性媒介擴張生態區位、單／寡食性媒介鎖定特定寄主）！② 非蟲媒植物間傳播橋樑：**菟絲子（Dodder）吸器連通韌皮部**與**營養繁殖（Vegetative propagation）**！③ 感染後光合色素與可溶性蛋白皆**下降**、碳水化合物／荷爾蒙／胺基酸運輸全數失衡。",
+      "exam_trap": "考點／防雷：① 申論關鍵句：**「Phytoplasma host range is often vector-dependent」**（多食性媒介擴張生態區位、單／寡食性媒介鎖定特定寄主）！② 非蟲媒植物間傳播橋樑：**菟絲子（Dodder）吸器連通韌皮部**與**營養繁殖（Vegetative propagation）**！③ 感染後光合色素與可溶性蛋白皆**下降**、碳水化合物／荷爾蒙／胺基酸運輸全數失衡。",
       "key_terms": [
         "Cicadellidae / Fulgoridae / Psyllidae",
         "Vector-dependent host range",
@@ -182,7 +182,7 @@
           "caption": "同一株染病植物上同時呈現多種菌質體病徵（Multiple symptom types）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：四個英文名詞定義絕勿對調：**Virescence＝花色變綠**；**Phyllody＝花變葉片**；**Witches' broom / Tengu-su＝單點叢枝**（泡桐、桑）；**Big bud＝花萼腫大＋輪生器官敗育**！且同一株植物可同時表現多種病徵。",
+      "exam_trap": "考點／防雷：四個英文名詞定義絕勿對調：**Virescence＝花色變綠**；**Phyllody＝花變葉片**；**Witches' broom / Tengu-su＝單點叢枝**（泡桐、桑）；**Big bud＝花萼腫大＋輪生器官敗育**！且同一株植物可同時表現多種病徵。",
       "key_terms": [
         "Virescence (綠化)",
         "Phyllody (葉化)",
@@ -228,7 +228,7 @@
           "caption": "SAP11 九步分子生態循環：分泌入葉肉細胞核破壞 TCP ➔ 下調 LOX2/JA ➔ 提升葉蟬產卵孵化與若蟲獲毒率。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① **為何菌質體不需 TTSS？**因為住在活篩管**細胞質內**，改用 **`SecA` 依賴轉位系統**分泌效應蛋白！② **`TENGU` vs. `SAP11` 切勿對調**：**`TENGU`**＝叢枝＋矮化（抑 Auxin & JA）；**`SAP11`**＝破壞 **`CIN-TCP`** ➔ **`LOX2`/JA 下降** ➔ 葉蟬子代增加！",
+      "exam_trap": "考點／防雷：① **為何菌質體不需 TTSS？**因為住在活篩管**細胞質內**，改用 **`SecA` 依賴轉位系統**分泌效應蛋白！② **`TENGU` vs. `SAP11` 切勿對調**：**`TENGU`**＝叢枝＋矮化（抑 Auxin & JA）；**`SAP11`**＝破壞 **`CIN-TCP`** ➔ **`LOX2`/JA 下降** ➔ 葉蟬子代增加！",
       "key_terms": [
         "SecA-dependent translocation (免 TTSS)",
         "Plasmodesmata (SEL > 67 kDa)",
@@ -247,7 +247,7 @@
         "**誘發病徵的五大演化目的（Why induce symptoms?）**：① **綠化與叢枝** ➔ 產生幼嫩營養組織吸引媒介昆蟲；② **葉化（Phyllody）** ➔ 逆轉開花以延長營養生長期、**延後植株死亡**；③ 干擾植物發育以改變／降低荷爾蒙（如 **JA**）；④ 調控**植物揮發物（volatiles）**吸引媒介昆蟲；⑤ **抑制宿主防禦途徑**，利於菌質體與媒介定殖。",
         "**`Ca. Phytoplasma asteris` OY 菌株基因組特徵**：大小僅 **`0.86 Mb`**（營養豐富胞內寄生 ➔ **縮減式演化 Reductive evolution**）➔ 缺乏過去認為自主複製細胞所必需的多項基因 ➔ 保留大量**轉運蛋白基因（Transporter genes）**直接搶奪宿主細胞質養分。"
       ],
-      "exam_trap": "⚠️ 考點／防雷：申論高頻題「Why induce symptoms on plants?」必答五大理由（嫩組織引蟲、葉化延壽、壓低 JA 荷爾蒙、改揮發物引蟲、抑防禦利定殖）；基因組大小別背混：**OY 菌質體 `0.86 Mb` < CLas `1.23 Mb`**！",
+      "exam_trap": "考點／防雷：申論高頻題「Why induce symptoms on plants?」必答五大理由（嫩組織引蟲、葉化延壽、壓低 JA 荷爾蒙、改揮發物引蟲、抑防禦利定殖）；基因組大小別背混：**OY 菌質體 `0.86 Mb` < CLas `1.23 Mb`**！",
       "key_terms": [
         "Why induce symptoms (五大演化目的)",
         "0.86 Mb genome (OY strain)",
@@ -282,7 +282,7 @@
           "caption": "一品紅分枝誘導菌質體（PoiBI）：感染株呈現緊湊茂盛分枝株型（右），對比健康未感染之高直少分枝株型（左）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 菌質體診斷與防治均使用 **Tetracycline（四環黴素）**，千萬別寫 Penicillin（因無細胞壁天生抗青黴素）！② **`PoiBI`**（poinsettia branch-induction phytoplasma）是植物病原菌質體罕見的**商業園藝正面應用實例**。",
+      "exam_trap": "考點／防雷：① 菌質體診斷與防治均使用 **Tetracycline（四環黴素）**，千萬別寫 Penicillin（因無細胞壁天生抗青黴素）！② **`PoiBI`**（poinsettia branch-induction phytoplasma）是植物病原菌質體罕見的**商業園藝正面應用實例**。",
       "key_terms": [
         "Ultrathin sections / ELISA / PCR / RFLP / qPCR",
         "Tetracycline (診斷＋防治)",

@@ -48,7 +48,7 @@
         "ST",
         "SI"
       ],
-      "exam_trap": "⚠️ 考點／防雷：Pf/Pi 只反映族群淨變化。值低可能是非寄主、抗性或寄主嚴重受損，不能單憑比值判定耐性。",
+      "exam_trap": "考點／防雷：Pf/Pi 只反映族群淨變化。值低可能是非寄主、抗性或寄主嚴重受損，不能單憑比值判定耐性。",
       "comparison_table": {
         "headers": [
           "寄主狀態",
@@ -126,7 +126,7 @@
         "Nemaguard",
         "Mi"
       ],
-      "exam_trap": "⚠️ 考點／防雷：馬鈴薯基因是 H1，手抄 Hi gene 誤將數字 1 寫成 i。Cowpea 原誤拼 Cowpa。案例年數為講義記錄，並非抗性保證期。",
+      "exam_trap": "考點／防雷：馬鈴薯基因是 H1，手抄 Hi gene 誤將數字 1 寫成 i。Cowpea 原誤拼 Cowpa。案例年數為講義記錄，並非抗性保證期。",
       "comparison_table": {
         "headers": [
           "作物群",
@@ -228,7 +228,7 @@
         "Bio-fumigant",
         "ITCs"
       ],
-      "exam_trap": "⚠️ 考點／防雷：淹水拼作 flooding，原手抄 floading 有誤。dazomet 屬多用途燻蒸劑，不能依講義換行位置歸入非燻蒸劑。",
+      "exam_trap": "考點／防雷：淹水拼作 flooding，原手抄 floading 有誤。dazomet 屬多用途燻蒸劑，不能依講義換行位置歸入非燻蒸劑。",
       "comparison_table": {
         "headers": [
           "類型",
@@ -295,7 +295,7 @@
         "Degree day",
         "root destruction"
       ],
-      "exam_trap": "⚠️ 考點／防雷：18°C 是講義中 M. incognita 的活動門檻，不能直接套作所有物種計算度日的基礎溫度。",
+      "exam_trap": "考點／防雷：18°C 是講義中 M. incognita 的活動門檻，不能直接套作所有物種計算度日的基礎溫度。",
       "comparison_table": {
         "headers": [
           "耕作名詞",

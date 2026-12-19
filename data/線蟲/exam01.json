@@ -73,26 +73,34 @@
       "number": 6,
       "question": "6. 評估一種線蟲在特定作物上建立族群與否，有哪三個指標，請以柑桔線蟲在葡萄根系上之寄生為例，說明之。",
       "options": [],
-      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "answer": "參考解答｜葡萄根上觀察柑桔線蟲雌蟲定著、產卵及後代建立。以 Pf/Pi 評估族群淨變化。",
       "key_trigger": "族群建立的三項指標",
-      "explanation": "手寫第 14 頁可查 Pf/Pi，但未列本題要求的三項指標及葡萄案例。",
+      "explanation": "根部定著只代表能寄生。產卵及後代可佐證繁殖，Pf/Pi > 1 表示淨增長。不同生物型對葡萄反應有別，文獻未指定唯一的課堂三指標。",
       "distractor_analysis": [],
       "linked_chapter_id": "ch03",
       "linked_concept_id": "ch03_c01",
-      "linked_page_ref": "講義 p.8–9、手寫 p.14、11/26 p.1"
+      "linked_page_ref": "講義 p.8–9、手寫 p.14、11/26 p.1",
+      "references": [
+        "https://pubmed.ncbi.nlm.nih.gov/30769652/",
+        "https://pubmed.ncbi.nlm.nih.gov/39143958/"
+      ]
     },
     {
       "id": "exam01_q07",
       "number": 7,
       "question": "7. 分離線蟲拮抗生物之方法有哪些？各方法之目的為何？",
       "options": [],
-      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "answer": "參考解答｜稀釋塗盤可分離可培養的微生物。線蟲誘捕平板用於辨認捕食性真菌。從胞囊或卵分離可找出伴生菌與寄生菌。",
       "key_trigger": "拮抗生物的分離",
-      "explanation": "筆記提及生物交互作用，未列各分離方法與目的。",
+      "explanation": "分離來源只提供候選線索，仍須區分伴生與實際拮抗作用。",
       "distractor_analysis": [],
       "linked_chapter_id": "",
       "linked_concept_id": "",
-      "linked_page_ref": ""
+      "linked_page_ref": "",
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3547352/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12737143/"
+      ]
     },
     {
       "id": "exam01_q08",

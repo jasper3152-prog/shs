@@ -40,7 +40,7 @@
           "caption": "Spiroplasma citri 純培養證據：BSR 培養基（Garnier et al., 1981）與固化 LD8 培養基混合菌落（Mello et al., 2008）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① **`Spiroplasma` vs. `Phytoplasma` 最大差別**：兩者皆無細胞壁、住韌皮部、循環增殖蟲傳，但 **`Spiroplasma` 呈螺旋形且可在 BSR／LD8 純培養**！② 三大代表種別背混：**`S. citri`＝柑橘頑固病**、**`S. kunkelii`＝玉米矮化病**、**`S. mirum`＝乳鼠白內障**。",
+      "exam_trap": "考點／防雷：① **`Spiroplasma` vs. `Phytoplasma` 最大差別**：兩者皆無細胞壁、住韌皮部、循環增殖蟲傳，但 **`Spiroplasma` 呈螺旋形且可在 BSR／LD8 純培養**！② 三大代表種別背混：**`S. citri`＝柑橘頑固病**、**`S. kunkelii`＝玉米矮化病**、**`S. mirum`＝乳鼠白內障**。",
       "key_terms": [
         "Spiral / corkscrew motion",
         "Pure culture (BSR / LD8 media)",
@@ -73,7 +73,7 @@
           "caption": "玉米矮化病（Corn stunt，S. kunkelii）典型條紋矮化病徵與媒介葉蟬 Dalbulus maidis（左雌、右雄）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 致病核心糖類勿寫錯：螺旋菌質體吃的是 **果糖（Fructose）**，導致源葉堆積的是 **葡萄糖（Glucose）**，影響 **轉化酶（Invertase）** 與伴細胞蔗糖裝載！② 防治題必記：**殺蟲劑對螺旋菌質體效果不佳（not very effective）**；**誘捕植物（Trap plants）**定義＝**吸引媒介昆蟲但本身非 `Spiroplasma` 寄主**！",
+      "exam_trap": "考點／防雷：① 致病核心糖類勿寫錯：螺旋菌質體吃的是 **果糖（Fructose）**，導致源葉堆積的是 **葡萄糖（Glucose）**，影響 **轉化酶（Invertase）** 與伴細胞蔗糖裝載！② 防治題必記：**殺蟲劑對螺旋菌質體效果不佳（not very effective）**；**誘捕植物（Trap plants）**定義＝**吸引媒介昆蟲但本身非 `Spiroplasma` 寄主**！",
       "key_terms": [
         "Circulifer tenellus / Dalbulus maidis",
         "Fructose ➔ Glucose accumulation",
@@ -123,7 +123,7 @@
           "caption": "Xylella fastidiosa 全球地理分布圖（標示美洲、古巴 Havana、歐洲 Kosovo 與台灣）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 分類與 `Ca. Liberibacter`（α 綱）區別：**`Xylella` 在 γ-變形菌綱黃單胞菌科（近 `Xanthomonas`）**！② 基礎描述必背：**G(-)、無鞭毛（aflagellate）、嚴格好氧、`26–28 °C`、`pH 6.5–6.9`、兩型菌落＋三型細胞壁**。",
+      "exam_trap": "考點／防雷：① 分類與 `Ca. Liberibacter`（α 綱）區別：**`Xylella` 在 γ-變形菌綱黃單胞菌科（近 `Xanthomonas`）**！② 基礎描述必背：**G(-)、無鞭毛（aflagellate）、嚴格好氧、`26–28 °C`、`pH 6.5–6.9`、兩型菌落＋三型細胞壁**。",
       "key_terms": [
         "Gammaproteobacteria / Xanthomonadaceae",
         "9a5c / Ann-1 / Dixon / Temecula",
@@ -153,7 +153,7 @@
           ["**`Xylella taiwanensis`**", "**台灣梨樹（Pear）**", "**梨葉緣焦枯病（Pear leaf scorch，Su et al., 2016）**"]
         ]
       },
-      "exam_trap": "⚠️ 考點／防雷：亞種寄主配對常考冷門題——**柑橘＝`pauca`**、**夾竹桃／金針花＝`sandyi`**、**梓柳＝`tashke`**、**台灣梨葉緣焦枯病＝獨立新種 `Xylella taiwanensis`**（非 `X. fastidiosa` 亞種）！",
+      "exam_trap": "考點／防雷：亞種寄主配對常考冷門題——**柑橘＝`pauca`**、**夾竹桃／金針花＝`sandyi`**、**梓柳＝`tashke`**、**台灣梨葉緣焦枯病＝獨立新種 `Xylella taiwanensis`**（非 `X. fastidiosa` 亞種）！",
       "key_terms": [
         "fastidiosa / multiplex / pauca / sandyi / tashke",
         "Xylella taiwanensis (Su et al., 2016)",
@@ -189,7 +189,7 @@
           "caption": "葡萄皮爾斯病（Pierce's disease）：典型葉緣焦枯、枝條綠島與落葉後葉柄殘留於蔓上。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 問「無鞭毛的 `Xylella` 怎麼在導管裡移動？」必答：**抽動運動（Twitching motility）逆蒸散流**＋**`Polygalacturonase` 與 `Endo-1,4-β-glucanase` 降解穿過紋孔膜（pit membranes）**！② 堵塞膠質名：**`fastidian gum`**（黃原膠衍生物）；③ 葡萄 PD 三大特異病徵：**葉柄殘留、綠島、深綠葉**。",
+      "exam_trap": "考點／防雷：① 問「無鞭毛的 `Xylella` 怎麼在導管裡移動？」必答：**抽動運動（Twitching motility）逆蒸散流**＋**`Polygalacturonase` 與 `Endo-1,4-β-glucanase` 降解穿過紋孔膜（pit membranes）**！② 堵塞膠質名：**`fastidian gum`**（黃原膠衍生物）；③ 葡萄 PD 三大特異病徵：**葉柄殘留、綠島、深綠葉**。",
       "key_terms": [
         "Twitching motility (逆蒸散流)",
         "Polygalacturonase / endo-1,4-β-glucanase",
@@ -225,7 +225,7 @@
         "**PD 田間診斷 vs. 生理障礙（p.13a）**：果粒轉色初期現葉緣焦枯 ➔ 提早落葉但**葉柄存留**、重病枝當季枯死 ➔ **呈零星點狀分布且初期僅一或少數枝條發病**（不同於生理障礙之全園均勻發生）＋黃色黏蟲紙捕獲媒介昆蟲。",
         "**CVC 菌株基因組特徵（p.13b, Simpson et al. 2000）**：**`2.68 Mb`** 環狀染色體＋**`2` 個質體（`51,158 bp` & `1,285 bp`）**；以糖類為主能量碳源；含毒素、抗生素與離子螯合系統；**缺乏第三型分泌系統（absence of T3SS）**；擁 **`>83` 個噬菌體來源基因**（含毒力基因 ➔ **噬菌體媒介之水平基因轉移 phage-mediated HGT**）。"
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 基因組三核心必背：**`2.68 Mb`＋2 質體（`51,158` & `1,285 bp`）**、**無 T3SS**、**`>83` 個噬菌體水平轉移基因**！② 問如何區別 PD 與乾旱／肥傷等生理障礙？必答：**PD 呈零星點狀分布，初期只出現在一或少數枝條且落葉留葉柄**。",
+      "exam_trap": "考點／防雷：① 基因組三核心必背：**`2.68 Mb`＋2 質體（`51,158` & `1,285 bp`）**、**無 T3SS**、**`>83` 個噬菌體水平轉移基因**！② 問如何區別 PD 與乾旱／肥傷等生理障礙？必答：**PD 呈零星點狀分布，初期只出現在一或少數枝條且落葉留葉柄**。",
       "key_terms": [
         "PD 零星點狀分布 (vs. 生理障礙)",
         "2.68 Mb + 2 plasmids (51,158 / 1,285 bp)",
@@ -252,7 +252,7 @@
           "caption": "Xylella fastidiosa 附著於藍綠尖頭葉蟬前腸前食竇（pre-cibarium）之掃描電顯圖（接觸病株兩週後形成密集菌毯）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 傳播四要素勿與菌質體混淆：**無潛伏期、無經齡期、無經卵、僅成蟲於前腸持續增殖**！② GWSS（**`Homalodisca vitripennis`**）四數值：**0.5 吋、飛 400 m、耐 `-6～-7 °C`、成蟲帶菌 `>6 個月`**；台灣 PD 主媒：**白邊大葉蟬 `Kolla paulula`**。",
+      "exam_trap": "考點／防雷：① 傳播四要素勿與菌質體混淆：**無潛伏期、無經齡期、無經卵、僅成蟲於前腸持續增殖**！② GWSS（**`Homalodisca vitripennis`**）四數值：**0.5 吋、飛 400 m、耐 `-6～-7 °C`、成蟲帶菌 `>6 個月`**；台灣 PD 主媒：**白邊大葉蟬 `Kolla paulula`**。",
       "key_terms": [
         "Cicadellinae (sharpshooters) / Cercopoidea",
         "Foregut (pre-cibarium) colonization",
@@ -299,7 +299,7 @@
           "caption": "杏仁組織直接 PCR 靈敏度電泳（Chen et al., 2008）：9 CFU/μl 稀釋 10² 以上即避開抑制物現出 ~300 bp 目標條帶。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 分離 `Xylella` 切勿取軟嫩葉肉！要取**木質化小枝／硬莖、葉柄與葉脈**並**切碎（mincing）**，塗在 **CS20／PW／PD2／BCYE** 上！② 留意 PCR 抑製現象：高濃度植物粗萃液易抑 PCR，**適度稀釋（`10^2` 以上）反而能讓 `9 CFU/μl` 順利出現條帶**。",
+      "exam_trap": "考點／防雷：① 分離 `Xylella` 切勿取軟嫩葉肉！要取**木質化小枝／硬莖、葉柄與葉脈**並**切碎（mincing）**，塗在 **CS20／PW／PD2／BCYE** 上！② 留意 PCR 抑製現象：高濃度植物粗萃液易抑 PCR，**適度稀釋（`10^2` 以上）反而能讓 `9 CFU/μl` 順利出現條帶**。",
       "key_terms": [
         "CS20 / PW / PD2 / BCYE media",
         "Woody twigs / petioles / leaf vein",
@@ -336,7 +336,7 @@
           "caption": "GWSS 前腸副轉基因實證（Bextine et al.）：基因標記 Alcaligenes 表現 dsRed 暴露 5 天後於前腸聚集（箭頭）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① **四環黴素只能「抑制症狀發展（suppress symptom development）」而非根治**！② **`Shiva-1`** 是轉入 `'Thompson Seedless'` 砧木的**溶菌肽（lytic peptide）**基因；③ 兩隻明星寄生蜂別混：柑橘木蝨天敵＝**`Tamarixia radiata`**；GWSS 卵寄生蜂＝**`Gonatocerus ashmeadi`**！④ 耐病代表記 **`Thompson Seedless / Chenin Blanc / Zinfandel`**，最感病記 **`Chardonnay / Pinot Noir`**。",
+      "exam_trap": "考點／防雷：① **四環黴素只能「抑制症狀發展（suppress symptom development）」而非根治**！② **`Shiva-1`** 是轉入 `'Thompson Seedless'` 砧木的**溶菌肽（lytic peptide）**基因；③ 兩隻明星寄生蜂別混：柑橘木蝨天敵＝**`Tamarixia radiata`**；GWSS 卵寄生蜂＝**`Gonatocerus ashmeadi`**！④ 耐病代表記 **`Thompson Seedless / Chenin Blanc / Zinfandel`**，最感病記 **`Chardonnay / Pinot Noir`**。",
       "key_terms": [
         "DAS-ELISA / Tetracycline capsules (抑病徵)",
         "Shiva-1 lytic peptide (Thompson Seedless 砧木)",
@@ -405,7 +405,7 @@
           "caption": "梨葉緣焦枯病田間 PCR 檢測電泳（蘇秋竹等，2010）：引子對 PLS-F/PLS-R 產出 416 bp 專一條帶。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 台灣媒介細節陷阱：**`Poophilus costalis`（嗜菊短頭脊沫蟬）**實驗室可傳 PD 但**田間尚未檢出帶菌**；**`Kolla paulula`（白邊大葉蟬）**則兩者皆是！② 台灣梨葉緣焦枯病必背：**`Xylella taiwanensis`（`PLS229ᵀ`）**＋**`PLS-F/PLS-R` `416 bp`**＋管理加上**施肥與避免乾旱逆境**！",
+      "exam_trap": "考點／防雷：① 台灣媒介細節陷阱：**`Poophilus costalis`（嗜菊短頭脊沫蟬）**實驗室可傳 PD 但**田間尚未檢出帶菌**；**`Kolla paulula`（白邊大葉蟬）**則兩者皆是！② 台灣梨葉緣焦枯病必背：**`Xylella taiwanensis`（`PLS229ᵀ`）**＋**`PLS-F/PLS-R` `416 bp`**＋管理加上**施肥與避免乾旱逆境**！",
       "key_terms": [
         "Kolla paulula (白邊大葉蟬)",
         "Poophilus costalis (田間未檢出)",
@@ -437,7 +437,7 @@
           "caption": "Ca. Arsenophonus phytopathogenicus 引起甜菜 basses richesses 低糖症候群與媒介菱飛蝨 Pentastiridius leporinus。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① **`Ca. Phlomobacter fragariae` 雖住韌皮部，但屬 γ-變形菌綱**（非 α 綱）！② 飛蝨配對別搞混：**草莓邊緣黃化 ➔ `Cixius wagneri`**；**`basses richesses`（糖含量下降）➔ `Ca. Arsenophonus phytopathogenicus` × `Pentastiridius leporinus`**！",
+      "exam_trap": "考點／防雷：① **`Ca. Phlomobacter fragariae` 雖住韌皮部，但屬 γ-變形菌綱**（非 α 綱）！② 飛蝨配對別搞混：**草莓邊緣黃化 ➔ `Cixius wagneri`**；**`basses richesses`（糖含量下降）➔ `Ca. Arsenophonus phytopathogenicus` × `Pentastiridius leporinus`**！",
       "key_terms": [
         "Ca. Phlomobacter fragariae (γ-變形菌／草莓邊緣黃化)",
         "Cixius wagneri",
@@ -464,7 +464,7 @@
           "caption": "甘蔗宿根矮化病（Ratoon stunting disease）：分泌膠狀物堵塞導管致甘蔗莖細節間短、植株明顯矮化。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① **`Leifsonia xyli` subsp. `xyli`** 是 **G(+)** 且靠**感染汁液機械傳播（非昆蟲傳播）**的木質部限制菌！② 結語關鍵對比：難養菌專佔**篩管與木質部**，不同於一般壞死／軟腐菌定殖於**細胞間隙（intercellular spaces / apoplast）**。",
+      "exam_trap": "考點／防雷：① **`Leifsonia xyli` subsp. `xyli`** 是 **G(+)** 且靠**感染汁液機械傳播（非昆蟲傳播）**的木質部限制菌！② 結語關鍵對比：難養菌專佔**篩管與木質部**，不同於一般壞死／軟腐菌定殖於**細胞間隙（intercellular spaces / apoplast）**。",
       "key_terms": [
         "Leifsonia xyli subsp. xyli (G+ / 甘蔗宿根矮化病)",
         "Mechanical transmission (感染汁液機械傳播)",

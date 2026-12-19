@@ -37,7 +37,7 @@
           "caption": "五大主要含氮鹼基與 IMP 結構對照：紅圈標示 Thymine 相較 Uracil 多出的 5-甲基，及常見脫胺／氧化修飾概念。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：**Thymine (T)** 與 **Uracil (U)** 的唯一差別就在 **5 號碳多一個甲基（5-methyluracil）**；另外 **IMP（次黃嘌呤核苷酸）** 雖非 DNA/RNA 四大主力，但常以關鍵**嘌呤代謝中間體**出現於投影片中。",
+      "exam_trap": "考點／防雷：**Thymine (T)** 與 **Uracil (U)** 的唯一差別就在 **5 號碳多一個甲基（5-methyluracil）**；另外 **IMP（次黃嘌呤核苷酸）** 雖非 DNA/RNA 四大主力，但常以關鍵**嘌呤代謝中間體**出現於投影片中。",
       "key_terms": ["Primary-Quaternary structure", "Pyrimidine (C/U/T)", "Purine (A/G/IMP)", "5-methyluracil", "Deamination & Oxidation"]
     },
     {
@@ -73,7 +73,7 @@
           "caption": "β-N-醣苷鍵連接五碳醣 1'-C 與嘧啶 N-1／嘌呤 N-9（含實際旋轉方向差異與 2'-OH vs. 2'-H 對照）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：醣苷鍵接點極易考反！務必死記：**嘧啶接 `N-1`、嘌呤接 `N-9`**；且 **DNA/RNA 測濃度的 UV 黃金波長是 `260 nm`**（蛋白質才是 `280 nm`），醣苷鍵在立體結構上可旋轉、課本平面畫法常與實際朝向相反。",
+      "exam_trap": "考點／防雷：醣苷鍵接點極易考反！務必死記：**嘧啶接 `N-1`、嘌呤接 `N-9`**；且 **DNA/RNA 測濃度的 UV 黃金波長是 `260 nm`**（蛋白質才是 `280 nm`），醣苷鍵在立體結構上可旋轉、課本平面畫法常與實際朝向相反。",
       "key_terms": ["Tautomerization (Amino/Imino/Keto/Enol)", "260 nm UV absorption", "β-N-glycosidic bond (N-1 / N-9)", "2'-OH vs. 2'-H"]
     },
     {
@@ -114,7 +114,7 @@
           "caption": "噬菌體感染實驗：標記蛋白外殼留在胞外，唯獨標記 DNA 注入細菌並產生子代。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：Avery 實驗題幹若問「**加入何種酵素後，IIR 菌無法轉形為 IIIS？**」，答案必選 **DNase**（加 Protease 或 RNase 依然會轉形！）；縮寫看到 **`p` 出現在最右邊（如 `ApCpGpTpTp`）** 要立刻警覺那是 **`3'-phosphate`**！",
+      "exam_trap": "考點／防雷：Avery 實驗題幹若問「**加入何種酵素後，IIR 菌無法轉形為 IIIS？**」，答案必選 **DNase**（加 Protease 或 RNase 依然會轉形！）；縮寫看到 **`p` 出現在最右邊（如 `ApCpGpTpTp`）** 要立刻警覺那是 **`3'-phosphate`**！",
       "key_terms": ["pApCpGpTpT vs. ApCpGpTpTp", "S. pneumoniae IIIS/IIR", "DNase 阻斷轉形", "噬菌體 DNA 注入"]
     },
     {
@@ -177,7 +177,7 @@
           "caption": "病毒特殊鹼基 Z（2-aminoadenine）多出 2 號位胺基，與 T 形成三條氫鍵（Z:T）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：選擇題問「**維持 DNA 雙螺旋穩定最主要的力量為何？**」，千萬別直覺選氫鍵！標準答案是 **鹼基堆疊交互作用（Base stacking interaction / hydrophobic & van der Waals）**，氫鍵只負責**配對專一性**！另外病毒 **Z 鹼基（2-aminoadenine）配 T 是 3 條氫鍵**，別被 A-T 只有 2 條誤導。",
+      "exam_trap": "考點／防雷：選擇題問「**維持 DNA 雙螺旋穩定最主要的力量為何？**」，千萬別直覺選氫鍵！標準答案是 **鹼基堆疊交互作用（Base stacking interaction / hydrophobic & van der Waals）**，氫鍵只負責**配對專一性**！另外病毒 **Z 鹼基（2-aminoadenine）配 T 是 3 條氫鍵**，別被 A-T 只有 2 條誤導。",
       "key_terms": ["0.34 nm / 1.08 nm / 36°", "Chargaff 法則", "Base stacking 為主力", "2-Aminoadenine (Z base)"]
     },
     {
@@ -218,7 +218,7 @@
           "caption": "Meselson-Stahl 15N→14N CsCl 密度梯度離心實測結果，及 pH 調控解離混合雙股之驗證。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：大溝／小溝考題常設陷阱問「**為何會形成 Major/Minor grooves？**」正解是因為**兩股糖苷鍵連在鹼基對上不是 180° 正對（不對稱）**，而不是因為嘌呤比嘧啶大（嘌呤＋嘧啶永遠保持 `1.08 nm` 等寬！）；**蛋白質認大溝是免解開雙股（without unwinding）**。",
+      "exam_trap": "考點／防雷：大溝／小溝考題常設陷阱問「**為何會形成 Major/Minor grooves？**」正解是因為**兩股糖苷鍵連在鹼基對上不是 180° 正對（不對稱）**，而不是因為嘌呤比嘧啶大（嘌呤＋嘧啶永遠保持 `1.08 nm` 等寬！）；**蛋白質認大溝是免解開雙股（without unwinding）**。",
       "key_terms": ["Major & Minor grooves", "不對稱醣苷鍵夾角", "Meselson-Stahl 15N→14N", "pH denaturation"]
     },
     {
@@ -258,7 +258,7 @@
           "caption": "以電話線圈比喻一級纏繞（Coil）與高階壓縮超螺旋（Supercoil），並附真實環狀 DNA 電顯圖。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：考題最愛考誰是**左旋**——唯有 **Z-DNA（Zigzag）是左旋**，A 與 B 皆為右旋！另外注意 **B-DNA 在溶液中的生理實測值為 `10.4 bp/turn`**（課本簡化纖維模型才是 `10`），而 **轉錄或 RNA 雙股則傾向呈現 A-form（`11 bp/turn`）**。",
+      "exam_trap": "考點／防雷：考題最愛考誰是**左旋**——唯有 **Z-DNA（Zigzag）是左旋**，A 與 B 皆為右旋！另外注意 **B-DNA 在溶液中的生理實測值為 `10.4 bp/turn`**（課本簡化纖維模型才是 `10`），而 **轉錄或 RNA 雙股則傾向呈現 A-form（`11 bp/turn`）**。",
       "key_terms": ["A-DNA (11 bp)", "B-DNA (10.4 bp)", "Z-DNA (左旋 Zigzag)", "Supercoiling"]
     },
     {
@@ -306,7 +306,7 @@
           "caption": "★ 核酸一至四級結構嚴格定義（含核醣體為四級結構）與真核染色質 2 nm → 10 nm → 30 nm → 1 μm 壓縮尺標。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：老師在第 21 頁打紅星！**核醣體（Ribosome）屬於四級結構（Quaternary structure）**；第 22 頁特別強調 **usually** 與 **expect exceptions**——考題若出現絕對敘述「所有原核 DNA 必定為環狀、所有真核 DNA 必定為線性」，一律判錯！",
+      "exam_trap": "考點／防雷：老師在第 21 頁打紅星！**核醣體（Ribosome）屬於四級結構（Quaternary structure）**；第 22 頁特別強調 **usually** 與 **expect exceptions**——考題若出現絕對敘述「所有原核 DNA 必定為環狀、所有真核 DNA 必定為線性」，一律判錯！",
       "key_terms": ["Quaternary structure (Ribosome/Nucleosome)", "2 nm ➔ 10 nm ➔ 30 nm ➔ 1 μm", "Histones", "Expect exceptions"]
     },
     {
@@ -343,7 +343,7 @@
           "caption": "tRNA 結構層級對照：左側 2D 三葉草（二級構造，含 CCA/pG/修飾 X）摺疊為右側 3D 倒 L 型（三級構造）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：極易混淆 **tRNA 二級 vs. 三級構造**！題目問 **「三葉草（Cloverleaf）」屬於哪一級結構**，只能選 **二級構造（Secondary）**；唯有立體折成 **「倒 L 型（Inverted-L）」** 才屬於 **三級構造（Tertiary）**！",
+      "exam_trap": "考點／防雷：極易混淆 **tRNA 二級 vs. 三級構造**！題目問 **「三葉草（Cloverleaf）」屬於哪一級結構**，只能選 **二級構造（Secondary）**；唯有立體折成 **「倒 L 型（Inverted-L）」** 才屬於 **三級構造（Tertiary）**！",
       "key_terms": ["Random coil / Stacked helix / Hairpin", "Cloverleaf (Secondary)", "Inverted-L (Tertiary)", "3'-CCA & 5'-pG"]
     },
     {
@@ -390,7 +390,7 @@
           "caption": "DNA 熱變性 S 型曲線（Tm 為 50% 解離中點）、260 nm 減色/增色效應，及低於 Tm 20–25°C 的探針退火。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：看清楚問的是 **dsDNA 還是變性過程**！雙股比單股低叫 **Hypochromic effect（減色效應）**，拆成單股上升叫 **Hyperchromic effect（增色效應）**；**熱變性不會打斷共價磷酸二酯鍵（無斷鏈）**！探針雜交最佳條件記熟：**低於 `Tm` 約 `20–25°C` 緩慢冷卻**。",
+      "exam_trap": "考點／防雷：看清楚問的是 **dsDNA 還是變性過程**！雙股比單股低叫 **Hypochromic effect（減色效應）**，拆成單股上升叫 **Hyperchromic effect（增色效應）**；**熱變性不會打斷共價磷酸二酯鍵（無斷鏈）**！探針雜交最佳條件記熟：**低於 `Tm` 約 `20–25°C` 緩慢冷卻**。",
       "key_terms": ["Tm (50% unwound)", "Hypochromic effect (260 nm)", "Annealing (20–25°C below Tm)", "Probe", "Nucleoside vs. Nucleotide"]
     },
     {
@@ -420,7 +420,7 @@
           "caption": "長鏈分子間互補的 DNA 雙螺旋（左）vs. 靠分子內 G-C 與 U-A 配對摺疊成複雜構形的 tRNA（右）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：老師上課常抓投影片錯誤！第 30 頁出現的 **`\"single polypeptide chains\"` 屬於排版筆誤**，描述核酸單鏈正確用詞應為 **`polynucleotide`**（胜肽鏈是胺基酸，核苷酸鏈才是多核苷酸）；另外注意 RNA 可同時行**分子內自我摺疊**與**分子間雜交（如密碼子-反密碼子）**。",
+      "exam_trap": "考點／防雷：老師上課常抓投影片錯誤！第 30 頁出現的 **`\"single polypeptide chains\"` 屬於排版筆誤**，描述核酸單鏈正確用詞應為 **`polynucleotide`**（胜肽鏈是胺基酸，核苷酸鏈才是多核苷酸）；另外注意 RNA 可同時行**分子內自我摺疊**與**分子間雜交（如密碼子-反密碼子）**。",
       "key_terms": ["3'-OH to 5'-P 磷酸二酯鍵", "p.30 polypeptide ➔ polynucleotide 訂正", "Intramolecular vs. Intermolecular pairing", "RNA G-C / U-A 摺疊"]
     },
     {

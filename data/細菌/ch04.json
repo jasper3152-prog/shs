@@ -33,7 +33,7 @@
           "caption": "四大植物病原細菌分泌系統與代表病徵總覽：Pseudomonas (T3SS)、Agrobacterium (T4SS)、Pectobacterium (T2SS) 與 Ralstonia。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 分泌系統配對必考：**`Pseudomonas`＝T3SS（壞死／HR）、`Agrobacterium`＝T4SS（冠癭）、`Pectobacterium`＝T2SS（軟腐）**！② 水浸狀（Water-soaking）成因＝毒素破壞膜電位致**膜完整性喪失與電解質滲漏**；③ γ-變形菌壞死三科：**`Xanthomonadaceae`、`Pseudomonadaceae`、`Erwiniaceae`**。",
+      "exam_trap": "考點／防雷：① 分泌系統配對必考：**`Pseudomonas`＝T3SS（壞死／HR）、`Agrobacterium`＝T4SS（冠癭）、`Pectobacterium`＝T2SS（軟腐）**！② 水浸狀（Water-soaking）成因＝毒素破壞膜電位致**膜完整性喪失與電解質滲漏**；③ γ-變形菌壞死三科：**`Xanthomonadaceae`、`Pseudomonadaceae`、`Erwiniaceae`**。",
       "key_terms": [
         "T3SS / T4SS / T2SS",
         "Necrogenic bacteria (胞間生長)",
@@ -74,7 +74,7 @@
           "caption": "番茄／辣椒細菌性斑點病傳播循環：種子與雜草（Seeds and weeds）帶菌並經雨水灌溉飛濺從氣孔入侵。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 斑點病四病原寄主分工極愛考：**僅見於番茄＝`X. e. pv. perforans`**、**主要感染番茄＝`X. vesicatoria`**、**兩者皆害＝`X. e. pv. euvesicatoria` 與 `X. h. pv. gardneri`**！② 入侵途徑＝**氣孔**；條件＝**`25–32 °C`＋高濕**；初染源＝**種子與雜草**。",
+      "exam_trap": "考點／防雷：① 斑點病四病原寄主分工極愛考：**僅見於番茄＝`X. e. pv. perforans`**、**主要感染番茄＝`X. vesicatoria`**、**兩者皆害＝`X. e. pv. euvesicatoria` 與 `X. h. pv. gardneri`**！② 入侵途徑＝**氣孔**；條件＝**`25–32 °C`＋高濕**；初染源＝**種子與雜草**。",
       "key_terms": [
         "Xanthomonas (單極鞭毛 / 27 種 / ~400 寄主)",
         "Xanthomonadin & Xanthan gum",
@@ -118,7 +118,7 @@
           "caption": "柑橘潰瘍病傳播循環示意：病斑遇雨釋出單極鞭毛菌體，藉雨滴飛濺與修剪剪刀入侵新葉與果實。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① **柑橘潰瘍病「黃暈例外」**：**葉片與果實有黃暈（yellow halo）**，但**莖部病斑沒有黃暈**！② **芒果黑斑病「黃色素例外」**：它是少數**不產 `xanthomonadin`** 的黃單胞菌（但仍產 `xanthan gum`）！",
+      "exam_trap": "考點／防雷：① **柑橘潰瘍病「黃暈例外」**：**葉片與果實有黃暈（yellow halo）**，但**莖部病斑沒有黃暈**！② **芒果黑斑病「黃色素例外」**：它是少數**不產 `xanthomonadin`** 的黃單胞菌（但仍產 `xanthan gum`）！",
       "key_terms": [
         "X. citri pv. mangiferaeindicae (無 xanthomonadin)",
         "X. citri subsp. citri (柑橘潰瘍病)",
@@ -173,7 +173,7 @@
           "caption": "水稻細菌性條斑病（Xoc）病徵：葉脈間（interveinal）狹窄水浸並轉黃橘至褐色條斑。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：兩個 pathovar 切勿張冠李戴：**`pv. oryzae`（Xoo）＝白葉枯病（葉尖葉緣＋侵入維管束＋帶菌苗常不顯症）**；**`pv. oryzicola`（Xoc）＝細菌性條斑病（葉脈間 interveinal 窄條斑）**！",
+      "exam_trap": "考點／防雷：兩個 pathovar 切勿張冠李戴：**`pv. oryzae`（Xoo）＝白葉枯病（葉尖葉緣＋侵入維管束＋帶菌苗常不顯症）**；**`pv. oryzicola`（Xoc）＝細菌性條斑病（葉脈間 interveinal 窄條斑）**！",
       "key_terms": [
         "Xoo (pv. oryzae / 白葉枯病 / 維管束)",
         "Xoc (pv. oryzicola / 葉脈間條斑)",
@@ -214,7 +214,7 @@
           "caption": "種／致病型專一性引子 PCR 鑑定（Lin et al., 2022）：僅目標類群出現專一增幅條帶。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 問「為何只用 16S rDNA 無法精準鑑定 `Xanthomonas` 到種／致病型？」必答：**同屬種間 16S rDNA 相似度高達 `99.93–100%`，須改用解析度更高的 MLSA（Multilocus sequence analysis）與專一性引子 PCR**！② 切記 **`xanthomonadin` 並非每種皆有（not always）**。",
+      "exam_trap": "考點／防雷：① 問「為何只用 16S rDNA 無法精準鑑定 `Xanthomonas` 到種／致病型？」必答：**同屬種間 16S rDNA 相似度高達 `99.93–100%`，須改用解析度更高的 MLSA（Multilocus sequence analysis）與專一性引子 PCR**！② 切記 **`xanthomonadin` 並非每種皆有（not always）**。",
       "key_terms": [
         "Xanthomonadin (not always) & Xanthan gum",
         "Host specificity assay",
@@ -246,7 +246,7 @@
           "caption": "火傷病葉枝典型病徵：焦黑壞死、新梢頂端彎成牧羊人手杖（shepherd-crook）與枝幹凹陷潰瘍。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① **`Erwinia amylovora`＝史上第一個被證實的植物病原細菌（late 1800s）**，且屬 **non-soft rot（非軟腐型）**壞死菌（別與軟腐菌 `Pectobacterium` 混淆）！② 三大記憶畫面：**牧羊人手杖（shepherd-crook）、菌膿滴（ooze）、剝皮紅色條紋 ➔ 凹陷潰瘍**。",
+      "exam_trap": "考點／防雷：① **`Erwinia amylovora`＝史上第一個被證實的植物病原細菌（late 1800s）**，且屬 **non-soft rot（非軟腐型）**壞死菌（別與軟腐菌 `Pectobacterium` 混淆）！② 三大記憶畫面：**牧羊人手杖（shepherd-crook）、菌膿滴（ooze）、剝皮紅色條紋 ➔ 凹陷潰瘍**。",
       "key_terms": [
         "Erwinia amylovora (Fire blight)",
         "Non-soft rot / necrogenic erwinia",
@@ -294,7 +294,7 @@
           "caption": "火傷病完整病循環圖：越冬潰瘍 ➔ 花柱頭唯一表生增殖期（蜜蜂與雨水）➔ 花感染 ➔ 菌膿二次感染新梢果實 ➔ 潰瘍擴展。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① **`E. amylovora` 不是表生菌（NOT epiphytic）**，唯一可在健康植物表面增殖的部位是**花柱頭（stigmatic surfaces）**！② 兩大 EPS 缺損後果別混：**缺 `amylovoran`（五醣重複單元）＝完全不致病且無法導管擴散**；**缺 `levan`＝病徵發展變慢**！③ **周生鞭毛＋兼性厭氧＋`27 °C`**；**梨目前沒有抗／耐病品種**。",
+      "exam_trap": "考點／防雷：① **`E. amylovora` 不是表生菌（NOT epiphytic）**，唯一可在健康植物表面增殖的部位是**花柱頭（stigmatic surfaces）**！② 兩大 EPS 缺損後果別混：**缺 `amylovoran`（五醣重複單元）＝完全不致病且無法導管擴散**；**缺 `levan`＝病徵發展變慢**！③ **周生鞭毛＋兼性厭氧＋`27 °C`**；**梨目前沒有抗／耐病品種**。",
       "key_terms": [
         "Rosaceae (32 genera, 200 species)",
         "Peritrichous / facultative anaerobe / 27 °C",
@@ -339,7 +339,7 @@
           "caption": "果樹細菌性潰瘍四季循環圖：木質越冬 ➔ 春季表生花腐 ➔ 夏季濕天葉果斑 ➔ 秋季自落葉痕（fresh leaf scars）入侵。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① **LOPAT 密碼死背 `+ - - - +`**（**L+ O- P- A- T+**，其中 **Oxidase 全菌株陰性**）＋ **KB 螢光 `+`**！② 寄主例外：**`pv. syringae` 獨占 `>180` 種寄主**（標誌基因 **`syrB`**）！③ **INA（冰核活性）**藉略低於冰點催冰製造**霜害傷口**加重潰瘍；④ **`P. cichorii`** 在台灣感染**芹菜與向日葵**、**`P. aeruginosa`** 害**貯藏洋蔥**。",
+      "exam_trap": "考點／防雷：① **LOPAT 密碼死背 `+ - - - +`**（**L+ O- P- A- T+**，其中 **Oxidase 全菌株陰性**）＋ **KB 螢光 `+`**！② 寄主例外：**`pv. syringae` 獨占 `>180` 種寄主**（標誌基因 **`syrB`**）！③ **INA（冰核活性）**藉略低於冰點催冰製造**霜害傷口**加重潰瘍；④ **`P. cichorii`** 在台灣感染**芹菜與向日葵**、**`P. aeruginosa`** 害**貯藏洋蔥**。",
       "key_terms": [
         "Bacterial canker / gummosis (Prunus)",
         "pv. syringae (>180 hosts, syrB)",
@@ -372,7 +372,7 @@
           "caption": "Paracidovorax citrulli 瓜類病徵（曾國欽老師提供）：幼苗葉片水浸壞死與果實大型水浸斑。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 必背學名新舊對照：**`Paracidovorax citrulli` ＝ 舊名 `Acidovorax citrulli`**！② 與 `P. syringae` 鑑別反差：**單鞭毛、可耐 `41 °C` 生長、King's B 無螢光**！③ 初次接種源核心＝**種子表面與內部帶菌**。",
+      "exam_trap": "考點／防雷：① 必背學名新舊對照：**`Paracidovorax citrulli` ＝ 舊名 `Acidovorax citrulli`**！② 與 `P. syringae` 鑑別反差：**單鞭毛、可耐 `41 °C` 生長、King's B 無螢光**！③ 初次接種源核心＝**種子表面與內部帶菌**。",
       "key_terms": [
         "Paracidovorax citrulli (舊 Acidovorax citrulli)",
         "Single flagellum / 41 °C / KB 螢光 (-)",
@@ -430,7 +430,7 @@
           "caption": "Pseudomonas syringae 四代表致病型在菸草、菜豆、番茄上之專一致病（P）與非寄主過敏反應（HR）對照。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 毒素類別勿混：**成孔打質膜＝`syringomycin`**（環狀脂縮肽九肽，甜櫻桃葉訊號誘導）；**抗代謝抑胺基酸合成＝`tabtoxin`、`phaseolotoxin`**！② 基因對基因 4 格只有 **`R + avr+` ＝抗病無病（Incompatible）**！③ **T3SS 效應蛋白組合（repertoire）**決定各 pathovar 的寄主專一性。",
+      "exam_trap": "考點／防雷：① 毒素類別勿混：**成孔打質膜＝`syringomycin`**（環狀脂縮肽九肽，甜櫻桃葉訊號誘導）；**抗代謝抑胺基酸合成＝`tabtoxin`、`phaseolotoxin`**！② 基因對基因 4 格只有 **`R + avr+` ＝抗病無病（Incompatible）**！③ **T3SS 效應蛋白組合（repertoire）**決定各 pathovar 的寄主專一性。",
       "key_terms": [
         "Syringomycin (成孔毒素／環狀脂縮肽九肽)",
         "Tabtoxin & Phaseolotoxin (抗代謝物)",
@@ -450,7 +450,7 @@
         "**消除接種源與切口防交叉感染（p.29a）**：① **消除接種源（Elimination of inoculum）** ➔ 移除擴展中及**越冬潰瘍（overwintering cankers）**；② **抑制感染（Suppression of infections）** ➔ 修剪控制，且**修剪工具必須以漂白水（bleach）或酒精（alcohol）消毒**防切口對切口傳播。",
         "**田間栽培與雹災緊急噴藥（p.29b）**：減少植物傷口與菌體移動 ➔ 控制昆蟲 ➔ **避免頭頂式灑水（avoid overhead sprinklers）** ➔ **冰雹過後立即施用鏈黴素（streptomycin）或銅劑（copper）**。"
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 藥劑切勿與難養菌混淆：壞死菌（尤其冰雹創傷後）立即噴施的是 **鏈黴素（Streptomycin）或銅劑（Copper）**（難養菌則是注射四環黴素）！② 火傷病最有效策略＝**抗病品種**（但梨受限於園藝品質難兼顧抗病）；③ 剪刀消毒必答 **漂白水或酒精**，灌溉禁忌＝**頭頂式灑水**。",
+      "exam_trap": "考點／防雷：① 藥劑切勿與難養菌混淆：壞死菌（尤其冰雹創傷後）立即噴施的是 **鏈黴素（Streptomycin）或銅劑（Copper）**（難養菌則是注射四環黴素）！② 火傷病最有效策略＝**抗病品種**（但梨受限於園藝品質難兼顧抗病）；③ 剪刀消毒必答 **漂白水或酒精**，灌溉禁忌＝**頭頂式灑水**。",
       "key_terms": [
         "Resistant cultivar (蘋果中抗／梨受限)",
         "Remove overwintering cankers",

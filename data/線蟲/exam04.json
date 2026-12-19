@@ -21,26 +21,35 @@
       "number": 2,
       "question": "線蟲檢疫方式(10%)",
       "options": [],
-      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "answer": "參考解答｜核對檢疫文件、貨品身分及完整性，再目視檢查與抽樣送驗。必要時依規定隔離檢疫。",
       "key_trigger": "檢疫方式",
-      "explanation": "講義提到 quarantine，未完整列出本題要求的方式。",
+      "explanation": "檢出管制線蟲時，依法採取檢疫處理、退運或銷燬等措施。",
       "distractor_analysis": [],
       "linked_chapter_id": "ch03",
       "linked_concept_id": "ch03_c04",
-      "linked_page_ref": "講義 p.12、手寫 p.17、12/3 IPM p.1–2"
+      "linked_page_ref": "講義 p.12、手寫 p.17、12/3 IPM p.1–2",
+      "references": [
+        "https://assets.ippc.int/static/media/files/publication/en/2019/05/ISPM_23_2005_En_Inspection_2019-04-30_PostCPM14_InkAm.pdf#page=6",
+        "https://www.aphia.gov.tw/ws.php?id=10733"
+      ]
     },
     {
       "id": "exam04_q03",
       "number": 3,
       "question": "植物病原線蟲之檢疫樣品(20%)",
       "options": [],
-      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "answer": "參考解答｜地下部取根、根際土或介質、塊莖及鱗莖。地上部依目標取莖、葉、芽、種子或種癭。松材線蟲查木材。",
       "key_trigger": "檢疫樣品",
-      "explanation": "傳播途徑不能直接替代正式檢疫樣品清單。",
+      "explanation": "樣品依寄生部位及貨物途徑選擇，例如胞囊可隨附土移動，單看葉片容易漏檢。",
       "distractor_analysis": [],
       "linked_chapter_id": "",
       "linked_concept_id": "",
-      "linked_page_ref": ""
+      "linked_page_ref": "",
+      "references": [
+        "https://assets.ippc.int/static/media/files/publication/en/2018/06/Delivering_Phytosanitary_Diagnostic_Services_Guide_Pr2Final_WEB.pdf#page=60",
+        "https://edis.ifas.ufl.edu/publication/IN1279/pdf#page=2",
+        "https://gd.eppo.int/taxon/BURSXY/datasheet"
+      ]
     },
     {
       "id": "exam04_q04",
@@ -60,52 +69,67 @@
       "number": 5,
       "question": "NC test 種的鑑定(5%)",
       "options": [],
-      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "answer": "參考解答｜North Carolina Differential Host Test 以 Tobacco、Cotton、Pepper、Watermelon、Peanut、Tomato 六種鑑別寄主的反應組合，區分 M. incognita、M. arenaria、M. javanica、M. hapla 及部分生理小種。",
       "key_trigger": "NC test",
-      "explanation": "手寫第 12–14 頁未交代 NC test 的種別判讀。",
+      "explanation": "比對各寄主上的繁殖反應。非典型族群可能不符標準譜，應併用其他鑑定依據。",
       "distractor_analysis": [],
       "linked_chapter_id": "ch02",
       "linked_concept_id": "ch02_c01",
-      "linked_page_ref": "手寫 p.12–13、11/19 p.1"
+      "linked_page_ref": "手寫 p.12–13、11/19 p.1",
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3547342/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6638764/"
+      ]
     },
     {
       "id": "exam04_q06",
       "number": 6,
       "question": "從species如何變到 new species (10%)",
       "options": [],
-      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "answer": "參考解答｜祖先 species 的族群分化，累積遺傳差異與生殖隔離，經 speciation 形成 new species。",
       "key_trigger": "species 與 new species",
-      "explanation": "手寫第 12 頁有物種概念，未完整說明種化過程。",
+      "explanation": "課堂可用 adaptation、subspecies、race／pathotype／biotype 描述分化。這些名稱描述不同層次或性狀，並非種化必經的固定順序。",
       "distractor_analysis": [],
       "linked_chapter_id": "ch02",
       "linked_concept_id": "ch02_c01",
-      "linked_page_ref": "手寫 p.12–13、11/19 p.1"
+      "linked_page_ref": "手寫 p.12–13、11/19 p.1",
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2442920/"
+      ]
     },
     {
       "id": "exam04_q07",
       "number": 7,
       "question": "Probit9的意思(10%)",
       "options": [],
-      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "answer": "參考解答｜Probit 9 約相當於 99.9968% 致死率，是檢疫處理效力的一種基準。",
       "key_trigger": "Probit9",
-      "explanation": "兩份筆記未見此詞的定義。",
+      "explanation": "相當於每百萬個體約有 32 個存活，並非零存活保證，也非所有處理一律適用。",
       "distractor_analysis": [],
       "linked_chapter_id": "",
       "linked_concept_id": "",
-      "linked_page_ref": ""
+      "linked_page_ref": "",
+      "references": [
+        "https://assets.ippc.int/static/media/files/publication/en/2024/05/14_TPPT_2024_Jun_Haack_etal_2011_Alternatives_to_Probit_9.pdf#page=2"
+      ]
     },
     {
       "id": "exam04_q08",
       "number": 8,
       "question": "配合題(20%):\n(a) male with J-shape spicule\n(b) metacorpus\n(c) above ground\n(d) odontal stylet\n(e) …..strawberry……\n(f) vector of Nepoviruses\n(g) sexiual dimorphism   (雌雄異型)\n(h) …….Fusarium wilt……\n松材線蟲: ______________\n穿孔線蟲: ______________\nAphelenchoides sp. : __________\nLongidorus sp.",
       "options": [],
-      "answer": "參考解答｜可核對的配對：穿孔 (g)(h)、Aphelenchoides (c)(e)、Longidorus (d)(f)。松材 (b)(c)，(a) ⚠️ 筆記未涵蓋／待核對",
+      "answer": "參考解答｜松材線蟲 (a)(b)(c)、穿孔線蟲 (g)(h)、Aphelenchoides (b)(c)(e)、Longidorus (d)(f)。",
       "key_trigger": "配合題｜形態、寄生部位與病原",
-      "explanation": "手寫第 9 頁記松材交接刺為 T 型，與選項 J-shape 有出入。Longidorus 歸 Nepovirus。原手抄誤列於 Tobavirus，正拼 Tobravirus，僅 Trichodorus、Paratrichodorus 傳播。",
+      "explanation": "松材線蟲雄蟲交接刺強烈彎曲，對應講義 J 型，手寫 T 型有誤。Longidorus 傳 Nepovirus，手抄誤列的 Tobavirus 正拼 Tobravirus，由 Trichodorus／Paratrichodorus 傳播。",
       "distractor_analysis": [],
       "linked_chapter_id": "ch01",
       "linked_concept_id": "ch01_c03",
-      "linked_page_ref": "講義 p.8、手寫 p.12"
+      "linked_page_ref": "講義 p.8、手寫 p.12",
+      "references": [
+        "https://gd.eppo.int/taxon/BURSXY/datasheet",
+        "https://edis.ifas.ufl.edu/publication/IN1279/pdf#page=2",
+        "https://gd.eppo.int/taxon/LONGDI/download/datasheet_pdf#page=3"
+      ]
     }
   ]
 }

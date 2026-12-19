@@ -21,39 +21,56 @@
       "number": 2,
       "question": "【一、問答題】定義(1)綠肥 (2)resistant (3)Agricutrural waste",
       "options": [],
-      "answer": "參考解答｜resistant：線蟲族群不增加，寄主產量受影響小。綠肥與 Agricultural waste 的完整定義：⚠️ 筆記未涵蓋／待核對",
+      "answer": "參考解答｜綠肥指將新鮮植物體翻入土中以增進肥力。抗性寄主能限制線蟲繁殖。Agricultural waste 是農業生產或加工的剩餘物，如稻稈、果渣，可作土壤有機添加物。",
       "key_trigger": "寄主反應與有機添加物",
-      "explanation": "講義區分抗性和耐性。手寫第 17 頁列 Agro-industrial wastes，未給出題中兩個農業名詞的完整定義。",
+      "explanation": "抗性看繁殖，耐性看寄主受害程度。",
       "distractor_analysis": [],
       "linked_chapter_id": "ch03",
       "linked_concept_id": "ch03_c01",
-      "linked_page_ref": "講義 p.8–9、手寫 p.14、11/26 p.1"
+      "linked_page_ref": "講義 p.8–9、手寫 p.14、11/26 p.1",
+      "references": [
+        "https://edis.ifas.ufl.edu/publication/VH037",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8472902/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6080554/"
+      ]
     },
     {
       "id": "exam06_q03",
       "number": 3,
       "question": "【一、問答題】如何調查外寄生線蟲與寄主的關係",
       "options": [],
-      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "answer": "參考解答｜比較目標植物與對照的根際土線蟲量，觀察根表取食、族群變化及根系受害程度。",
       "key_trigger": "外寄生線蟲與寄主關係",
-      "explanation": "講義有寄主判定指標，未列外寄生調查的完整設計。",
+      "explanation": "外寄生線蟲主要留在土中。只在根旁檢出不能證明寄生，Pf/Pi 可反映淨增長，受害程度另評。",
       "distractor_analysis": [],
       "linked_chapter_id": "ch03",
       "linked_concept_id": "ch03_c01",
-      "linked_page_ref": "講義 p.8–9、手寫 p.14、11/26 p.1"
+      "linked_page_ref": "講義 p.8–9、手寫 p.14、11/26 p.1",
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9260819/",
+        "https://pubmed.ncbi.nlm.nih.gov/39143958/"
+      ]
     },
     {
       "id": "exam06_q04",
       "number": 4,
       "question": "二、填充題\n__________Ditylenchus\n__________Radopholus\n__________Rotylenchulus\n__________Longidorus\n__________Aphelenchoides\n(a) tail has mucros\n(b) has metacorpus\n(c) odontal stylet\n(d) nepovirus vector\n(e) quarantinc risk\n(f) strawberry cabbage disease\n(g) parasitizes above ground\n(h) synergetic with Fursarium wilt",
       "options": [],
-      "answer": "參考解答｜筆記可支持的部分配對：Ditylenchus (e)(g)、Radopholus (h)、Longidorus (c)(d)、Aphelenchoides (f)(g)。Rotylenchulus 對應選項 ⚠️ 筆記未涵蓋／待核對",
+      "answer": "參考解答｜Ditylenchus (e)(g)、Radopholus (b)(e)(h)、Rotylenchulus (b)、Longidorus (c)(d)、Aphelenchoides (a)(b)(f)(g)。",
       "key_trigger": "配對｜只列有依據的項目",
-      "explanation": "Longidorus 歸 Nepovirus。原手抄誤列於 Tobavirus，正拼 Tobravirus，僅 Trichodorus、Paratrichodorus 傳播。Rotylenchulus 原手抄誤拼 Rotylenchus，屬半內寄生。",
+      "explanation": "Rotylenchulus 有中食道球（原手抄誤拼 Rotylenchus）。部分 Aphelenchoides 尾端具 mucro。Longidorus 傳 Nepovirus，手抄誤列的 Tobavirus 正拼 Tobravirus，由 Trichodorus／Paratrichodorus 傳播。 (h) 依課堂複合病害配對，協同效應依寄主與環境而異。",
       "distractor_analysis": [],
       "linked_chapter_id": "ch01",
       "linked_concept_id": "ch01_c03",
-      "linked_page_ref": "講義 p.8、手寫 p.12"
+      "linked_page_ref": "講義 p.8、手寫 p.12",
+      "references": [
+        "https://nemaplex.ucdavis.edu/Taxadata/G116s2.aspx",
+        "https://edis.ifas.ufl.edu/publication/IN1279/pdf#page=2",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7266020/",
+        "https://gd.eppo.int/taxon/RADOSI/datasheet",
+        "https://gd.eppo.int/taxon/LONGDI/download/datasheet_pdf#page=3",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6202804/"
+      ]
     },
     {
       "id": "exam06_q05",

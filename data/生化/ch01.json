@@ -33,7 +33,7 @@
           "caption": "Crick 中心法則（General / Special / Unknown 三大流向）與正負股 RNA 病毒代表清單。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：**普利昂蛋白（Prion）**僅誘導蛋白質改變**立體構形（conformation）**，**未傳遞胺基酸序列訊息**，根本**不屬於**中心法則範疇！",
+      "exam_trap": "考點／防雷：**普利昂蛋白（Prion）**僅誘導蛋白質改變**立體構形（conformation）**，**未傳遞胺基酸序列訊息**，根本**不屬於**中心法則範疇！",
       "key_terms": ["Central Dogma", "Reverse transcriptase", "正負股 RNA 病毒", "Prion"]
     },
     {
@@ -60,7 +60,7 @@
           "caption": "真核生物由 250,000 bp DNA 經剪接濃縮為 6,129 bases mRNA 與 1,480 aa 蛋白質之流程。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：蛋白質胺基酸序列**無法 100% 倒推原始 DNA 序列**——原始 DNA 僅片段轉錄、含大量剪除的 introns，且蛋白質還會經歷轉譯後裁切與修飾。",
+      "exam_trap": "考點／防雷：蛋白質胺基酸序列**無法 100% 倒推原始 DNA 序列**——原始 DNA 僅片段轉錄、含大量剪除的 introns，且蛋白質還會經歷轉譯後裁切與修飾。",
       "key_terms": ["3'→5' 模板股", "tRNA anticodon", "N-端至 C-端", "Splicing 濃縮", "序列回推不周延"]
     },
     {
@@ -89,7 +89,7 @@
           "caption": "基因組尺度對照：E. coli（10 kb）緊密排列 vs. 小鼠（2,500 kb）高度離散分布。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：(1) 「所有基因都轉譯成蛋白質」＝**錯**（tRNA/rRNA 亦為基因）；(2) **ORF 易高估、資料庫比對易低估**，切勿背反！",
+      "exam_trap": "考點／防雷：(1) 「所有基因都轉譯成蛋白質」＝**錯**（tRNA/rRNA 亦為基因）；(2) **ORF 易高估、資料庫比對易低估**，切勿背反！",
       "key_terms": ["廣義基因定義", "重疊閱讀框", "Open Reading Frame (ORF)", "高估 vs 低估", "基因組緊湊度"]
     },
     {
@@ -127,7 +127,7 @@
           "caption": "原核轉錄起始 4 步驟：掃描 ➔ Closed/Open complex ➔ >100 μM pppPu 起始與 2–9 nt 流產性起始。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：新合成 RNA **5' 最前端保留三個磷酸（pppPu）**的原因是 RNA Pol **不需引子（primer）**，首顆不會被切離焦磷酸，且首顆幾乎皆為 **Purine（A 或 G）**。",
+      "exam_trap": "考點／防雷：新合成 RNA **5' 最前端保留三個磷酸（pppPu）**的原因是 RNA Pol **不需引子（primer）**，首顆不會被切離焦磷酸，且首顆幾乎皆為 **Purine（A 或 G）**。",
       "key_terms": ["σ 因子", "Closed/Open complex", "Abortive initiation (2–9 nt)", ">100 μM pppPu", "免引子合成"]
     },
     {
@@ -154,7 +154,7 @@
           "caption": "原核啟動子標準構造圖：-35（TTGACA）─19 bp─ -10 Pribnow box（TATAAT）─7 bp─ +1（無 0 號位）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：(1) 序列編號**沒有 0**（-1 直接跳 +1）；(2) **-35 是 `TTGACA`**、**-10（Pribnow box）才是 `TATAAT`**，位置與間距（~19 bp / ~7 bp）不可顛倒。",
+      "exam_trap": "考點／防雷：(1) 序列編號**沒有 0**（-1 直接跳 +1）；(2) **-35 是 `TTGACA`**、**-10（Pribnow box）才是 `TATAAT`**，位置與間距（~19 bp / ~7 bp）不可顛倒。",
       "key_terms": ["啟動子無 0 號位", "Consensus sequence", "-35 區 TTGACA", "-10 區 TATAAT", "Pribnow box"]
     },
     {
@@ -187,7 +187,7 @@
           "caption": "Coding strand（上方 5'→3'）vs. Template strand（下方 3'→5'）及新生 mRNA 配對方向。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：別被名字騙了！實際配對當模板的是 **Template strand（anti-sense，下方 3'→5'）**；但寫選擇題要秒答 mRNA 序列時，直接讀 **Coding strand（sense，5'→3'）把 T 換成 U** 絕不會寫反！",
+      "exam_trap": "考點／防雷：別被名字騙了！實際配對當模板的是 **Template strand（anti-sense，下方 3'→5'）**；但寫選擇題要秒答 mRNA 序列時，直接讀 **Coding strand（sense，5'→3'）把 T 換成 U** 絕不會寫反！",
       "key_terms": ["Positive/Negative supercoils", "18 bp Transcription bubble", "Coding (sense) strand", "Template (anti-sense) strand"]
     },
     {
@@ -236,7 +236,7 @@
           "caption": "真核 Pol II 轉錄循環（Fig. 27-24）：PIC 組裝 ➔ CTD 磷酸化脫離啟動子 ➔ 延長 ➔ 去磷酸化回收。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：老師紅箭頭重點！比較「**離開啟動子進入延長**」的觸發點：原核是 **σ 脫離 + NusA 加入**；真核是 **Pol II CTD 磷酸化**（結束回收才去磷酸化），且原核轉錄完全不需 **helicase** 或 **primase**！",
+      "exam_trap": "考點／防雷：老師紅箭頭重點！比較「**離開啟動子進入延長**」的觸發點：原核是 **σ 脫離 + NusA 加入**；真核是 **Pol II CTD 磷酸化**（結束回收才去磷酸化），且原核轉錄完全不需 **helicase** 或 **primase**！",
       "key_terms": ["Promoter clearance", "NusA protein", "Preinitiation complex (PIC)", "Pol II CTD 磷酸化", "免 helicase/primase"]
     },
     {
@@ -276,7 +276,7 @@
           "caption": "真核魚雷終止模型（Fig. 27-29）：AAUAAA 後切割釋出前 mRNA，Torpedo RNase 清殘段且 Pol II CTD 去磷酸化。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：(1) 原核自發終止必須「**前 GC 髮夾＋後弱 AU**」並存；(2) **ρ 蛋白終止需消耗 ATP**；(3) 真核切割識別訊號是 RNA 上的 **`AAUAAA`**，回收需 **CTD 去磷酸化**。",
+      "exam_trap": "考點／防雷：(1) 原核自發終止必須「**前 GC 髮夾＋後弱 AU**」並存；(2) **ρ 蛋白終止需消耗 ATP**；(3) 真核切割識別訊號是 RNA 上的 **`AAUAAA`**，回收需 **CTD 去磷酸化**。",
       "key_terms": ["GC-rich stem-loop", "弱 AU 配對", "Rho (ρ) + ATP", "AAUAAA", "Torpedo RNase", "CTD 去磷酸化"]
     },
     {
@@ -307,7 +307,7 @@
         "**原核 Operon vs. 真核單基因**：**原核 Operon**（操作子／操縱子）由 **1 個 promoter 控多個相鄰基因**，合轉一條多順反子 mRNA ➔ 轉譯多種相關蛋白；**真核**通常 **1 個 promoter 獨立控 1 個基因**。",
         "**強／弱啟動子決定因素**：與 **Consensus sequence**（-35 `TTGACA`、-10 常被統稱 TATA box 的 `TATAAT`）越相近＝**Strong promoter（高轉錄率）**；越偏離＝**Weak promoter（極少轉錄）**。"
       ],
-      "exam_trap": "⚠️ 考點／防雷：是非題高頻陷阱——「多數細菌啟動子 100% 吻合 consensus sequence」是**錯**的！講義明載 **Very few promoters exactly match their consensus sequence**。",
+      "exam_trap": "考點／防雷：是非題高頻陷阱——「多數細菌啟動子 100% 吻合 consensus sequence」是**錯**的！講義明載 **Very few promoters exactly match their consensus sequence**。",
       "key_terms": ["DNA 甲基化", "Operon (操縱子)", "Strong/Weak promoter", "Consensus sequence 吻合度"]
     },
     {
@@ -336,7 +336,7 @@
           "caption": "色胺酸合成路徑雙軌對照：回饋抑制現有酵素（快）vs. 轉錄調控減少 E1–E5 合成量（省料但慢）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：三大配對必背——**分解代謝（Catabolic）= Inducible**、**合成代謝（Anabolic）= Repressible**、**管家基因（如 `PGK-1`）= Constitutive**。",
+      "exam_trap": "考點／防雷：三大配對必背——**分解代謝（Catabolic）= Inducible**、**合成代謝（Anabolic）= Repressible**、**管家基因（如 `PGK-1`）= Constitutive**。",
       "key_terms": ["轉錄層級調控", "Feedback inhibition (快)", "Constitutive (PGK-1)", "Inducible (分解代謝)", "Repressible (合成代謝)"]
     },
     {
@@ -370,7 +370,7 @@
           "caption": "DNA 彎折＋Mediator 複合體橋接 Enhancer 與 Promoter，及右下角 `-er`/`-or`（operator/attenuator 例外）口訣。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：看到 **`operator`** 與 **`attenuator`** 絕不可因 `-or` 字尾誤選蛋白質——這兩者貨真價實都是 **DNA 序列**！",
+      "exam_trap": "考點／防雷：看到 **`operator`** 與 **`attenuator`** 絕不可因 `-or` 字尾誤選蛋白質——這兩者貨真價實都是 **DNA 序列**！",
       "key_terms": ["Enhancer / Silencer", "Activator / Repressor", "DNA Looping", "Mediator 複合體", "Operator & Attenuator 例外"]
     },
     {
@@ -425,7 +425,7 @@
           "caption": "lac Operon 結構圖（Fig. 29-1）：lacI 與 O1/O2 調控，及 Allolactose (β1→6)、Lactose (β1→4)、IPTG 結構比較。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：(1) 基因符號**必須斜體**（`lacZ`、`lacY`、`lacA`、`lacI`）；(2) 天然真正 Inducer 是 **`β1→6` 鍵結的 Allolactose**（非 `β1→4` 的 lactose！實驗用抗分解的 **IPTG**）；(3) **`lacZ` 水解、`lacY` symport 運輸、`lacA` 排毒**切勿混用。",
+      "exam_trap": "考點／防雷：(1) 基因符號**必須斜體**（`lacZ`、`lacY`、`lacA`、`lacI`）；(2) 天然真正 Inducer 是 **`β1→6` 鍵結的 Allolactose**（非 `β1→4` 的 lactose！實驗用抗分解的 **IPTG**）；(3) **`lacZ` 水解、`lacY` symport 運輸、`lacA` 排毒**切勿混用。",
       "key_terms": ["Inducer vs Corepressor", "Allolactose (β1→6) & IPTG", "lacI & O1/O2", "lacZ / lacY / lacA"]
     },
     {
@@ -464,7 +464,7 @@
           "caption": "Riboswitch 機制（Fig. 29-40）：Aptamer 結合特定分子後由 AT 轉變為 AAT + T 終止結構。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：Attenuation 最愛問陷阱——核糖體「**卡住**」反而是 **繼續轉錄（2–3）**，核糖體「**順暢通過**」才會 **提前終止（3–4）**！此外人工合成之核酸 **Aptamer** 常用作高專一性目標分子辨識工具。",
+      "exam_trap": "考點／防雷：Attenuation 最愛問陷阱——核糖體「**卡住**」反而是 **繼續轉錄（2–3）**，核糖體「**順暢通過**」才會 **提前終止（3–4）**！此外人工合成之核酸 **Aptamer** 常用作高專一性目標分子辨識工具。",
       "key_terms": ["trp Operon (E-A)", "Corepressor", "Attenuation (2-3 vs 3-4)", "Riboswitch (AT→AAT+T)", "Aptamer"]
     },
     {
@@ -499,7 +499,7 @@
           "caption": "siRNA 機制：經 Dicer 裁切後直接以雙股型態進入 RISC，再分解去除 passenger strand。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：老師親筆紅字＋底部重點——**siRNA 與 miRNA 裝入 RISC 的順序顛倒必考！** **siRNA**＝先**雙股**入 RISC 再剔除 passenger strand；**miRNA**＝先由 **RNA helicase** 拆開再以**單股**入 RISC！",
+      "exam_trap": "考點／防雷：老師親筆紅字＋底部重點——**siRNA 與 miRNA 裝入 RISC 的順序顛倒必考！** **siRNA**＝先**雙股**入 RISC 再剔除 passenger strand；**miRNA**＝先由 **RNA helicase** 拆開再以**單股**入 RISC！",
       "key_terms": ["RNAi (Fire & Mello)", "siRNA (21–23 nt)", "miRNA (21–25 nt)", "Dicer & RISC", "RNA helicase & Passenger strand"]
     },
     {
@@ -537,7 +537,7 @@
           "caption": "原核轉錄轉譯即時偶聯 vs. 真核核內轉錄加工再出核轉譯（※留意講義原圖標題標籤誤植對調）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：(1) 申論必答兩優勢＝**產物多樣性**＋**額外調控機會**；(2) **p.54 投影片圖上方英文標題把 Prokaryotic 與 Eukaryotic 字樣誤植對調**，作答務必以結構判讀（「有核＝真核、無核偶聯＝原核」)！",
+      "exam_trap": "考點／防雷：(1) 申論必答兩優勢＝**產物多樣性**＋**額外調控機會**；(2) **p.54 投影片圖上方英文標題把 Prokaryotic 與 Eukaryotic 字樣誤植對調**，作答務必以結構判讀（「有核＝真核、無核偶聯＝原核」)！",
       "key_terms": ["核質時空分離", "產物多樣性", "額外調控機會", "Cleavage & Trimming", "共價修飾"]
     },
     {
@@ -569,7 +569,7 @@
           "caption": "真核 Pol I 合成 28S/5.8S/18S rRNA 前體（snoRNA 協助修飾），Pol III 另合成 5S rRNA。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：(1) 沉降係數：**原核 `23S / 16S / 5S` vs. 真核 `28S / 18S / 5.8S / 5S`**；(2) 真核唯 **5S rRNA 由 Pol III** 合成；(3) tRNA 切 5' 前導為 **RNase P（16-nt）**、3' 端 **`CCA`** 為**外加替換**。",
+      "exam_trap": "考點／防雷：(1) 沉降係數：**原核 `23S / 16S / 5S` vs. 真核 `28S / 18S / 5.8S / 5S`**；(2) 真核唯 **5S rRNA 由 Pol III** 合成；(3) tRNA 切 5' 前導為 **RNase P（16-nt）**、3' 端 **`CCA`** 為**外加替換**。",
       "key_terms": ["30S Pre-rRNA", "Pol I vs Pol III (5S rRNA)", "snoRNA", "RNase P (16-nt)", "3'-CCA & 14-nt intron"]
     },
     {
@@ -622,7 +622,7 @@
           "caption": "3' Poly-A 加尾機制：CPSF 辨識 AAUAAA ➔ Endonuclease 切斷 ➔ Poly-A polymerase 耗 ATP 接尾。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：(1) 5' Cap 來自 **GTP**，關鍵鍵結為 **`5' → 5'` 三磷酸鍵**（非 5'→3' 磷酸雙酯鍵）；(2) 加尾認 **`AAUAAA`**、Poly-A **無 DNA 模板**；(3) 降解第一步是 **Deadenylase 削 Poly-A 尾**。",
+      "exam_trap": "考點／防雷：(1) 5' Cap 來自 **GTP**，關鍵鍵結為 **`5' → 5'` 三磷酸鍵**（非 5'→3' 磷酸雙酯鍵）；(2) 加尾認 **`AAUAAA`**、Poly-A **無 DNA 模板**；(3) 降解第一步是 **Deadenylase 削 Poly-A 尾**。",
       "key_terms": ["5' m7GTP Cap", "5'→5' Triphosphate linkage", "CPSF & AAUAAA", "Poly A polymerase", "Deadenylase & Decapping"]
     },
     {
@@ -654,7 +654,7 @@
           "caption": "Alternative Splicing（Fig. 27-37）：12-exon α-TM 基因於不同組織細胞拼出專屬蛋白質版本。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：(1) 「Intron 不轉譯就不算基因」＝**錯**（DNA intron **有轉錄即屬基因一部分**）；(2) 兩步親核反應基別搞混：**Step 1 = Branch point A 的 `2'-OH`**，**Step 2 = 上游 Exon 的 `3'-OH`**；(3) Spliceosome = **5 snRNAs + ~100 proteins**。",
+      "exam_trap": "考點／防雷：(1) 「Intron 不轉譯就不算基因」＝**錯**（DNA intron **有轉錄即屬基因一部分**）；(2) 兩步親核反應基別搞混：**Step 1 = Branch point A 的 `2'-OH`**，**Step 2 = 上游 Exon 的 `3'-OH`**；(3) Spliceosome = **5 snRNAs + ~100 proteins**。",
       "key_terms": ["Introns 屬基因一部分", "Spliceosome (5 snRNAs)", "Branch point A (2'-OH)", "Lariat 套索", "Alternative Splicing (α-TM)"]
     },
     {

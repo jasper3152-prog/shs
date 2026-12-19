@@ -47,13 +47,17 @@
       "number": 4,
       "question": "4. 病害三角環(舉出兩例)",
       "options": [],
-      "answer": "原卷附答｜Susceptible host 有感受性的寄主、Favorable environment 適宜的環境、Virulent pathogen 具病原性的病原 ➔ Disease。兩例：⚠️ 筆記未涵蓋／待核對",
+      "answer": "原卷附答｜Susceptible host 有感受性的寄主、Favorable environment 適宜的環境、Virulent pathogen 具病原性的病原 ➔ Disease。\n參考解答｜例一：感病番茄 × Meloidogyne incognita × 溫暖砂質土，發生根瘤病。例二：感病草莓 × Belonolaimus longicaudatus × 高砂分土壤，根尖受損、植株矮化。",
       "key_trigger": "病害三角環",
-      "explanation": "附圖列出三個要素，沒有提供兩組完整實例。",
+      "explanation": "兩例依原卷三要素補充，寄主感病性、病原與適宜環境須同時具備。",
       "distractor_analysis": [],
       "linked_chapter_id": "",
       "linked_concept_id": "",
-      "linked_page_ref": ""
+      "linked_page_ref": "",
+      "references": [
+        "https://edis.ifas.ufl.edu/publication/NG032/pdf#page=3",
+        "https://edis.ifas.ufl.edu/publication/IN395/pdf#page=1"
+      ]
     },
     {
       "id": "exam05_q05",

@@ -21,39 +21,50 @@
       "number": 2,
       "question": "2. 花卉根瘤線蟲病害之傳播方式為何？其發生時如何預防及治療？請以非洲菫（盆栽）與非洲菊（田間栽培）為例說明之。",
       "options": [],
-      "answer": "原卷附答｜非洲菊：感染根系及周圍土壤、塊莖、塊根和芽苞。非洲菫：盆內根域集中，線蟲與卵塊隨澆水或水膜移動。\n防治細節：⚠️ 筆記未涵蓋／待核對",
+      "answer": "原卷附答｜非洲菊：感染根系及周圍土壤、塊莖、塊根和芽苞。非洲菫：盆內根域集中，線蟲與卵塊隨澆水或水膜移動。\n參考解答｜非洲菫用健康苗、潔淨介質及盆器，隔離病盆，嚴重時連根與介質淘汰。非洲菊種植前檢測田土，採健康苗及非寄主輪作，發病後清除病根，避免帶土機具跨區。",
       "key_trigger": "盆栽與田間",
-      "explanation": "附答認為盆內族群累積較快、危害較重，未列兩種花卉各自的治療方法。",
+      "explanation": "兩者都要阻斷帶蟲種苗、土壤及水流傳播。盆栽重點在隔離，田間重點在降低土中族群。",
       "distractor_analysis": [],
       "linked_chapter_id": "",
       "linked_concept_id": "",
-      "linked_page_ref": ""
+      "linked_page_ref": "",
+      "references": [
+        "https://edis.ifas.ufl.edu/publication/IN469/pdf#page=7",
+        "https://edis.ifas.ufl.edu/publication/NG032/pdf#page=3"
+      ]
     },
     {
       "id": "exam03_q03",
       "number": 3,
       "question": "3. 殺線蟲劑之植前與植後處理方法為何？請分別說明之。",
       "options": [],
-      "answer": "原卷附答｜植前用燻蒸。植後：⚠️ 筆記未涵蓋／待核對",
+      "answer": "原卷附答｜植前用燻蒸。\n參考解答｜植前可依登記使用土壤燻蒸劑，遵守散氣與安全種植間隔。植後僅選該作物核准的非燻蒸劑，依標示灌注或施用粒劑。",
       "key_trigger": "植前與植後",
-      "explanation": "附答只寫植前，不能據此補出植後用藥。",
+      "explanation": "燻蒸劑可能傷根。有機磷、氨基甲酸鹽是傳統非燻蒸劑類別，並非各項產品皆可植後使用。",
       "distractor_analysis": [],
       "linked_chapter_id": "ch03",
       "linked_concept_id": "ch03_c03",
-      "linked_page_ref": "講義 p.11–12、手寫 p.16–17、12/3 IPM p.1"
+      "linked_page_ref": "講義 p.11–12、手寫 p.16–17、12/3 IPM p.1",
+      "references": [
+        "https://edis.ifas.ufl.edu/publication/NG024/pdf#page=7",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4930317/"
+      ]
     },
     {
       "id": "exam03_q04",
       "number": 4,
       "question": "4. 請說明植物線蟲大致構造？哪兩種系統較完備？",
       "options": [],
-      "answer": "原卷附答｜消化系統、生殖系統、神經系統、排泄系統。附答推測消化與生殖較完備，⚠️ 筆記未涵蓋／待核對",
+      "answer": "原卷附答｜消化系統、生殖系統、神經系統、排泄系統。\n參考解答｜消化系統與生殖系統。",
       "key_trigger": "構造系統",
-      "explanation": "原卷以「感覺好像」註記後半答案，循環呼吸一項已劃掉。手寫第 1–4 頁可核對構造。",
+      "explanation": "消化道由口、咽、腸通至肛門，成蟲有分化的生殖腺與管道。原卷附答為推測，「較完備」是課堂概括，並無通用排序。",
       "distractor_analysis": [],
       "linked_chapter_id": "",
       "linked_concept_id": "",
-      "linked_page_ref": ""
+      "linked_page_ref": "",
+      "references": [
+        "https://www.apsnet.org/edcenter/Pages/IntroNematodes.aspx"
+      ]
     },
     {
       "id": "exam03_q05",
@@ -86,7 +97,7 @@
       "number": 7,
       "question": "7. 請列出實習課中，所看到之所有線蟲。",
       "options": [],
-      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "answer": "〔筆記未涵蓋〕",
       "key_trigger": "實習觀察清單",
       "explanation": "兩份筆記未列該年度實習所見的完整名單。",
       "distractor_analysis": [],

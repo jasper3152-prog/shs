@@ -26,7 +26,7 @@
           ["**Tenericutes — Mollicutes**", "**無細胞壁**", "**`Ca. Phytoplasma`**, **`Spiroplasma`**", "`Phytoplasma` 無法培養；`Spiroplasma` **部分難養**"]
         ]
       },
-      "exam_trap": "⚠️ 考點／防雷：① 別把所有難養菌都當成「無法培養」：**`Spiroplasma`、`Xylella`、`Clavibacter`** 屬「**部分難養（partially fastidious）**」，用特製強化培養基**可以培養**！② 變形菌綱別必背：**`Ca. Liberibacter` 在 α 綱**（與農桿菌同綱），**`Xylella` 在 γ 綱**！③ `'Candidatus Liberibacter'` 正式書寫外加單引號且僅 `Candidatus` 斜體，俗名 `liberibacter(s)` 全小寫正體。",
+      "exam_trap": "考點／防雷：① 別把所有難養菌都當成「無法培養」：**`Spiroplasma`、`Xylella`、`Clavibacter`** 屬「**部分難養（partially fastidious）**」，用特製強化培養基**可以培養**！② 變形菌綱別必背：**`Ca. Liberibacter` 在 α 綱**（與農桿菌同綱），**`Xylella` 在 γ 綱**！③ `'Candidatus Liberibacter'` 正式書寫外加單引號且僅 `Candidatus` 斜體，俗名 `liberibacter(s)` 全小寫正體。",
       "key_terms": [
         "Fastidious prokaryotes",
         "'Candidatus' 命名規則",
@@ -63,7 +63,7 @@
           "caption": "刺吸式口器昆蟲取食韌皮部與體內病原滯留／循環路徑（口針尖端、前腸、血淋巴與神經傳播路線）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① **住在韌皮部 ≠ 無細胞壁**：`Ca. Liberibacter` 與 `Ca. Phlomobacter` 皆住韌皮部但**有 G(-) 細胞壁**！② 汁液酸鹼與流向勿背反：**韌皮部＝鹼性 `8.0–8.4`、高糖 `80–90%`、慢 `5 倍`、雙向**；**木質部＝酸性 `5.2–6.5`、由根往葉單向**！③ 甘蔗宿根矮化病菌現名為 **`Leifsonia xyli` subsp. `xyli`**（舊名 `Clavibacter xyli` subsp. `xyli`），住**木質部**。",
+      "exam_trap": "考點／防雷：① **住在韌皮部 ≠ 無細胞壁**：`Ca. Liberibacter` 與 `Ca. Phlomobacter` 皆住韌皮部但**有 G(-) 細胞壁**！② 汁液酸鹼與流向勿背反：**韌皮部＝鹼性 `8.0–8.4`、高糖 `80–90%`、慢 `5 倍`、雙向**；**木質部＝酸性 `5.2–6.5`、由根往葉單向**！③ 甘蔗宿根矮化病菌現名為 **`Leifsonia xyli` subsp. `xyli`**（舊名 `Clavibacter xyli` subsp. `xyli`），住**木質部**。",
       "key_terms": [
         "無細胞壁 (Phytoplasma / Spiroplasma)",
         "Phloem (pH 8.0–8.4, 80–90% 糖, 雙向)",
@@ -80,7 +80,17 @@
       "intuition": "難養菌唯獨三種 **G(+) 木質部菌不靠昆蟲主傳**；其餘搭**半翅目**便車，其中 **`Xylella` 屬「非循環前腸持續型（蛻皮即丟、無經齡期傳播）」**，而三大韌皮部菌則走**循環、持續、增殖型**。",
       "logic_chain": [
         "**蟲媒 vs. 非蟲媒分界（p.5）**：**半翅目（Hemiptera，50,000–80,000 種刺吸口器）**傳播 `Ca. Liberibacter`, `Ca. Phlomobacter`, `Spiroplasma`, `Phytoplasma`, `Xylella`；**非主要蟲媒**＝`Leifsonia xyli` 兩亞種與 `Clavibacter michiganensis` subsp. `sepedonicus`。",
-        "**半翅目 9 科分工轉錄（p.6a）**：**木蝨總科（Psylloidea）**➔ `Ca. Liberibacter`, `Ca. Phytoplasma`；**葉蟬科（Cicadellidae）**➔ `Xylella`, `Spiroplasma`, `Ca. Phytoplasma`；**尖胸沫蟬科（Aphrophoridae）**➔ `Xylella`, `Ca. Phytoplasma`；**菱飛蝨科（Cixiidae）**➔ `Ca. Phlomobacter`, `Ca. Phytoplasma`；**蛾蠟蟬科（Flatidae）、飛蝨科（Delphacidae）、蝽科（Pentatomidae）、網椿科（Tingidae）、長翅蠟蟬科（Derbidae）**➔ `Ca. Phytoplasma`。",
+        "木蝨總科（Psylloidea，p.6a）➔ Ca. Liberibacter",
+        "木蝨總科亦傳播 Ca. Phytoplasma",
+        "葉蟬科（Cicadellidae）➔ Xylella、Spiroplasma",
+        "葉蟬科亦傳播 Ca. Phytoplasma",
+        "尖胸沫蟬科（Aphrophoridae）➔ Xylella、Ca. Phytoplasma",
+        "菱飛蝨科（Cixiidae）➔ Ca. Phlomobacter、Ca. Phytoplasma",
+        "蛾蠟蟬科（Flatidae） ➔ Ca. Phytoplasma",
+        "飛蝨科（Delphacidae） ➔ Ca. Phytoplasma",
+        "椿象科（Pentatomidae） ➔ Ca. Phytoplasma",
+        "網椿科（Tingidae） ➔ Ca. Phytoplasma",
+        "長翅蠟蟬科（Derbidae） ➔ Ca. Phytoplasma",
         "**蟲體帶毒機制鏈（p.6b–7a）**：**非循環型（Noncirculative）**僅附著口針（nonpersistent，數分～數小時）或前腸（`Foregut-borne`：`CTV` 半持續數天；**`Xylella` 成蟲持續但無經齡期傳播**）➔ **循環型（Circulative）**穿中腸入血淋巴抵唾腺（`Curtoviruses` 持續非增殖；**`Phytoplasma / Spiroplasma / Liberibacter` 持續且增殖 propagative**）。",
         "**經齡期（Transstadial）vs. 經卵（Transovarial）實證（p.7b）**：**經齡期**＝蛻皮後仍保留（`Xylella` 在葉蟬體內**無經齡期傳播**，連若蟲齡期間蛻皮也會掉光）；**經卵**＝親代傳子代（**CLas `2–6%`**、**甘蔗白葉病菌質體**於 `Matsumuratettix hiroglyphicus` 有經卵傳播；但榆樹黃化 `'Ca. Phytoplasma ulmi'` 與 `Spiroplasma citri` **無經卵傳播**）。"
       ],
@@ -111,7 +121,7 @@
           "caption": "循環型（Circulative）傳毒路徑：病原穿過中腸經血淋巴抵達唾腺（含三大增殖型韌皮部難養菌）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① **`Xylella` 雖是「持續型（persistent）」卻屬於「非循環型（Noncirculative, Foregut-borne）」**！因只黏在蛻皮會脫落的前腸內膜，**沒有經齡期傳播（No transstadial transmission）**！② **經卵傳播（Transovarial）並非所有循環增殖菌皆有**：**CLas 有 `2–6%`**、甘蔗白葉病菌質體有；但 **`'Ca. P. ulmi'` 與 `Spiroplasma citri` 沒有**！③ 三種 G(+) 木質部菌（`Leifsonia xyli` 兩亞種、`Cms`）**非主要蟲媒**。",
+      "exam_trap": "考點／防雷：① **`Xylella` 雖是「持續型（persistent）」卻屬於「非循環型（Noncirculative, Foregut-borne）」**！因只黏在蛻皮會脫落的前腸內膜，**沒有經齡期傳播（No transstadial transmission）**！② **經卵傳播（Transovarial）並非所有循環增殖菌皆有**：**CLas 有 `2–6%`**、甘蔗白葉病菌質體有；但 **`'Ca. P. ulmi'` 與 `Spiroplasma citri` 沒有**！③ 三種 G(+) 木質部菌（`Leifsonia xyli` 兩亞種、`Cms`）**非主要蟲媒**。",
       "key_terms": [
         "Hemiptera (9 科媒介分工)",
         "Noncirculative foregut-borne persistent (Xylella)",
@@ -185,7 +195,7 @@
           "caption": "亞洲柑橘木蝨（D. citri）吸食獲毒並於體內循環增殖傳播 CLas 之體內路徑示意。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 問「CLas 能否以人工培養基純培養？」答案必為 **NO（currently unculturable in pure culture）**（2008 僅是共培養、2009 宣稱純培養無效）！② 兩隻木蝨別配錯：**`Trioza erytreae` 傳 CLaf**；**`Diaphorina citri`（ACP）同時傳 CLas 與 CLam**！③ **`Ca. Phlomobacter fragariae`** 雖同住韌皮部，但屬於 **γ-變形菌綱**而非 α 綱。",
+      "exam_trap": "考點／防雷：① 問「CLas 能否以人工培養基純培養？」答案必為 **NO（currently unculturable in pure culture）**（2008 僅是共培養、2009 宣稱純培養無效）！② 兩隻木蝨別配錯：**`Trioza erytreae` 傳 CLaf**；**`Diaphorina citri`（ACP）同時傳 CLas 與 CLam**！③ **`Ca. Phlomobacter fragariae`** 雖同住韌皮部，但屬於 **γ-變形菌綱**而非 α 綱。",
       "key_terms": [
         "16S rDNA (α-2 變形菌綱)",
         "CLas currently unculturable (2009 ✕)",
@@ -235,7 +245,7 @@
           "caption": "細菌基因組縮減（Genome reduction）演化圖譜：由自由生活（5.11 Mb）逐步縮減至絕對內共生（0.65 Mb）伴隨 GC% 下降。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：CLas 基因組四大反直覺陷阱：① 取得基因組靠 **Metagenomics（宏基因組學）**；② 僅 **`1.23 Mb`、GC `36.5%`**；③ 雖有 **`4.5%` 運動基因**但**沒有鞭毛證據**；④ **無 T3SS、無胞外分解酶**，採 **Avoidance strategy（躲避策略）**！",
+      "exam_trap": "考點／防雷：CLas 基因組四大反直覺陷阱：① 取得基因組靠 **Metagenomics（宏基因組學）**；② 僅 **`1.23 Mb`、GC `36.5%`**；③ 雖有 **`4.5%` 運動基因**但**沒有鞭毛證據**；④ **無 T3SS、無胞外分解酶**，採 **Avoidance strategy（躲避策略）**！",
       "key_terms": [
         "Starch accumulation (澱粉異常堆積)",
         "Lopsided fruit (歪斜果)",
@@ -273,7 +283,7 @@
           "caption": "三界互動實證（Martini et al., 2014）：CLas 病株與 MeSA 誘餌皆使亮腹釉小蜂（Tamarixia radiata）寄生木蝨若蟲數極顯著飆升（P < 0.001）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① CLas 對木蝨產卵力是**正面促進（倍增產卵）**而非傷害！② 病株揮發物 **MeSA（水楊酸甲酯）**是雙面刃：一方面引來木蝨獲毒，另一方面同步招來木蝨專一性天敵 **`Tamarixia radiata`（亮腹釉小蜂）**。",
+      "exam_trap": "考點／防雷：① CLas 對木蝨產卵力是**正面促進（倍增產卵）**而非傷害！② 病株揮發物 **MeSA（水楊酸甲酯）**是雙面刃：一方面引來木蝨獲毒，另一方面同步招來木蝨專一性天敵 **`Tamarixia radiata`（亮腹釉小蜂）**。",
       "key_terms": [
         "Psyllid reproduction (產卵倍增)",
         "Hacks insect behaviour (趨向病株 ~60%)",
@@ -341,7 +351,7 @@
           "caption": "清除木蝨替代寄主植物（Damsteegt et al., 2010）：Murraya exotica、M. paniculata（月橘／七里香）與 Bergera koenigii。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：防治實務必背三個植物名：① 柑橘園**間作「白番石榴（White Guava）」**可降低 HLB 發病率；② 必須移除的木蝨替代寄主為芸香科 **月橘／七里香（`Murraya paniculata` / `M. exotica`）**與 **`Bergera koenigii`**；③ 無法用傳統培養皿分離診斷，須採 **澱粉檢測／電顯／PCR／qPCR**。",
+      "exam_trap": "考點／防雷：防治實務必背三個植物名：① 柑橘園**間作「白番石榴（White Guava）」**可降低 HLB 發病率；② 必須移除的木蝨替代寄主為芸香科 **月橘／七里香（`Murraya paniculata` / `M. exotica`）**與 **`Bergera koenigii`**；③ 無法用傳統培養皿分離診斷，須採 **澱粉檢測／電顯／PCR／qPCR**。",
       "key_terms": [
         "Starch / EM / PCR / qPCR",
         "Heat treatment & Antibiotics injection",
@@ -386,7 +396,7 @@
           "caption": "副轉基因（Paratransgenesis）四步機制：選殖質體 ➔ 轉型共生菌 ➔ 導入腸道 ➔ 分泌抗病原分子清除病原。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① **Paratransgenesis（副轉基因）≠ 基因轉殖昆蟲（Transgenic insect）**！它是改造**昆蟲腸道內的共生菌**分泌抗病原分子，而非修改昆蟲自身基因組！② 兩隻 `Candidatus` 內共生菌勿背反：**`Carsonella`＝營養型**；**`Profftella`＝合成 `diaphorin` 防禦型**。",
+      "exam_trap": "考點／防雷：① **Paratransgenesis（副轉基因）≠ 基因轉殖昆蟲（Transgenic insect）**！它是改造**昆蟲腸道內的共生菌**分泌抗病原分子，而非修改昆蟲自身基因組！② 兩隻 `Candidatus` 內共生菌勿背反：**`Carsonella`＝營養型**；**`Profftella`＝合成 `diaphorin` 防禦型**。",
       "key_terms": [
         "Wolbachia (wDi / wMelPop)",
         "Ca. Carsonella ruddii (營養型)",
@@ -400,7 +410,7 @@
       "title": "馬鈴薯斑馬紋病（Zebra Chip）：Lso、木蝨媒介、油炸黑紋機制與 Liberibacter 全屬總表",
       "slide_range": "p.22-p.24",
       "page_ref": "第 22-24 頁",
-      "intuition": "**`Ca. Liberibacter solanacearum`（Lso）**搭馬鈴薯木蝨引發**斑馬紋病（ZC）**，把塊莖**澱粉轉化為水溶性糖**导致油炸焦化成黑條紋，地上部則出現紫葉、捲葉與**空中塊莖（Aerial tubers）**。",
+      "intuition": "Lso 導致馬鈴薯斑馬紋病，油炸後黑紋尤其明顯。",
       "logic_chain": [
         "**病原、產區與媒介（p.22b–23a）**：重創北美與紐西蘭馬鈴薯產業；病原為無法純培養之 **`Ca. Liberibacter solanacearum`（Lso**，早期亦稱 `Ca. L. psyllaurous`），由**馬鈴薯／番茄木蝨（`Bactericerca cockerelli`）**傳播。",
         "**地上部與油炸黑紋生化鏈（p.23a）**：`Lso 感染韌皮部` ➔ 地上部老葉變紫（purple）、幼葉捲曲黃化、節間縮短膨大並長出**空中塊莖（aerial tubers）** ➔ 地下塊莖內**馬鈴薯澱粉轉化為水溶性糖（conversion of potato starch to water-soluble sugar）** ➔ 切片高溫油炸焦化浮現**深色斑馬條紋（darkened stripes when fried）**。",
@@ -428,7 +438,7 @@
           "caption": "Liberibacter 全屬病原、寄主、媒介木蝨與地理分布總表（Wang et al., 2017，含 Lso A–E 單倍型與 Lcr）。"
         }
       ],
-      "exam_trap": "⚠️ 考點／防雷：① 斑馬紋油炸變黑核心成因：**「塊莖澱粉轉化為水溶性糖（conversion of potato starch to water-soluble sugar）」**，與柑橘黃龍病葉片「**堆積澱粉**」剛好一反一正！② 地上部招牌病徵必答 **空中塊莖（aerial tubers）**！③ 全屬唯一不冠 `Candidatus`（可培養）的是山木瓜分離株 **`Liberibacter crescens`（Lcr）**。",
+      "exam_trap": "考點／防雷：① 斑馬紋油炸變黑核心成因：**「塊莖澱粉轉化為水溶性糖（conversion of potato starch to water-soluble sugar）」**，與柑橘黃龍病葉片「**堆積澱粉**」剛好一反一正！② 地上部招牌病徵必答 **空中塊莖（aerial tubers）**！③ 全屬唯一不冠 `Candidatus`（可培養）的是山木瓜分離株 **`Liberibacter crescens`（Lcr）**。",
       "key_terms": [
         "Zebra chip disease (ZC)",
         "Ca. Liberibacter solanacearum (Lso A–E)",

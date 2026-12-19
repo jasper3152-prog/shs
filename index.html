@@ -464,15 +464,14 @@
     function ConceptTrapBox({ text }) {
       if (!text) return null;
       const raw = String(text).trim();
-      const isHighYieldTrap = /^⚠️/.test(raw) || raw.startsWith("考點／防雷");
+      const isHighYieldTrap = raw.startsWith("考點／防雷");
       if (isHighYieldTrap) {
         const cleaned = raw
-          .replace(/^⚠️\s*(?:考點[／/]防雷\s*[：:]\s*)?/, "")
           .replace(/^考點[／/]防雷\s*[：:]\s*/, "");
         return (
           <div className="reading-trap rounded-md border border-amber-300/70 dark:border-amber-700/50 bg-amber-50/70 dark:bg-amber-950/25 px-3.5 py-2.5 flex items-start gap-2.5 text-sm">
             <span className="shrink-0 inline-flex items-center gap-1 text-xs font-semibold px-2 py-0.5 rounded bg-amber-200/70 dark:bg-amber-900/60 text-amber-900 dark:text-amber-200 mt-0.5">
-              ⚠️ 考點／防雷
+              考點／防雷
             </span>
             <div className="text-stone-800 dark:text-zinc-200 leading-relaxed min-w-0 flex-1">
               <RichContent text={cleaned} />
@@ -1158,7 +1157,7 @@
 
     function QuestionIntro({ item }) {
       return <>
-        {item.importance_reason && <p className="text-sm text-orange-800 dark:text-orange-300">{item.importance_reason}</p>}
+        {item.importance_reason && <p className="text-sm text-stone-600 dark:text-zinc-300">{item.importance_reason}</p>}
         <ChemQuestion text={item.question}/>
         {item.meaning && <p className="text-sm">{item.meaning}</p>}
         <div className="reading-summary border border-stone-200 dark:border-zinc-800 rounded-md bg-[#FBFBF9] dark:bg-[#1C1C1C] px-3.5 py-2.5 text-sm">
@@ -1514,7 +1513,7 @@
                 { id: "graph", label: "互動概念連線圖譜", icon: "Network" },
                 { id: "exam", label: "考卷與標準答案釋出", icon: "ClipboardCheck" },
                 { id: "matrix", label: "全範圍結構總拆解", icon: "Table2" },
-                { id: "review", label: meta?.review?.some(r => r.id === "essence") ? "精華區總結" : "🔥 考前複習專區", icon: "Flame" },
+                { id: "review", label: meta?.review?.some(r => r.id === "essence") ? "精華區總結" : "考前複習專區", icon: "Flame" },
               ].filter(tab => currentSubjectId !== "普化" || ["lecture", "review"].includes(tab.id)).map((tab) => {
                 const active = activeTab === tab.id;
                 return (
@@ -1786,7 +1785,7 @@
                               #{item.id}
                             </span>
                           </div>
-                          <h2 className="text-lg font-bold leading-snug"><InlineMarkdown text={item.title} />{item.is_important && <span className="ml-2 inline-block rounded bg-orange-700 text-white text-xs px-2 py-1">⭐ 重要</span>}</h2>
+                          <h2 className="text-lg font-bold leading-snug"><InlineMarkdown text={item.title} />{item.is_important && <span className="ml-2 inline-block rounded border border-stone-400 dark:border-zinc-500 text-xs px-2 py-1">重要</span>}</h2>
                         </div>
 
                         {meta._subjectId !== "普化" && <button
@@ -2740,8 +2739,8 @@
       }
 
       const questions = examData?.questions || [];
-      // 待核對的複選題保留原選項，使用作答欄自行對照，不按首字母判分。
-      const autoGrade = q => q.options?.length > 0 && !q.answer?.includes("⚠️ 筆記未涵蓋／待核對");
+      // 線蟲複選題保留原選項，使用作答欄自行對照，不按首字母判分。
+      const autoGrade = q => q.options?.length > 0 && (currentSubjectId !== "線蟲" || /^[A-Z]$/.test(q.answer));
       const examKeyPrefix = `${currentSubjectId}::${selectedExamId}::`;
       const getQKey = (qId) => `${examKeyPrefix}${qId}`;
 
@@ -3040,9 +3039,18 @@
                         {q.explanation && (
                           <div className="text-sm text-stone-700 dark:text-zinc-300 leading-relaxed whitespace-pre-line">
                             <span className="font-semibold text-stone-900 dark:text-zinc-100">
-                              講義範圍內推導：
+                              {q.references?.length ? "查證說明：" : "講義範圍內推導："}
                             </span>
                             <ExamText text={q.explanation}/>
+                            {q.references?.length > 0 && (
+                              <div className="mt-2 flex flex-wrap gap-3 text-xs">
+                                {q.references.map((url, i) => (
+                                  <a key={url} href={url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+                                    來源 {i + 1} · {new URL(url).hostname}
+                                  </a>
+                                ))}
+                              </div>
+                            )}
                           </div>
                         )}
 
@@ -3239,7 +3247,7 @@
     }
 
     // -------------------------------------------------------------------------
-    // 分頁五：🔥 考前複習專區（錨點＋強相關觀念群 High-Yield 總整理）
+    // 分頁五：考前複習專區（錨點＋強相關觀念群 High-Yield 總整理）
     // -------------------------------------------------------------------------
     function NematodeTables({ item }) {
       const [view, setView] = useState(0);
@@ -3321,7 +3329,7 @@
       const normalizeTrapText = (raw) => {
         const txt = String(raw || "").trim();
         if (!txt) return "";
-        return /^⚠️/.test(txt) || txt.startsWith("考點／防雷") ? txt : `⚠️ 考點／防雷：${txt}`;
+        return txt.startsWith("考點／防雷") ? txt : `考點／防雷：${txt}`;
       };
 
       return (
@@ -3405,7 +3413,7 @@
                 <div className="border-b border-stone-200 dark:border-zinc-800 pb-4 space-y-1.5">
                   <div className="flex flex-wrap items-center gap-2 text-xs text-stone-500 dark:text-zinc-400">
                     {grouped ? <span>考前複習專區</span> : <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-amber-100/80 dark:bg-amber-900/40 text-amber-800 dark:text-amber-200 font-semibold">
-                      🔥 考前複習專區
+                      考前複習專區
                     </span>}
                     {reviewData.source_file && <span>來源：{reviewData.source_file}</span>}
                     {reviewData.anchor_pages && (
@@ -3468,7 +3476,7 @@
                             </span>
                           )}
                         </div>
-                        <h2 className="text-lg font-bold leading-snug"><InlineMarkdown text={item.title} />{item.is_important && <span className="ml-2 inline-block rounded bg-orange-700 text-white text-xs px-2 py-1">⭐ 重要</span>}</h2>
+                        <h2 className="text-lg font-bold leading-snug"><InlineMarkdown text={item.title} />{item.is_important && <span className="ml-2 inline-block rounded border border-stone-400 dark:border-zinc-500 text-xs px-2 py-1">重要</span>}</h2>
                       </div>
 
                       {item.question && item.concept_explanation && <QuestionIntro item={item} />}
@@ -3494,7 +3502,7 @@
                       ))}
                       {item.mnemonics && (
                         <div className="text-sm leading-relaxed space-y-1">
-                          <h3 className="font-semibold">{item.groups ? "辨別口訣" : "⚠️ 同屬秒分口訣"}</h3>
+                          <h3 className="font-semibold">{item.groups ? "辨別口訣" : "同屬秒分口訣"}</h3>
                           <ul className="list-disc pl-5 space-y-1">
                             {item.mnemonics.map((tip) => <li key={tip}>{tip}</li>)}
                           </ul>

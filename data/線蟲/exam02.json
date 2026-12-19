@@ -8,13 +8,16 @@
       "number": 1,
       "question": "1. 植物地上部寄生性線蟲有哪些種類，請舉例說明之。",
       "options": [],
-      "answer": "原卷附答｜內寄生遷移型例有葉芽線蟲（Aphelenchoides spp.）、松材線蟲（Bursaphelenchus xylophilus）。另列 Anguina tritici、Rhadinaphelenchus cocophilus、Ditylenchus dipsaci、Aphelenchoides ritzemabosi。",
+      "answer": "原卷附答｜內寄生遷移型例有葉芽線蟲（Aphelenchoides spp.）、松材線蟲（Bursaphelenchus xylophilus）。另列 Anguina tritici、Rhadinaphelenchus cocophilus、Ditylenchus dipsaci、Aphelenchoides ritzemabosi。\n參考解答｜另有遷移外寄生型，例如 Aphelenchoides spp. 可在芽或幼葉表面取食。",
       "key_trigger": "地上部寄生種類",
-      "explanation": "附答亦將葉芽線蟲列於外寄生遷移型。手寫第 7–8 頁列為地上遷移內寄生，外寄生部分⚠️ 筆記未涵蓋／待核對。",
+      "explanation": "葉芽線蟲也能進入葉組織取食，同一屬可兼有兩種寄生方式。",
       "distractor_analysis": [],
       "linked_chapter_id": "",
       "linked_concept_id": "",
-      "linked_page_ref": ""
+      "linked_page_ref": "",
+      "references": [
+        "https://edis.ifas.ufl.edu/publication/IN1279/pdf#page=2"
+      ]
     },
     {
       "id": "exam02_q02",
@@ -34,13 +37,18 @@
       "number": 3,
       "question": "3. 中華民國植物檢疫限制輸入規定之危害植物寄生性線蟲有哪些限制規定，請全部列出。",
       "options": [],
-      "answer": "⚠️ 筆記未涵蓋／待核對",
+      "answer": "參考解答｜依現行 APHIA《中華民國輸入植物或植物產品檢疫規定》補充（2026-12-19）。\n甲、禁止輸入：Ditylenchus angustus 涉及各地稻等列名活植物，種子除外。Radopholus similis 涉及指定疫區的列名帶根苗等。Globodera rostochiensis 涉及指定產地的茄科等列名植物，依條文排除葉、花、果、種子及組培苗。\n乙、有條件輸入：D. dipsaci、D. destructor 的列管產地與寄主部位，須附輸出國檢疫證明書，註明檢查未罹染或裝運前已適當檢疫處理。",
       "key_trigger": "限制輸入規定",
-      "explanation": "手寫第 9 頁僅指出 Ditylenchus 是防檢疫重點，無當年度完整規定。",
+      "explanation": "先核對產地、寄主及部位，再查例外專案，例如荷蘭特定穿孔線蟲寄主種苗、紐西蘭食用馬鈴薯另有條件。此為現行重點，不能還原出題年度的完整清單。",
       "distractor_analysis": [],
       "linked_chapter_id": "",
       "linked_concept_id": "",
-      "linked_page_ref": ""
+      "linked_page_ref": "",
+      "references": [
+        "https://www.aphia.gov.tw/office/tyaphia/ws.php?id=2509",
+        "https://www.aphia.gov.tw/ws.php?id=9193",
+        "https://www.aphia.gov.tw/ws.php?id=10733"
+      ]
     },
     {
       "id": "exam02_q04",
