@@ -8,14 +8,27 @@
     {
       "id": "ch05_c01",
       "type": "concept",
-      "title": "過度增生病害五大類型、細菌四大分泌系統分工與冠癭病（Crown Gall）病原／生態病徵",
+      "title": "過度增生病害五大類型、細菌四大分泌系統分工\n與冠癭病（Crown Gall）病原／生態病徵",
       "slide_range": "p.1-p.2",
       "page_ref": "第 1-2 頁",
-      "intuition": "相較壞死菌直接殺組織，**過度增生病害**強迫植物細胞失控分裂；代表病原**農桿菌（`Atsc` / `Allorhizobium vitis`）**藉 **T4SS** 將 Ti 質體 **T-DNA** 整合進植物染色體，在根與地際冠部長出腫瘤致植株矮化！",
+      "intuition": "過度增生病害可先按根、莖和芽的外觀區分。",
       "logic_chain": [
-        "**五大增生病害與四大分泌系統（p.1a–1b, Abramovitch et al. 2006）**：五大病害＝**Crown gall（冠癭）、Hairy root（毛根）、Olive & oleander knot（橄欖／夾竹桃瘤）、Gypsophila gall（滿天星癭）、Fasciation（帶化／葉癭）**；毒力對比：`Pseudomonas`（**T3SS** 效應蛋白）、**`Agrobacterium`（T4SS 送 Ti 質體 T-DNA 整合至植物染色體）**、`Erwinia`（**T2SS** 細胞壁降解酶）、`Ralstonia solanacearum`（木質部 EPS 堵水）。",
-        "**冠癭病病原、病徵與經濟衝擊（p.2a–2b）**：病原為 **`Agrobacterium tumefaciens` species complex（Atsc）**與 **`Allorhizobium vitis`**；在木本果樹／堅果樹（杏、蘋果砧木、榆）、玫瑰、菊（`Chrysanthemum`）、葡萄、覆盆子之根部與地際「**冠部（crown）**」長出腫瘤致**矮化（dwarf phenotype）**；棉、甜菜、番茄、豆、苜蓿等大田作物雖可見癭瘤但**不造成經濟損失**。",
-        "**土壤與雜草存活棲位（p.2b）**：可自由營生於通氣良好之**砂質壤土（sandy loams）**，並長期存活於果園雜草**根面（rhizoplane）**。"
+        "**【核心判讀】**\n• 相較壞死菌直接殺組織，過度增生病害強迫植物細胞失控分裂。",
+        "• 代表病原農桿菌（Atsc / *Allorhizobium vitis*）",
+        "• 藉 T4SS 將 Ti 質體 T-DNA 整合進植物染色體，",
+        "• 在根與地際冠部長出腫瘤致植株矮化！",
+        "**【冠癭病病原（p.2a–2b）】**",
+        "• 病原包括 *Agrobacterium tumefaciens*",
+        "• species complex（Atsc）",
+        "• 與 *Allorhizobium vitis*。",
+        "**【病徵與經濟衝擊】**\n• 木本果樹／堅果樹可見於杏、蘋果砧木、榆。",
+        "• 其他寄主有玫瑰、菊（*Chrysanthemum*）、葡萄、覆盆子。",
+        "• 根部與地際冠部（crown）長出腫瘤",
+        "↳ 植株矮化（dwarf phenotype）。",
+        "• 棉、甜菜、番茄、豆、苜蓿等大田作物雖可見癭瘤，但講義記載不造成經濟損失。",
+        "**【土壤與雜草存活棲位（p.2b）】**",
+        "• 可自由營生於通氣良好之砂質壤土（sandy loams），",
+        "• 並長期存活於果園雜草根面（rhizoplane）。"
       ],
       "images": [
         {
@@ -29,13 +42,69 @@
           "caption": "冠癭病於杏樹、榆樹、蘋果砧木與葡萄藤形成之根部／冠部腫瘤及嚴重矮化（dwarf phenotype）實照。"
         }
       ],
-      "exam_trap": "考點／防雷：① 農桿菌動用 **T4SS（第四型分泌系統）**送 **T-DNA** 進植物染色體（區別 `Pseudomonas` T3SS 與 `Erwinia/Pectobacterium` T2SS）！② 葡萄冠癭病學名：**`Allorhizobium vitis`**（與 `Atsc` 並列）；③ 大田作物（棉／甜菜／番茄／豆／苜蓿）雖生癭但**無經濟損失**；④ 靠**砂質壤土（sandy loams）與雜草根面（rhizoplane）**長期殘存。",
+      "exam_trap": "考點／防雷：\n1. 農桿菌動用 T4SS（第四型分泌系統）送 T-DNA 進植物染色體：\n↳ 區別 *Pseudomonas* T3SS\n↳ 與 *Erwinia*/*Pectobacterium* T2SS！\n2. 葡萄冠癭病學名：*Allorhizobium vitis*\n↳ （與 Atsc 並列）。\n3. 大田作物（棉／甜菜／番茄／豆／苜蓿）雖生癭但無經濟損失。\n4. 靠砂質壤土（sandy loams）\n↳ 與雜草根面（rhizoplane）長期殘存。",
       "key_terms": [
         "Hyperplastic overgrowth (五大病害)",
         "T4SS & T-DNA 整合染色體",
-        "Atsc & Allorhizobium vitis",
+        "Atsc & *Allorhizobium vitis*",
         "Dwarf phenotype / Sandy loams / Rhizoplane"
-      ]
+      ],
+      "comparison_table": {
+        "title": "五大增生病害（p.1a）",
+        "headers": [
+          "英文名稱",
+          "病害"
+        ],
+        "rows": [
+          [
+            "Crown gall",
+            "冠癭"
+          ],
+          [
+            "Hairy root",
+            "毛根"
+          ],
+          [
+            "Olive & oleander knot",
+            "橄欖／夾竹桃瘤"
+          ],
+          [
+            "*Gypsophila gall*",
+            "滿天星癭"
+          ],
+          [
+            "Fasciation",
+            "帶化／葉癭"
+          ]
+        ],
+        "sections": [
+          {
+            "title": "毒力對比（p.1b，Abramovitch et al. 2006）",
+            "headers": [
+              "代表病原",
+              "作用差異"
+            ],
+            "rows": [
+              [
+                "*Pseudomonas*",
+                "T3SS 效應蛋白"
+              ],
+              [
+                "*Agrobacterium*",
+                "T4SS 送 Ti 質體 T-DNA 整合至植物染色體"
+              ],
+              [
+                "*Erwinia*",
+                "T2SS 細胞壁降解酶"
+              ],
+              [
+                "*Ralstonia solanacearum*",
+                "木質部 EPS 堵水"
+              ]
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "ch05_c02",
@@ -43,11 +112,35 @@
       "title": "農桿菌生物學特性、測定寄主（曼陀羅／向日葵）、傷口酚類訊號、病循環與原位雜交鐵證",
       "slide_range": "p.3-p.4",
       "page_ref": "第 3-4 頁",
-      "intuition": "農桿菌是**α-變形菌、絕對好氧、非難養**之土壤桿菌（害 `>93` 科）；啟動 T4SS 須先**附著植物細胞＋感應傷口酚類（phenolic compounds）**，2–3 週即成瘤且**嚴禁挖病樹後原地重種**！",
+      "intuition": "評估冠癭病要同時考慮寄主範圍與果園病史。",
       "logic_chain": [
-        "**寄主譜與兩大標準測定寄主（p.3a）**：可害 **`>93` 個植物科**（多數雙子葉、部分單子葉與裸子植物）；因極高感受性，**曼陀羅（Jimson weed, `Datura stramonium`，茄科）**與**向日葵（`Helianthus annuus`，菊科）**為標準毒力**分析寄主（assay hosts）**。",
-        "**農桿菌六大生物與致病條件（p.3b）**：① 土壤棲息 G(-)、**α-Proteobacteria**；② **絕對好氧（strictly aerobic）**、`1 × 3 μm` 桿菌、**非難養（non-fastidious）**；③ 致病性由攜 T-DNA 與 T4SS 之 **Ti 質體**決定；④ **附著（Attachment）**至植物細胞為 T-DNA 轉移先決條件；⑤ 傷口釋放之**酚類化合物（Phenolic compounds）**為表現 T4SS 與轉位 T-DNA 之必要訊號。",
-        "**流行病學禁忌與原位雜交時間軸（p.4a–4b, C. Kado 轉錄）**：初次傳播靠**帶菌種苗**，二次傳播靠**修剪／耕耘刀具**與灌溉水；**嚴禁挖除病樹後原地補植**（因**脫落腐解癭瘤 sloughed off galls** 釋出海量菌體），且**初始腫瘤大小取決於接種量**；曼陀羅莖接種時間軸：`0 days ➔ 3 days`（以**氚 tritium 標定 T-DNA** 做染色體原位雜交於 X 光底片見 `integrated T-DNA` 黑帶）➔ `18 days ➔ 24 days`（`2–3 週`長成冠癭腫瘤）。"
+        "**【核心判讀】**\n• 農桿菌是α-變形菌、絕對好氧、非難養之土壤桿菌（害 >93 科）。",
+        "• 啟動 T4SS 須先附著植物細胞＋感應傷口酚類",
+        "• （phenolic compounds），",
+        "• 2–3 週即成瘤且嚴禁挖病樹後原地重種！",
+        "**【寄主譜與兩大標準測定寄主（p.3a）】**",
+        "• 可害 >93 個植物科（多數雙子葉、部分單子葉與裸子植物）。",
+        "• 因極高感受性，曼陀羅：",
+        "• Jimson weed, *Datura stramonium*，",
+        "• 茄科，與向日葵（*Helianthus annuus*，菊科）",
+        "• 為標準毒力分析寄主（assay hosts）。",
+        "**【農桿菌六大生物與致病條件（p.3b）】**",
+        "• 土壤棲息 G(-)、α-Proteobacteria。",
+        "• 絕對好氧（strictly aerobic）、",
+        "• 1 × 3 μm 桿菌、非難養（non-fastidious）。",
+        "• 致病性由攜 T-DNA 與 T4SS 之 Ti 質體決定。",
+        "• 附著（Attachment）至植物細胞為 T-DNA 轉移先決條件。",
+        "• 傷口釋放之酚類化合物（Phenolic compounds）",
+        "• 為表現 T4SS 與轉位 T-DNA 之必要訊號。",
+        "**【流行病學禁忌與原位雜交時間軸（p.4a–4b, C. Kado）】**",
+        "• 初次傳播靠帶菌種苗，二次傳播靠修剪／耕耘刀具與灌溉水。",
+        "• 嚴禁挖除病樹後原地補植：因脫落腐解癭瘤 sloughed",
+        "• off galls 釋出海量菌體，且初始腫瘤大小取決於接種量。",
+        "• 曼陀羅莖接種時間軸：0 days",
+        "↳ 3 days：以氚 tritium 標定 T-DNA",
+        "• 做染色體原位雜交於 X 光底片見 integrated T-DNA 黑帶，",
+        "↳ 18 days",
+        "↳ 24 days（2–3 週長成冠癭腫瘤）。"
       ],
       "images": [
         {
@@ -61,10 +154,10 @@
           "caption": "C. Kado 原位雜交實驗時間軸：曼陀羅接種 0/3/18/24 天成瘤，並以氚標定 T-DNA 證實其整合於植物染色體（白色箭頭）。"
         }
       ],
-      "exam_trap": "考點／防雷：① 同屬 α-變形菌綱對照：**`Ca. Liberibacter` 無法培養**，但 **`Agrobacterium` 是非難養（non-fastidious）、絕對好氧**！② 啟動 T-DNA 轉移兩大必要條件：**附著（Attachment）＋傷口酚類（Phenolic compounds）**；③ 為何禁原地重種？因 **脫落癭瘤（sloughed off galls）** 殘留大量菌體，且**初始腫瘤大小與接種量成正比**！",
+      "exam_trap": "考點／防雷：\n1. 同屬 α-變形菌綱對照：Ca. *Liberibacter* 無法培養，\n↳ 但 *Agrobacterium*\n↳ 是非難養（non-fastidious）、絕對好氧！\n2. 啟動 T-DNA 轉移兩大必要條件：附著（Attachment）＋傷口酚類\n↳ （Phenolic compounds）。\n3. 為何禁原地重種？\n↳ 因 脫落癭瘤（sloughed off galls） 殘留大量菌體，\n↳ 且初始腫瘤大小與接種量成正比！",
       "key_terms": [
         "α-Proteobacteria / Strictly aerobic / Non-fastidious",
-        "Datura stramonium & Helianthus annuus",
+        "*Datura stramonium* & *Helianthus annuus*",
         "Attachment + Phenolic compounds",
         "Sloughed off galls (禁原地重種)",
         "Tritium in situ T-DNA hybridization"
@@ -76,36 +169,99 @@
       "title": "階段小歸納：冠癭病病原特徵・入侵雙前提・流行病學禁忌總表",
       "slide_range": "p.1-p.4",
       "page_ref": "第 1-4 頁",
-      "takeaway": "鎖定「**α 綱非難養絕對好氧 ➔ 附著＋傷口酚類啟動 T4SS ➔ 氚原位雜交證實 T-DNA 整合 ➔ 脫落癭瘤與刀具傳播**」。",
+      "takeaway": "• 鎖定「α 綱非難養絕對好氧\n↳ 附著＋傷口酚類啟動 T4SS\n↳ 氚原位雜交證實 T-DNA 整合\n↳ 脫落癭瘤與刀具傳播」。",
       "comparison_table": {
-        "headers": ["構面", "核心事實", "必考防雷點"],
+        "headers": [
+          "構面",
+          "核心事實",
+          "必考防雷點"
+        ],
         "rows": [
-          ["**生理分類**", "G(-)、**α-Proteobacteria**、絕對好氧、`1×3 μm`、**非難養**", "對照同屬 α 綱卻極難養的 `Liberibacter`"],
-          ["**寄主與測定**", "`>93` 科；測定株：**曼陀羅（茄科）**、**向日葵（菊科）**", "大田作物雖生癭但無經濟損害"],
-          ["**轉移雙前提**", "**① 附著植物細胞（Attachment）**＋**② 傷口酚類誘導 T4SS**", "C. Kado 以**氚標定原位雜交**證實整合進染色體"],
-          ["**流行與忌諱**", "種苗初傳、修剪／耕耘刀具次傳、砂質壤土與雜草根面殘存", "**嚴禁原地重種（脫落癭瘤海量帶菌）**；初瘤大小看接種量"]
+          [
+            "生理分類",
+            "G(-)、α-Proteobacteria、絕對好氧、1×3 μm、非難養",
+            "對照同屬 α 綱卻極難養的 *Liberibacter*"
+          ],
+          [
+            "寄主與測定",
+            ">93 科。測定株：曼陀羅（茄科）、向日葵（菊科）",
+            "大田作物雖生癭但無經濟損害"
+          ],
+          [
+            "轉移雙前提",
+            "① 附著植物細胞（Attachment）＋② 傷口酚類誘導 T4SS",
+            "C. Kado 以氚標定原位雜交證實整合進染色體"
+          ],
+          [
+            "流行與忌諱",
+            "種苗初傳、修剪／耕耘刀具次傳、砂質壤土與雜草根面殘存",
+            "嚴禁原地重種（脫落癭瘤海量帶菌）。初瘤大小看接種量"
+          ]
         ]
       }
     },
     {
       "id": "ch05_c03",
       "type": "concept",
-      "title": "200 kb Ti 質體分區、T-DNA 突變表型（tms／tmr／tml）與冠癭素（Opines）利己機制",
+      "title": "200 kb Ti 質體分區、T-DNA 突變表型（tms／tmr／tml）\n與冠癭素（Opines）利己機制",
       "slide_range": "p.5-p.6",
       "page_ref": "第 5-6 頁",
-      "intuition": "約 **`200 kb` 環狀 Ti 質體**把 **`vir` 操縱組與 `Opine` 分解基因留在細菌自用**，只把帶**生長素（`tms`）、分裂素（`tmr`）、腫瘤生長（`tml`）與 `Opine` 合成基因的 T-DNA** 送入植物蓋專屬腫瘤營養工廠！",
+      "intuition": "冠癭病的關鍵是植物細胞的生長調節改變。",
       "logic_chain": [
-        "**`~200 kb` Ti 質體四大功能區（p.5a 圖解轉錄）**：① **T-DNA 區**（含 `Tumor production` 與 `Opine synthesis`）；② **`vir` regulon（`virA, B, G, C, D, E`）**（位於 T-DNA 之外，司 T-DNA 轉移功能）；③ **Opine utilization 區**（位於 T-DNA 之外，分解利用 Nopaline / Octopine / Agrocinopine）；④ **Origin of replication**。",
-        "**T-DNA 基因圖譜與經典突變表型（p.5b 圖解轉錄）**：由左至右為 **`tms`（`iaaH` & `iaaM`，生長素生合成）** ➔ **`tmr`（`ipt`，細胞分裂素生合成）** ➔ **`tml`（`6a` & `6b`，腫瘤生長調控）** ➔ `octopine synthase`；三種突變表型如對照表。",
-        "**冠癭素（Opines）生態利己機制（p.6a–6b）**：`蟲咬／移植傷口入侵` ➔ `T-DNA 入核迫植物狂產 Auxins＋Cytokinins（長腫瘤）及 Opines（胺基酸／糖衍生物：Nopaline, Octopine, Agrocinopine）` ➔ `Opines 供定殖農桿菌作碳／能源（部分兼氮／磷源）` ➔ **分工鐵律：Opine 合成基因在 T-DNA、分解代謝（catabolism）基因在 Ti 質體另一處（受 opine 誘導），且農桿菌通常「只吃自己叫腫瘤造的那一種 opine」**！"
+        "**【核心判讀】**\n• 約 200 kb 環狀 Ti 質體把 vir 操縱組",
+        "• 與 Opine 分解基因留在細菌自用，",
+        "• 只把帶生長素（tms）、分裂素（tmr）、腫瘤生長（tml）",
+        "• 與 Opine 合成基因的 T-DNA 送入植物蓋專屬腫瘤營養工廠！",
+        "**【~200 kb Ti 質體四大功能區（p.5a）】**",
+        "• T-DNA 區：含 Tumor production",
+        "• 與 Opine synthesis。",
+        "• vir regulon（virA, B, G, C, D, E）",
+        "• （位於 T-DNA 之外，司 T-DNA 轉移功能）。",
+        "• Opine utilization 區：位於 T-DNA 之外，分解利用",
+        "• Nopaline / Octopine / Agrocinopine。",
+        "• Origin of replication。",
+        "**【T-DNA 基因圖譜與經典突變表型（p.5b）】**",
+        "• 由左至右為 tms（iaaH & iaaM，生長素生合成）",
+        "↳ tmr（ipt，細胞分裂素生合成）",
+        "↳ tml（6a & 6b，腫瘤生長調控）",
+        "↳ octopine synthase。",
+        "• 三種突變表型如對照表。",
+        "**【冠癭素（Opines）生態利己機制（p.6a–6b）】**\n• 蟲咬／移植傷口入侵",
+        "↳ T-DNA 入核迫植物狂產 Auxins＋Cytokinins（長腫瘤）",
+        "• 及 Opines：胺基酸／糖衍生物：",
+        "• Nopaline, Octopine, Agrocinopine",
+        "↳ Opines 供定殖農桿菌作碳／能源（部分兼氮／磷源）",
+        "↳ 分工鐵律：Opine 合成基因在 T-DNA、分解代謝",
+        "• （catabolism）基因在 Ti 質體另一處（受 opine 誘導），",
+        "• 且農桿菌通常「只吃自己叫腫瘤造的那一種 opine」！"
       ],
       "comparison_table": {
-        "headers": ["T-DNA 基因座（p.5b）", "包含基因與正常功能", "突變或缺失後腫瘤表型（必背口訣！）"],
+        "headers": [
+          "T-DNA 基因座（p.5b）",
+          "包含基因與正常功能",
+          "突變或缺失後腫瘤表型（必背口訣！）"
+        ],
         "rows": [
-          ["**`tms`**", "`iaaH` + `iaaM`（**Auxin 生長素**生合成）", "**Shooty tumors（長芽腫瘤）**（生長素↓、分裂素相對高 ➔ 口訣：沒 S 長 Shoot）"],
-          ["**`tmr`**", "`ipt`（**Cytokinin 細胞分裂素**生合成）", "**Rooty tumors（長根腫瘤）**（分裂素↓、生長素相對高 ➔ 口訣：沒 R 長 Root）"],
-          ["**`tml`**", "`6a` + `6b`（腫瘤生長調控）", "**Large, undifferentiated tumors（巨大未分化腫瘤）**"],
-          ["**Opine 合成 vs. 分解**", "合成基因在 **T-DNA**（送進植物）；分解基因在 **Ti 質體其他區**（細菌自留）", "受 opine 本身誘導；**只利用自己指揮腫瘤合成的那一種 opine**"]
+          [
+            "tms",
+            "iaaH + iaaM（Auxin 生長素生合成）",
+            "Shooty tumors（長芽腫瘤）：\n生長素↓、分裂素相對高 ➔ 口訣：沒 S 長 Shoot"
+          ],
+          [
+            "tmr",
+            "ipt（Cytokinin 細胞分裂素生合成）",
+            "Rooty tumors（長根腫瘤）：\n分裂素↓、生長素相對高 ➔ 口訣：沒 R 長 Root"
+          ],
+          [
+            "tml",
+            "6a + 6b（腫瘤生長調控）",
+            "Large, undifferentiated tumors（巨大未分化腫瘤）"
+          ],
+          [
+            "Opine 合成 vs. 分解",
+            "合成基因在 T-DNA（送進植物）。分解基因在 Ti 質體其他區（細菌自留）",
+            "受 opine 本身誘導。只利用自己指揮腫瘤合成的那一種 opine"
+          ]
         ]
       },
       "images": [
@@ -125,7 +281,7 @@
           "caption": "A. tumefaciens 感染整合示意：T-DNA 送入植物細胞核促使大量合成植物荷爾蒙與 Nopaline/Octopine/Agrocinopine。"
         }
       ],
-      "exam_trap": "考點／防雷：① 突變表型必殺口訣：**沒 `tms`（`iaaH/iaaM`）長 Shooty 芽瘤、沒 `tmr`（`ipt`）長 Rooty 根瘤、沒 `tml`（`6a/6b`）長巨大未分化瘤**！② **`vir` regulon（`A, B, G, C, D, E`）與 Opine 分解基因都在 Ti 質體上，但「不在」被送入植物的 T-DNA 裡**！③ 每株農桿菌通常**只能利用自己誘導腫瘤生產的那種 Opine**。",
+      "exam_trap": "考點／防雷：\n1. 突變表型必殺口訣：沒 tms（iaaH/iaaM）長 Shooty 芽瘤、\n↳ 沒 tmr（ipt）長 Rooty 根瘤、\n↳ 沒 tml（6a/6b）長巨大未分化瘤！\n2. vir regulon（A, B, G, C, D, E）與 Opine\n↳ 分解基因都在 Ti 質體上，但「不在」被送入植物的 T-DNA 裡！\n3. 每株農桿菌通常只能利用自己誘導腫瘤生產的那種 Opine。",
       "key_terms": [
         "Ti plasmid (~200 kb) & vir regulon (A-E)",
         "tms (iaaH/iaaM ➔ Shooty)",
@@ -137,15 +293,34 @@
     {
       "id": "ch05_c04",
       "type": "concept",
-      "title": "農桿菌跨界基因轉殖工具與另外四大增生病害（毛根・橄欖／夾竹桃瘤・滿天星癭・帶化病）",
+      "title": "農桿菌跨界基因轉殖工具\n與另外四大增生病害（毛根・橄欖／夾竹桃瘤・滿天星癭・帶化病）",
       "slide_range": "p.7-p.9",
       "page_ref": "第 7-9 頁",
-      "intuition": "實驗室裡的農桿菌連**酵母、真菌與人類細胞都能轉殖**；自然界另四大增生病害分別由 **`R. rhizogenes`（Ri 質體毛根）**、**`P. savastanoi`（橄欖／夾竹桃瘤）**、**`Pantoea agglomerans`（滿天星癭）**與 **`Rhodococcus fascians`（緞帶狀帶化病）**引起！",
+      "intuition": "毛根、枝瘤與帶化的增生位置各不相同。",
       "logic_chain": [
-        "**跨界基因轉殖利器（p.7a, Bent 2000）**：實驗室中 `A. tumefaciens` 可轉殖廣泛雙子葉植物、單子葉植物、**酵母菌（yeast）、絲狀真菌（filamentous fungi）乃至人類細胞（human cells）**。",
-        "**毛根病（Hairy root disease, p.7b）**：病原為 **`Rhizobium (Agrobacterium) rhizogenes`**（靠類似 Ti 的 **Ri 質體 root-inducing plasmid**），危害雙子葉植物 ➔ 感染處爆長多分枝不定根（**hairy roots，不具完全向地性 not completely geotropic**）並伴隨**葉片皺縮（wrinkled leaf）**。",
-        "**橄欖／夾竹桃瘤病與滿天星癭病（p.8a–8b）**：① **Olive & oleander knot**＝**`Pseudomonas savastanoi` pv. `savastanoi` & pv. `nerii`**（寄主：橄欖 `Olea europaea`、梣樹 `Fraxinus excelsior`、夾竹桃 `Nerium oleander`）；② **Gypsophila gall**＝**`Pantoea agglomerans`**（重要異名：**`Erwinia herbicola`**, `Enterobacter agglomerans`, `Erwinia melletiae`；寄主：滿天星 `Gypsophila paniculata`、甜菜 `Beta vulgaris`；圖示 `Pag`、`Pab` 與 `A. tumefaciens` 接種 2 週皆生癭瘤）。",
-        "**帶化／葉癭病（Fasciation / leafy gall, p.9a）**：病原為 **`Rhodococcus fascians`**（舊名 **`Corynebacterium fascians`**），害多種**雙子葉與單子葉觀賞植物**致莖扁平如緞帶（ribbon of fasciated stems）；三大傳播途徑＝**① 病株插穗（cuttings）、② 帶菌種子（infected seed）、③ 手或工具（hands or tools）**。"
+        "**【跨界基因轉殖利器（p.7a, Bent 2000）】**",
+        "• 實驗室中 *A. tumefaciens*",
+        "• 可轉殖廣泛雙子葉植物、單子葉植物、",
+        "• 酵母菌（yeast）、絲狀真菌（filamentous fungi）",
+        "• 乃至人類細胞（human cells）。",
+        "**【毛根病（Hairy root disease, p.7b）】**",
+        "• 病原為 *Rhizobium rhizogenes*。",
+        "• 舊名 *Agrobacterium rhizogenes*。",
+        "• Ri 質體（root-inducing plasmid）類似 Ti 質體。",
+        "• 危害雙子葉植物",
+        "↳ 感染處長出多分枝不定根（hairy roots）",
+        "↳ 不具完全向地性（not completely geotropic）。",
+        "• 葉片也會皺縮（wrinkled leaf）。",
+        "**【帶化／葉癭病】**",
+        "• Fasciation / leafy gall, p.9a",
+        "• 病原為 *Rhodococcus fascians*",
+        "• （舊名 *Corynebacterium fascians*），",
+        "• 害多種雙子葉與單子葉觀賞植物致莖扁平如緞帶",
+        "• （ribbon of fasciated stems）。",
+        "• 三大傳播途徑＝",
+        "• 病株插穗（cuttings）、",
+        "• 帶菌種子（infected seed）、",
+        "• 手或工具（hands or tools）。"
       ],
       "images": [
         {
@@ -174,14 +349,78 @@
           "caption": "帶化／葉癭病（Rhodococcus fascians）：造成觀賞植物莖部扁平宛如緞帶（ribbon of fasciated stems）及叢生葉癭。"
         }
       ],
-      "exam_trap": "考點／防雷：① **假單胞菌例外**：`P. syringae` 造成壞死潰瘍，但同屬 **`Pseudomonas savastanoi`** 卻是增生瘤病病原（橄欖／梣樹／夾竹桃）！② **舊名配對必考**：滿天星癭 **`Pantoea agglomerans` ＝ `Erwinia herbicola`**；帶化病 **`Rhodococcus fascians` ＝ `Corynebacterium fascians`**！③ **毛根病**靠 **Ri 質體**，根系失去完全向地性；**帶化病**靠**插穗、種子、手與工具**三途徑傳播且雙／單子葉皆受害。",
+      "exam_trap": "考點／防雷：\n1. 假單胞菌例外：*P. syringae* 造成壞死潰瘍，\n↳ 但同屬 *Pseudomonas savastanoi*\n↳ 卻是增生瘤病病原（橄欖／梣樹／夾竹桃）！\n2. 舊名配對必考：滿天星癭 *Pantoea agglomerans*\n↳ ＝ *Erwinia herbicola*。\n↳ 帶化病 *Rhodococcus fascians*\n↳ ＝ *Corynebacterium fascians*！\n3. 毛根病靠 Ri 質體，根系失去完全向地性。\n↳ 帶化病靠插穗、種子、手與工具三途徑傳播且雙／單子葉皆受害。",
       "key_terms": [
         "Genetic transformation (yeast / fungi / human cells)",
-        "R. rhizogenes / Ri plasmid (Hairy root)",
-        "Pseudomonas savastanoi (pv. savastanoi & nerii)",
-        "Pantoea agglomerans (syn. Erwinia herbicola)",
-        "Rhodococcus fascians (syn. Corynebacterium fascians)"
-      ]
+        "*R. rhizogenes* / Ri plasmid (Hairy root)",
+        "*Pseudomonas savastanoi* (pv. *savastanoi* & nerii)",
+        "*Pantoea agglomerans* (syn. *Erwinia herbicola*)",
+        "*Rhodococcus fascians* (syn. *Corynebacterium fascians*)"
+      ],
+      "comparison_table": {
+        "title": "橄欖／夾竹桃瘤與滿天星癭（p.8a–8b）",
+        "headers": [
+          "病害",
+          "病原",
+          "寄主"
+        ],
+        "rows": [
+          [
+            "Olive & oleander knot",
+            "*Pseudomonas savastanoi*\npv. *savastanoi* & pv. *nerii*",
+            "橄欖 *Olea europaea*、\n梣樹 *Fraxinus excelsior*、\n夾竹桃 *Nerium oleander*"
+          ],
+          [
+            "*Gypsophila gall*",
+            "*Pantoea agglomerans*",
+            "滿天星 *Gypsophila paniculata*、\n甜菜 *Beta vulgaris*"
+          ]
+        ],
+        "sections": [
+          {
+            "title": "滿天星癭病的異名與病徵",
+            "headers": [
+              "項目",
+              "辨識重點"
+            ],
+            "rows": [
+              [
+                "重要異名",
+                "*Erwinia herbicola*、\n*Enterobacter agglomerans*、\n*Erwinia melletiae*"
+              ],
+              [
+                "講義病例",
+                "Pag、Pab 與 *A. tumefaciens* 接種 2 週皆生癭瘤"
+              ]
+            ]
+          },
+          {
+            "title": "自然界四大增生病害",
+            "headers": [
+              "病原縮寫對照",
+              "病徵"
+            ],
+            "rows": [
+              [
+                "*R. rhizogenes*",
+                "Ri 質體毛根"
+              ],
+              [
+                "*P. savastanoi*",
+                "橄欖／夾竹桃瘤"
+              ],
+              [
+                "*Pantoea agglomerans*",
+                "滿天星癭"
+              ],
+              [
+                "*Rhodococcus fascians*",
+                "緞帶狀帶化病"
+              ]
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "ch05_s02",
@@ -189,15 +428,45 @@
       "title": "階段小歸納：五大過度增生性細菌病害全景對照表",
       "slide_range": "p.5-p.9",
       "page_ref": "第 5-9 頁",
-      "takeaway": "一表掌握五大過度增生病害的**學名異名、質體／機制、寄主與招牌外觀**，比較題與名詞解釋絕不失分！",
+      "takeaway": "• 一表掌握五大過度增生病害的學名異名、質體／機制、寄主與招牌外觀，\n• 比較題與名詞解釋絕不失分！",
       "comparison_table": {
-        "headers": ["病害名稱", "病原與重要同義名", "寄主範圍", "招牌特徵／質體／傳播"],
+        "headers": [
+          "病害名稱",
+          "病原與重要同義名",
+          "寄主範圍",
+          "招牌特徵／質體／傳播"
+        ],
         "rows": [
-          ["**冠癭病（Crown gall）**", "`Atsc`、`Allorhizobium vitis`", "`>93` 科（測定株：曼陀羅、向日葵）", "**200 kb Ti 質體＋T4SS**；`tms/tmr/tml`；Opines 利己"],
-          ["**毛根病（Hairy root）**", "`Rhizobium (Agrobacterium) rhizogenes`", "雙子葉植物", "**Ri 質體**；多分枝非完全向地性不定根＋皺葉"],
-          ["**橄欖／夾竹桃瘤病**", "`Pseudomonas savastanoi` pv. `savastanoi` / `nerii`", "橄欖、梣樹（ash）、夾竹桃", "假單胞菌中引發木本莖枝結節腫瘤之特例"],
-          ["**滿天星癭病（Gypsophila gall）**", "`Pantoea agglomerans`（syn. **`Erwinia herbicola`**）", "滿天星、甜菜等", "`Pag` / `Pab` 兩週內於插條誘發類冠癭腫瘤"],
-          ["**帶化／葉癭病（Fasciation）**", "`Rhodococcus fascians`（syn. **`Corynebacterium fascians`**）", "**雙子葉與單子葉**觀賞植物", "緞帶狀扁平莖；藉**插穗、種子、手與工具**傳播"]
+          [
+            "冠癭病（Crown gall）",
+            "Atsc、*Allorhizobium vitis*",
+            ">93 科（測定株：曼陀羅、向日葵）",
+            "200 kb Ti 質體＋T4SS。tms/tmr/tml。Opines 利己"
+          ],
+          [
+            "毛根病（Hairy root）",
+            "*Rhizobium* (*Agrobacterium*) rhizogenes",
+            "雙子葉植物",
+            "Ri 質體。多分枝非完全向地性不定根＋皺葉"
+          ],
+          [
+            "橄欖／夾竹桃瘤病",
+            "*Pseudomonas savastanoi*\npv. *savastanoi* / nerii",
+            "橄欖、梣樹（ash）、夾竹桃",
+            "假單胞菌中引發木本莖枝結節腫瘤之特例"
+          ],
+          [
+            "滿天星癭病（*Gypsophila gall*）",
+            "*Pantoea agglomerans*\n（syn. *Erwinia herbicola*）",
+            "滿天星、甜菜等",
+            "Pag / Pab 兩週內於插條誘發類冠癭腫瘤"
+          ],
+          [
+            "帶化／葉癭病（Fasciation）",
+            "*Rhodococcus fascians*\n（syn. *Corynebacterium fascians*）",
+            "雙子葉與單子葉觀賞植物",
+            "緞帶狀扁平莖。藉插穗、種子、手與工具傳播"
+          ]
         ]
       }
     }
