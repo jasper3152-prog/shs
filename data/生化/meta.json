@@ -1,6 +1,6 @@
 {
   "subject": "生化",
-  "updated_at": "2026-12-21T22:38:16",
+  "updated_at": "2026-12-21T22:51:48",
   "review": [
     {
       "id": "review_01",
@@ -165,6 +165,13 @@
       "source_file": "114-1 生物化學期末考詳解與觀念講義.pdf",
       "file": "exam12.json",
       "question_count": 28
+    },
+    {
+      "id": "exam13",
+      "title": "115-1 期末生化小考總整（六組｜參考詳解）",
+      "source_file": "115-1期末生化小考總整.pdf",
+      "file": "exam13.json",
+      "question_count": 51
     }
   ],
   "graph": {

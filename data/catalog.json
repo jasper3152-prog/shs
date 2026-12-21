@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T22:38:16",
+  "generated_at": "2026-12-21T22:51:48",
   "subjects": [
     {
       "id": "生化",
       "name": "生化",
       "meta_path": "data/生化/meta.json",
       "chapter_count": 4,
-      "exam_count": 12,
+      "exam_count": 13,
       "concept_count": 70
     },
     {

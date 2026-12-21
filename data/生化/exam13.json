@@ -1,0 +1,870 @@
+{
+  "id": "exam13",
+  "title": "115-1 期末生化小考總整（六組｜參考詳解）",
+  "source_file": "115-1期末生化小考總整.pdf",
+  "sections": {
+    "exam13_q01": "核酸與 DNA 結構（原卷 p.1–2）",
+    "exam13_q10": "2026/11/20｜基因體、PCR 與電泳（原卷 p.3–5）",
+    "exam13_q20": "2026/11/27｜基因座、轉錄與限制酶（原卷 p.6–7）",
+    "exam13_q28": "2026/12/04｜限制酶圖譜與桑格定序（原卷 p.8–14）",
+    "exam13_q36": "轉錄起始、延長與終止（原卷 p.15–16）",
+    "exam13_q46": "2026/12/18｜轉錄、轉譯與蛋白質降解（原卷 p.17）"
+  },
+  "notes_before": {},
+  "questions": [
+    {
+      "id": "exam13_q01",
+      "number": "一",
+      "question": "Nucleotides 由1.＿＿ 2. ＿＿ 3. ＿＿ 組成\nNucleotides are composed of: 1. _____ 2. _____ 3. _____",
+      "options": [],
+      "answer": "1. **含氮鹼基**（base）　2. **五碳糖**（pentose）　3. **磷酸基**（phosphate）",
+      "key_trigger": "核苷酸",
+      "explanation": "糖與鹼基先組成核苷，加上磷酸才是核苷酸。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c01",
+      "linked_page_ref": "第 1-4 頁",
+      "source_page": 1
+    },
+    {
+      "id": "exam13_q02",
+      "number": "二",
+      "question": "畫出Nucleotide Base結構式：4.Thymine＿＿ 5.Cytosine＿＿ 6. Adenine＿＿ 7. Guanine＿＿\nDraw the structural formula of Nucleotide Base 4. Thymine _____ 5. Cytosine _____ 6. Adenine _____ 7. Guanine _____",
+      "options": [],
+      "answer": "|題號與鹼基|環系|畫圖定位|\n|---|---|---|\n|4. Thymine|嘧啶|C2、C4 接 =O，C5 接 –CH₃|\n|5. Cytosine|嘧啶|C2 接 =O，C4 接 –NH₂|\n|6. Adenine|嘌呤|C6 接 –NH₂，無氧|\n|7. Guanine|嘌呤|C2 接 –NH₂，C6 接 =O|",
+      "key_trigger": "鹼基構造",
+      "explanation": "先按 T、C 單環和 A、G 雙環畫骨架，再對照附圖補雙鍵與取代基。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "T 比 U 多一個 5 位甲基。"
+        }
+      ],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c01",
+      "linked_page_ref": "第 1-4 頁",
+      "images": [
+        {
+          "src": "assets/images/生化/ch02_p04.jpg",
+          "page": "講義 p.4",
+          "caption": "核酸講義｜四種鹼基的環構造與取代基對照"
+        }
+      ],
+      "source_page": 1
+    },
+    {
+      "id": "exam13_q03",
+      "number": "三",
+      "question": "Pentose 8.＿＿碳接磷酸根；Purine藉 9.＿＿碳與Pentose結合 (hint:寫出幾號碳)\nPentose 8. _____ carbon binds to phosphate; Purine binds to Pentose by 9. _____ carbon (hint: write the carbon number)",
+      "options": [],
+      "answer": "8. **5′ 碳**經氧連磷酸。\n9. 五碳糖的 **1′ 碳**與 Purine 的 **N9** 形成 β-N-醣苷鍵。",
+      "key_trigger": "核苷酸接點",
+      "explanation": "題目指定填糖的碳號，鹼基端才用氮的位置編號。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c01",
+      "linked_page_ref": "第 1-4 頁",
+      "source_page": 1
+    },
+    {
+      "id": "exam13_q04",
+      "number": "四",
+      "question": "相鄰鹼基對夾角 10. ＿＿°\nAdjacent base pair angle 10. _____°",
+      "options": [],
+      "answer": "10. 依課堂每圈 **10 bp** 模型，360° ÷ 10 ＝ **36°**。",
+      "key_trigger": "雙螺旋幾何",
+      "explanation": "把一圈平均分給每個鹼基對。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "若題目指定每圈 10.5 bp，則約為 34.3°。"
+        }
+      ],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c04",
+      "linked_page_ref": "第 11-14 頁",
+      "source_page": 1
+    },
+    {
+      "id": "exam13_q05",
+      "number": "五",
+      "question": "維持雙股DNA穩定力量 11.＿＿\nMain force maintaining the stability of double-stranded DNA 11. _____",
+      "options": [],
+      "answer": "11. **鹼基堆疊作用（base stacking）**，包括凡得瓦力與疏水效應。",
+      "key_trigger": "雙股穩定性",
+      "explanation": "想像上下疊合的平面，接觸越合適，整疊越穩。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "氫鍵有助互補辨識，別忽略相鄰鹼基的堆疊。"
+        }
+      ],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c04",
+      "linked_page_ref": "第 11-14 頁",
+      "source_page": 2
+    },
+    {
+      "id": "exam13_q06",
+      "number": "六",
+      "question": "B-DNA是 12.＿＿ hand\nB-DNA is 12. _____ hand",
+      "options": [],
+      "answer": "12. **右手螺旋（right-handed）**。",
+      "key_trigger": "DNA 構型",
+      "explanation": "A、B 向右，Z 向左。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c06",
+      "linked_page_ref": "第 18-20 頁",
+      "source_page": 2
+    },
+    {
+      "id": "exam13_q07",
+      "number": "七",
+      "question": "Tm定義13.＿＿\nDefinition of Tm 13.＿＿",
+      "options": [],
+      "answer": "13. **熔解溫度（Tm）**為 DNA 熱變性達到一半時的溫度。",
+      "key_trigger": "核酸變性",
+      "explanation": "在吸光度曲線上，取上下平台的中間高度，再回讀溫度。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c09",
+      "linked_page_ref": "第 25-28 頁",
+      "source_page": 2
+    },
+    {
+      "id": "exam13_q08",
+      "number": "八",
+      "question": "描述DNA 1° 2° 3° 14.＿＿\nDescribe DNA 1° 2° 3° 14.＿＿",
+      "options": [],
+      "answer": "14. **一級** ➔ 以磷酸雙酯鍵相連的核苷酸序列。\n**二級** ➔ 互補、反平行的雙股螺旋。\n**三級** ➔ 雙螺旋軸進一步摺疊或形成超螺旋。",
+      "key_trigger": "結構層次",
+      "explanation": "先看字母順序，再看兩股如何配對，最後看整條軸如何盤繞。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c01",
+      "linked_page_ref": "第 1-4 頁",
+      "source_page": 2
+    },
+    {
+      "id": "exam13_q09",
+      "number": "九",
+      "question": "描述DNA與RNA相異處三點15.＿＿\nDescribe three differences between DNA and RNA 15.＿＿",
+      "options": [],
+      "answer": "**五碳糖**：DNA 的去氧核糖為 2'-H，RNA 的核糖為 2'-OH。\n**鹼基**：兩者共有 A、C、G，DNA 通常用 T，RNA 用 U。\n**構造與穩定性**：DNA 多為穩定雙股，適合長期儲存。RNA 多為單股，較易水解，參與資訊傳遞與表現。",
+      "key_trigger": "核酸構造",
+      "explanation": "按「糖、字母、整條鏈」由小到大檢查。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c01",
+      "linked_page_ref": "第 1-4 頁",
+      "source_page": 2
+    },
+    {
+      "id": "exam13_q10",
+      "number": "01",
+      "question": "請解釋造成下圖中曲線差異的原因。\nExplain the reasons for the differences between the curves in the figure below.",
+      "options": [],
+      "answer": "**牛 DNA 呈多階段下降**：高重複序列先復性，低拷貝序列較慢。\n**E. coli 曲線較集中**：序列重複程度較均一，多數片段在相近時間復性。",
+      "key_trigger": "DNA 復性",
+      "explanation": "縱軸是仍為單股的比例。相同片段越多，越早遇到互補股，曲線就越早下降。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "橫軸為對數時間，縱軸下降表示復性增加。"
+        }
+      ],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c04",
+      "linked_page_ref": "第 14-17 頁",
+      "source_page": 3,
+      "question_images": [
+        {
+          "src": "assets/images/生化/exam13_q10_prompt.webp",
+          "page": 3,
+          "caption": "牛與 E. coli 的 DNA 復性曲線"
+        }
+      ]
+    },
+    {
+      "id": "exam13_q11",
+      "number": "02",
+      "question": "請解釋衛星 DNA。\nWhat is satellite DNA?",
+      "options": [],
+      "answer": "**高度串聯重複的非編碼 DNA**，常見於著絲粒及端粒附近的異染色質。\n鹼基組成與主體 DNA 不同，在 **CsCl 密度梯度離心**時可形成額外條帶。",
+      "key_trigger": "重複序列",
+      "explanation": "主帶旁多出一條小帶，像主星旁的衛星。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c04",
+      "linked_page_ref": "第 14-17 頁",
+      "source_page": 4
+    },
+    {
+      "id": "exam13_q12",
+      "number": "03",
+      "question": "DNA 的密度取決於 ______ 與 ______。\nDNA density depends on ______ and ______.",
+      "options": [],
+      "answer": "依講義第 15 頁，填 **鹼基組成（base composition）**與**序列（sequence）**。",
+      "key_trigger": "浮力密度",
+      "explanation": "在 CsCl 梯度中，GC 比例越高，浮力密度通常越大。衛星 DNA 的重複序列可使它與主帶分開。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c04",
+      "linked_page_ref": "第 14-17 頁",
+      "source_page": 4
+    },
+    {
+      "id": "exam13_q13",
+      "number": "04",
+      "question": "衛星 DNA 又稱為 ______ 與 ______。\nSatellite DNA is also known as ______ and ______.",
+      "options": [],
+      "answer": "若問舊稱，課堂列 **Junk DNA** 與 **Selfish DNA**。",
+      "key_trigger": "重複序列",
+      "explanation": "兩者是過去對重複 DNA 的描述，不能據此認定這些序列沒有功能。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "原卷未附填空標準。若問結構描述可用 tandem repeats，mini 與 micro 則是分類。"
+        }
+      ],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c05",
+      "linked_page_ref": "第 18-21 頁",
+      "source_page": 4
+    },
+    {
+      "id": "exam13_q14",
+      "number": "05",
+      "question": "PCR 包含哪三個步驟？72°C 出現在第 ____ 步驟。\nWhat are the three steps of PCR? 72°C occurs in step ____ of PCR.",
+      "options": [],
+      "answer": "1. **變性** ➔ 雙股分離。\n2. **黏合** ➔ 引子配對。\n3. **延伸** ➔ Taq 合成新股，題示 **72 °C** 在第 **3** 步。",
+      "key_trigger": "PCR",
+      "explanation": "先拆、再對、最後延長。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c07",
+      "linked_page_ref": "第 26-28 頁",
+      "source_page": 4
+    },
+    {
+      "id": "exam13_q15",
+      "number": "06",
+      "question": "Ct 值為 20 是 Ct 值為 10 的 ______ 倍？\nCt value of 20 is ______ times that in a sample with a Ct value of 10.",
+      "options": [],
+      "answer": "比較起始模板量，若每輪加倍且閾值相同，**Ct 20 為 Ct 10 的 1/1024 倍**。\n20 − 10 ＝ 10 ➔ 2⁻¹⁰ ＝ 1/1024。",
+      "key_trigger": "qPCR、Ct",
+      "explanation": "晚十輪才過線，代表起跑時的量少十次加倍。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "若只比較 Ct 數字本身，20 ÷ 10 是 2，與模板量比不同。"
+        }
+      ],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c09",
+      "linked_page_ref": "第 32-34 頁",
+      "source_page": 4
+    },
+    {
+      "id": "exam13_q16",
+      "number": "07",
+      "question": "DNA 帶 ____ 電，所以會往正極方向移動。\nDNA carries a ______ charge, so it migrates toward the positive electrode.",
+      "options": [],
+      "answer": "DNA 帶**負電**，移向正極。",
+      "key_trigger": "電泳",
+      "explanation": "磷酸骨架帶負電，記得先看電極方向再判讀泳道。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c10",
+      "linked_page_ref": "第 35-36 頁",
+      "source_page": 5
+    },
+    {
+      "id": "exam13_q17",
+      "number": "08",
+      "question": "請解釋何謂 cycle threshold (Ct)。\nWhat is the cycle threshold (Ct)?",
+      "options": [],
+      "answer": "**Ct（cycle threshold）**是擴增螢光跨過設定閾值時的循環數。",
+      "key_trigger": "qPCR",
+      "explanation": "在相同擴增效率與閾值下，起始量越多，越早過線。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c09",
+      "linked_page_ref": "第 32-34 頁",
+      "source_page": 5
+    },
+    {
+      "id": "exam13_q18",
+      "number": "09",
+      "question": "DNA polymerase 需要 ______ 離子存在才能作用。\nDNA polymerase requires ______ ions for activity.",
+      "options": [],
+      "answer": "通常需要 **Mg²⁺** 作為催化輔因子。",
+      "key_trigger": "DNA 聚合酶",
+      "explanation": "二價金屬離子協助活性中心處理帶負電的磷酸基。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c08",
+      "linked_page_ref": "第 29-31 頁",
+      "source_page": 5
+    },
+    {
+      "id": "exam13_q19",
+      "number": "10",
+      "question": "維持高階染色體結構支撐的主要是 ______ DNA。\n______ DNA mainly provides structural support for higher-order chromosome organization.",
+      "options": [],
+      "answer": "依本組衛星 DNA 脈絡，填 **repetitive DNA（重複 DNA）**，尤其是衛星 DNA。",
+      "key_trigger": "染色體結構",
+      "explanation": "想想著絲粒附近的重複序列如何維持染色體結構。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c05",
+      "linked_page_ref": "第 18-21 頁",
+      "source_page": 5
+    },
+    {
+      "id": "exam13_q20",
+      "number": "1",
+      "question": "什麼是基因座？\nWhat is a genetic locus?",
+      "options": [],
+      "answer": "**基因座（locus）**是基因或遺傳標記在染色體上的特定位置。",
+      "key_trigger": "基因座",
+      "explanation": "位置像門牌，等位基因像住在該地址的不同住戶。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c05",
+      "linked_page_ref": "第 18-21 頁",
+      "source_page": 6
+    },
+    {
+      "id": "exam13_q21",
+      "number": "2",
+      "question": "為什麼 CoDIS 的數量增加到 20 個？\nWhy was the number of CODIS core loci increased to 20?",
+      "options": [],
+      "answer": "增加至 **20 個核心基因座**可提高個體鑑別力、降低隨機巧合機率，並改善跨資料庫比對。",
+      "key_trigger": "CODIS、STR",
+      "explanation": "多比對幾個獨立位置，兩人全部碰巧相符的機率就更低。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c05",
+      "linked_page_ref": "第 18-21 頁",
+      "source_page": 6
+    },
+    {
+      "id": "exam13_q22",
+      "number": "3",
+      "question": "Pre-mRNA 轉變為 mRNA 需要經過哪些步驟？\nWhat steps are involved in converting pre-mRNA into mature mRNA?",
+      "options": [],
+      "answer": "**5′ 加帽** ➔ **剪接（splicing）**去除內含子並接合外顯子 ➔ **3′ 端切割與加 poly-A 尾**。",
+      "key_trigger": "mRNA 加工",
+      "explanation": "像裝訂文稿，保護兩端並剪掉中間不保留的段落。這三項加工可在轉錄時交錯進行。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c15",
+      "linked_page_ref": "第 53-56 頁",
+      "source_page": 6
+    },
+    {
+      "id": "exam13_q23",
+      "number": "4",
+      "question": "負責啟動轉錄的是 ______。\nThe DNA sequence that directs the initiation of transcription is called the ______.",
+      "options": [],
+      "answer": "**啟動子（promoter）**，指定轉錄起始位置與方向的 DNA 區域。",
+      "key_trigger": "轉錄起始",
+      "explanation": "英文題幹指定 DNA sequence，所以要填序列名稱。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "RNA polymerase 是酵素，σ 是辨識因子。"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c05",
+      "linked_page_ref": "第 14-15 頁",
+      "source_page": 6
+    },
+    {
+      "id": "exam13_q24",
+      "number": "5",
+      "question": "辨認 Palindromic 是哪一型的 RE？\nWhich type of restriction enzyme typically recognizes palindromic DNA sequences?",
+      "options": [],
+      "answer": "典型答案為 **第 II 型限制酶（Type II）**，尤其是 Type IIP。",
+      "key_trigger": "限制酶",
+      "explanation": "迴文序列要把兩股都沿各自的 5′ → 3′ 方向讀。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "並非所有 Type II 都辨識對稱序列。"
+        }
+      ],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c12",
+      "linked_page_ref": "第 40-44 頁",
+      "source_page": 7
+    },
+    {
+      "id": "exam13_q25",
+      "number": "6",
+      "question": "限制酶切割方法有 ______ 和 ______ 。\nRestriction enzymes can cut DNA in two ways, producing ______ ends or ______ ends.",
+      "options": [],
+      "answer": "**黏性末端（sticky ends）**：錯開切割，留下 5′ 或 3′ 突出端。\n**平端（blunt ends）**：兩股在相對位置切齊。",
+      "key_trigger": "切割末端",
+      "explanation": "看切口有沒有多出一截單股。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c15",
+      "linked_page_ref": "第 51-54 頁",
+      "source_page": 7
+    },
+    {
+      "id": "exam13_q26",
+      "number": "7",
+      "question": "什麼是 Star activity？\nWhat is star activity in restriction enzymes?",
+      "options": [],
+      "answer": "**限制酶辨識專一性下降**，切到相似但不完全相同的序列，產生額外片段。\n講義例子包括甘油過高、低鹽、高 pH、DMSO 或 Mn²⁺ 取代 Mg²⁺。",
+      "key_trigger": "限制酶",
+      "explanation": "像核對姓名時只看了幾個字，連名字相似的人也放行。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c13",
+      "linked_page_ref": "第 45-47 頁",
+      "source_page": 7
+    },
+    {
+      "id": "exam13_q27",
+      "number": "8",
+      "question": "什麼是 Gel shift？\nWhat is a gel shift?",
+      "options": [],
+      "answer": "**Gel shift（EMSA）**：核酸與蛋白質形成複合物後，在非變性電泳中通常比游離核酸移得慢。",
+      "key_trigger": "Gel shift",
+      "explanation": "同一段核酸多出一條較慢的帶，可作為結合證據。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c10",
+      "linked_page_ref": "第 35-36 頁",
+      "source_page": 7
+    },
+    {
+      "id": "exam13_q28",
+      "number": "1",
+      "question": "21 kb 線性 DNA｜HindIII：13、8 kb／KpnI：10、7、4 kb／雙切：10、7、3、1 kb。\n一段 21 kb 線性雙股 DNA 的酶切結果如題。HindIII 與 KpnI 各有幾個切位？列出三種可能的 KpnI 片段排列，鏡像視為同一種。利用單切與雙切數據，逐一排除不符的排列。\nThe data show digests of a 21 kb linear double-stranded DNA molecule. How many sites does each enzyme cut? List the three possible orders of the KpnI fragments, counting mirror images as one. Use the single and double digests to rule out each incompatible order.",
+      "options": [],
+      "answer": "線性 DNA 的切位數為片段數減一 ➔ **HindIII 1 個、KpnI 2 個**。\n雙切保留 7、10，故 4 必須被拆成 **1＋3**。固定 HindIII 在 8 kb，鏡像不另計。\n|KpnI 排列（kb）|8 kb 落點|判定|\n|---|---|---|\n|4、7、10|7 內|排除，會拆開 7|\n|4、10、7|10 內|排除，會拆開 10|\n|7、4、10|4 內|保留，切為 1＋3|",
+      "key_trigger": "限制酶圖譜",
+      "explanation": "先找雙切後消失的長度，再測試哪種排列能讓切點落在那一段。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c17",
+      "linked_page_ref": "第 58-61 頁",
+      "source_page": 8
+    },
+    {
+      "id": "exam13_q29",
+      "number": "2",
+      "question": "21 kb 線性 DNA｜HindIII：13、8 kb／KpnI：10、7、4 kb／雙切：10、7、3、1 kb。\n繪出這段 21 kb 線性 DNA 的完整限制酶圖譜。以左端為 0 kb，標示每個切位的酵素名稱與座標，並標示各段長度。\nDraw a restriction map of the 21 kb linear DNA. Set the left end at 0 kb. Label each cut site with the enzyme name and its coordinate. Mark the length of each fragment in kb.",
+      "options": [],
+      "answer": "由左至右，**0 ➔ KpnI 7 ➔ HindIII 8 ➔ KpnI 11 ➔ 21 kb**。\n相鄰座標相減 ➔ **7、1、3、10 kb**。",
+      "key_trigger": "限制酶圖譜",
+      "explanation": "把每段長度累加，得到切位座標。整張圖左右翻轉仍等價。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c17",
+      "linked_page_ref": "第 58-61 頁",
+      "source_page": 9
+    },
+    {
+      "id": "exam13_q30",
+      "number": "3",
+      "question": "21 kb 線性 DNA｜HindIII：13、8 kb／KpnI：10、7、4 kb／雙切：10、7、3、1 kb。\nHindIII 原本位於 8 kb 的切位因突變而使該切位無法切割，並在 16 kb 產生新的 HindIII 切位。所有 KpnI 切位均維持原狀。單用 HindIII 或同時用 HindIII 與 KpnI 完全切割時，各可見幾條帶？大小各為多少？\nOrient the original map so that HindIII cuts at 8 kb. Two point mutations remove this site and create a HindIII site at 16 kb. All KpnI sites are intact. For a complete digest with HindIII alone and a double digest with HindIII and KpnI, give the number and sizes of the visible bands.",
+      "options": [],
+      "answer": "**HindIII 單切**：0、16、21 ➔ **2 條帶**，16、5 kb。\n**雙切**：0、7、11、16、21 ➔ 7、4、5、5 kb ➔ **3 條帶**，7、5 ×2、4 kb。",
+      "key_trigger": "突變與酶切",
+      "explanation": "只移動 HindIII 的切位，再從頭計算相鄰距離。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "兩段 5 kb 共遷移，四個片段只顯示三條帶。"
+        }
+      ],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c17",
+      "linked_page_ref": "第 58-61 頁",
+      "source_page": 10
+    },
+    {
+      "id": "exam13_q31",
+      "number": "4",
+      "question": "46 kb 線性 DNA｜A：EcoRI（12、30 kb）／B：XbaI（6、18、40 kb）／C：雙切。\n依題示切點完全切割 46 kb 線性雙股 DNA。請列出三個泳道中可見的條帶，由大至小排列。若多個片段共遷移，請註明片段數。\nUse the map of the 46 kb linear double-stranded DNA to predict the bands in each complete digest. List visible bands from largest to smallest. For each band, indicate how many fragments migrate together.",
+      "options": [],
+      "answer": "|泳道|沿 DNA 排列的片段（kb）|由大至小的可見帶（kb）|\n|---|---|---|\n|A．EcoRI|12、18、16|18、16、12|\n|B．XbaI|6、12、22、6|22、12、6 ×2|\n|C．雙切|6、6、6、12、10、6|12、10、6 ×4|",
+      "key_trigger": "限制酶與電泳",
+      "explanation": "兩端補上 0 和 46，再用相鄰切點相減。每泳道把所有片段加回去都應是 46 kb。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "B 的 22 kb 要填在大於 20 kb 那一格。"
+        }
+      ],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c17",
+      "linked_page_ref": "第 58-61 頁",
+      "source_page": 11
+    },
+    {
+      "id": "exam13_q32",
+      "number": "5",
+      "question": "46 kb 線性 DNA｜A：EcoRI（12、30 kb）／B：XbaI（6、18、40 kb）／C：雙切。\n在泳道 C，將每條可見條帶的大小各加一次，只得到 28 kb。為何與 DNA 全長 46 kb 不同？假設 SYBR Safe 螢光強度與 DNA 質量成正比，計算各條帶的理論強度比，並標明對應的條帶大小。\nIn lane C, the visible band sizes add up to only 28 kb when each band is counted once. Why does this differ from the 46 kb DNA length? Assume SYBR Safe fluorescence is proportional to DNA mass. Calculate the expected intensity ratio and label each value with its band size.",
+      "options": [],
+      "answer": "**6 kb 有四段重疊**，只算一次就漏了 3 × 6 ＝ 18 kb。\n28 ＋ 18 ＝ **46 kb**。\n依 12、10、6 kb 排列，強度比為 12：10：24 ＝ **6：5：12**。",
+      "key_trigger": "電泳、螢光強度",
+      "explanation": "同一帶的螢光看總質量，片段長度要乘以重疊數。最短的帶反而最亮。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c17",
+      "linked_page_ref": "第 58-61 頁",
+      "source_page": 12
+    },
+    {
+      "id": "exam13_q33",
+      "number": "6",
+      "question": "四管反應使用相同的 5′-³²P 標記引子，各加入一種 ddNTP。根據膠片寫出新合成股的序列並標明兩端，再以 5′ → 3′ 方向寫出對應的模板股序列。\nFour reactions use the same 5′-³²P-labeled primer and a different ddNTP in each tube. Read the newly synthesized sequence from the gel and label both ends. Write the corresponding template sequence in the 5′ → 3′ direction.",
+      "options": [],
+      "answer": "由下往上讀，新合成股為 **5′-CGATTCGACG-3′**。\n先互補 ➔ 3′-GCTAAGCTGC-5′。\n再反向 ➔ 模板股為 **5′-CGTCGAATCG-3′**。",
+      "key_trigger": "桑格定序",
+      "explanation": "從最短片段往上，每一列只讀有條帶的泳道。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "模板也要求 5′ → 3′，只換互補字母會把方向寫反。"
+        }
+      ],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c16",
+      "linked_page_ref": "第 55-57 頁",
+      "source_page": 13,
+      "question_images": [
+        {
+          "src": "assets/images/生化/exam13_q33_prompt.webp",
+          "page": 13,
+          "caption": "四泳道定序膠片"
+        }
+      ]
+    },
+    {
+      "id": "exam13_q34",
+      "number": "7",
+      "question": "菌落 1 的質體定序得到單一清晰序列。菌落 2 只有第 6 位同時出現 T 與 C，其餘位置皆與菌落 1 相同，且訊號清晰，這是哪一類鹼基變異？\nSanger sequencing of the plasmid from colony 1 yields a single, clear sequence. The plasmid sample from colony 2 shows both T and C at position 6. All other positions show a single, clear signal and match the sequence from colony 1. What type of base substitution does the T/C difference represent?",
+      "options": [],
+      "answer": "**轉換（transition）**。T 與 C 都是嘧啶，屬同類鹼基之間的替換。",
+      "key_trigger": "鹼基替換",
+      "explanation": "先按嘌呤與嘧啶分組，同組互換是 transition。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "雙訊號本身不足以判定菌落純度或變異成因。"
+        }
+      ],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c18",
+      "linked_page_ref": "第 62-65 頁",
+      "source_page": 14
+    },
+    {
+      "id": "exam13_q35",
+      "number": "8",
+      "question": "傳統桑格定序可在引子的 5′ 端以 ³²P 標記。若將同位素或螢光基團改接在引子 3′ 端，定序完全失敗。請從 DNA 聚合酶催化的化學反應機制說明原因。\nIn traditional Sanger sequencing, the primer can carry a ³²P label at its 5′ end. If a radioactive or fluorescent label blocks the primer’s 3′-hydroxyl group (3′-OH), the sequencing reaction fails. Explain why, based on the chemical mechanism by which DNA polymerase extends the primer.",
+      "options": [],
+      "answer": "若標記封住 **3′-OH**，引子就無法延伸。\n正常時，3′ 氧進攻新 dNTP 的 α 磷，形成 **3′–5′ 磷酸雙酯鍵**並釋出焦磷酸。",
+      "key_trigger": "桑格定序、聚合反應",
+      "explanation": "引子末端像接頭，封住就接不上下一個核苷酸。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "關鍵是游離羥基是否保留，並非標記物本身有毒。"
+        }
+      ],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c16",
+      "linked_page_ref": "第 55-57 頁",
+      "source_page": 14
+    },
+    {
+      "id": "exam13_q36",
+      "number": "1",
+      "question": "可以用哪兩種方法判斷是否為真正基因?\nWhat are the two methods that can be used to determine whether a sequence is a genuine gene?",
+      "options": [],
+      "answer": "**ORF 掃描**找有編碼潛力的閱讀框。\n**資料庫比對**搜尋已知同源基因或蛋白質。",
+      "key_trigger": "基因預測",
+      "explanation": "前者找可能性，後者找相似證據。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "ORF 易高估，資料庫可能漏掉新基因。兩者皆非功能實驗證明。"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c03",
+      "linked_page_ref": "第 7-9 頁",
+      "source_page": 15
+    },
+    {
+      "id": "exam13_q37",
+      "number": "2",
+      "question": "原核RNA polymerase會帶＿＿蛋白找到Promoter?\nWhich protein does prokaryotic RNA polymerase associate with to locate the promoter?",
+      "options": [],
+      "answer": "**σ 因子（sigma factor）**與核心 RNA polymerase 結合，協助辨識啟動子。",
+      "key_trigger": "轉錄起始",
+      "explanation": "把 σ 當作導航員，帶著聚合酶找到起點。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c04",
+      "linked_page_ref": "第 10-13 頁",
+      "source_page": 15
+    },
+    {
+      "id": "exam13_q38",
+      "number": "3",
+      "question": "通常mRNA合成會優先選用＿＿和＿＿作為起始原料?\nWhich two molecules are typically preferred as the starting materials for mRNA synthesis?",
+      "options": [],
+      "answer": "常優先使用 **ATP 和 GTP**，兩者都是嘌呤核苷三磷酸。",
+      "key_trigger": "轉錄起始",
+      "explanation": "起始核苷酸保留 5′ 三磷酸，別填成游離鹼基 A 與 G。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c04",
+      "linked_page_ref": "第 10-13 頁",
+      "source_page": 15
+    },
+    {
+      "id": "exam13_q39",
+      "number": "4",
+      "question": "轉錄訊息分布明顯離散的是真核還是原核?\nIn which type of organism (eukaryotes or prokaryotes) is the distribution of transcribed information distinctly discontinuous?",
+      "options": [],
+      "answer": "**真核生物**。蛋白質編碼資訊常分散在不同外顯子中，中間隔著內含子。",
+      "key_trigger": "基因結構",
+      "explanation": "想像成稿的句子散在草稿各處，剪接後才連成一篇。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "內含子也會先轉錄進 pre-mRNA。"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c03",
+      "linked_page_ref": "第 7-9 頁",
+      "source_page": 15
+    },
+    {
+      "id": "exam13_q40",
+      "number": "5",
+      "question": "下圖黃色區域稱為＿＿?\nThe yellow region called ________.",
+      "options": [],
+      "answer": "黃色整體是 **RNA polymerase（RNA 聚合酶）**。",
+      "key_trigger": "轉錄構造",
+      "explanation": "沿著新生 RNA 回頭看，包住 DNA 與 RNA 的黃色輪廓就是酵素。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "轉錄泡泡是 DNA 局部解開的區域，與整個黃色酵素不同。"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c06",
+      "linked_page_ref": "第 16-18 頁",
+      "source_page": 15,
+      "images": [
+        {
+          "src": "assets/images/生化/exam13_q40.webp",
+          "page": 15,
+          "caption": "原圖標註｜黃色輪廓與 DNA 解開區域"
+        }
+      ],
+      "question_images": [
+        {
+          "src": "assets/images/生化/exam13_q40_prompt.webp",
+          "page": 15,
+          "caption": "轉錄示意圖（已遮去待答標註）"
+        }
+      ]
+    },
+    {
+      "id": "exam13_q41",
+      "number": "6",
+      "question": "原核的＿＿蛋白加入後會開始 elongation? The addition of which prokaryotic protein\ninitiates elongation?",
+      "options": [],
+      "answer": "依課堂原核循環，**NusA** 加入延長複合物。",
+      "key_trigger": "轉錄延長",
+      "explanation": "σ 協助找起點，NusA 在聚合酶離開啟動子後接手。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c07",
+      "linked_page_ref": "第 19-20 頁",
+      "source_page": 16
+    },
+    {
+      "id": "exam13_q42",
+      "number": "7",
+      "question": "原核開始elongation會採取＿＿模式\nWhat is the term for the mode in which prokaryotic elongation begins?",
+      "options": [],
+      "answer": "參考作答為 **持續延長模式（processive elongation）**，聚合酶沿模板連續合成 RNA。",
+      "key_trigger": "轉錄延長",
+      "explanation": "起始時可能反覆釋出短鏈，進入穩定延長後能連續前進。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "講義只寫「延長模式」，未指定英文填詞。講義的 promoter clearance 是離開啟動子的轉換步驟。"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c07",
+      "linked_page_ref": "第 19-20 頁",
+      "source_page": 16
+    },
+    {
+      "id": "exam13_q43",
+      "number": "8",
+      "question": "結束轉錄時，＿＿蛋白結在原核會停止\nWhich protein binds to terminate transcription in prokaryotes?",
+      "options": [],
+      "answer": "**ρ（Rho）蛋白**結合新生 RNA，耗 ATP 接近暫停的聚合酶，使轉錄複合物解離。",
+      "key_trigger": "轉錄終止",
+      "explanation": "像沿 RNA 追上停下來的車。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "這是 Rho 依賴型，另一種終止途徑不需要 Rho。"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c08",
+      "linked_page_ref": "第 21-25 頁",
+      "source_page": 16
+    },
+    {
+      "id": "exam13_q44",
+      "number": "9",
+      "question": "真核轉錄停止時，內切酶會認＿＿序列切割\nIn eukaryotes, which sequence is recognized by an endonuclease to trigger cleavage and terminate transcription?",
+      "options": [],
+      "answer": "**AAUAAA** 是常見的 polyadenylation signal。加工複合物辨識訊號後，內切酶在下游切開 RNA。",
+      "key_trigger": "真核轉錄終止",
+      "explanation": "訊號像預告牌，真正切口還在前方。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "辨識序列、切割位置與 Pol II 終止位置各不相同。"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c08",
+      "linked_page_ref": "第 21-25 頁",
+      "source_page": 16
+    },
+    {
+      "id": "exam13_q45",
+      "number": "10",
+      "question": "解釋stem loop structure如何終止延長分子機制\nExplain the molecular mechanism by which a stem-loop structure terminates elongation.",
+      "options": [],
+      "answer": "新生 RNA 中富含 GC 的反向重複序列 ➔ 配對形成 **stem-loop**，讓聚合酶暫停。\n後接 **poly-U** 與 DNA 模板的 A 配對較弱 ➔ RNA 釋出，轉錄停止。",
+      "key_trigger": "轉錄終止",
+      "explanation": "髮夾先踩煞車，後方較弱的配對再鬆開。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c08",
+      "linked_page_ref": "第 21-25 頁",
+      "source_page": 16
+    },
+    {
+      "id": "exam13_q46",
+      "number": "01",
+      "question": "原核生物與真核生物在轉錄與轉譯上有哪些差異？\nHow do transcription and translation differ between prokaryotes and eukaryotes?",
+      "options": [],
+      "answer": "**時空關係**：原核可在細胞質邊轉錄邊轉譯。真核在細胞核轉錄，mRNA 加工、輸出後才在細胞質轉譯。\n**訊息結構**：原核多為多順反子，通常少加工。真核多為單順反子，通常經加帽、剪接與加 poly-A 尾。",
+      "key_trigger": "轉錄轉譯",
+      "explanation": "原核像開放式套房，抄寫和翻譯共用一張桌子。真核有獨立書房，稿子修好才交到客廳。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c02",
+      "linked_page_ref": "第 5-6 頁",
+      "source_page": 17
+    },
+    {
+      "id": "exam13_q47",
+      "number": "02",
+      "question": "什麼是 Codon degenerate？\nWhat is the codon degenerate?",
+      "options": [],
+      "answer": "**退化性（degeneracy）**指多個同義密碼子可指定同一胺基酸。標準密碼表有 **64** 個密碼子，其中 **61** 個編碼 **20** 種胺基酸。",
+      "key_trigger": "遺傳密碼",
+      "explanation": "同一個意思可以有好幾種拼法。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "一個密碼子在標準密碼表中仍有明確意義。"
+        }
+      ],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c03",
+      "linked_page_ref": "第 7-8 頁",
+      "source_page": 17
+    },
+    {
+      "id": "exam13_q48",
+      "number": "03",
+      "question": "什麼是 Codon wobble？\nWhat is the codon wobble?",
+      "options": [],
+      "answer": "**搖擺性（wobble）**指密碼子 3′ 端第三位與反密碼子 5′ 端第一位容許較彈性的配對。",
+      "key_trigger": "密碼子配對",
+      "explanation": "同一個 tRNA 可讀多個同義密碼子，例如 I 可配 U、C、A。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c05",
+      "linked_page_ref": "第 12-13 頁",
+      "source_page": 17
+    },
+    {
+      "id": "exam13_q49",
+      "number": "04",
+      "question": "在標準遺傳密碼中，常見的起始密碼 Codon？終止密碼 Codon？\nWhat are the usual start codon and the stop codons in the standard genetic code?",
+      "options": [],
+      "answer": "**停止（Stop）** ➔ **UAA、UAG、UGA**\n**起始（Start）** ➔ **AUG**，編碼 Met。",
+      "key_trigger": "轉譯",
+      "explanation": "三個句點都以 U 開頭，後兩位只用 A 和 G。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "UGG 是 Trp，別把它算成第四個停止訊號。"
+        }
+      ],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c06",
+      "linked_page_ref": "第 14-17 頁",
+      "source_page": 17
+    },
+    {
+      "id": "exam13_q50",
+      "number": "05",
+      "question": "什麼是 Missense mutation？什麼是 Silent mutation？\nWhat is a missense mutation? What is a silent mutation?",
+      "options": [],
+      "answer": "**Missense mutation（錯義突變）** ➔ 改變所編碼的胺基酸。\n**Silent mutation（靜默突變）** ➔ 密碼子改變，但胺基酸不變。",
+      "key_trigger": "點突變",
+      "explanation": "把突變前後的密碼子各查一次，對照翻譯結果。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c07",
+      "linked_page_ref": "第 18-20 頁",
+      "source_page": 17
+    },
+    {
+      "id": "exam13_q51",
+      "number": "06",
+      "question": "請列出 Proteasome 與 Lysosome 在降解蛋白質時的四項差異。\nList four differences between proteasome and lysosome in protein degradation.",
+      "options": [],
+      "answer": "|項目|蛋白酶體（Proteasome）|溶小體（Lysosome）|\n|---|---|---|\n|構造與位置|無膜桶狀 **26S** 複合物，胞質與細胞核|單層膜囊泡，位於胞質|\n|環境|中性|酸性 **pH 4.5–5.0**|\n|主要受質|短壽命、受損或錯誤摺疊蛋白|胞吞物、膜蛋白、長壽命蛋白與老化胞器|\n|機制|通常辨識泛素標籤，耗 ATP 解摺疊並切成短胜肽|胞吞或自噬囊泡融合，酸性水解酶分解為小分子|",
+      "key_trigger": "蛋白質降解",
+      "explanation": "一個像逐件驗標的碎紙機，一個像整批收件的回收站。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c21",
+      "linked_page_ref": "第 47-48 頁",
+      "source_page": 17
+    }
+  ]
+}

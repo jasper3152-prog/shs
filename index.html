@@ -2783,6 +2783,16 @@
     // -------------------------------------------------------------------------
     // 分頁三：考卷與標準答案釋出
     // -------------------------------------------------------------------------
+    function QuestionFigures({images}) {
+      const [image, setImage] = React.useState(null);
+      return (
+        <>
+          <FigureGallery images={images} onZoom={setImage}/>
+          <ImageLightbox image={image} onClose={() => setImage(null)}/>
+        </>
+      );
+    }
+
     function StudySolution({q}) {
       const [image, setImage] = React.useState(null);
       return (
@@ -2966,13 +2976,14 @@
                 const chosen = userAnswers[key];
                 const noteValue = userNotes[key] || "";
                 const isRevealed = Boolean(revealedQuestions[key]);
+                const section = examData.sections?.[q.id] ?? examData.sections?.[q.number];
                 const isMC = autoGrade(q);
                 const ansLetter = (q.answer || "").trim().charAt(0).toUpperCase();
 
                 return (
                   <React.Fragment key={q.id}>
-                  {examData.sections?.[q.number] && (
-                    <h2 className="pt-4 text-lg font-semibold">{examData.sections[q.number]}</h2>
+                  {section && (
+                    <h2 className="pt-4 text-lg font-semibold">{section}</h2>
                   )}
                   {examData.notes_before?.[q.number] && (
                     <p className="text-sm text-stone-500 dark:text-zinc-400">{examData.notes_before[q.number]}</p>
@@ -3001,6 +3012,7 @@
                     </div>
 
                     {examData.sections && <p className="text-xs text-stone-500 dark:text-zinc-400">{q.key_trigger}</p>}
+                    {q.question_images?.length > 0 && <QuestionFigures images={q.question_images}/>}
                     {hasExamTable(q.question) && <RichContent text={q.question}/>}
                     {q.comparison_table && <ComparisonTable table={q.comparison_table}/>}
                     {/* 選擇題：可點擊選項卡片 */}
