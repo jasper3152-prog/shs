@@ -2783,6 +2783,30 @@
     // -------------------------------------------------------------------------
     // 分頁三：考卷與標準答案釋出
     // -------------------------------------------------------------------------
+    function StudySolution({q}) {
+      const [image, setImage] = React.useState(null);
+      return (
+        <div className="border-t border-stone-200 dark:border-zinc-700 pt-4 space-y-4 text-sm leading-loose">
+          <div className="space-y-2">
+            <h4 className="font-semibold">核心答案（得分重點）</h4>
+            <RichContent text={q.answer}/>
+            <FigureGallery images={q.images} onZoom={setImage}/>
+          </div>
+          <div>
+            <h4 className="font-semibold">白話觀念／記憶口訣</h4>
+            <p>{q.explanation}</p>
+          </div>
+          {q.distractor_analysis.map(({option, reason}) => (
+            <div key={option} className="border-l-2 border-stone-300 dark:border-zinc-600 pl-3">
+              <h4 className="font-semibold">⚠️ {option}</h4>
+              <p>{reason}</p>
+            </div>
+          ))}
+          <ImageLightbox image={image} onClose={() => setImage(null)}/>
+        </div>
+      );
+    }
+
     function ExamTab({
       meta,
       currentSubjectId,
@@ -2946,8 +2970,14 @@
                 const ansLetter = (q.answer || "").trim().charAt(0).toUpperCase();
 
                 return (
+                  <React.Fragment key={q.id}>
+                  {examData.sections?.[q.number] && (
+                    <h2 className="pt-4 text-lg font-semibold">{examData.sections[q.number]}</h2>
+                  )}
+                  {examData.notes_before?.[q.number] && (
+                    <p className="text-sm text-stone-500 dark:text-zinc-400">{examData.notes_before[q.number]}</p>
+                  )}
                   <article
-                    key={q.id}
                     className="border border-stone-200 dark:border-zinc-800 rounded-lg bg-white dark:bg-[#222222] p-5 space-y-4"
                   >
                     <div className="flex items-start justify-between gap-3">
@@ -2970,6 +3000,7 @@
                       )}
                     </div>
 
+                    {examData.sections && <p className="text-xs text-stone-500 dark:text-zinc-400">{q.key_trigger}</p>}
                     {hasExamTable(q.question) && <RichContent text={q.question}/>}
                     {q.comparison_table && <ComparisonTable table={q.comparison_table}/>}
                     {/* 選擇題：可點擊選項卡片 */}
@@ -3075,7 +3106,7 @@
                     </div>
 
                     {/* 單題展開：名師檢討詳解區 */}
-                    {isRevealed && (
+                    {isRevealed && (examData.sections ? <StudySolution q={q}/> :
                       <div className="border-t border-stone-100 dark:border-zinc-800 pt-4 space-y-3">
                         <div className="flex flex-wrap items-center gap-2 text-xs">
                           <span className="px-2.5 py-1 rounded bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-200 font-semibold whitespace-pre-line leading-relaxed">
@@ -3138,6 +3169,7 @@
                       </div>
                     )}
                   </article>
+                  </React.Fragment>
                 );
               })}
             </div>

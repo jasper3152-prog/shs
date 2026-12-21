@@ -1,0 +1,424 @@
+{
+  "id": "exam12",
+  "title": "114-1 生物化學期末考（陳曄老師｜100 分）",
+  "source_file": "114-1 生物化學期末考詳解與觀念講義.pdf",
+  "sections": {
+    "1": "一、轉錄、轉譯與蛋白質降解（第 1–8 題）",
+    "9": "二、DNA 損傷、修復與複製（第 9–24 題）",
+    "25": "三、基因體結構、分子生物技術與核酸構造（第 25–34 題）"
+  },
+  "notes_before": {
+    "13": "第 12 題：原卷影像缺漏略過",
+    "20": "第 15–19 題：原卷影像缺漏略過"
+  },
+  "questions": [
+    {
+      "id": "exam12_q01",
+      "number": 1,
+      "question": "轉錄與轉譯在真核與原核有什麼差異？請寫出 2 點（3 分）",
+      "options": [],
+      "answer": "**時空關係**：原核可在細胞質邊轉錄邊轉譯。真核在細胞核轉錄，mRNA 加工、輸出後才在細胞質轉譯。\n**訊息結構**：原核多為多順反子，通常少加工。真核多為單順反子，通常經加帽、剪接與加 poly-A 尾。",
+      "key_trigger": "轉錄轉譯",
+      "explanation": "原核像開放式套房，抄寫和翻譯共用一張桌子。真核有獨立書房，稿子修好才交到客廳。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c02",
+      "linked_page_ref": "第 5-6 頁"
+    },
+    {
+      "id": "exam12_q02",
+      "number": 2,
+      "question": "什麼是密碼退化性、密碼搖擺性？（各 2 分）",
+      "options": [],
+      "answer": "**退化性（Degeneracy）**：標準遺傳密碼共 **64** 個密碼子，**61** 個指定 **20** 種胺基酸。多個密碼子可指定同一胺基酸，如 Leucine 有 6 個。\n**搖擺性（Wobble）**：前兩位配對較嚴格，第三位容許非典型配對，如 G–U 或反密碼子的 I 配 A、U、C。",
+      "key_trigger": "遺傳密碼、鹼基配對",
+      "explanation": "退化是同一個意思有多種拼法，搖擺是同一個 tRNA 能讀懂好幾種拼法。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c05",
+      "linked_page_ref": "第 12-13 頁"
+    },
+    {
+      "id": "exam12_q03",
+      "number": 3,
+      "question": "哪兩個 a.a.（amino acids）各只有一個 codon？（3 分）",
+      "options": [],
+      "answer": "**甲硫胺酸（Methionine, Met）** ➔ **AUG**\n**色胺酸（Tryptophan, Trp）** ➔ **UGG**",
+      "key_trigger": "遺傳密碼",
+      "explanation": "用三字母縮寫記這對例外，Met 和 Trp 各只有一張專屬號碼牌。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c03",
+      "linked_page_ref": "第 7-8 頁"
+    },
+    {
+      "id": "exam12_q04",
+      "number": 4,
+      "question": "AARS 的功能為何？（3 分）",
+      "options": [],
+      "answer": "**胺醯-tRNA 合成酶（Aminoacyl-tRNA synthetase）** 消耗 ATP，將特定胺基酸共價接到對應 tRNA 的 **3' 端 CCA**，產生 aminoacyl-tRNA。\n許多 AARS 具**校對（proofreading）**功能，能排除錯配。",
+      "key_trigger": "轉譯、tRNA",
+      "explanation": "tRNA 是送貨員，AARS 是裝貨員。裝貨時就要核對貨物和送貨員是否相符。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c04",
+      "linked_page_ref": "第 9-11 頁"
+    },
+    {
+      "id": "exam12_q05",
+      "number": 5,
+      "question": "寫出三個停止密碼子（3 分）及起始密碼子（1 分）。",
+      "options": [],
+      "answer": "**停止（Stop）** ➔ **UAA、UAG、UGA**\n**起始（Start）** ➔ **AUG**，編碼 Met。",
+      "key_trigger": "轉譯",
+      "explanation": "三個句點都以 U 開頭，後兩位只用 A 和 G。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "UGG 是 Trp，別把它算成第四個停止訊號。"
+        }
+      ],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c06",
+      "linked_page_ref": "第 14-17 頁"
+    },
+    {
+      "id": "exam12_q06",
+      "number": 6,
+      "question": "解釋 Nonsense mutation、Silent mutation、Missense mutation。（各 2 分）",
+      "options": [],
+      "answer": "**無義突變（Nonsense）** ➔ 變成停止密碼子，提早終止，蛋白質截短。\n**靜默突變（Silent）** ➔ 密碼子改變，胺基酸不變。\n**錯義突變（Missense）** ➔ 換成另一種胺基酸，可能影響功能，如鐮刀型貧血。",
+      "key_trigger": "點突變",
+      "explanation": "把密碼子當成字詞，依序記成「變句點、換同義字、換意思」。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c07",
+      "linked_page_ref": "第 18-20 頁"
+    },
+    {
+      "id": "exam12_q07",
+      "number": 7,
+      "question": "SRP 的功能是什麼？（2 分）",
+      "options": [],
+      "answer": "**訊號辨識顆粒（Signal Recognition Particle）** 辨識新生胜肽的訊號序列，暫停轉譯。\n核糖體對接內質網膜上的 **SRP 受體** ➔ 恢復轉譯，蛋白質進入內質網腔或嵌入膜。",
+      "key_trigger": "蛋白質定位",
+      "explanation": "像看到地址先暫停輸送帶，把貨物轉到正確出口再繼續。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c17",
+      "linked_page_ref": "第 40-41 頁"
+    },
+    {
+      "id": "exam12_q08",
+      "number": 8,
+      "question": "Proteasome 與 Lysosome 在結構、功能、降解機制上有何差異？（4 分）",
+      "options": [],
+      "answer": "|項目|蛋白酶體（Proteasome）|溶小體（Lysosome）|\n|---|---|---|\n|構造與位置|無膜桶狀 **26S** 複合物，胞質與細胞核|單層膜囊泡，位於胞質|\n|環境|中性|酸性 **pH 4.5–5.0**|\n|主要受質|短壽命、受損或錯誤摺疊蛋白|胞吞物、膜蛋白、長壽命蛋白與老化胞器|\n|機制|通常辨識泛素標籤，耗 ATP 解摺疊並切成短胜肽|胞吞或自噬囊泡融合，酸性水解酶分解為小分子|",
+      "key_trigger": "蛋白質降解",
+      "explanation": "一個像逐件驗標的碎紙機，一個像整批收件的回收站。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c21",
+      "linked_page_ref": "第 47-48 頁"
+    },
+    {
+      "id": "exam12_q09",
+      "number": 9,
+      "question": "CpG cluster 通常出現在哪個區域？（1 分）",
+      "options": [],
+      "answer": "常見於基因的**啟動子（Promoter）**附近，形成 **CpG islands**。",
+      "key_trigger": "基因調控",
+      "explanation": "把啟動子看成基因開關，附近的甲基化會影響開關狀態。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c09",
+      "linked_page_ref": "第 26-30 頁"
+    },
+    {
+      "id": "exam12_q10",
+      "number": 10,
+      "question": "DNA 受損時，G 變成什麼會與 A 錯配？變成什麼會與 T 錯配？（各 1 分）",
+      "options": [],
+      "answer": "氧化 ➔ **8-oxo-G（8-氧鳥嘌呤）** ➔ **A**\n甲基化 ➔ **O6-methylguanine（O⁶-甲基鳥嘌呤）** ➔ **T**",
+      "key_trigger": "DNA 損傷",
+      "explanation": "先辨認損傷種類，再把改變後的 G 和錯配對象連成一組。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "O6 的首字是英文 O，避免寫成數字 0。"
+        }
+      ],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam12_q11",
+      "number": 11,
+      "question": "DNA 修復系統中，哪一種屬於大面積修補？（2 分）",
+      "options": [],
+      "answer": "**核苷酸切除修復（NER, Nucleotide Excision Repair）** 處理扭曲雙螺旋的大型損傷，如紫外線造成的嘧啶二聚體。\n切除受損區段再補合，原核約 **12–13 nt**，真核約 **24–32 nt**。",
+      "key_trigger": "DNA 修復",
+      "explanation": "像修補破布，連破洞周圍一起剪掉，再整片補回。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam12_q13",
+      "number": 13,
+      "question": "什麼是 Central Dogma of Molecular Biology（分子生物學中心法則）？（原卷未標配分）",
+      "options": [],
+      "answer": "**DNA ➔ 轉錄（Transcription）➔ RNA ➔ 轉譯（Translation）➔ 蛋白質**。\nDNA 可自我複製。部分病毒另有反轉錄或 RNA 複製。",
+      "key_trigger": "遺傳資訊傳遞",
+      "explanation": "DNA 是原稿，RNA 是工作副本，蛋白質是照稿做出的成品。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c01",
+      "linked_page_ref": "第 1-4 頁"
+    },
+    {
+      "id": "exam12_q14",
+      "number": 14,
+      "question": "什麼是 open reading frame（ORF）？（2 分）",
+      "options": [],
+      "answer": "**開放閱讀框**通常自 **AUG** 起，每三個鹼基讀一組，直到第一個同框停止密碼子，中途沒有同框終止訊號。",
+      "key_trigger": "閱讀框",
+      "explanation": "像從指定起點每三格跨一步，只有踩中的句點才算數。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "有編碼潛力不代表確實會表現蛋白質。"
+        }
+      ],
+      "linked_chapter_id": "ch01",
+      "linked_concept_id": "ch01_c03",
+      "linked_page_ref": "第 7-9 頁"
+    },
+    {
+      "id": "exam12_q20",
+      "number": 20,
+      "question": "真核 mRNA 與原核 mRNA 有哪些差異？（4 分）",
+      "options": [],
+      "answer": "|項目|原核 mRNA|真核 mRNA|\n|---|---|---|\n|順反子|多順反子（Polycistronic）常見|通常單順反子（Monocistronic）|\n|加工|通常很少，可邊轉錄邊轉譯|通常加 5' 帽、3' poly-A 尾並剪接內含子|\n|起始定位|細菌常靠 Shine-Dalgarno 序列|由 5' 帽招募，掃描合適 Kozak 環境中的 AUG|\n|半衰期|常僅數分鐘|帽與尾有保護作用，常達數小時至數天|",
+      "key_trigger": "mRNA、轉譯起始",
+      "explanation": "依序問四件事，一張稿寫幾份指令、怎麼加工、從哪讀、能留多久。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch04",
+      "linked_concept_id": "ch04_c12",
+      "linked_page_ref": "第 29 頁"
+    },
+    {
+      "id": "exam12_q21",
+      "number": 21,
+      "question": "什麼是 replication fork（複製叉）？（2 分）",
+      "options": [],
+      "answer": "**解旋酶**打開 DNA 雙股形成 **Y 字形區域**。兩條單股各作模板，分別合成領先股與滯後股。",
+      "key_trigger": "DNA 複製",
+      "explanation": "想像拉鍊拉開時，已分開和還扣著的交界。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c05",
+      "linked_page_ref": "第 15-17 頁"
+    },
+    {
+      "id": "exam12_q22",
+      "number": 22,
+      "question": "Helicase、Topoisomerase、DNA primase、SSB 各有什麼功能？（各 2 分）",
+      "options": [],
+      "answer": "**Helicase（解旋酶）** ➔ 耗 ATP 拆開股間氫鍵。\n**Topoisomerase（拓撲異構酶）** ➔ 暫切再接合 DNA 骨架，釋放複製叉前方正超螺旋張力。\n**DNA primase（引子酶）** ➔ 合成 RNA 引子，提供游離 **3'-OH**。\n**SSB（單股 DNA 結合蛋白）** ➔ 保護單股，防止重新配對、形成髮夾或遭核酸酶分解。",
+      "key_trigger": "DNA 複製",
+      "explanation": "照題目順序記「拉開、鬆扭、起頭、護住」。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam12_q23",
+      "number": 23,
+      "question": "人類 Telomere（端粒）的重複序列是什麼？（1 分）",
+      "options": [],
+      "answer": "**5'-TTAGGG-3'**，在染色體末端重複數百至數千次。",
+      "key_trigger": "端粒",
+      "explanation": "每組六個字母，兩個 T、一個 A、三個 G。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam12_q24",
+      "number": 24,
+      "question": "哪三種人體細胞中的端粒酶（Telomerase）濃度很高？（各 1 分）",
+      "options": [],
+      "answer": "**生殖細胞（Germ cells）**、**幹細胞（Stem cells）**、**癌細胞（Cancer cells）**。",
+      "key_trigger": "端粒酶",
+      "explanation": "依序聯想傳給下一代、更新組織和持續增殖。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "",
+      "linked_concept_id": "",
+      "linked_page_ref": ""
+    },
+    {
+      "id": "exam12_q25",
+      "number": 25,
+      "question": "什麼是 Satellite DNA（衛星 DNA）？（2 分）",
+      "options": [],
+      "answer": "**高度串聯重複的非編碼 DNA**，常見於著絲粒及端粒附近的異染色質。\n鹼基組成與主體 DNA 不同，在 **CsCl 密度梯度離心**時可形成額外條帶。",
+      "key_trigger": "重複序列",
+      "explanation": "主帶旁多出一條小帶，像主星旁的衛星。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c04",
+      "linked_page_ref": "第 14-17 頁"
+    },
+    {
+      "id": "exam12_q26",
+      "number": 26,
+      "question": "Satellite DNA 又叫 ___ DNA or ___ DNA？（各 1 分）",
+      "options": [],
+      "answer": "講義依重複單元長度列出 **Minisatellite DNA（小衛星 DNA / VNTR）** 與 **Microsatellite DNA（微衛星 DNA / STR）**。",
+      "key_trigger": "重複序列",
+      "explanation": "mini 和 micro 都表示小，micro 的重複單元更短。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "兩者是分類。若問泛稱，講義另列 Simple sequence DNA 或 Tandem repeat DNA。"
+        }
+      ],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c05",
+      "linked_page_ref": "第 18-21 頁"
+    },
+    {
+      "id": "exam12_q27",
+      "number": 27,
+      "question": "PCR 三步驟及各步驟的溫度為何？（3 分）",
+      "options": [],
+      "answer": "**變性（Denaturation）94–95 °C** ➔ 雙股分開。\n**黏合（Annealing）50–65 °C** ➔ 引子互補配對。\n**延伸（Extension）72 °C** ➔ Taq DNA 聚合酶合成互補股。",
+      "key_trigger": "PCR",
+      "explanation": "記住溫度先高、再低、再回升，對應拆開、定位、延長。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c07",
+      "linked_page_ref": "第 26-28 頁"
+    },
+    {
+      "id": "exam12_q28",
+      "number": 28,
+      "question": "限制酶通常使用第幾型？（1 分）",
+      "options": [],
+      "answer": "**第 II 型（Type II）**，辨識特定序列並在固定位置切割，常用於基因選殖。",
+      "key_trigger": "限制酶",
+      "explanation": "像有定位刻度的剪刀，能預測剪完的片段大小。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c12",
+      "linked_page_ref": "第 40-44 頁"
+    },
+    {
+      "id": "exam12_q29",
+      "number": 29,
+      "question": "什麼是 Star activity（星號活性）？（2 分）",
+      "options": [],
+      "answer": "**限制酶辨識專一性下降**，切到相似但不完全相同的序列，產生額外片段。\n講義例子包括甘油過高、低鹽、高 pH、DMSO 或 Mn²⁺ 取代 Mg²⁺。",
+      "key_trigger": "限制酶",
+      "explanation": "像核對姓名時只看了幾個字，連名字相似的人也放行。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c13",
+      "linked_page_ref": "第 45-47 頁"
+    },
+    {
+      "id": "exam12_q30",
+      "number": 30,
+      "question": "線性 DNA 全長 42 kb。EcoRI 切點為 10、28 kb，XbaI 切點為 6、18、38 kb。請分別填出兩種單切與雙切的電泳片段大小。（3 分）",
+      "options": [],
+      "answer": "**1. 切點排序** ➔ 加入兩端，雙切座標為 0、6、10、18、28、38、42 kb。\n**2. 相鄰相減** ➔ EcoRI 得 10、18、14，XbaI 得 6、12、20、4，雙切得 6、4、8、10、10、4（單位均為 kb）。\n**3. 大慢小快** ➔ 膠片由上而下，EcoRI 為 18、14、10，XbaI 為 20、12、6、4，雙切為 **10 kb ×2、8 kb、6 kb、4 kb ×2**。",
+      "key_trigger": "限制酶與電泳",
+      "explanation": "把切點當里程碑，兩座里程碑之間才是一段路。各泳道片段長度加總都應為 42 kb。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "雙切有六個片段，但等長片段重疊，只看見四條帶。"
+        }
+      ],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c17",
+      "linked_page_ref": "第 58-61 頁",
+      "images": [
+        {
+          "src": "assets/images/生化/exam12_q30.webp",
+          "page": 5,
+          "caption": "圖 1　42 kb 限制酶切割圖譜與洋菜膠電泳解答"
+        }
+      ]
+    },
+    {
+      "id": "exam12_q31",
+      "number": 31,
+      "question": "什麼是 FISH、SNP？（各 2 分）",
+      "options": [],
+      "answer": "**FISH（Fluorescence In Situ Hybridization，螢光原位雜交）**：螢光核酸探針與染色體目標序列互補結合，可定位基因、辨認缺失或轉位。\n**SNP（Single Nucleotide Polymorphism，單核苷酸多態性）**：族群個體在同一鹼基位置有不同變異，可用於疾病風險評估及個人化醫療。",
+      "key_trigger": "基因定位、遺傳變異",
+      "explanation": "FISH 問「亮點在哪裡」，SNP 問「這一格是哪個字母」。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch03",
+      "linked_concept_id": "ch03_c18",
+      "linked_page_ref": "第 62-65 頁"
+    },
+    {
+      "id": "exam12_q32",
+      "number": 32,
+      "question": "畫出 C、U、A 的鹼基構造。（各 3 分）",
+      "options": [],
+      "answer": "**Cytosine（胞嘧啶）**：單六元環，2 號碳接酮基，4 號碳接胺基（–NH₂）。\n**Uracil（尿嘧啶）**：單六元環，2 號與 **4 號碳接酮基 (=O)**。\n**Adenine（腺嘌呤）**：六元環接五元環，6 號碳接胺基，不含氧。",
+      "key_trigger": "核酸構造",
+      "explanation": "C、U 單環看四號，C 胺 U 氧。A 雙環六號胺，全分子無氧。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c01",
+      "linked_page_ref": "第 1-4 頁",
+      "images": [
+        {
+          "src": "assets/images/生化/exam12_q32.webp",
+          "page": 6,
+          "caption": "圖 2　Cytosine、Uracil、Adenine 的結構與環編號"
+        }
+      ]
+    },
+    {
+      "id": "exam12_q33",
+      "number": 33,
+      "question": "寫出 DNA 與 RNA 的三點差別。（3 分）",
+      "options": [],
+      "answer": "**五碳糖**：DNA 的去氧核糖為 2'-H，RNA 的核糖為 2'-OH。\n**鹼基**：兩者共有 A、C、G，DNA 通常用 T，RNA 用 U。\n**構造與穩定性**：DNA 多為穩定雙股，適合長期儲存。RNA 多為單股，較易水解，參與資訊傳遞與表現。",
+      "key_trigger": "核酸構造",
+      "explanation": "按「糖、字母、整條鏈」由小到大檢查。",
+      "distractor_analysis": [],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c01",
+      "linked_page_ref": "第 1-4 頁"
+    },
+    {
+      "id": "exam12_q34",
+      "number": 34,
+      "question": "什麼是 Supercoil？DNA 轉 1 turn 有幾 bp？（各 1 分）",
+      "options": [],
+      "answer": "**超螺旋（Supercoil）**是 DNA 雙螺旋軸進一步扭繞，分正、負兩型，影響壓縮、複製與轉錄。\n標準 **B-DNA** 每圈約 **10.5 bp**。",
+      "key_trigger": "核酸構造、超螺旋",
+      "explanation": "電話捲線本身已有螺旋，整條線再扭成圈就是超螺旋。",
+      "distractor_analysis": [
+        {
+          "option": "易錯防雷",
+          "reason": "每圈鹼基對數指雙螺旋本身，別拿外層纏繞圈數來算。"
+        }
+      ],
+      "linked_chapter_id": "ch02",
+      "linked_concept_id": "ch02_c06",
+      "linked_page_ref": "第 18-20 頁"
+    }
+  ]
+}

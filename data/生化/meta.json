@@ -1,6 +1,6 @@
 {
   "subject": "生化",
-  "updated_at": "2026-12-19T15:37:33",
+  "updated_at": "2026-12-21T22:38:16",
   "review": [
     {
       "id": "review_01",
@@ -158,6 +158,13 @@
       "source_file": "Biochemistry final exam english version.docx",
       "file": "exam11.json",
       "question_count": 21
+    },
+    {
+      "id": "exam12",
+      "title": "114-1 生物化學期末考（陳曄老師｜100 分）",
+      "source_file": "114-1 生物化學期末考詳解與觀念講義.pdf",
+      "file": "exam12.json",
+      "question_count": 28
     }
   ],
   "graph": {
