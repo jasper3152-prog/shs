@@ -31,7 +31,7 @@
         "MDH（malate dehydrogenase）",
         "NCBI（National Center for Biotechnology Information）"
       ],
-      "exam_trap": "考點／防雷：*M. javanica* 帶距大，可作 Isozyme profile 的跑膠尺，不能把它當成 DNA 片段長度標準。",
+      "exam_trap": "考點／防雷：*M. javanica* 帶距大，可作 Isozyme profile 的跑膠標尺，不能把它當成 DNA 片段長度標準。",
       "comparison_table": {
         "headers": [
           "觀念或技術",
@@ -42,12 +42,12 @@
           [
             "Typological species concept",
             "形態特徵與模式",
-            "近似種可能難分"
+            "近緣種可能難分"
           ],
           [
             "Biological species concept",
-            "交配與生殖隔離",
-            "無性生殖材料難套用"
+            "交配與生殖隔離*",
+            "無性生殖*材料難套用"
           ],
           [
             "Phylogenetic species concept",
@@ -61,17 +61,17 @@
           ],
           [
             "Cladistics",
-            "共有衍徵",
+            "共有衍徵*",
             "檢驗單系群"
           ],
           [
             "Isozyme profile",
             "Native PAGE 的酵素帶型",
-            "根瘤線蟲：EST / MDH，*M. javanica* 作跑膠參照尺。另可依酵素帶型區分 *G. rostochiensis* 與 *G. pallida*。"
+            "根瘤線蟲：EST / MDH，*M. javanica* 作跑膠標尺。另可依酵素帶型區分 *G. rostochiensis* 與 *G. pallida*。"
           ],
           [
             "2D-PAGE",
-            "等電點、分子量",
+            "等電點*、分子量",
             "蛋白質極性與大小"
           ]
         ]
@@ -88,7 +88,7 @@
         "**【114 年第 8 題】**：ITS 與 28S rDNA 的 D2/D3 區間是常見鑑定標記。",
         "**【保守區】**：18S rDNA 通常較保守，適合先比對較遠的親緣關係。",
         "**【變異】**：28S 的 D3 較 ITS 保守，可用於種間比較。",
-        "**【間隔區】**：ITS1、ITS2 變異較高，*Xiphinema* 案例選 ITS1。",
+        "**【ITS 區段】**：ITS1、ITS2 變異較高，*Xiphinema* 案例選 ITS1。",
         "**【不同來源】**：約 600 nt 的條碼首選粒線體 CO1，次選 18S。",
         "**【種例】**：*Pratylenchus* 約 89 種，形態差異細微，D3 資料庫較完整。",
         "**【擴增判讀】**：ITS 可用 PCR-RFLP 比較，另看 18S 確認擴增是否成功。",
@@ -116,7 +116,7 @@
           [
             "PCR-RFLP",
             "擴增片段的酶切帶型",
-            "限制位點差異"
+            "限制酶切位差異"
           ],
           [
             "Multiplex PCR",
@@ -126,7 +126,7 @@
           [
             "RAPD",
             "隨機片段帶型",
-            "約 10 bp 引子，再現性差，可找差異片段"
+            "約 10 bp 引子，再現性不佳，可找差異片段"
           ],
           [
             "AFLP",
@@ -159,7 +159,7 @@
         "**【發育停頓】**：Diapause 涉及生理調控，外界條件改善後也未必立即恢復發育。",
         "**【代謝抑制】**：Cryptobiosis 期間代謝極低，失水型稱 Anhydrobiosis。",
         "**【水分保護】**：trehalose 有助失水時維持膜與蛋白質的穩定，並非持續吸收外界水分。",
-        "**【線蟲球】**：L = J。*A. tritici* 為 J2，*D. dipsaci* 為 J4。"
+        "**【群聚】**：L = J。線蟲球*：*A. tritici* J2、*D. dipsaci* J4。"
       ],
       "images": [],
       "key_terms": [
@@ -194,7 +194,7 @@
           [
             "*D. dipsaci*",
             "J4 larva、Anhydrobiosis",
-            "線蟲球 mass／ball shape",
+            "線蟲球* mass／ball shape",
             "缺水、nematode wool"
           ],
           [
