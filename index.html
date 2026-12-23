@@ -254,6 +254,7 @@
     // -------------------------------------------------------------------------
     // High-Yield Markdown（**粗體**、`行內碼`、表格）、圖表畫廊與燈箱元件
     // -------------------------------------------------------------------------
+    const NematodeNotes = React.createContext(false);
     const BacteriaReview = React.createContext(false);
     const BacteriaLecture = React.createContext(false);
     function renderInlineCodeSegments(text, keyPrefix, scientific) {
@@ -279,7 +280,8 @@
     function InlineMarkdown({ text }) {
       const review = React.useContext(BacteriaReview);
       const lecture = React.useContext(BacteriaLecture);
-      const scientific = review || lecture;
+      const nematode = React.useContext(NematodeNotes);
+      const scientific = review || lecture || nematode;
       if (text == null || text === "") return null;
       const parts = String(text).split(/(\*\*[^*\n]+?\*\*)/g);
       return (
@@ -1592,7 +1594,7 @@
                 正在載入科目資料...
               </div>
             ) : (
-              <>
+              <NematodeNotes.Provider value={currentSubjectId === "線蟲"}>
                 {activeTab === "lecture" && (
                   <BacteriaLecture.Provider value={currentSubjectId === "細菌"}>
                   <LectureTab
@@ -1655,7 +1657,7 @@
                   />
                   </BacteriaReview.Provider>
                 )}
-              </>
+              </NematodeNotes.Provider>
             )}
           </main>
         </div>
@@ -1675,6 +1677,7 @@
     }) {
       const chapters = meta.chapters || [];
       const bacteria = React.useContext(BacteriaLecture);
+      const nematode = React.useContext(NematodeNotes);
       if (chapters.length === 0) {
         return <EmptyState icon="FileX" message="此科目尚未建立任何講義資料。" />;
       }
@@ -1917,7 +1920,7 @@
                               key={kIdx}
                               className="text-[11px] px-2 py-0.5 rounded bg-stone-100 dark:bg-zinc-800 text-stone-600 dark:text-zinc-400"
                             >
-                              {bacteria ? <InlineMarkdown text={kw}/> : kw}
+                              {bacteria || nematode ? <InlineMarkdown text={kw}/> : kw}
                             </span>
                           ))}
                         </div>
@@ -3361,6 +3364,8 @@
       const [view, setView] = useState(0);
       const [onlyFinal, setOnlyFinal] = useState(false);
       const table = item.tables[view];
+      // 考題、排名與期中名單沿用未加 Markdown 的名稱。
+      const nameKey = label => label.replace(/\*/g, "");
       let offset = 0;
       const groups = item.groups.map(({title, count}, i) => {
         const rows = table.rows.slice(offset, offset + count);
@@ -3385,20 +3390,21 @@
           <table aria-label={table.title}>
             <thead><tr>{table.headers.map(h=><th key={h} scope="col">{h}</th>)}</tr></thead>
             {groups.map(group=>{
-              const rows = group.rows.filter(([name])=>!onlyFinal || item.exam_refs[name]);
+              const rows = group.rows.filter(([name])=>!onlyFinal || item.exam_refs[nameKey(name)]);
               return rows.length ? <tbody key={group.title}>
                 <tr><th className="nem-group" scope="rowgroup" colSpan={5}>{group.title}</th></tr>
-                {rows.map(([name,...cells])=>{
+                {rows.map(([label,...cells])=>{
+                  const name = nameKey(label);
                   const refs = item.exam_refs[name];
                   return <tr key={name}>
-                    <th scope="row">{name}{item.midterm.includes(name) && <sup>*</sup>}
+                    <th scope="row"><InlineMarkdown text={label}/>{item.midterm.includes(name) && <sup>*</sup>}
                       {refs && <small><b>〔期末〕</b></small>}
                       <small>{item.ranks[name]}</small>
                       {item.taiwan?.includes(name) && <small className="block">臺灣五大重要線蟲</small>}
                       {refs && Object.entries(refs).map(([kind,ids])=>
                         <small className="block" key={kind}>{kind} {ids.map(id=>id.replace("-", " 年 Q")).join("、")}</small>)}
                     </th>
-                    {cells.map((value,i)=><td key={table.headers[i+1]}>{value}</td>)}
+                    {cells.map((value,i)=><td key={table.headers[i+1]}><InlineMarkdown text={value}/></td>)}
                   </tr>;
                 })}
               </tbody> : null;
@@ -3407,7 +3413,7 @@
         </TableFrame>
         <details className="text-sm leading-relaxed">
           <summary className="cursor-pointer">題號附註</summary>
-          <ul className="list-disc pl-5">{item.exam_notes.map(note=><li key={note}>{note}</li>)}</ul>
+          <ul className="list-disc pl-5">{item.exam_notes.map(note=><li key={note}><InlineMarkdown text={note}/></li>)}</ul>
         </details>
       </>;
     }
@@ -3612,7 +3618,7 @@
                         <div className="text-sm leading-relaxed space-y-1">
                           <h3 className="font-semibold">{item.groups ? "辨別口訣" : "同屬秒分口訣"}</h3>
                           <ul className="list-disc pl-5 space-y-1">
-                            {item.mnemonics.map((tip) => <li key={tip}>{tip}</li>)}
+                            {item.mnemonics.map((tip) => <li key={tip}>{item.groups || grouped ? <InlineMarkdown text={tip}/> : tip}</li>)}
                           </ul>
                         </div>
                       )}
