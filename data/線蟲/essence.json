@@ -156,126 +156,126 @@
           ],
           "rows": [
             [
-              "Meloidogyne spp.（根瘤線蟲）",
+              "*Meloidogyne* spp.（根瘤線蟲）",
               "Stomatostylet",
-              "M. incognita、M. javanica、M. arenaria、M. hapla、M. enterolobii",
-              "Isozyme profile：M. javanica 條帶間距大，作跑膠標尺",
+              "*M. incognita*、*M. javanica*、*M. arenaria*、*M. hapla*、*M. enterolobii*",
+              "Isozyme profile（EST / MDH）：*M. javanica* 條帶間距大，作跑膠標尺",
               "卵內首蛻、J2 孵出；Amphimixis 雙性、Automixis 減數孤雌、Apomixis 有絲孤雌"
             ],
             [
-              "Heterodera spp.（胞囊線蟲）",
+              "*Heterodera* spp.（胞囊線蟲）",
               "Stomatostylet，膨大後突破根皮",
-              "H. schachtii",
+              "*H. schachtii*",
               "—",
               "Amphimixis"
             ],
             [
-              "Globodera spp.（馬鈴薯胞囊線蟲）",
+              "*Globodera* spp.（馬鈴薯胞囊線蟲）",
               "Stomatostylet，膨大後突破根皮",
-              "G. rostochiensis、G. pallida",
+              "*G. rostochiensis*、*G. pallida*",
               "Isozyme profile 區分兩種",
               "Amphimixis"
             ],
             [
-              "Nacobbus aberrans（假根瘤線蟲）",
+              "*Nacobbus aberrans*（假根瘤線蟲）",
               "鈍尾，雌蟲似牛角麵包或檸檬",
               "—",
               "—",
               "—"
             ],
             [
-              "Rotylenchulus spp.（腎形線蟲）",
-              "陰門相較柑橘線蟲較靠前（仍在體後段、雙卵巢）；mature female 呈腎形",
-              "R. reniformis、R. parvus",
+              "*Rotylenchulus* spp.（腎形線蟲）",
+              "陰門相較柑橘線蟲較靠前（仍在體後段、雙卵巢）；mature female 呈腎形；具中食道球（metacorpus）",
+              "*R. reniformis*、*R. parvus*",
               "—",
               "7–9 日產 40–100 卵，部分族群無雄蟲"
             ],
             [
-              "Tylenchulus semipenetrans（柑橘線蟲）",
+              "*Tylenchulus semipenetrans*（柑橘線蟲）",
               "陰門偏後",
               "—",
               "—",
               "—"
             ],
             [
-              "Pratylenchus spp.（根腐線蟲）",
+              "*Pratylenchus* spp.（根腐線蟲）",
               "lip annules、tail terminus、後部子宮、側線",
-              "約 89 種，P. brachyurus、P. vulnus、P. coffeae",
-              "ITS PCR-RFLP、28S D2–D3（D3 資料庫最多）、18S 擴增確認對照",
+              "約 89 種，*P. brachyurus*、*P. vulnus*、*P. coffeae*",
+              "ITS PCR-RFLP、28S rDNA 的 D2/D3 區間（D3 資料庫最多）、18S 擴增確認對照",
               "—"
             ],
             [
-              "Radopholus similis（穿孔線蟲）",
-              "雌雄異型，雌蟲雙卵巢",
+              "*Radopholus similis*（穿孔線蟲）",
+              "雌雄異型，雌蟲雙卵巢；雌蟲具中食道球（metacorpus）",
               "—",
               "—",
               "雙性生殖；雌蟲蛻為成蟲後 50 日未交配可轉雌雄同體"
             ],
             [
-              "Ditylenchus spp.（莖線蟲）",
-              "D. dipsaci 單卵巢、四側線、短口針、細尾",
-              "D. dipsaci、D. angustus（稻莖）、D. destructor（馬鈴薯莖腐敗）",
+              "*Ditylenchus* spp.（莖線蟲）",
+              "*D. dipsaci* 單卵巢、四側線、短口針、細尾",
+              "*D. dipsaci*、*D. angustus*（稻莖）、*D. destructor*（馬鈴薯莖腐敗）",
               "—",
               "雙性生殖，約 250 卵，雌蟲可活 10 週"
             ],
             [
-              "Aphelenchoides spp.（葉芽線蟲）",
-              "—",
-              "A. besseyi、A. oryzae、A. pseudobesseyi、A. ritzemabosi",
-              "—",
-              "—"
-            ],
-            [
-              "Anguina spp.（腫癭線蟲）",
-              "—",
-              "A. tritici、A. agrostis",
+              "*Aphelenchoides* spp.（葉芽線蟲）",
+              "具中食道球（metacorpus）、部分種尾端具尾突（tail has mucros）",
+              "*A. besseyi*、*A. oryzae*、*A. pseudobesseyi*、*A. ritzemabosi*",
               "—",
               "—"
             ],
             [
-              "Bursaphelenchus xylophilus（松材線蟲）",
+              "*Anguina* spp.（腫癭線蟲）",
+              "—",
+              "*A. tritici*、*A. agrostis*",
+              "—",
+              "—"
+            ],
+            [
+              "*Bursaphelenchus xylophilus*（松材線蟲）",
               "細口針、大中部食道球、陰門蓋、J 型交接刺、小尾翼",
               "—",
               "基因定序追溯北美來源",
               "—"
             ],
             [
-              "Rhadinaphelenchus sp.（椰子紅輪線蟲）",
+              "*Rhadinaphelenchus* sp.（椰子紅輪線蟲）",
               "—",
               "—",
               "—",
               "—"
             ],
             [
-              "Xiphinema spp.（劍線蟲）",
-              "X. index 約 3 mm、長齒針、短尾有尾突",
-              "X. index、X. americanum",
+              "*Xiphinema* spp.（劍線蟲）",
+              "*X. index* 約 3 mm、長齒針、短尾有尾突",
+              "*X. index*、*X. americanum*",
               "ITS1 變異大，可分辨近緣種；D3 變異較小；正負對照",
-              "X. americanum：共生菌影響卵巢，兩性轉孤雌生殖"
+              "*X. americanum*：共生菌影響卵巢，兩性轉孤雌生殖"
             ],
             [
-              "Longidorus spp.（針線蟲）",
-              "長齒針",
+              "*Longidorus* spp.（針線蟲）",
+              "長齒針（odontostylet，考卷亦拼作 odontal stylet）",
               "—",
               "—",
               "—"
             ],
             [
-              "Trichodorus / Paratrichodorus spp.（殘根線蟲）",
-              "Onchiostyle，Trichodorus 乳突成對",
+              "*Trichodorus* / *Paratrichodorus* spp.（殘根線蟲）",
+              "Onchiostyle，*Trichodorus* 乳突成對",
               "—",
               "—",
               "—"
             ],
             [
-              "Helicotylenchus spp.（螺旋線蟲）",
+              "*Helicotylenchus* spp.（螺旋線蟲）",
               "—",
               "—",
               "—",
               "—"
             ],
             [
-              "Criconemella xenoplax（環紋線蟲）",
+              "*Criconemella xenoplax*（環紋線蟲）",
               "體環數目供鑑定",
               "—",
               "—",
@@ -284,35 +284,35 @@
           ],
           "appendix": [
             [
-              "C. elegans",
+              "*C. elegans*",
               "透明",
               "—",
               "—",
               "雌雄同體、自體受精、世代短"
             ],
             [
-              "Ascaris spp.",
+              "*Ascaris* spp.",
               "—",
-              "A. lumbricoides",
+              "*A. lumbricoides*",
               "—",
               "高產卵率"
             ],
             [
-              "Heterakis gallinarum",
+              "*Heterakis gallinarum*",
               "—",
               "—",
               "—",
               "—"
             ],
             [
-              "Fergusobia sp.",
+              "*Fergusobia* sp.",
               "—",
               "—",
               "—",
               "—"
             ],
             [
-              "Steinernema sp.",
+              "*Steinernema* sp.",
               "—",
               "—",
               "—",
@@ -338,167 +338,167 @@
           ],
           "rows": [
             [
-              "Meloidogyne spp.（根瘤線蟲）",
+              "*Meloidogyne* spp.（根瘤線蟲）",
               "地下固著內寄生，J2 自延長部沿皮層侵入",
               "每雌 5–12 個 Giant cells，細胞增生與肥大；洋桔梗矮化、小花",
-              "無寄主靠卵塊存活；J2 幼蟲耐饑約 30 天；M. incognita 活動門檻 18°C",
-              "Mi-1.2 抗病、Mi-1.1 無功能；Mi 不抗 M. hapla、M. enterolobii；兼抗 Macrosiphum euphorbiae；高溫可失效（Heat stability）；複合病害：Ralstonia solanacearum；Cotton：Fusarium、Verticillium"
+              "無寄主靠卵塊存活；J2 幼蟲耐饑約 30 天；*M. incognita* 活動門檻 18°C",
+              "Mi-1.2 抗病、Mi-1.1 無功能；Mi 不抗 *M. hapla*、*M. enterolobii*；兼抗 *Macrosiphum euphorbiae*；高溫可失效（Heat stability）；複合病害：*Ralstonia solanacearum*；Cotton：*Fusarium*、*Verticillium*"
             ],
             [
-              "Heterodera spp.（胞囊線蟲）",
+              "*Heterodera* spp.（胞囊線蟲）",
               "地下固著內寄生，延長部",
               "Syncytium，皮層連至維管束",
-              "H. schachtii 幼蟲耐饑 2 年",
+              "*H. schachtii* 幼蟲耐饑 2 年",
               "gene-for-gene"
             ],
             [
-              "Globodera spp.（馬鈴薯胞囊線蟲）",
+              "*Globodera* spp.（馬鈴薯胞囊線蟲）",
               "地下固著內寄生，延長部",
               "Syncytium，馬鈴薯",
-              "G. rostochiensis 卵／胞囊 Diapause，host factors 促孵化",
-              "gene-for-gene；Gro1 抗 G. rostochiensis；H1 對 G. pallida 有失效風險"
+              "*G. rostochiensis* 卵／胞囊 Diapause，host factors 促孵化",
+              "gene-for-gene；Gro1 抗 *G. rostochiensis*；H1 對 *G. pallida* 有失效風險"
             ],
             [
-              "Nacobbus aberrans（假根瘤線蟲）",
+              "*Nacobbus aberrans*（假根瘤線蟲）",
               "地下內寄生，幼期遷移、長大固著",
               "幼期病斑，成蟲 Syncytia、圓瘤；potato、bean、sugar beet",
               "耐寒，土中 J3、J4，種薯傳播",
               "—"
             ],
             [
-              "Rotylenchulus spp.（腎形線蟲）",
+              "*Rotylenchulus* spp.（腎形線蟲）",
               "地下固著半內寄生，年輕雌蟲侵入",
               "土中 J2、侵入前幼雌不取食；幼雌定著後形成 nurse cell／syncytium",
               "gelatinous matrix 保護卵",
               "—"
             ],
             [
-              "Tylenchulus semipenetrans（柑橘線蟲）",
+              "*Tylenchulus semipenetrans*（柑橘線蟲）",
               "地下固著半內寄生",
               "nurse cell／syncytium，Citrus",
               "—",
-              "Phytophthora citrophthora，Citrus root rot"
+              "*Phytophthora citrophthora*，Citrus root rot"
             ],
             [
-              "Pratylenchus spp.（根腐線蟲）",
+              "*Pratylenchus* spp.（根腐線蟲）",
               "多地下遷移內寄生，延長部",
               "破壞細胞、根黑腐，部分寄主無典型病斑",
               "—",
-              "花生對 P. brachyurus 具抗病品種；易繼發感染"
+              "花生對 *P. brachyurus* 具抗病品種；易繼發感染"
             ],
             [
-              "Radopholus similis（穿孔線蟲）",
+              "*Radopholus similis*（穿孔線蟲）",
               "地下遷移內寄生，延長部進入根皮層",
               "根部病斑，citrus、turmeric、banana",
               "溫帶設施內存活",
-              "Fusarium，Banana wilt"
+              "*Fusarium*，Banana wilt；高檢疫風險（high quarantine risk）"
             ],
             [
-              "Ditylenchus spp.（莖線蟲）",
+              "*Ditylenchus* spp.（莖線蟲）",
               "地上遷移內寄生，分生組織",
-              "莖膨大扭曲，potato、豆科、洋蔥；D. angustus 稻莖彎曲，D. destructor 食真菌",
-              "D. dipsaci L4，Anhydrobiosis、trehalose、線蟲球越冬",
-              "D. angustus 臺灣未見（10/22 講義），土壤檢疫"
+              "莖膨大扭曲，potato、豆科、洋蔥；*D. angustus* 稻莖彎曲，*D. destructor* 食真菌",
+              "*D. dipsaci* J4，Anhydrobiosis、trehalose、線蟲球越冬",
+              "*D. angustus* 臺灣未見（10/22 講義），土壤檢疫；高檢疫風險（high quarantine risk）"
             ],
             [
-              "Aphelenchoides spp.（葉芽線蟲）",
+              "*Aphelenchoides* spp.（葉芽線蟲）",
               "地上遷移內寄生，氣孔侵入",
               "蕨類葉片變色扭曲、水稻白尖病與葉片縮短、山蘇油斑病",
               "葉鞘藏身，幼蟲入種子、隔季傳播",
-              "A. ritzemabosi ＋ Rhodococcus fascians，草莓葉似花椰菜"
+              "*A. ritzemabosi* ＋ *Rhodococcus fascians*，草莓葉似花椰菜（strawberry cabbage disease）"
             ],
             [
-              "Anguina spp.（腫癭線蟲）",
+              "*Anguina* spp.（腫癭線蟲）",
               "—",
-              "A. tritici 小麥；A. agrostis 與 rye grass",
-              "A. tritici 二齡幼蟲聚成線蟲球",
-              "A. agrostis ＋ Clavibacter（手寫）／Corynebacterium（講義），sheep staggers"
+              "*A. tritici* 小麥；*A. agrostis* 與 rye grass",
+              "*A. tritici* J2 幼蟲聚成線蟲球",
+              "*A. agrostis* ＋ *Clavibacter*（手寫）／*Corynebacterium*（講義），sheep staggers"
             ],
             [
-              "Bursaphelenchus xylophilus（松材線蟲）",
+              "*Bursaphelenchus xylophilus*（松材線蟲）",
               "地上遷移內寄生，經啃咬傷口入松脂管",
               "松樹快速死亡，後食真菌",
               "臺灣由松斑天牛傳播",
               "—"
             ],
             [
-              "Rhadinaphelenchus sp.（椰子紅輪線蟲）",
+              "*Rhadinaphelenchus* sp.（椰子紅輪線蟲）",
               "—",
               "棕櫚科、紅磚色輪紋",
               "象鼻蟲傳播",
               "—"
             ],
             [
-              "Xiphinema spp.（劍線蟲）",
+              "*Xiphinema* spp.（劍線蟲）",
               "地下遷移外寄生，分生組織或成熟部",
-              "根尖膨大，X. index 危害葡萄",
+              "根尖膨大，*X. index* 危害葡萄",
               "GFLV 可保留 4 年，不垂直傳播",
-              "Nepovirus，X. index 帶 GFLV，odontophore 與 pharynx"
+              "*Nepovirus*，*X. index* 帶 GFLV，odontophore 與 pharynx"
             ],
             [
-              "Longidorus spp.（針線蟲）",
+              "*Longidorus* spp.（針線蟲）",
               "地下遷移外寄生，可久留同處",
               "根尖膨大、蘿蔔分叉",
               "—",
-              "Nepovirus，前端保留"
+              "*Nepovirus*，前端保留"
             ],
             [
-              "Trichodorus / Paratrichodorus spp.（殘根線蟲）",
-              "Trichodorus 地下遷移外寄生，分生組織",
-              "Trichodorus 根尖取食，Feeding tube 留在植物，stubby root",
+              "*Trichodorus* / *Paratrichodorus* spp.（殘根線蟲）",
+              "*Trichodorus* 地下遷移外寄生，分生組織",
+              "*Trichodorus* 根尖取食，Feeding tube 留在植物，stubby root",
               "—",
-              "兩屬均傳 Tobravirus，PEBV、TRV"
+              "兩屬均傳 *Tobravirus*，PEBV、TRV"
             ],
             [
-              "Helicotylenchus spp.（螺旋線蟲）",
-              "—",
+              "*Helicotylenchus* spp.（螺旋線蟲）",
+              "地下遷移外寄生（105-1 附答）",
               "—",
               "—",
               "—"
             ],
             [
-              "Criconemella xenoplax（環紋線蟲）",
+              "*Criconemella xenoplax*（環紋線蟲）",
               "—",
-              "Prunus spp.",
+              "*Prunus* spp.",
               "—",
-              "Pseudomonas syringae，peach canker"
+              "*Pseudomonas syringae*，peach canker"
             ]
           ],
           "appendix": [
             [
-              "C. elegans",
+              "*C. elegans*",
               "—",
               "—",
               "Dauer larva 不取食、食道萎縮",
               "—"
             ],
             [
-              "Ascaris spp.",
+              "*Ascaris* spp.",
               "—",
               "—",
-              "A. lumbricoides 卵期 Diapause",
+              "*A. lumbricoides* 卵期 Diapause",
               "—"
             ],
             [
-              "Heterakis gallinarum",
+              "*Heterakis gallinarum*",
               "—",
               "雞、家禽黑頭病",
               "—",
-              "Histomonas meleagridis"
+              "*Histomonas meleagridis*"
             ],
             [
-              "Fergusobia sp.",
+              "*Fergusobia* sp.",
               "fly 體內",
               "真菌",
               "—",
-              "Fergusonina（造癭蠅）互利，Intraorganismal"
+              "*Fergusonina*（造癭蠅）互利，Intraorganismal"
             ],
             [
-              "Steinernema sp.",
+              "*Steinernema* sp.",
               "—",
               "昆蟲",
               "—",
-              "Xenorhabdus，Synergistic"
+              "*Xenorhabdus*，Synergistic"
             ],
             [
               "Mermithidae sp.",
@@ -513,16 +513,16 @@
       "mnemonics": [
         "巨細胞看根瘤，合胞體看胞囊。",
         "假根瘤先遷移再固著，別只看成蟲。",
-        "線蟲球看蟲齡：D. dipsaci（L4）與 A. tritici（J2）。"
+        "線蟲球看蟲齡（L = J）：*D. dipsaci* 為 J4，*A. tritici* 為 J2。"
       ],
       "exam_notes": [
-        "期中依四份原卷推定，109 年 B4 家禽黑頭病對應 Heterakis gallinarum。",
+        "期中依四份原卷推定，109 年 B4 家禽黑頭病對應 *Heterakis gallinarum*。",
         "期末含原題、原卷附答，Q 為網站題號，另撰參考解答不計。",
-        "88 年 Q2「南方根腐」與附答 P. coffeae 對應根腐列。90 年 Q1 掃描附答另舉柑桔線蟲。",
+        "88 年 Q2「南方根腐」與附答 *P. coffeae* 對應根腐列。90 年 Q1 掃描附答另舉柑桔線蟲。",
         "110 年 Q4 指稻莖線蟲。筆記未提供 deep water rice 與 upland rice 的定義。",
-        "114-Q3：筆記未列酶類，M. javanica 是跑膠標尺。學界常用參考為 EST、MDH。",
+        "114-Q3：筆記未列酶類，*M. javanica* 是跑膠標尺。學界常用參考為 EST、MDH。",
         "114 年 Q5 只問 root-lesion。根腐與穿孔兩屬見手寫第 8 頁和參考解答，不計原題具名。",
-        "114 年 Q6 的 sheep stagger 是選項。手寫第 11 頁對應 A. agrostis，不列為題幹具名。"
+        "114 年 Q6 的 sheep stagger 是選項。手寫第 11 頁對應 *A. agrostis*，不列為題幹具名。"
       ],
       "groups": [
         {
@@ -605,50 +605,50 @@
           "rows": [
             [
               "細菌",
-              "Meloidogyne",
-              "Ralstonia solanacearum",
+              "*Meloidogyne*",
+              "*Ralstonia solanacearum*",
               "病程加快"
             ],
             [
               "細菌",
-              "Aphelenchoides ritzemabosi",
-              "Rhodococcus fascians",
+              "*Aphelenchoides ritzemabosi*",
+              "*Rhodococcus fascians*",
               "草莓花椰菜狀畸形"
             ],
             [
               "細菌",
-              "Anguina agrostis",
-              "Clavibacter／講義另記 Corynebacterium",
+              "*Anguina agrostis*",
+              "*Clavibacter*／講義另記 *Corynebacterium*",
               "rye grass、sheep staggers"
             ],
             [
               "細菌",
-              "Criconemella xenoplax",
-              "Pseudomonas syringae",
+              "*Criconemella xenoplax*",
+              "*Pseudomonas syringae*",
               "peach canker、流膠"
             ],
             [
               "原蟲",
-              "Heterakis gallinarum",
-              "Histomonas meleagridis",
+              "*Heterakis gallinarum*",
+              "*Histomonas meleagridis*",
               "家禽黑頭病"
             ],
             [
               "真菌",
-              "Meloidogyne",
-              "Fusarium、Verticillium",
+              "*Meloidogyne*",
+              "*Fusarium*、*Verticillium*",
               "Cotton wilt"
             ],
             [
               "真菌",
-              "Radopholus similis",
-              "Fusarium",
+              "*Radopholus similis*",
+              "*Fusarium*",
               "Banana wilt"
             ],
             [
               "卵菌",
-              "Tylenchulus semipenetrans",
-              "Phytophthora citrophthora",
+              "*Tylenchulus semipenetrans*",
+              "*Phytophthora citrophthora*",
               "Citrus root rot"
             ]
           ],
@@ -663,22 +663,28 @@
           "title": "病毒屬、代表病毒與保留位置",
           "rows": [
             [
-              "Nepovirus",
-              "Xiphinema",
-              "Grapevine fanleaf、CLRV、TRSV",
+              "*Nepovirus*",
+              "*Xiphinema*",
+              "Grapevine fanleaf（GFLV）、TRSV",
               "odontophore、食道區"
             ],
             [
-              "Nepovirus",
-              "Longidorus",
+              "*Nepovirus*",
+              "*Longidorus*",
               "TBRV",
               "前端 odontostyle"
             ],
             [
-              "Tobravirus",
-              "Trichodorus、Paratrichodorus",
+              "*Tobravirus*",
+              "*Trichodorus*、*Paratrichodorus*",
               "PEBV、TRV",
               "食道／咽喉內襯（onchiostyle 後方）"
+            ],
+            [
+              "*Nepovirus*",
+              "—",
+              "Cherry leaf roll（CLRV）另列，媒介待區分。",
+              "—"
             ]
           ],
           "headers": [
@@ -691,8 +697,8 @@
       ],
       "mnemonics": [
         "分根兩側仍發病，不能只靠傷口解釋。",
-        "Longidorus 看前端，Xiphinema 看較後方。",
-        "Tobravirus 記兩屬，Trichodorus 與 Paratrichodorus。"
+        "*Longidorus* 看前端，*Xiphinema* 看較後方。",
+        "*Tobravirus* 記兩屬，*Trichodorus* 與 *Paratrichodorus*。"
       ]
     },
     {
@@ -707,8 +713,8 @@
             [
               "蛋白質",
               "Isozyme profile",
-              "酵素帶型",
-              "M. javanica 參照尺"
+              "根瘤線蟲酵素帶型：EST / MDH",
+              "*M. javanica* 參照尺"
             ],
             [
               "蛋白質",
@@ -777,15 +783,15 @@
             ],
             [
               "核 rDNA",
-              "28S 的 D2／D3",
+              "28S rDNA 的 D2/D3 區間",
               "參考序列多",
-              "Pratylenchus"
+              "*Pratylenchus*"
             ],
             [
               "間隔區",
               "ITS1／ITS2",
               "高變異",
-              "Xiphinema 看 ITS1"
+              "*Xiphinema* 看 ITS1"
             ]
           ],
           "headers": [
@@ -914,7 +920,7 @@
               "Potato",
               "H1",
               "UK 40 yr",
-              "G. pallida"
+              "*G. pallida*"
             ],
             [
               "Peach",
@@ -926,7 +932,7 @@
               "Tomato",
               "Mi",
               "45 yr",
-              "M. hapla 原在抗性譜外"
+              "*M. hapla* 原在抗性譜外"
             ]
           ],
           "headers": [
@@ -965,9 +971,9 @@
             ],
             [
               "Cover crops",
-              "通常為 non-host",
-              "翻入土壤增肥",
-              "增加拮抗菌"
+              "覆蓋保護土壤，通常選 non-host",
+              "可兼作綠肥，不一定翻入土中",
+              "翻入增肥時稱 Green manure，可增加拮抗菌"
             ],
             [
               "Antagonistic crops",
@@ -988,14 +994,14 @@
           "rows": [
             [
               "Pre-plant",
-              "調查、健康種苗",
+              "調查、健康種苗；未侵染區優先檢疫法規與健康種苗認證",
               "前作殘株、苗床",
               "植前風險"
             ],
             [
               "At-planting",
               "定植日、抗性根砧",
-              "M. incognita",
+              "*M. incognita*",
               "18°C 活動門檻"
             ],
             [
@@ -1051,7 +1057,7 @@
       "mnemonics": [
         "抗性看族群，耐性看產量；經濟門檻還要比較損失與防治成本。",
         "H1 記物種，Nemaguard 記雜草，Mi 記抗性譜。",
-        "Trap 看移除時點，Cover 看覆蓋增肥，Antagonistic 看抑制物質。"
+        "Trap 看移除時點，Cover 看土壤覆蓋，Antagonistic 看抑制物質。"
       ]
     }
   ]
