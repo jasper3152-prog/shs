@@ -257,6 +257,7 @@
     const NematodeNotes = React.createContext(false);
     const BacteriaReview = React.createContext(false);
     const BacteriaLecture = React.createContext(false);
+    // 單星號只包住英文字母起首的學名，中文譯名尾端的星號保留為文字。
     function renderInlineCodeSegments(text, keyPrefix, scientific) {
       const parts = String(text).split(scientific ? /(`[^`\n]+?`|\*[A-Za-z][A-Za-z. -]*\*)/g : /(`[^`\n]+?`)/g);
       return parts.map((part, idx) => {
@@ -1595,6 +1596,11 @@
               </div>
             ) : (
               <NematodeNotes.Provider value={currentSubjectId === "線蟲"}>
+                {currentSubjectId === "線蟲" && (
+                  <p className="mb-3 text-sm leading-relaxed text-stone-600 dark:text-zinc-300">
+                    * 標記：非原始筆記譯名，為輔助理解之補充翻譯
+                  </p>
+                )}
                 {activeTab === "lecture" && (
                   <BacteriaLecture.Provider value={currentSubjectId === "細菌"}>
                   <LectureTab
@@ -3127,7 +3133,9 @@
                           <span className="px-2.5 py-1 rounded bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-200 font-semibold whitespace-pre-line leading-relaxed">
                             {currentSubjectId === "線蟲"
                               ? (/^[A-Z]$/.test(q.answer) ? "參考解答｜" : "")
-                              : "標準答案："}{!hasExamTable(q.answer) && q.answer}
+                              : "標準答案："}{!hasExamTable(q.answer) && (
+                                currentSubjectId === "線蟲" ? <InlineMarkdown text={q.answer}/> : q.answer
+                              )}
                           </span>
                           {isMC && chosen && (
                             <span className="text-stone-500 dark:text-zinc-400">
@@ -3151,7 +3159,7 @@
                             <span className="font-semibold text-stone-900 dark:text-zinc-100">
                               {q.references?.length ? "查證說明：" : "講義範圍內推導："}
                             </span>
-                            <ExamText text={q.explanation}/>
+                            {currentSubjectId === "線蟲" ? <RichContent text={q.explanation}/> : <ExamText text={q.explanation}/>}
                             {q.references?.length > 0 && (
                               <div className="mt-2 flex flex-wrap gap-3 text-xs">
                                 {q.references.map((url, i) => (
