@@ -14,20 +14,24 @@
       "intuition": "外觀相似、能否交配與共同祖先是三種不同的判準。",
       "logic_chain": [
         "**【分子優勢】**：形態相近或缺乏鑑別特徵時，分子資料提供另一組可比較的性狀。",
-        "**【分群例】**：Globodera 與 Heterodera 同列 Clade 12。",
+        "**【分群例】**：*Globodera* 與 *Heterodera* 同列 Clade 12。",
         "**【可遺傳】**：分子性狀遺傳穩定，可比較不同世代。",
         "**【同源性】**：比對相應序列有助判斷性狀的 homologies。",
         "**【變化規律】**：部分分子性狀的演化較規律，有利比較支系。",
-        "**【性狀數量】**：序列提供大量可比較位置，能補充形態特徵不足。"
+        "**【性狀數量】**：序列提供大量可比較位置，能補充形態特徵不足。",
+        "**【114 年第 3 題】**：EST（esterase）主判，MDH 輔助核對。",
+        "**【判讀】**：比對 *M. javanica* 的帶距，辨認 MDH 等酵素的帶型。"
       ],
       "images": [],
       "key_terms": [
         "Phenetic",
         "Cladistics",
         "Isozyme profile",
-        "2D-PAGE"
+        "2D-PAGE",
+        "MDH（malate dehydrogenase）",
+        "NCBI（National Center for Biotechnology Information）"
       ],
-      "exam_trap": "考點／防雷：M. javanica 帶距大，可作 Isozyme profile 的跑膠尺，不能把它當成 DNA 片段長度標準。",
+      "exam_trap": "考點／防雷：*M. javanica* 帶距大，可作 Isozyme profile 的跑膠尺，不能把它當成 DNA 片段長度標準。",
       "comparison_table": {
         "headers": [
           "觀念或技術",
@@ -63,7 +67,7 @@
           [
             "Isozyme profile",
             "Native PAGE 的酵素帶型",
-            "區分 G. rostochiensis 與 G. pallida"
+            "根瘤線蟲：EST / MDH，*M. javanica* 作跑膠參照尺。另可依酵素帶型區分 *G. rostochiensis* 與 *G. pallida*。"
           ],
           [
             "2D-PAGE",
@@ -81,14 +85,14 @@
       "page_ref": "手寫 p.13–14、11/19 p.1–2",
       "intuition": "先決定要分辨的分類層級，再選變異度合適的區域。",
       "logic_chain": [
+        "**【114 年第 8 題】**：ITS 與 28S rDNA 的 D2/D3 區間是常見鑑定標記。",
         "**【保守區】**：18S rDNA 通常較保守，適合先比對較遠的親緣關係。",
         "**【變異】**：28S 的 D3 較 ITS 保守，可用於種間比較。",
-        "**【間隔區】**：ITS1、ITS2 變異較高，Xiphinema 案例選 ITS1。",
+        "**【間隔區】**：ITS1、ITS2 變異較高，*Xiphinema* 案例選 ITS1。",
         "**【不同來源】**：約 600 nt 的條碼首選粒線體 CO1，次選 18S。",
-        "**【種例】**：Pratylenchus 約 89 種，形態差異細微，D3 資料庫較完整。",
+        "**【種例】**：*Pratylenchus* 約 89 種，形態差異細微，D3 資料庫較完整。",
         "**【擴增判讀】**：ITS 可用 PCR-RFLP 比較，另看 18S 確認擴增是否成功。",
-        "**【正對照】**：已知陽性若未顯訊號，就不能直接把待測樣本判成陰性。",
-        "**【負對照】**：無模板對照若有訊號，需考慮污染導致的偽陽性。",
+        "**【對照】**\n• 正對照無訊號：防偽陰性。\n• 無模板負對照有訊號：防污染偽陽性。",
         "**【形態線索】**：核對唇環、尾端、後部子宮支與側線數，避免僅憑 ITS 訊號誤判。"
       ],
       "images": [],
@@ -98,7 +102,8 @@
         "28S",
         "D3",
         "ITS1",
-        "ITS2"
+        "ITS2",
+        "28S rDNA 的 D2/D3 區間"
       ],
       "exam_trap": "考點／防雷：rDNA 依序為 18S、ITS1、5.8S、ITS2、28S，D2／D3 屬 28S。單一區域未能分種，不代表兩份樣本必屬同種。",
       "comparison_table": {
@@ -149,20 +154,23 @@
       "page_ref": "手寫 p.15、12/3 環境 p.1",
       "intuition": "活動減慢、發育停止與失去存活能力是不同結果。",
       "logic_chain": [
+        "**【109、110、114 年選擇題】**\n• Diapause、Dauer larva、Anhydrobiosis 都是殘存策略。",
         "**【溫度】**：15°C 以下活動力下降，南極 −2°C 與特殊條件下 −80°C 仍有存活紀錄。",
         "**【發育停頓】**：Diapause 涉及生理調控，外界條件改善後也未必立即恢復發育。",
         "**【代謝抑制】**：Cryptobiosis 期間代謝極低，失水型稱 Anhydrobiosis。",
         "**【水分保護】**：trehalose 有助失水時維持膜與蛋白質的穩定，並非持續吸收外界水分。",
-        "**【群聚】**：Anguina tritici L2、Ditylenchus L4 成線蟲球。"
+        "**【線蟲球】**：L = J。*A. tritici* 為 J2，*D. dipsaci* 為 J4。"
       ],
       "images": [],
       "key_terms": [
         "Diapause",
         "Cryptobiosis",
         "Anhydrobiosis",
-        "Dauer larva"
+        "Dauer larva",
+        "*Anguina tritici*",
+        "*Ditylenchus dipsaci*"
       ],
-      "exam_trap": "考點／防雷：手寫另記 Root-knot J2 無食物約 30 天、Heterodera schachtii 幼蟲 2 年、12/3 講義將土中 30 年列在 Hook worm eggs 下。此為課堂原記，並非一般耐饑上限。",
+      "exam_trap": "考點／防雷：手寫另記 Root-knot J2 無食物約 30 天、*Heterodera schachtii* 幼蟲 2 年、12/3 講義將土中 30 年列在 Hook worm eggs 下。此為課堂原記，並非一般耐饑上限。\n114 年原卷 duava larva 應為 Dauer larva，anhydrophobic 應為 Anhydrobiosis。",
       "comparison_table": {
         "headers": [
           "物種",
@@ -172,25 +180,25 @@
         ],
         "rows": [
           [
-            "A. lumbricoides",
+            "*A. lumbricoides*",
             "Egg、Diapause",
             "High fecundity",
             "Trigger 未註明"
           ],
           [
-            "G. rostochiensis",
+            "*G. rostochiensis*",
             "胞囊內的卵、Diapause",
             "根分泌物等 host factors 刺激孵化",
             "未孵化期間另計"
           ],
           [
-            "D. dipsaci",
-            "L4 larva、Anhydrobiosis",
+            "*D. dipsaci*",
+            "J4 larva、Anhydrobiosis",
             "線蟲球 mass／ball shape",
             "缺水、nematode wool"
           ],
           [
-            "C. elegans",
+            "*C. elegans*",
             "Dauer larva",
             "缺食或擁擠",
             "不取食、食道萎縮、開口關閉"
