@@ -160,7 +160,7 @@
               "Stomatostylet",
               "*M. incognita*、*M. javanica*、*M. arenaria*、*M. hapla*、*M. enterolobii*",
               "Isozyme profile（EST / MDH）：*M. javanica* 條帶間距大，作跑膠標尺",
-              "卵內首蛻、J2 孵出；Amphimixis 雙性、Automixis 減數孤雌、Apomixis 有絲孤雌"
+              "卵內首蛻、J2 孵出；Amphimixis 雙性、Automixis 行減數分裂之孤雌、Apomixis 行有絲分裂之孤雌"
             ],
             [
               "*Heterodera* spp.（胞囊線蟲）",
@@ -185,7 +185,7 @@
             ],
             [
               "*Rotylenchulus* spp.（腎形線蟲）",
-              "陰門相較柑橘線蟲較靠前（仍在體後段、雙卵巢）；mature female 呈腎形；具中食道球（metacorpus）",
+              "陰門相較柑橘線蟲較靠前（仍在體後段、雙卵巢）；mature female 呈腎形；具中部食道球（metacorpus）",
               "*R. reniformis*、*R. parvus*",
               "—",
               "7–9 日產 40–100 卵，部分族群無雄蟲"
@@ -206,7 +206,7 @@
             ],
             [
               "*Radopholus similis*（穿孔線蟲）",
-              "雌雄異型，雌蟲雙卵巢；雌蟲具中食道球（metacorpus）",
+              "雌雄異型，雌蟲雙卵巢；雌蟲具中部食道球（metacorpus）",
               "—",
               "—",
               "雙性生殖；雌蟲蛻為成蟲後 50 日未交配可轉雌雄同體"
@@ -220,7 +220,7 @@
             ],
             [
               "*Aphelenchoides* spp.（葉芽線蟲）",
-              "具中食道球（metacorpus）、部分種尾端具尾突（tail has mucros）",
+              "具中部食道球（metacorpus）、部分種尾端具尾突（tail has mucros）",
               "*A. besseyi*、*A. oryzae*、*A. pseudobesseyi*、*A. ritzemabosi*",
               "—",
               "—"
@@ -234,7 +234,7 @@
             ],
             [
               "*Bursaphelenchus xylophilus*（松材線蟲）",
-              "細口針、大中部食道球、陰門蓋、J 型交接刺、小尾翼",
+              "細口針、中部食道球很大、陰門蓋、J 型交接刺、小尾翼",
               "—",
               "基因定序追溯北美來源",
               "—"
@@ -248,14 +248,14 @@
             ],
             [
               "*Xiphinema* spp.（劍線蟲）",
-              "*X. index* 約 3 mm、長齒針、短尾有尾突",
+              "*X. index* 約 3 mm、齒針長、短尾有尾突",
               "*X. index*、*X. americanum*",
               "ITS1 變異大，可分辨近緣種；D3 變異較小；正負對照",
-              "*X. americanum*：共生菌影響卵巢，兩性轉孤雌生殖"
+              "*X. americanum*：共生菌影響卵巢，雙性生殖轉孤雌生殖"
             ],
             [
               "*Longidorus* spp.（針線蟲）",
-              "長齒針（odontostylet，考卷亦拼作 odontal stylet）",
+              "齒針長（odontostylet，考卷亦拼作 odontal stylet）",
               "—",
               "—",
               "—"
@@ -347,7 +347,7 @@
             [
               "*Heterodera* spp.（胞囊線蟲）",
               "地下固著內寄生，延長部",
-              "Syncytium，皮層連至維管束",
+              "Syncytium，皮層連至維管束*",
               "*H. schachtii* 幼蟲耐饑 2 年",
               "gene-for-gene"
             ],
@@ -368,7 +368,7 @@
             [
               "*Rotylenchulus* spp.（腎形線蟲）",
               "地下固著半內寄生，年輕雌蟲侵入",
-              "土中 J2、侵入前幼雌不取食；幼雌定著後形成 nurse cell／syncytium",
+              "土中 J2、侵入前幼雌不取食；幼雌固著後形成 nurse cell／syncytium",
               "gelatinous matrix 保護卵",
               "—"
             ],
@@ -391,14 +391,14 @@
               "地下遷移內寄生，延長部進入根皮層",
               "根部病斑，citrus、turmeric、banana",
               "溫帶設施內存活",
-              "*Fusarium*，Banana wilt；高檢疫風險（high quarantine risk）"
+              "*Fusarium*，Banana wilt；高檢疫風險*（high quarantine risk）"
             ],
             [
               "*Ditylenchus* spp.（莖線蟲）",
               "地上遷移內寄生，分生組織",
               "莖膨大扭曲，potato、豆科、洋蔥；*D. angustus* 稻莖彎曲，*D. destructor* 食真菌",
-              "*D. dipsaci* J4，Anhydrobiosis、trehalose、線蟲球越冬",
-              "*D. angustus* 臺灣未見（10/22 講義），土壤檢疫；高檢疫風險（high quarantine risk）"
+              "*D. dipsaci* J4，Anhydrobiosis、trehalose、線蟲球*越冬",
+              "*D. angustus* 臺灣未見（10/22 講義），土壤檢疫；高檢疫風險*（high quarantine risk）"
             ],
             [
               "*Aphelenchoides* spp.（葉芽線蟲）",
@@ -411,7 +411,7 @@
               "*Anguina* spp.（腫癭線蟲）",
               "—",
               "*A. tritici* 小麥；*A. agrostis* 與 rye grass",
-              "*A. tritici* J2 幼蟲聚成線蟲球",
+              "*A. tritici* J2 幼蟲聚成線蟲球*",
               "*A. agrostis* ＋ *Clavibacter*（手寫）／*Corynebacterium*（講義），sheep staggers"
             ],
             [
@@ -513,7 +513,7 @@
       "mnemonics": [
         "巨細胞看根瘤，合胞體看胞囊。",
         "假根瘤先遷移再固著，別只看成蟲。",
-        "線蟲球看蟲齡（L = J）：*D. dipsaci* 為 J4，*A. tritici* 為 J2。"
+        "線蟲球*看蟲齡（L = J）：*D. dipsaci* 為 J4，*A. tritici* 為 J2。"
       ],
       "exam_notes": [
         "期中依四份原卷推定，109 年 B4 家禽黑頭病對應 *Heterakis gallinarum*。",
@@ -584,7 +584,7 @@
         "Bursaphelenchus xylophilus（松材線蟲）",
         "Rhadinaphelenchus sp.（椰子紅輪線蟲）"
       ],
-      "stylets": "三種口針總覽：Stomatostylet（中空＋基部球）／Odontostylet（可動長齒針＋導環與基部鍔）／Onchiostyle（彎曲實心牙針）",
+      "stylets": "三種口針總覽：Stomatostylet（中空＋基部球*）／Odontostylet（可動齒針＋導環與基部鍔）／Onchiostyle（彎曲實心牙針*）",
       "corrections": [
         "Mi-1.2 抗病，Mi-1.1 無抗病功能（原手抄顛倒）。",
         "Longidorus 傳 Nepovirus（課堂另記 Longidorus → PNRSV，供核對老師答案）。",
@@ -598,7 +598,7 @@
       "id": "essence_01",
       "title": "複合病害與傳毒線蟲",
       "page_ref": "ch01、ch03",
-      "intuition": "複合病害看病勢與搭載，傳毒看病毒屬與保留位置。",
+      "intuition": "複合病害看病勢與隨機攜帶，傳毒看病毒屬與保留位置。",
       "tables": [
         {
           "title": "複合病害速查",
@@ -628,7 +628,7 @@
               "peach canker、流膠"
             ],
             [
-              "原蟲",
+              "原生動物",
               "*Heterakis gallinarum*",
               "*Histomonas meleagridis*",
               "家禽黑頭病"
@@ -646,7 +646,7 @@
               "Banana wilt"
             ],
             [
-              "卵菌",
+              "卵菌*",
               "*Tylenchulus semipenetrans*",
               "*Phytophthora citrophthora*",
               "Citrus root rot"
@@ -714,19 +714,19 @@
               "蛋白質",
               "Isozyme profile",
               "根瘤線蟲酵素帶型：EST / MDH",
-              "*M. javanica* 參照尺"
+              "*M. javanica* 跑膠標尺"
             ],
             [
               "蛋白質",
               "2D-PAGE",
-              "等電點、分子量",
+              "等電點*、分子量",
               "分辨重疊蛋白"
             ],
             [
               "DNA",
               "PCR-RFLP",
               "限制片段長度",
-              "近似種帶型"
+              "近緣種帶型"
             ],
             [
               "DNA",
@@ -738,7 +738,7 @@
               "DNA",
               "RAPD",
               "約 10 bp 隨機引子",
-              "差異片段、再現性差"
+              "差異片段、再現性不佳"
             ],
             [
               "DNA",
@@ -788,7 +788,7 @@
               "*Pratylenchus*"
             ],
             [
-              "間隔區",
+              "ITS 區段",
               "ITS1／ITS2",
               "高變異",
               "*Xiphinema* 看 ITS1"
@@ -866,14 +866,14 @@
           "rows": [
             [
               "Pf/Pi（Pi > 0）",
-              "log Pi（初始族群）",
-              "log Pf（最終族群）",
+              "log Pi（一開始的族群量）",
+              "log Pf（最終的族群量）",
               "比值 > 1 增殖、＝ 1 持平、< 1 下降"
             ],
             [
               "Seinhorst function",
-              "log Pi（初始密度）",
-              "相對產量（%）",
+              "log Pi（一開始的線蟲密度）",
+              "產量百分比（%）",
               "降幅由緩至陡，斜率絕對值 RT < RI < ST < SI"
             ]
           ]
@@ -883,7 +883,7 @@
           "headers": [
             "代號",
             "抗感性",
-            "耐受性",
+            "耐性",
             "降幅排序"
           ],
           "rows": [
@@ -932,7 +932,7 @@
               "Tomato",
               "Mi",
               "45 yr",
-              "*M. hapla* 原在抗性譜外"
+              "*M. hapla* 原在抗性譜*外"
             ]
           ],
           "headers": [
@@ -1008,7 +1008,7 @@
               "Post-harvest",
               "root destruction",
               "Degree day",
-              "∑(日均溫 - 基礎生長溫度)，累積至卵到產卵所需熱量"
+              "∑(日平均溫 - 基礎生長溫度)，累積至卵到產卵所需熱量"
             ]
           ],
           "headers": [
@@ -1031,7 +1031,7 @@
               "物理防治",
               "熱水、乾熱、蒸氣、太陽能",
               "高溫處理",
-              "另有低溫、淹水、游離輻射、調光"
+              "另有低溫、淹水、游離輻射、調節光線"
             ],
             [
               "化學：燻蒸劑",
@@ -1041,8 +1041,8 @@
             ],
             [
               "化學：非燻蒸劑",
-              "有機磷、氨基甲酸鹽",
-              "抑制膽鹼酯酶 → 抽筋、無法取食而餓死",
+              "有機磷劑、Carbamates",
+              "抑制 cholinesterase → 抽筋、無法取食而餓死",
               "課堂所列類型針對活動期，對卵無效"
             ],
             [
@@ -1056,7 +1056,7 @@
       ],
       "mnemonics": [
         "抗性看族群，耐性看產量；經濟門檻還要比較損失與防治成本。",
-        "H1 記物種，Nemaguard 記雜草，Mi 記抗性譜。",
+        "H1 記物種，Nemaguard 記雜草，Mi 記抗性譜*。",
         "Trap 看移除時點，Cover 看土壤覆蓋，Antagonistic 看抑制物質。"
       ]
     }
