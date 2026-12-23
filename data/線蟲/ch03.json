@@ -98,25 +98,14 @@
       "page_ref": "講義 p.9–11、手寫 p.14–16、11/26 p.2",
       "intuition": "選品種要同時確認抗性對象、田間持久性與商品性。",
       "logic_chain": [
-        "**【優勢】**：low-input、易用，符合減藥需求。",
-        "**【背景】**：nematicide phase out 的例子是溴化甲烷。",
-        "**【取食點】**：地下固著內寄生與半內寄生常依賴固定取食點，較多抗病育種案例。",
-        "**【限制】**：遷移內寄生僅有部分案例，外寄生常以耐性評估，不能把耐性算作抗性。",
-        "**【花生組別】**：Spanish、Virginia、Runner 須比較粒型、風味與產量。",
-        "**【花生判讀】**：Virginia 顆粒大，Runner 風味與產量佳，風味也受含油量影響。",
-        "**【評估性狀】**：花生以莢重、sound mature kernel 與百粒重交叉評估。",
-        "**【耐久一】**：Potato  H1 在 UK 約 40 年，留意 G. pallida。",
-        "**【耐久二】**：Peach Nemaguard 約 45 年，根砧占比約 85%，雜草干擾選汰。",
-        "**【耐久三】**：Tomato Mi 約 45 年，未受抑制的 M. hapla 可相對增加。",
-        "**【種原一】**：Screening 從 germplasm 與 land races 開始。",
-        "**【種原二】**：比較 old cultivars、elite lines 與商用品種。",
-        "**【種原三】**：另查 wild relatives 與 primitive relatives。",
-        "**【篩選】**：種原廣篩 ➔ 確認抗性 ➔ 研究遺傳方式、抗性專一性與基因位置。",
-        "**【育種】**：確認標記與毒力遺傳 ➔ 選擇傳統育種或轉殖途徑 ➔ 評估商品性。",
-        "**【推廣】**：品種選擇也受地方風味與氣候限制，多年生作物可用嫁接搭配抗性根砧。",
-        "**【考量一】**：Disease complex 與 Heat stability 影響田間表現。",
-        "**【考量二】**：評估 Virulence and selection。",
-        "**【考量三】**：核對 Species and race，才能判斷抗性是否適用。"
+        "**【抗病品種的優勢】**\n• low-input、易用，符合減藥需求。\n• nematicide phase out 的例子是溴化甲烷。",
+        "**【育種適用範圍】**\n• 地下固著內寄生與半內寄生常依賴固定取食點，抗病育種案例較多。\n• 遷移內寄生僅有部分案例。外寄生常評估耐性，不可當成抗性。",
+        "**【花生品種評估】**\n• 比較 Spanish、Virginia、Runner 的粒型、風味與產量。\n• Virginia 顆粒大，Runner 風味與產量佳。含油量也影響風味。\n• 以莢重、sound mature kernel 與百粒重交叉評估。",
+        "**【抗性耐久與限制】**\n• Potato H1 在 UK 約 40 年，留意 *G. pallida*。\n• Peach Nemaguard 約 45 年，根砧占比約 85%，雜草干擾選汰。\n• Tomato Mi 約 45 年，未受抑制的 *M. hapla* 可相對增加。",
+        "**【Screening 種原】**\n• 從 germplasm 與 land races 開始。\n• 比較 old cultivars、elite lines 與商用品種。\n• 另查 wild relatives 與 primitive relatives。",
+        "**【篩選與育種】**\n• 種原廣篩 ➔ 確認抗性 ➔ 研究遺傳方式、抗性專一性與基因位置。\n• 確認標記與毒力遺傳 ➔ 選擇傳統育種或轉殖途徑 ➔ 評估商品性。",
+        "**【育種考量】**\n• Disease complex 與 Heat stability 影響田間表現。\n• 評估 Virulence and selection。\n• 核對 Species and race，判斷抗性是否適用。",
+        "**【品種推廣】**\n• 地方風味與氣候限制品種選擇。\n• 多年生作物可用嫁接搭配抗性根砧。"
       ],
       "images": [],
       "key_terms": [
@@ -138,67 +127,67 @@
           [
             "一年生",
             "Beans",
-            "Meloidogyne",
-            "另列 Pratylenchus"
+            "*Meloidogyne*",
+            "另列 *Pratylenchus*"
           ],
           [
             "一年生",
             "Cowpea、Cotton、Sweet potato、Tobacco、Tomato",
-            "Meloidogyne",
+            "*Meloidogyne*",
             "按寄主分辨"
           ],
           [
             "一年生",
             "Potato",
-            "Globodera",
+            "*Globodera*",
             "需分種"
           ],
           [
             "一年生",
             "Soybean",
-            "Meloidogyne、Heterodera、Rotylenchulus",
+            "*Meloidogyne*、*Heterodera*、*Rotylenchulus*",
             "多個對象"
           ],
           [
             "一年生",
             "Small grain",
-            "Heterodera",
-            "另列 Ditylenchus"
+            "*Heterodera*",
+            "另列 *Ditylenchus*"
           ],
           [
             "多年生",
             "Alfalfa",
-            "Meloidogyne",
-            "另列 Ditylenchus"
+            "*Meloidogyne*",
+            "另列 *Ditylenchus*"
           ],
           [
             "多年生",
             "Citrus",
-            "Tylenchulus",
+            "*Tylenchulus*",
             "半內寄生"
           ],
           [
             "多年生",
             "Apricot、Cherry、Grape、Walnut",
-            "Meloidogyne",
-            "Grape 對 Xiphinema index 僅列地方耐性"
+            "*Meloidogyne*",
+            "Grape 對 *Xiphinema index* 僅列地方耐性"
           ],
           [
             "多年生",
-            "Prunus、Almond、Nectarine、Peach、Plum",
-            "Meloidogyne",
+            "*Prunus*、Almond、Nectarine、Peach、Plum",
+            "*Meloidogyne*",
             "依根砧區分"
           ],
           [
             "遷移型案例",
             "red clover、Alfalfa、oat",
-            "Ditylenchus dipsaci",
+            "*Ditylenchus dipsaci*",
             "少數例外"
           ],
           [
             "遷移型案例",
             "peanuts",
-            "Pratylenchus brachyurus",
+            "*Pratylenchus brachyurus*",
             "少數例外"
           ]
         ]
@@ -280,7 +269,8 @@
         "**【添加物一】**：Oil cakes、Agro-industrial wastes 如稻殼。",
         "**【添加物二】**：Animal and urban waste、Plant residues。",
         "**【植前】**：Pre-plant 先調查田區，再檢查健康種苗、苗床、前作殘株與土壤處理需求。",
-        "**【定植】**：At-planting 看溫度，M. incognita 活動門檻為 18°C。",
+        "**【Pre-plant｜114 年第 7 題】**：未侵染產區以檢疫法規與健康種苗認證阻斷源頭，成效最大。",
+        "**【定植】**：At-planting 看溫度，*M. incognita* 活動門檻為 18°C。",
         "**【生長期】**：菌根菌、抗性根砧與栽培管理可並用，輪作也需評估成本和主要病害。",
         "**【採收後】**：Post-harvest 以 root destruction 減少殘根。",
         "**【度日】**：當日積熱＝日平均溫度減去該線蟲的基礎生長溫度，只累計高於基準的部分。",
@@ -295,7 +285,7 @@
         "Degree day",
         "root destruction"
       ],
-      "exam_trap": "考點／防雷：18°C 是講義中 M. incognita 的活動門檻，不能直接套作所有物種計算度日的基礎溫度。",
+      "exam_trap": "考點／防雷：18°C 是講義中 *M. incognita* 的活動門檻，不能直接套作所有物種計算度日的基礎溫度。",
       "comparison_table": {
         "headers": [
           "耕作名詞",
@@ -330,8 +320,8 @@
           ],
           [
             "Cover crops",
-            "覆蓋後翻入土壤",
-            "增加肥力與拮抗作用"
+            "以覆蓋保護土壤為主，不一定翻入土中",
+            "翻入土中增肥時才稱綠肥（Green manure），可增加拮抗作用"
           ],
           [
             "Antagonistic crops",
