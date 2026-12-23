@@ -37,13 +37,13 @@
         "rows": [
           [
             "Mi",
-            "Lycopersicon peruvianum",
-            "抗 M. incognita、M. javanica、M. arenaria"
+            "*Lycopersicon peruvianum*",
+            "抗 *M. incognita*、*M. javanica*、*M. arenaria*"
           ],
           [
             "Mi 抗性譜",
             "Tomato",
-            "兼抗 Macrosiphum euphorbiae；不抗 M. hapla、M. enterolobii"
+            "兼抗 *Macrosiphum euphorbiae*；不抗 *M. hapla*、*M. enterolobii*"
           ],
           [
             "Mi-1.2／Mi-1.1",
@@ -53,7 +53,7 @@
           [
             "Gro1",
             "Potato",
-            "全株表現，抗 Globodera rostochiensis；與感病基因相差 29 a.a."
+            "全株表現，抗 *Globodera rostochiensis*；與感病基因相差 29 a.a."
           ]
         ]
       }
@@ -66,12 +66,13 @@
       "page_ref": "講義 p.6–7、手寫 p.11–12、11/12 p.1–3",
       "intuition": "同一株植物的兩側根系可以透過全株反應彼此影響。",
       "logic_chain": [
-        "**【協同】**：Cotton 單獨為 15% 與 30%，合併達 80%，高於相加的 45%。",
-        "**【試驗設計】**：將同一抗 Fusarium 的植株的根分置兩側，讓線蟲與真菌接觸不同根區。",
-        "**【時間差】**：一側先有線蟲，兩週後另一側接觸真菌，仍可觀察到真菌病害。",
-        "**【因果推論】**：發病側與取食傷口分開，表示局部傷口並非發病的必要條件。",
-        "**【分根延伸】**：只加入入侵相關的調節物質，原抗病株仍發病，支持寄主防禦受抑的解釋。",
-        "**【證據界線】**：分根結果本身無法指定是哪一種分泌物。",
+        "**【單獨發病率】**：依手寫順序，Cotton 線蟲單獨接種 15%，真菌單獨接種 30%。",
+        "**【協同效應】**：合併發病率達 80%，高於兩者相加的 45%。",
+        "**【一、試驗設計】**：同株抗 *Fusarium* 植物分根 ➔ 線蟲與真菌分處不同根區。",
+        "**【二、時間差】**：線蟲先接觸一側，兩週後另一側接觸真菌 ➔ 仍發病。",
+        "**【三、因果推論】**：病側與傷口分離 ➔ 局部取食傷口不是發病的必要條件。",
+        "**【延伸證據】**：僅加入侵入相關調節物質，原抗病株仍發病，支持寄主防禦受抑。",
+        "**【四、證據界線】**：分根結果支持全株反應，無法單憑此試驗指定分泌物。",
         "**【菌根互利】**：菌根菌利用根部分泌物，寄主則獲得水與無機養分。",
         "**【物理保護】**：根表的菌絲包覆可阻隔接觸，外生菌根的菌鞘尤其明顯。",
         "**【化學保護】**：菌根改變根部分泌物 ➔ 線蟲較難辨識寄主訊號。"
@@ -101,79 +102,79 @@
           [
             "互利 1",
             "intracellular",
-            "Xiphinema americanum／Candidatus Xiphinematobacter",
-            "細胞內"
+            "*Xiphinema americanum*／Candidatus *Xiphinematobacter*",
+            "共生菌位於線蟲細胞內。"
           ],
           [
             "互利 2",
             "intraorganismal",
-            "Fergusobia／Fergusonina",
-            "桃金孃科誘導蟲癭"
+            "*Fergusobia*／*Fergusonina*",
+            "線蟲與造癭蠅在個體內共生，共同誘導桃金孃科蟲癭。"
           ],
           [
             "互利 3",
             "interspecific",
-            "Bursaphelenchus seani／digger bee",
-            "種間"
+            "*Bursaphelenchus seani*／digger bee",
+            "不同物種的個體在生活史中彼此受益。"
           ],
           [
             "互利 4",
             "interpopulation",
             "11/12 講義 interpopulational",
-            "族群層級"
+            "以兩個族群之間的互惠關係為判斷單位。"
           ],
           [
             "協同",
-            "Steinernema",
-            "Xenorhabdus",
+            "*Steinernema*",
+            "*Xenorhabdus*",
             "昆蟲死亡"
           ],
           [
             "細菌",
-            "Meloidogyne",
-            "Ralstonia solanacearum",
+            "*Meloidogyne*",
+            "*Ralstonia solanacearum*",
             "複合病害"
           ],
           [
             "細菌",
-            "Aphelenchoides ritzemabosi",
-            "Rhodococcus fascians",
+            "*Aphelenchoides ritzemabosi*",
+            "*Rhodococcus fascians*",
             "草莓葉呈花椰菜狀"
           ],
           [
             "細菌",
-            "Anguina agrostis",
-            "講義 Corynebacterium，手寫 Clavibacter",
+            "*Anguina agrostis*",
+            "講義 *Corynebacterium*，手寫 *Clavibacter*",
             "rye grass、Sheep Staggers"
           ],
           [
             "細菌",
-            "Criconemella xenoplax",
-            "Pseudomonas syringae",
+            "*Criconemella xenoplax*",
+            "*Pseudomonas syringae*",
             "peach canker、流膠"
           ],
           [
             "原蟲",
-            "Heterakis gallinarum",
-            "Histomonas meleagridis",
+            "*Heterakis gallinarum*",
+            "*Histomonas meleagridis*",
             "家禽黑頭病、雞異刺線蟲與火雞組織滴蟲"
           ],
           [
             "真菌",
-            "Meloidogyne",
-            "Fusarium wilt、Verticillium",
+            "*Meloidogyne*",
+            "*Fusarium* wilt、*Verticillium*",
             "Cotton"
           ],
           [
             "真菌",
-            "Radopholus similis",
+            "*Radopholus similis*",
             "F. wilt",
             "Banana wilt"
           ],
           [
             "卵菌",
-            "Tylenchulus semipenetrans",
-            "Phytophthora citrophthora",
+            "*Tylenchulus semipenetrans*",
+            "*Phytophthora citrophthora*",
             "Citrus root rot"
           ]
         ]
@@ -190,16 +191,16 @@
         "**【辨認】**：先確認病毒屬，再核對線蟲屬與其取食器官的保留位置。",
         "**【專一性】**：病毒外殼與特定表面結合，並非每一種線蟲都能攜帶同一病毒。",
         "**【位置判讀】**：手抄的前端、中後段和全段，指取食器官的相對範圍。",
-        "**【外形】**：Nepovirus 呈球形，Tobravirus 呈棒狀。",
+        "**【外形】**：*Nepovirus* 呈球形，*Tobravirus* 呈棒狀。",
         "**【病毒辨識】**：Cherry leaf roll（CLRV）另列，媒介待區分。"
       ],
       "images": [],
       "key_terms": [
-        "Nepovirus",
-        "Tobravirus",
+        "*Nepovirus*",
+        "*Tobravirus*",
         "專一性"
       ],
-      "exam_trap": "考點／防雷：原筆記 Tobavirus 應為 Tobravirus，且誤將 Longidorus 排在該列。PNRSV 不宜沿用為此配對的代表。",
+      "exam_trap": "考點／防雷：原筆記 Tobavirus 應為 *Tobravirus*，且誤將 *Longidorus* 排在該列。PNRSV 不宜沿用為此配對的代表。",
       "comparison_table": {
         "headers": [
           "病毒屬",
@@ -209,20 +210,20 @@
         ],
         "rows": [
           [
-            "Nepovirus",
-            "Xiphinema",
+            "*Nepovirus*",
+            "*Xiphinema*",
             "Grapevine fanleaf（GFLV，筆記 GFV）、Tobacco ringspot（TRSV）",
             "odontophore 與食道區"
           ],
           [
-            "Nepovirus",
-            "Longidorus",
+            "*Nepovirus*",
+            "*Longidorus*",
             "Tomato black ring（TBRV）",
             "前端 odontostyle 區"
           ],
           [
-            "Tobravirus",
-            "Trichodorus、Paratrichodorus",
+            "*Tobravirus*",
+            "*Trichodorus*、*Paratrichodorus*",
             "Tobacco rattle virus（TRV）、Pea early browning（PEBV）",
             "取食器官內壁，含 onchiostyle 與食道區"
           ]
